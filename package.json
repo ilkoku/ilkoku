@@ -51,7 +51,7 @@
     "bcrypt": "^6.0.0",
     "jose": "^6.2.3",
     "mysql2": "^3.24.3",
-    "next": "16.4.2",
+    "next": "16.4.6",
     "nodemailer": "^10.0.13",
     "prisma": "7.9.1",
     "qrcode": "^1.5.4",
@@ -64,7 +64,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "16.4.2",
+    "eslint-config-next": "16.4.6",
     "tailwindcss": "^4",
     "typescript": "^5"
   },

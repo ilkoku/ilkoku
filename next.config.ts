@@ -246,6 +246,13 @@ const nextConfig: NextConfig = {
     return {
       beforeFiles: [
         {
+          // Agents asking for Markdown get the existing alternate; browsers never send this type.
+          // shortcut: q-values are ignored; parse Accept in a handler if a client ranks HTML higher.
+          source: "/",
+          has: [{ type: "header", key: "accept", value: ".*text/markdown.*" }],
+          destination: "/agent/home.md",
+        },
+        {
           // Preserve existing shared Open Graph image links without a redirect or 404.
           source: "/opengraph-image",
           destination: "/og/ilkoku-social-selected-2026.webp",

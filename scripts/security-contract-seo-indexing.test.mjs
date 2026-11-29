@@ -2178,6 +2178,7 @@ test("agent discovery guide links only approved public canonical resources", () 
   ]);
   assert.match(config, /source: "\/",\s*headers: \[\s*\{\s*key: "Link",\s*value: '<https:\/\/ilkoku\.com\/llms\.txt>; rel="describedby"; type="text\/plain", <https:\/\/ilkoku\.com\/agent\/home\.md>; rel="alternate"; type="text\/markdown"'/);
   assert.match(config, /source: "\/llms\.txt",\s*headers: \[\s*\{ key: "Content-Type", value: "text\/plain; charset=utf-8" \}/);
+  assert.match(config, /source: "\/",\s*has: \[\{ type: "header", key: "accept", value: "\.\*text\/markdown\.\*" \}\],\s*destination: "\/agent\/home\.md",/);
 });
 
 

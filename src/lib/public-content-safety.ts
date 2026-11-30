@@ -23,6 +23,18 @@ export function isBlockedPublicWorkSlug(slug: string) {
   return blockedPublicWorkSlugs.has(slug.trim().toLowerCase());
 }
 
+// A real book must not recommend demo/test works; demo pages keep their own neighbours.
+export function relatedPublicWorks<T extends { slug: string }>(
+  currentSlug: string,
+  rows: readonly T[],
+  limit = 3,
+) {
+  const keepFixtures = isSearchIndexExcludedPublicWorkSlug(currentSlug);
+  return rows
+    .filter((row) => keepFixtures || !isSearchIndexExcludedPublicWorkSlug(row.slug))
+    .slice(0, limit);
+}
+
 export function isSearchIndexExcludedPublicWorkSlug(slug: string) {
   const normalizedSlug = slug.trim().toLowerCase();
 

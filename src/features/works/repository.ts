@@ -426,7 +426,8 @@ export const worksRepository = {
               createdAt: "desc",
             },
             select,
-            take: 3,
+            // shortcut: demo rows are dropped after the query; filter in SQL if demos ever exceed 21.
+            take: 24,
           })
         : Promise.resolve([]),
     ]);

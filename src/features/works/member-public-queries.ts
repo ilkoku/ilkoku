@@ -17,7 +17,7 @@ import { resolveEffectiveCommerceState, shouldEnforcePaidChapterAccess } from "@
 import { hasOperationalPaymentProvider } from "@/features/commerce/payment-providers";
 import { isCommerceCheckoutEnabled } from "@/features/commerce/runtime";
 import { getVerifiedWorkSeller } from "@/features/commerce/verified-seller";
-import { BLOCKED_PUBLIC_WORK_SLUGS } from "@/lib/public-content-safety";
+import { BLOCKED_PUBLIC_WORK_SLUGS, relatedPublicWorks } from "@/lib/public-content-safety";
 import {
   adultContentWorkVisibility,
   getAdultContentAccess,
@@ -313,7 +313,8 @@ export async function getMemberPublicWorkBySlug(
           },
           orderBy: { createdAt: "desc" },
           select: relatedSelect,
-          take: 3,
+          // shortcut: demo rows are dropped after the query; filter in SQL if demos ever exceed 21.
+          take: 24,
         })
       : Promise.resolve([]),
   ]);
@@ -367,7 +368,7 @@ export async function getMemberPublicWorkBySlug(
       work._count.chapters === publishedChapters.length,
     publicationBook: safePublicationBook,
     sameAuthorWorks: sameAuthor.map(mapRelated),
-    similarWorks: similar.map(mapRelated),
+    similarWorks: relatedPublicWorks(work.slug, similar).map(mapRelated),
   };
 }
 

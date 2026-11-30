@@ -8,6 +8,7 @@ import { resolveHomepageSecondaryHref } from "@/lib/homepage-secondary-href.mjs"
 import { getPublishedRoleCardsState } from "@/lib/cms-role-card-store";
 import { getHomepageAffiliatePlacement } from "@/lib/affiliate-placement";
 import { getBookIndexFooterDiscoveryEnabled } from "@/lib/book-index/public-access";
+import { getPublicWorkLibrary } from "@/features/public-discovery/library";
 import { cmsRoleMeta, roleCardsFromPayload } from "@/lib/cms-role-cards";
 import { WRITING_CATEGORY_HUBS } from "@/lib/writing-category-hubs";
 
@@ -182,6 +183,33 @@ function HomepageWritingSchoolSection() {
   );
 }
 
+// Server-rendered links to real published works; demo/test works are excluded by the library query.
+async function HomepageWorksSection() {
+  const library = await getPublicWorkLibrary({ sort: "newest" }, 1, false).catch(() => null);
+  const works = library?.works.slice(0, 6) ?? [];
+  if (works.length === 0) return null;
+
+  return (
+    <section className="nx-writing-school" id="yeni-eserler" aria-labelledby="yeni-eserler-baslik">
+      <div className="nx-shell">
+        <header className="nx-section-heading nx-writing-school__heading">
+          <p className="nx-eyebrow nx-eyebrow--violet">Yeni eserler</p>
+          <h2 id="yeni-eserler-baslik">Okumaya açık eserler.</h2>
+        </header>
+        <ul className="nx-writing-school__guide-list">
+          {works.map((work) => (
+            <li key={work.slug}>
+              <Link prefetch={false} href={`/kitap/${work.slug}`} className="nx-writing-school__guide">
+                {work.title} — {work.author.displayName ?? work.author.fullName}
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  );
+}
+
 async function HomepageAffiliateSection() {
   const affiliatePlacement = await getHomepageAffiliatePlacement();
   return affiliatePlacement.enabled
@@ -252,6 +280,10 @@ export default async function HomepageExperience() {
       </Suspense>
 
       <HomepageWritingSchoolSection />
+
+      <Suspense fallback={null}>
+        <HomepageWorksSection />
+      </Suspense>
 
       <Suspense fallback={null}>
         <HomepageAffiliateSection />

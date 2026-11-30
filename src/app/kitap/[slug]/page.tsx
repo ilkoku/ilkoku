@@ -68,7 +68,7 @@ export async function generateMetadata({
     };
   }
 
-  const title = `${work.title} — ${work.authorName} | İlkOku`;
+  const title = [`${work.title} — ${work.authorName}`, work.genre, "İlkOku"].filter(Boolean).join(" | ");
   const description = getSeoDescription(work.description, work.title, work.authorName, work.slug);
   const canonical = `/kitap/${work.slug}`;
   const cover = absoluteUrl(work.coverUrl);

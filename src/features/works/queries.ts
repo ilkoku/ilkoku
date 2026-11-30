@@ -1,5 +1,6 @@
 import { cache } from "react";
 
+import { relatedPublicWorks } from "@/lib/public-content-safety";
 import { getChapterFormattingMap } from "./chapter-formatting-repository";
 import {
   getLatestPublicationSnapshot,
@@ -244,7 +245,7 @@ export const getPublicWorkBySlug =
         sameAuthorWorks:
           relatedWorks.sameAuthor.map(mapRelatedWork),
         similarWorks:
-          relatedWorks.similar.map(mapRelatedWork),
+          relatedPublicWorks(work.slug, relatedWorks.similar).map(mapRelatedWork),
       };
     },
   );

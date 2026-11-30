@@ -8,10 +8,10 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "baseline: rules off. enabled: rules on."
+        description: "enabled: rules on (live state). baseline: only after deliberately disabling the rules (test or rollback check)."
         type: choice
-        options: [baseline, enabled]
-        default: baseline
+        options: [enabled, baseline]
+        default: enabled
 permissions:
   contents: read
 jobs:

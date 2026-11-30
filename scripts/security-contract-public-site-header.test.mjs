@@ -265,6 +265,12 @@ test("all eight public trust routes mount the same shared homepage-style header"
   }
 });
 
+test("legal pages render the shared trust footer on the server", () => {
+  const layout = read("src/app/yasal/layout.tsx");
+  assert.match(layout, /<PublicTrustFooter\s*\/>/);
+  assert.match(layout, /public-trust-footer\.css/);
+});
+
 test("future CMS public pages inherit one canonical frame, footer and SEO contract", () => {
   const template = read(publicPageTemplatePath);
   const fallback = read(cmsFallbackPath);

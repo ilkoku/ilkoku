@@ -2091,6 +2091,17 @@ test("Ahrefs historical literary-novel 404 redirects only to healthy canonical g
 });
 
 
+test("historical genre redirect HTTP probe follows redirect and expects target 200", () => {
+  const config = source("next.config.ts");
+  const workflow = source(".github/workflows/seo-lcp-edge-origin-timing.yml");
+  assertContains(config, 'source: "/turler/edeb-roman"', "legacy genre redirect source");
+  assertContains(config, 'destination: "/turler/roman"', "legacy genre redirect target");
+  assertContains(workflow, 'legacy-redirect|/turler/edeb-roman|200', "follow-redirect probe expects final 200");
+  assertContains(workflow, '"$effective_url" != "https://ilkoku.com/turler/roman"', "follow-redirect probe verifies exact destination");
+  assertNotContains(workflow, 'legacy-404|/turler/edeb-roman|404', "redirected URL must not be flagged as a 404");
+});
+
+
 test("live census records HTTP robots directives and checks Google-specific scope", async (t) => {
   const { inspect, pageHasNoindex } = await import("./power-seo-live-census.mjs");
   assert.equal(pageHasNoindex({ robots: "index, follow", xRobotsTag: "noindex" }), true);

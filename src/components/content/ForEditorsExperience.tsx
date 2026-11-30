@@ -1,7 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
 
-import logo from "@/assets/brand/ilkoku-logo-desktop-retina.png";
 import { EditorialBody } from "@/components/content/PublicEditorialDocument";
 import { getPublicTrustPageVisual } from "@/content/public-trust-page-visuals";
 
@@ -68,7 +67,7 @@ const knownSections = new Set([
   "Birinci editör raporunu tamamla ve ikinci aşamayı başlat",
   "İkinci editör bağımsız değerlendirme yapar",
   "Gizliliği görev boyunca koru",
-  "Çıkar çatışmasını gizleme",
+  "Çıkar çatışmasını bildir",
   "Yazarın yaratıcı kararına saygı göster",
   "Editör görüşünün sınırını açık tut",
   "Tamamlanan incelemelerini kayıt üzerinden takip et",
@@ -127,12 +126,6 @@ export function ForEditorsExperience({ body, summary, title, updatedAt }: { body
 
   return (
     <main className="how-page for-editors-page">
-      <header className="how-header">
-        <div className="how-container how-header__inner">
-          <Link className="how-logo" href="/" aria-label="İlkOku ana sayfa"><Image src={logo} alt="İlkOku" priority sizes="160px" /></Link>
-          <Link className="how-header__account" href="/giris">Giriş yap</Link>
-        </div>
-      </header>
 
       <section className="how-hero editors-hero">
         <div className="how-container how-hero__grid">
@@ -195,7 +188,7 @@ export function ForEditorsExperience({ body, summary, title, updatedAt }: { body
           <SectionHeading eyebrow="Profesyonel güven" title="Güçlü editörlük, iyi rapor kadar güvenilir çalışma disiplini de ister." description="Gizlilik, çıkar çatışması ve yetki sınırı yazarın profesyonel incelemeye güvenle başvurabilmesini sağlar." />
           <div className="editors-guardrails__grid">
             {sectionMap.get("Gizliliği görev boyunca koru") ? <article><EditorIcon name="shield" /><span>Gizlilik</span><h3>Yazarın çalışma alanını profesyonel güvenle koru.</h3><EditorialBody body={sectionMap.get("Gizliliği görev boyunca koru")!.body} /></article> : null}
-            {sectionMap.get("Çıkar çatışmasını gizleme") ? <article><EditorIcon name="conflict" /><span>Bağımsızlık</span><h3>Şeffaflıkla raporunun güvenilirliğini koru.</h3><EditorialBody body={sectionMap.get("Çıkar çatışmasını gizleme")!.body} /></article> : null}
+            {sectionMap.get("Çıkar çatışmasını bildir") ? <article><EditorIcon name="conflict" /><span>Bağımsızlık</span><h3>Şeffaflıkla raporunun güvenilirliğini koru.</h3><EditorialBody body={sectionMap.get("Çıkar çatışmasını bildir")!.body} /></article> : null}
             {sectionMap.get("Editör görüşünün sınırını açık tut") ? <article><EditorIcon name="lock" /><span>Profesyonel kapsam</span><h3>Raporun değerini, hangi soruya cevap verdiğini açık tutarak güçlendir.</h3><EditorialBody body={sectionMap.get("Editör görüşünün sınırını açık tut")!.body} /><Link href="/telif-bildirimi">Telif Bildirimi →</Link></article> : null}
           </div>
         </div>
@@ -223,8 +216,6 @@ export function ForEditorsExperience({ body, summary, title, updatedAt }: { body
           ))}
         </div>
       </aside>
-
-      <footer className="how-footer"><div className="how-container"><Link className="how-logo" href="/"><Image src={logo} alt="İlkOku" sizes="150px" /></Link><nav><Link href="/nasil-calisir">Nasıl Çalışır?</Link><Link href="/yazarlar-icin">Yazarlar İçin</Link><Link href="/editoryal-standartlar">Editoryal Standartlar</Link><Link href="/telif-bildirimi">Telif Bildirimi</Link><Link href="/yasal/gizlilik-politikasi">Gizlilik</Link><Link href="/yasal/kullanim-sartlari">Kullanım Şartları</Link></nav></div></footer>
     </main>
   );
 }

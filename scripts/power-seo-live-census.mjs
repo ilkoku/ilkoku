@@ -32,11 +32,35 @@ function h1CountFromHtml(html) {
   return (html.match(/<h1\b[^>]*>/giu) || []).length;
 }
 
-function robotsFromHtml(html) {
-  for (const tag of html.match(/<meta\b[^>]*>/giu) || []) {
-    if (attribute(tag, "name").toLowerCase() === "robots") return attribute(tag, "content");
+function robotsFromHtml(html, name = "robots") {
+  return (html.match(/<meta\b[^>]*>/giu) || [])
+    .filter((tag) => attribute(tag, "name").toLowerCase() === name)
+    .map((tag) => attribute(tag, "content")).filter(Boolean).join(", ");
+}
+
+// Header directives may be scoped to another crawler. Keep the raw header
+// for review, and treat only unscoped or Googlebot-specific directives as
+// Google indexability findings. A combined header can be ambiguous.
+function hasNoindexDirective(value) {
+  const directives = (value || "").replace(/\bmax-image-preview\s*:\s*(?:none|standard|large)\b/giu, "");
+  return /(?:^|[\s,;])(?:noindex|none)(?=$|[\s,;])/iu.test(directives);
+}
+function headerNoindexForGoogle(value, allAgents = false) {
+  let agent = "";
+  for (const raw of (value || "").split(",")) {
+    let directive = raw.trim();
+    const scoped = /^([a-z][a-z0-9_-]*):\s*(.*)$/iu.exec(directive);
+    if (scoped && !["max-snippet", "max-image-preview", "max-video-preview", "unavailable_after"].includes(scoped[1].toLowerCase())) {
+      agent = scoped[1].toLowerCase();
+      directive = scoped[2];
+    }
+    if ((allAgents || !agent || agent === "googlebot") && hasNoindexDirective(directive)) return true;
   }
-  return "";
+  return false;
+}
+function pageHasNoindex(page) {
+  return hasNoindexDirective(page.robots) || hasNoindexDirective(page.googlebotRobots) ||
+    headerNoindexForGoogle(page.xRobotsTag);
 }
 
 function descriptionFromHtml(html) {
@@ -177,6 +201,22 @@ function inspectBreadcrumbHierarchy(schema, pageUrl, siteUrls) {
   return { chains, issues };
 }
 
+// Normalize observed live page titles for exact duplicate review only.
+// Do not flag similarities or infer Google indexing decisions.
+function duplicateTitleGroups(pages) {
+  const groups = new Map();
+  for (const page of pages) {
+    const title = (page.title || "").normalize("NFC").replace(/\s+/gu, " ").trim();
+    if (!title) continue;
+    const key = title.toLocaleLowerCase("tr-TR");
+    const group = groups.get(key) || { title, urls: [] };
+    group.urls.push(page.url);
+    groups.set(key, group);
+  }
+  return [...groups.values()].filter((group) => group.urls.length > 1)
+    .map((group) => ({ ...group, count: group.urls.length }));
+}
+
 function comparableDescription(value) {
   return value.normalize("NFC").toLocaleLowerCase("tr-TR").replace(/\s+/gu, " ").trim();
 }
@@ -289,8 +329,9 @@ function compareMainContent(pages) {
 function normalize(url) {
   try {
     const parsed = new URL(url);
-    return parsed.origin === ORIGIN
-      ? (parsed.origin + parsed.pathname.replace(/\/+$/u, "")).toLowerCase()
+    // URL normalizes the scheme and host. Path identity is case-sensitive.
+    return parsed.origin === ORIGIN && !parsed.username && !parsed.password
+      ? parsed.origin + parsed.pathname.replace(/\/+$/u, "")
       : "";
   } catch {
     return "";
@@ -522,19 +563,23 @@ function parseSitemap(xml) {
   return urls;
 }
 
-async function inspect(url, retry = 0, firstAttemptFailure = "") {
+async function inspect(url, retry = 0, firstAttemptFailure = "", firstAttemptMs = null) {
+  const started = performance.now();
   try {
     const { response, body } = await read(url, MAX_HTML_BYTES);
+    const requestMs = Math.round(performance.now() - started);
     // A single bounded retry for transient upstream 5xx. Persistent failures
     // remain visible and fail the census; 403/429 are never retried.
     if (response.status >= 500 && retry === 0) {
       await new Promise((done) => setTimeout(done, 950));
-      return inspect(url, 1, `http-${response.status}`);
+      return inspect(url, 1, `http-${response.status}`, requestMs);
     }
     const ok = response.status === 200 &&
       (response.headers.get("content-type") || "").toLowerCase().includes("text/html");
     const canonical = ok ? canonicalFromHtml(body) : "";
     const robots = ok ? robotsFromHtml(body) : "";
+    const googlebotRobots = ok ? robotsFromHtml(body, "googlebot") : "";
+    const xRobotsTag = response.headers.get("x-robots-tag") || "";
     const description = ok ? descriptionFromHtml(body) : "";
     const mainText = ok ? mainTextFromHtml(body) : "";
     const h1Count = ok ? h1CountFromHtml(body) : null;
@@ -544,7 +589,8 @@ async function inspect(url, retry = 0, firstAttemptFailure = "") {
     const headerMenu = ok ? publicHeaderMenuLinksFromHtml(body) : null;
     const title = ok ? /<title[^>]*>([\s\S]*?)<\/title>/iu.exec(body)?.[1]?.replace(/<[^>]+>/gu, " ").trim().slice(0, 170) || "" : "";
     return {
-      url, status: response.status, ok, title, description, canonical, robots, h1Count, mainText, imageAlt, structuredData, internalLinks, headerMenu,
+      url, status: response.status, ok, title, description, canonical, robots, googlebotRobots, xRobotsTag, h1Count, mainText, imageAlt, structuredData, internalLinks, headerMenu,
+      requestMs, firstAttemptMs: firstAttemptMs ?? requestMs,
       canonicalMatches: !!canonical && normalize(canonical) === normalize(url),
       recoveredTransientFailure: retry > 0 && ok,
       firstAttemptFailure,
@@ -554,14 +600,74 @@ async function inspect(url, retry = 0, firstAttemptFailure = "") {
     // Socket resets and timeouts should receive one, and only one, bounded
     // second attempt. Never retry permission, origin policy or parse failures.
     if (retry === 0 && (e instanceof TypeError || e?.name === "TimeoutError")) {
+      const failedRequestMs = Math.round(performance.now() - started);
       await new Promise((done) => setTimeout(done, 950));
-      return inspect(url, 1, e?.name === "TimeoutError" ? "timeout" : "network-type-error");
+      return inspect(url, 1, e?.name === "TimeoutError" ? "timeout" : "network-type-error", failedRequestMs);
     }
-    return { url, status: null, ok: false, title: "", description: "", canonical: "", robots: "", h1Count: null, mainText: "",
+    const requestMs = Math.round(performance.now() - started);
+    return { url, status: null, ok: false, title: "", description: "", canonical: "", robots: "", googlebotRobots: "", xRobotsTag: "", requestMs, firstAttemptMs: firstAttemptMs ?? requestMs, h1Count: null, mainText: "",
       imageAlt: null, structuredData: null, internalLinks: [], headerMenu: null, canonicalMatches: false, recoveredTransientFailure: false,
       firstAttemptFailure,
       error: e instanceof Error ? e.name : "Unknown error" };
   }
+}
+
+
+// Review only public destinations discovered from the actual sitemap HTML.
+// Do not probe /oku, member accounts, administration, editor workspaces, or APIs.
+// A missing canonical on an intentionally noindex passport is not a 404.
+const MAX_DYNAMIC_PUBLIC_TARGETS = 80;
+function publicDynamicOffSitemapKind(raw) {
+  let parsed;
+  try { parsed = new URL(raw); } catch { return null; }
+  if (parsed.origin !== ORIGIN || parsed.search || parsed.hash || parsed.username || parsed.password) return null;
+  const pathname = parsed.pathname;
+  if (/^\/kitap\/[a-z0-9-]+\/pasaport$/u.test(pathname)) return "passport";
+  if (/^\/kitap\/[a-z0-9-]+$/u.test(pathname)) return "book";
+  if (/^\/yazarlar\/[A-Za-z0-9-]+$/u.test(pathname)) return "author";
+  if (/^\/turler\/[a-z0-9-]+$/u.test(pathname)) return "genre";
+  return null;
+}
+
+async function verifyPublicDynamicOffSitemapLinks(linkReview, options = {}) {
+  const inspectPage = options.inspectPage || inspect;
+  const pause = options.pause || ((ms) => new Promise((resolve) => setTimeout(resolve, ms)));
+  const targets = linkReview.offSitemapTargets
+    .map((link) => ({ url: link.url, kind: publicDynamicOffSitemapKind(link.url) }))
+    .filter((link) => link.kind !== null);
+  if (targets.length > MAX_DYNAMIC_PUBLIC_TARGETS) {
+    throw new Error("Too many public dynamic targets: " + targets.length);
+  }
+  const results = [];
+  let halted = false;
+  for (let i = 0; i < targets.length; i += CONCURRENCY) {
+    const batch = targets.slice(i, i + CONCURRENCY);
+    const inspected = await Promise.all(batch.map(async (target) => {
+      const page = await inspectPage(target.url);
+      const status = page.status;
+      const outcome = page.ok ? "reachable"
+        : status === 404 || status === 410 ? "missing"
+        : status >= 300 && status < 400 ? "redirect"
+        : status === 401 || status === 403 ? "access-restricted"
+        : status === 429 || status >= 500 ? "temporary-error" : "unverified";
+      return {
+        url: target.url, kind: target.kind, status, outcome,
+        canonical: page.canonical || "", canonicalMatches: !!page.canonicalMatches,
+        robots: page.robots || "", title: page.title || "",
+        error: page.ok ? "" : page.error || "Not HTTP 200 HTML",
+      };
+    }));
+    results.push(...inspected);
+    if (inspected.some((x) => x.status === 403 || x.status === 429)) {
+      halted = true;
+      break;
+    }
+    await pause(180);
+  }
+  return {
+    scope: "Live sitemap-linked, public dynamic pages only; GET read-only, no authentication; intentional noindex accepted.",
+    candidates: targets.length, checked: results.length, halted, results,
+  };
 }
 
 async function main() {
@@ -588,6 +694,7 @@ async function main() {
   const headerProblems = headerNavigationReview.filter((page) => page.hasHeader &&
     (page.realMenuLinks === 0 || page.nonLinkTriggers > 0 || page.invalidMenuHrefs > 0));
   const offSitemapHttp = await verifyPublicOffSitemapLinks(linkReview);
+  const dynamicPublicHttp = await verifyPublicDynamicOffSitemapLinks(linkReview);
   const schemaReview = validPages.map((page) => {
     const audit = inspectBreadcrumbHierarchy(page.structuredData, page.url, siteUrls);
     return {
@@ -626,6 +733,8 @@ async function main() {
   const duplicateDescriptions = [...descriptionGroups.values()]
     .filter((urls) => urls.length > 1)
     .map((urls) => ({ count: urls.length, urls }));
+
+  const duplicateTitles = duplicateTitleGroups(validPages);
 
   const nearDuplicateDescriptions = [];
   for (let i = 0; i < validPages.length; i += 1) {
@@ -690,6 +799,22 @@ async function main() {
     offSitemapPublicHttpUnverified: offSitemapHttp.results.filter((item) => item.outcome === "unverified" || item.outcome === "temporary-error").length,
     offSitemapPublicHttpSkippedPrivateOrOther: offSitemapHttp.skippedPrivateOrOther,
     offSitemapPublicHttpHalted: Number(offSitemapHttp.halted),
+    dynamicPublicHttpCandidates: dynamicPublicHttp.candidates,
+    dynamicPublicHttpChecked: dynamicPublicHttp.checked,
+    dynamicPublicHttpReachable: dynamicPublicHttp.results.filter((page) => page.outcome === "reachable").length,
+    dynamicPublicHttpMissing: dynamicPublicHttp.results.filter((page) => page.outcome === "missing").length,
+    dynamicPublicHttpRedirects: dynamicPublicHttp.results.filter((page) => page.outcome === "redirect").length,
+    dynamicPublicHttpUnverified: dynamicPublicHttp.results.filter((page) => page.outcome === "unverified" || page.outcome === "temporary-error").length,
+    dynamicPublicHttpHalted: Number(dynamicPublicHttp.halted),
+    dynamicPublicHttpSelfCanonical: dynamicPublicHttp.results.filter((page) => page.canonicalMatches).length,
+    dynamicPublicHttpNoindex: dynamicPublicHttp.results.filter((page) => /\bnoindex\b/iu.test(page.robots)).length,
+    dynamicPublicHttpIndexableCanonicalReview: dynamicPublicHttp.results.filter((page) => page.outcome === "reachable" && !/\bnoindex\b/iu.test(page.robots) && !page.canonicalMatches).length,
+    titlesPresent: validPages.filter((x) => !!x.title).length,
+    titlesMissing: validPages.filter((x) => !x.title).length,
+    duplicateTitleGroups: duplicateTitles.length,
+    robotsMetaMissingReview: validPages.filter((x) => !x.robots).length,
+    robotsNoFollowReview: validPages.filter((x) => /\bnofollow\b/iu.test(x.robots)).length,
+    redirectedSitemapUrls: results.filter((x) => x.status >= 300 && x.status < 400).length,
     descriptionsPresent: validPages.filter((x) => !!x.description).length,
     mainContentPresent: validPages.filter((x) => !!x.mainText).length,
     mainContentAbsent: validPages.filter((x) => !x.mainText).length,
@@ -718,20 +843,32 @@ async function main() {
     duplicateDescriptionGroups: duplicateDescriptions.length,
     nearDuplicateDescriptionPairs: nearDuplicateDescriptions.length,
     canonicalMissingOrDifferent: results.filter((x) => x.ok && !x.canonicalMatches).length,
-    noindexPagesInSitemap: results.filter((x) => /\bnoindex\b/iu.test(x.robots)).length,
+    noindexPagesInSitemap: validPages.filter(pageHasNoindex).length,
+    sitemapHeaderNoindexReview: validPages.filter((x) => headerNoindexForGoogle(x.xRobotsTag, true)).length,
+    sitemapRequestsOver2000Ms: results.filter((x) => x.firstAttemptMs >= 2000 || x.requestMs >= 2000).length,
     scope: "Read-only full live-sitemap SEO and internal-link census; no external inbound or Google index status",
   };
   const h1Review = validPages.filter((page) => page.h1Count !== 1)
     .map((page) => ({ url: page.url, h1Count: page.h1Count, classification: "manual-technical-review" }));
-  const report = { checkedAt: new Date().toISOString(), origin: ORIGIN, summary, firstAttemptFailuresByCause, results: publicResults, h1Review, descriptionReview, duplicateDescriptions, nearDuplicateDescriptions, contentReview, imageReview, schemaReview, schemaIssues, schemaTypeTotals, linkReview, homeReachability, headerNavigationReview, headerProblems, offSitemapHttp };
+  const report = { checkedAt: new Date().toISOString(), origin: ORIGIN, summary, firstAttemptFailuresByCause, results: publicResults, h1Review, duplicateTitles, descriptionReview, duplicateDescriptions, nearDuplicateDescriptions, contentReview, imageReview, schemaReview, schemaIssues, schemaTypeTotals, linkReview, homeReachability, headerNavigationReview, headerProblems, offSitemapHttp, dynamicPublicHttp };
   const file = path.join(process.cwd(), "artifacts", "power-seo-live-census.json");
   fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.writeFileSync(file, JSON.stringify(report, null, 2));
   console.log(JSON.stringify(summary));
   console.log(JSON.stringify({ firstAttemptFailuresByCause }));
   console.log(JSON.stringify({ offSitemapHttp }));
-  for (const page of results.filter((x) => !x.ok || !x.canonicalMatches || /\bnoindex\b/iu.test(x.robots))) {
-    console.log(JSON.stringify(page));
+  console.log(JSON.stringify({ dynamicPublicHttp: {
+    candidates: dynamicPublicHttp.candidates, checked: dynamicPublicHttp.checked, halted: dynamicPublicHttp.halted,
+  } }));
+  for (const item of dynamicPublicHttp.results.filter((page) => page.outcome !== "reachable" ||
+    (!/\bnoindex\b/iu.test(page.robots) && !page.canonicalMatches)).slice(0, 50)) {
+    console.log(JSON.stringify({ dynamicPublicHttpReview: item }));
+  }
+  for (const page of publicResults.filter((x) => !x.ok || !x.canonicalMatches || pageHasNoindex(x) || x.firstAttemptFailure || headerNoindexForGoogle(x.xRobotsTag, true))) {
+    console.log(JSON.stringify({ sitemapRequestReview: page }));
+  }
+  for (const page of [...publicResults].sort((a, b) => Math.max(b.firstAttemptMs, b.requestMs) - Math.max(a.firstAttemptMs, a.requestMs)).slice(0, 15)) {
+    console.log(JSON.stringify({ slowSitemapRequestReview: { url: page.url, status: page.status, firstAttemptMs: page.firstAttemptMs, requestMs: page.requestMs, firstAttemptFailure: page.firstAttemptFailure } }));
   }
   // Non-sitemap destinations are only review candidates, not confirmed 404s.
   for (const item of h1Review.slice(0, 25)) {
@@ -762,6 +899,9 @@ async function main() {
     console.log(JSON.stringify({ noSharedHeaderReview: item.url, classification: "design-review-only" }));
   }
   // Keep a bounded, inspectable evidence trail in GitHub logs as well as JSON.
+  for (const item of duplicateTitles.slice(0, 20)) {
+    console.log(JSON.stringify({ duplicateTitleReview: item }));
+  }
   for (const item of schemaIssues.slice(0, 25)) {
     console.log(JSON.stringify({ schemaReviewFinding: { url: item.url, findings: item.findings } }));
   }
@@ -791,10 +931,11 @@ async function main() {
   }
   if (summary.errors || summary.canonicalMissingOrDifferent || summary.noindexPagesInSitemap ||
     summary.offSitemapPublicHttpMissing || summary.offSitemapPublicHttpHalted ||
+    summary.dynamicPublicHttpMissing || summary.dynamicPublicHttpUnverified || summary.dynamicPublicHttpHalted ||
     summary.homepageUnreachableSitemapUrls || summary.pagesWithHeaderNavigationProblems) process.exitCode = 1;
 }
 
-export { h1CountFromHtml, mainTextFromHtml, compareMainContent, imageAltFromHtml, structuredDataFromHtml, inspectBreadcrumbHierarchy, internalLinksFromHtml, buildInternalLinkReview, publicHeaderMenuLinksFromHtml, buildHomeReachability, publicOffSitemapPath, verifyPublicOffSitemapLinks };
+export { inspect, pageHasNoindex, publicDynamicOffSitemapKind, verifyPublicDynamicOffSitemapLinks, duplicateTitleGroups, h1CountFromHtml, mainTextFromHtml, compareMainContent, imageAltFromHtml, structuredDataFromHtml, inspectBreadcrumbHierarchy, internalLinksFromHtml, buildInternalLinkReview, publicHeaderMenuLinksFromHtml, buildHomeReachability, publicOffSitemapPath, verifyPublicOffSitemapLinks };
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   main().catch((error) => {

@@ -15,7 +15,10 @@ test("priority writing links strengthen the focused cohort without hiding the fu
   assert.match(category, /Öne çıkan başlangıç rehberleri/u);
   assert.match(category, /Önce bu rehberlerle güçlü bir temel kur\./u);
   assert.match(category, /\{genres\.map\(\(genre\) => \(/u);
-  assert.match(category, /\{priorityGenres\.map\(\(genre\) => \(/u);
+  // Öne çıkan blok getFeaturedGuideSlugs ile (tıklamaya göre, en çok 6) çizilir; priorityGenres süzgeci korunur.
+  assert.match(category, /featuredEntries = getFeaturedGuideSlugs\(/u);
+  assert.match(category, /priorityGenres\.map\(\(genre\) => genre\.slug\)/u);
+  assert.match(category, /\{featuredEntries\.map\(\(entry\) => \(/u);
 });
 
 test("writer header features every focused genre needed for sitewide discovery", () => {

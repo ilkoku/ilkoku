@@ -1,7 +1,6 @@
-import Image from "next/image";
 import Link from "next/link";
 
-import logo from "@/assets/brand/ilkoku-logo-desktop-retina.png";
+import { PublisherHeroStaticImage } from "@/components/content/PublisherHeroStaticImage";
 import { EditorialBody } from "@/components/content/PublicEditorialDocument";
 import { getPublicTrustPageVisual } from "@/content/public-trust-page-visuals";
 
@@ -75,13 +74,6 @@ export function ForPublishersExperience({ body, summary, title, updatedAt }: { b
 
   return (
     <main className="how-page for-publishers-page">
-      <header className="how-header">
-        <div className="how-container how-header__inner">
-          <Link className="how-logo" href="/" aria-label="İlkOku ana sayfa"><Image src={logo} alt="İlkOku" priority sizes="160px" /></Link>
-          <Link className="how-header__account" href="/giris">Giriş yap</Link>
-        </div>
-      </header>
-
       <section className="how-hero publishers-hero">
         <div className="how-container how-hero__grid">
           <div className="how-hero__content">
@@ -93,7 +85,7 @@ export function ForPublishersExperience({ body, summary, title, updatedAt }: { b
             {updatedLabel ? <small>Son güncelleme: {updatedLabel}</small> : null}
           </div>
           <figure className="how-hero__visual publishers-hero__visual">
-            <Image src={visual.src} alt={visual.alt} fill priority sizes="(max-width: 860px) 100vw, 54vw" style={{ objectPosition: visual.focalPoint }} />
+            <PublisherHeroStaticImage src={visual.src} alt={visual.alt} focalPoint={visual.focalPoint} />
             <figcaption><span><PublisherIcon name="search" /> Keşfet</span><span><PublisherIcon name="heart" /> Kısa listeye al</span><span><PublisherIcon name="passport" /> Gelişimini incele</span></figcaption>
           </figure>
         </div>
@@ -141,8 +133,6 @@ export function ForPublishersExperience({ body, summary, title, updatedAt }: { b
           <Link href="/telif-bildirimi"><strong>Telif Bildirimi</strong><span>Eser haklarıyla ilgili platform içi bildirim yolunu inceleyin.</span></Link>
         </div>
       </aside>
-
-      <footer className="how-footer"><div className="how-container"><Link className="how-logo" href="/"><Image src={logo} alt="İlkOku" sizes="150px" /></Link><nav><Link href="/nasil-calisir">Nasıl Çalışır?</Link><Link href="/yazarlar-icin">Yazarlar İçin</Link><Link href="/editorler-icin">Editörler İçin</Link><Link href="/editoryal-standartlar">Editoryal Standartlar</Link><Link href="/telif-bildirimi">Telif Bildirimi</Link><Link href="/yasal/gizlilik-politikasi">Gizlilik</Link></nav></div></footer>
     </main>
   );
 }

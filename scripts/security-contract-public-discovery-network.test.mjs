@@ -77,6 +77,36 @@ test("Ahrefs social preview: public catalogue and coverless books retain approve
     "book Open Graph metadata includes a fallback image");
 });
 
+test("SiteGuru: noindex auth and passport pages declare complete canonical OG URLs", () => {
+  const metadataBuilder = source("src/lib/public-page-metadata.ts");
+  contains(metadataBuilder, "url: canonicalUrl,",
+    "shared metadata builder emits the Open Graph URL");
+
+  for (const [route, canonical] of [
+    ["giris", "/giris"],
+    ["kayit", "/kayit"],
+    ["sifremi-unuttum", "/sifremi-unuttum"],
+  ]) {
+    const page = source(`src/app/${route}/page.tsx`);
+    contains(page, "createPublicPageMetadata({",
+      `${route} emits complete social metadata`);
+    contains(page, `canonical: "${canonical}"`,
+      `${route} keeps its stable page address`);
+    contains(page, "noIndex: true",
+      `${route} remains crawlable but excluded from indexing`);
+  }
+
+  const passport = source("src/app/kitap/[slug]/pasaport/page.tsx");
+  contains(passport, "export async function generateMetadata({",
+    "passport OG URL is generated for each book slug");
+  contains(passport, 'canonical: `/kitap/${encodeURIComponent(slug)}/pasaport`',
+    "passport canonical remains stable without from parameter");
+  contains(passport, "noIndex: true",
+    "passport retains the existing noindex policy");
+  contains(passport, "await enforceAdultWorkGate({",
+    "passport adult-access flow remains enforced");
+});
+
 test("P1: public genre and author metadata share request-local DB reads", () => {
   const library = source("src/features/public-discovery/library.ts");
   const author = source("src/app/yazarlar/[publicId]/page.tsx");
@@ -235,7 +265,8 @@ test("how-it-works trust page stays discovery-led, CMS-compatible and truthful",
   contains(experience, "EditorialBody body={part.body}", "CMS journey content in cards");
   contains(experience, 'sectionMap.get("İlkOku sana ne kazandırır?")', "positive dark value card");
   contains(experienceStyles, ".how-step--passport > h3 { grid-column: 2;", "passport title grid boundary");
-  contains(experienceStyles, ".how-footer .how-logo { width: 4.4rem; aspect-ratio: 1; filter: none;", "footer logo color boundary");
+  notContains(experienceStyles, ".how-footer", "hidden legacy footer style no longer ships");
+  notContains(experienceStyles, ".how-header", "hidden legacy header style no longer ships");
   contains(experienceStyles, ".how-start { padding: clamp(5rem, 9vw, 8rem) 0", "start-to-discovery spacing boundary");
   contains(preview, 'page.contentKey === "page:tr:nasil-calisir"', "visual CMS preview boundary");
   contains(page, '"@type": "WebPage"', "WebPage schema");
@@ -302,7 +333,7 @@ test("editorial standards stay CMS-compatible and independent review access stay
   contains(cmsStore, '"editoryal-standartlar": {', "legacy editorial CMS bridge");
   contains(sitemap, "${baseUrl}/editoryal-standartlar", "editorial standards sitemap route");
   contains(collector, '"/nasil-calisir | /editoryal-standartlar | /icerik-ve-yas-politikasi"', "public trust system map");
-  contains(howItWorks, 'href="/editoryal-standartlar"', "public inbound editorial standards link");
+  contains(source("src/lib/public-site-navigation.ts"), 'href: "/editoryal-standartlar"', "public inbound editorial standards link in the shared visible footer");
 
   contains(detailQuery, 'editorReviewStatus: "completed"', "completed work access boundary");
   contains(detailQuery, "work: {\n                is: {\n                  assignedEditorId: editorId", "first editor data-minimization boundary");

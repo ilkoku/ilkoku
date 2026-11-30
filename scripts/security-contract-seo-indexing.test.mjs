@@ -59,6 +59,19 @@ test("global public routes share one canonical SEO and social brand identity", (
   assertContains(layout, "description: publicBrandDescription", "global metadata keeps canonical brand description");
 });
 
+test("homepage structured data describes the real platform and links existing entity IDs", () => {
+  const homepage = source("src/app/page.tsx");
+  const layout = source("src/app/layout.tsx");
+  assertContains(homepage, '"@type": "WebPage"', "homepage WebPage");
+  assertContains(homepage, '"@type": "Service"', "digital platform service");
+  assertContains(homepage, 'isPartOf: { "@id": "https://ilkoku.com/#website" }', "website reference");
+  assertContains(homepage, 'provider: { "@id": "https://ilkoku.com/#organization" }', "organization reference");
+  assertContains(homepage, 'mainEntity: { "@id": "https://ilkoku.com/#platform-service" }', "service reference");
+  assertContains(homepage, 'JSON.stringify(homepageSchema)', "server-rendered JSON-LD");
+  assertContains(layout, '/#website', "website identifier");
+  assertContains(layout, '/#organization', "organization identifier");
+});
+
 test("homepage metadata uses the previously approved wording without ecosystem language", () => {
   const expected = "Yazarları, okurları, editörleri ve yayınevlerini buluşturan dijital platform";
   const brand = source("src/lib/public-brand.ts");
@@ -72,6 +85,15 @@ test("homepage metadata uses the previously approved wording without ecosystem l
   assertContains(homepage, "const homeDescription = publicBrandDescription", "homepage SEO/Open Graph/Twitter all consume approved description");
   assertContains(layout, "description: publicBrandDescription", "global fallback metadata uses approved description");
   assertContains(layout, "description: publicBrandDescription", "WebSite structured data uses approved description");
+});
+
+test("editor public SEO title upgrade only matches the original generic CMS title", () => {
+  const page = source("src/app/editorler-icin/page.tsx");
+  const copy = source("src/content/for-editors.ts");
+  assertContains(copy, 'seoTitle: "Editörlük ve Eser Değerlendirme | İlkOku"', "stronger editor search title");
+  assertContains(page, 'const legacyEditorSeoTitle = "Editörler İçin | İlkOku"', "exact legacy title match");
+  assertContains(page, 'page.seoTitle === legacyEditorSeoTitle ? forEditorsPageContent.seoTitle : page.seoTitle', "preserve customized published CMS title");
+  assertContains(page, "title: seoTitle", "SEO title is used for page and social metadata");
 });
 
 test("robots.txt permits all crawlers without removing private response protections", () => {
@@ -109,7 +131,17 @@ test("public auth entry pages stay crawlable noindex-follow while private worksp
     ["/sifre-yenile", "src/app/sifre-yenile/page.tsx"],
   ]) {
     const page = source(pagePath);
-    assertContains(page, "robots: { index: false, follow: true }", `${route} metadata noindex-follow`);
+    if (route === "/sifre-yenile") {
+      assertContains(page, "robots: { index: false, follow: true }",
+        `${route} unchanged noindex-follow metadata`);
+    } else {
+      assertContains(page, "createPublicPageMetadata({",
+        `${route} uses the existing full-metadata helper`);
+      assertContains(page, "noIndex: true",
+        `${route} remains noindex-follow`);
+      assertContains(page, `canonical: "${route}"`,
+        `${route} canonical is stable without query parameters`);
+    }
     assertNotContains(robots, `          "${route}",`, `${route} must stay crawlable so noindex can be read`);
     assertNotContains(sitemap, `https://ilkoku.com${route}`, `${route} must stay out of sitemap`);
   }
@@ -352,7 +384,7 @@ test("SEO internal-links phase 11 gives three indexable editor lessons contextua
 });
 
 test("public footer signup resolves to homepage role section from nested routes", () => {
-  const footer = source("src/features/homepage/live-footer.tsx");
+  const footer = source("src/components/content/PublicSiteFooter.tsx");
   const homepage = source("src/features/homepage/HomepageExperience.tsx");
   assertContains(footer, '<Link prefetch={false} href="/#roller">Üye Ol</Link>', "footer signup stays crawlable without eager prefetch on nested routes");
   assertNotContains(footer, '<a href="#roller">Üye Ol</a>', "nested pages must not link to missing local section");
@@ -978,13 +1010,13 @@ test("Writer hub includes the real Roman flagship and other indexable priority g
   ];
 
   for (const path of links) {
-    assertContains(writerHub, `href: "${path}"`, `writer hub priority link ${path}`);
     assertContains(searchPolicy, `"${path}"`, `indexable URL retained ${path}`);
   }
-  assertContains(writerHub, 'aria-label="Doğrudan yazarlık rehberleri"', "accessible quick links");
-  assertContains(writerHub, "priorityWritingGuideLinks.map((guide)", "SSR-rendered real link list");
-  assertContains(writerHub, "<Link href={guide.href}", "crawler-visible href anchors");
-  assertContains(styles, ".writers-education__shortcuts-links", "responsive link styling");
+  const directory = source("src/components/content/AllWritingGuidesDirectory.tsx");
+  assertContains(writerHub, "<AllWritingGuidesDirectory />", "single education directory is mounted on the writer hub");
+  assertContains(directory, "getWritingGuideEntries(hub.category, hub.href).map((guide)", "SSR-rendered real link list");
+  assertContains(directory, "<Link href={guide.href}", "crawler-visible href anchors");
+  assertContains(styles, ".writers-directory__list", "responsive directory styling");
 });
 
 test("Writer hub sitemap lastmod reflects the real November 16 Roman link update", () => {
@@ -1537,6 +1569,24 @@ test("Power-SEO read-only live sitemap census measures per-page meta description
   assertNotContains(census, 'prisma.', "read-only without DB mutations");
 });
 
+test("Power-SEO title audit reports exact Turkish-case duplicates, not close but different titles", async () => {
+  const { duplicateTitleGroups } = await import("./power-seo-live-census.mjs");
+  const grouped = duplicateTitleGroups([
+    { url: "https://ilkoku.com/a", title: "Roman Nasıl Yazılır? | İlkOku" },
+    { url: "https://ilkoku.com/b", title: "roman nasıl yazılır?  | ilkoku" },
+    { url: "https://ilkoku.com/c", title: "Roman Nasıl Yazılır? — İlkOku" },
+    { url: "https://ilkoku.com/d", title: "" },
+  ]);
+  assert.equal(grouped.length, 1, "only exact normalized titles count");
+  assert.equal(grouped[0].count, 2);
+  assert.deepEqual(grouped[0].urls, ["https://ilkoku.com/a", "https://ilkoku.com/b"]);
+  const sourceText = source("scripts/power-seo-live-census.mjs");
+  for (const field of ["titlesPresent:", "titlesMissing:", "duplicateTitleGroups:", "robotsMetaMissingReview:", "robotsNoFollowReview:", "redirectedSitemapUrls:"]) {
+    assertContains(sourceText, field, "live all-page audit observable " + field);
+  }
+  assertContains(sourceText, "duplicateTitles, descriptionReview", "review groups in saved JSON evidence");
+});
+
 test("Power-SEO fullsite API scans only authenticated sitemap batches without modifying SEO", () => {
   const api = source("src/app/api/admin/power-seo/scan/route.ts");
   const page = source("src/app/admin/power-seo/page.tsx");
@@ -1731,7 +1781,7 @@ test("Power-SEO census counts real HTML H1s without changing publication policy"
   assertContains(census, "pagesWithOneH1:", "full census reports factual one-H1 pages");
   assertContains(census, "pagesWithoutH1:", "missing H1 pages are observable");
   assertContains(census, "pagesWithMultipleH1:", "multiple H1 pages are observable");
-  assertContains(census, "h1Review, descriptionReview,", "per-page H1 review is in artifact");
+  assertContains(census, "h1Review, duplicateTitles, descriptionReview,", "per-page H1 review is in artifact");
   assertContains(census, 'classification: "manual-technical-review"', "no invented Google indexing penalty");
 });
 
@@ -1772,6 +1822,49 @@ test("public Book Index metadata descriptions are unique, factual and within rev
   assert.equal(new Set(descriptions).size, routes.length,
     "overview, Turkey and global ranking pages need distinct factual descriptions");
 });
+test("Power-SEO verifies dynamic public links without accessing protected reader or admin routes", async () => {
+  const { publicDynamicOffSitemapKind, verifyPublicDynamicOffSitemapLinks } =
+    await import("./power-seo-live-census.mjs");
+  const allowed = [
+    ["https://ilkoku.com/kitap/demo-ikinci-bakis", "book"],
+    ["https://ilkoku.com/kitap/demo-ikinci-bakis/pasaport", "passport"],
+    ["https://ilkoku.com/yazarlar/iko-u-2026-000014", "author"],
+    ["https://ilkoku.com/turler/tez", "genre"],
+  ];
+  for (const [url, kind] of allowed) assert.equal(publicDynamicOffSitemapKind(url), kind);
+  for (const url of [
+    "https://ilkoku.com/oku/kitap/kapak", "https://ilkoku.com/hesabim",
+    "https://ilkoku.com/editor/talepler", "https://ilkoku.com/api/private",
+    "https://ilkoku.com/giris", "https://elsewhere.example/kitap/test",
+    "https://ilkoku.com/kitap/test?from=private", "javascript:alert(1)",
+  ]) assert.equal(publicDynamicOffSitemapKind(url), null, "private/unsafe path excluded: " + url);
+  const accessed = [];
+  const report = await verifyPublicDynamicOffSitemapLinks({
+    offSitemapTargets: [
+      ...allowed.map(([url]) => ({ url })),
+      { url: "https://ilkoku.com/hesabim" },
+    ],
+  }, {
+    inspectPage: async (url) => {
+      accessed.push(url);
+      return {
+        status: 200, ok: true, canonical: url, canonicalMatches: true,
+        robots: url.endsWith("/pasaport") ? "noindex, follow" : "index, follow",
+        title: "Örnek sayfa",
+      };
+    },
+    pause: async () => {},
+  });
+  assert.equal(report.candidates, 4);
+  assert.equal(report.checked, 4);
+  assert.deepEqual(accessed.sort(), allowed.map(([url]) => url).sort());
+  assert.equal(report.results.filter((p) => p.kind === "passport" && p.robots.includes("noindex")).length, 1);
+  const census = source("scripts/power-seo-live-census.mjs");
+  assertContains(census, "dynamicPublicHttpMissing:", "verified 404/410 evidence count");
+  assertContains(census, "dynamicPublicHttpIndexableCanonicalReview:", "canonicals of indexable pages reviewed separately");
+  assertContains(census, "offSitemapHttp, dynamicPublicHttp", "raw per-page HTTP proof kept in JSON artifact");
+});
+
 test("Power-SEO safely verifies only public off-sitemap HTTP targets without probing protected pages", async () => {
   assert.equal(publicOffSitemapPath("https://ilkoku.com/giris"), "/giris");
   assert.equal(publicOffSitemapPath("https://ilkoku.com/kitap/demo-kayip-harfler"), "/kitap/demo-kayip-harfler");
@@ -1995,4 +2088,139 @@ test("Ahrefs historical literary-novel 404 redirects only to healthy canonical g
   assertNotContains(nextConfig,
     'destination: "/turler/tarihi-roman"',
     "do not redirect into a currently unavailable historical category");
+});
+
+
+test("live census records HTTP robots directives and checks Google-specific scope", async (t) => {
+  const { inspect, pageHasNoindex } = await import("./power-seo-live-census.mjs");
+  assert.equal(pageHasNoindex({ robots: "index, follow", xRobotsTag: "noindex" }), true);
+  assert.equal(pageHasNoindex({ googlebotRobots: "none" }), true);
+  assert.equal(pageHasNoindex({ xRobotsTag: "googlebot: noindex, nofollow" }), true);
+  assert.equal(pageHasNoindex({ xRobotsTag: "otherbot: noindex, nofollow" }), false);
+  assert.equal(pageHasNoindex({ robots: "index, follow", xRobotsTag: "max-snippet: 120" }), false);
+  assert.equal(pageHasNoindex({ robots: "index, max-image-preview: none", xRobotsTag: "googlebot: max-image-preview: none" }), false);
+  assert.equal(pageHasNoindex({ robots: "index, max-image-preview: none, noindex" }), true);
+  const html = '<html><head><title>Example</title><link rel="canonical" href="https://ilkoku.com/"><meta name="robots" content="index, follow"><meta name="googlebot" content="noindex"></head><body><main><h1>Example</h1></main></body></html>';
+  t.mock.method(globalThis, "fetch", async () => new Response(html, {
+    headers: { "Content-Type": "text/html", "X-Robots-Tag": "noindex" },
+  }));
+  const result = await inspect("https://ilkoku.com/");
+  assert.equal(result.ok, true);
+  assert.equal(result.xRobotsTag, "noindex");
+  assert.equal(result.googlebotRobots, "noindex");
+  assert.equal(pageHasNoindex(result), true);
+  assert.ok(Number.isInteger(result.requestMs) && result.requestMs >= 0);
+  assert.equal(result.firstAttemptMs, result.requestMs);
+});
+
+test("successful retry preserves first-attempt status and duration", async (t) => {
+  const { inspect } = await import("./power-seo-live-census.mjs");
+  let calls = 0;
+  t.mock.method(globalThis, "fetch", async () => {
+    calls++;
+    if (calls === 1) return new Response("unavailable", { status: 503 });
+    return new Response('<html><head><title>Example</title><link rel="canonical" href="https://ilkoku.com/"></head><body><main><h1>Example</h1></main></body></html>', { headers: { "Content-Type": "text/html" } });
+  });
+  const result = await inspect("https://ilkoku.com/");
+  assert.equal(calls, 2);
+  assert.equal(result.status, 200);
+  assert.equal(result.recoveredTransientFailure, true);
+  assert.equal(result.firstAttemptFailure, "http-503");
+  assert.ok(Number.isInteger(result.firstAttemptMs) && result.firstAttemptMs >= 0);
+  assert.ok(Number.isInteger(result.requestMs) && result.requestMs >= 0);
+});
+
+
+test("public URL graph preserves author ID case and joins the GSC graph correctly", async () => {
+  const { internalLinksFromHtml, buildInternalLinkReview, buildHomeReachability, publicDynamicOffSitemapKind, inspect } =
+    await import("./power-seo-live-census.mjs");
+  const { buildAudit } = await import("./seo-audit-loop.mjs");
+  const root = "https://ilkoku.com";
+  const author = root + "/yazarlar/IKO-U-2026-000029";
+  const lower = root + "/yazarlar/iko-u-2026-000029";
+  const links = internalLinksFromHtml('<a href="/yazarlar/IKO-U-2026-000029?from=%2Fyazarlar">Author</a><a href="/yazarlar/iko-u-2026-000029">Other case</a>', root + "/");
+  assert.deepEqual(links, [author, lower].sort());
+  assert.equal(publicDynamicOffSitemapKind(author), "author");
+  assert.equal(publicDynamicOffSitemapKind(root + "/admin/IKO-U-2026-000029"), null);
+  const pages = [
+    { url: root + "/", internalLinks: links, ok: true, canonicalMatches: true },
+    { url: author, internalLinks: [root], ok: true, canonicalMatches: true },
+  ];
+  const cohort = new Set([root, author]);
+  const linkReview = buildInternalLinkReview(pages, cohort);
+  assert.deepEqual(linkReview.pageLinks[0].insideSitemap, [author]);
+  assert.equal(linkReview.offSitemapTargets[0].url, lower);
+  assert.equal(buildHomeReachability(pages, cohort).reachableCount, 2);
+  const now = new Date("2026-11-25T17:00:00Z");
+  const audit = buildAudit({
+    now,
+    gsc: { generatedAt: now.toISOString(), results: pages.map(p => ({ inspectionUrl: p.url, verdict: "NEUTRAL" })) },
+    power: { checkedAt: now.toISOString(), results: pages, linkReview },
+  });
+  assert.equal(audit.rows.find(p => p.url === author).incomingSitemapPages, 1);
+  assert.equal(audit.stats.noIncomingInSitemapGraph, 0);
+});
+
+test("canonical comparison cannot silently equate different author ID case", async (t) => {
+  const { inspect } = await import("./power-seo-live-census.mjs");
+  const url = "https://ilkoku.com/yazarlar/IKO-U-2026-000029";
+  const lower = url.toLowerCase();
+  let canonical = lower;
+  t.mock.method(globalThis, "fetch", async () => new Response(
+    '<html><head><title>Author</title><link rel="canonical" href="' + canonical + '"></head><body><main><h1>Author</h1></main></body></html>',
+    { headers: { "content-type": "text/html" } },
+  ));
+  assert.equal((await inspect(url)).canonicalMatches, false);
+  canonical = url;
+  assert.equal((await inspect(url)).canonicalMatches, true);
+});
+
+test("agent discovery guide links only approved public canonical resources", () => {
+  const guide = source("public/llms.txt");
+  const config = source("next.config.ts");
+  assert.ok(guide.startsWith("# İlkOku\n\n> "));
+  const urls = [...guide.matchAll(/\]\((https:\/\/ilkoku\.com[^)]+)\)/g)].map((match) => match[1]);
+  assert.deepEqual(urls.map((url) => new URL(url).pathname), [
+    "/", "/hakkimizda", "/nasil-calisir", "/editoryal-standartlar",
+    "/yazarlar-icin", "/okurlar-icin", "/editorler-icin", "/yayinevleri-icin",
+    "/yazarlar-icin/kurgu", "/yazarlar-icin/edebiyat", "/iletisim",
+    "/yasal/kullanim-sartlari", "/yasal/gizlilik-politikasi", "/yasal/kvkk",
+    "/sitemap.xml",
+  ]);
+  assert.match(config, /source: "\/",\s*headers: \[\s*\{\s*key: "Link",\s*value: '<https:\/\/ilkoku\.com\/llms\.txt>; rel="describedby"; type="text\/plain", <https:\/\/ilkoku\.com\/agent\/home\.md>; rel="alternate"; type="text\/markdown"'/);
+  assert.match(config, /source: "\/llms\.txt",\s*headers: \[\s*\{ key: "Content-Type", value: "text\/plain; charset=utf-8" \}/);
+});
+
+
+test("WebMCP registers only public read-only document tools and tolerates unsupported browsers", async () => {
+  const { runInNewContext } = await import("node:vm");
+  const script = source("public/agent/webmcp.js");
+  const homepage = source("src/app/page.tsx");
+  assertContains(homepage, 'src="/agent/webmcp.js" strategy="afterInteractive"', "homepage script");
+  await runInNewContext(script, { document: {} });
+  const registered = [];
+  await runInNewContext(script, {
+    document: { modelContext: { async registerTool(tool) { registered.push(tool); } } },
+  });
+  assert.deepEqual(registered.map((tool) => tool.name), ["ilkoku_get_platform_info", "ilkoku_list_public_resources"]);
+  for (const tool of registered) {
+    assert.equal(tool.annotations.readOnlyHint, true);
+    assert.equal(tool.inputSchema.additionalProperties, false);
+    assert.equal(typeof tool.execute({ unexpected: true }).error, "string");
+  }
+  const info = registered[0].execute({});
+  assert.equal(info.name, "İlkOku");
+  assert.equal(info.roles.length, 4);
+  const resources = registered[1].execute({}).resources;
+  assert.equal(resources.length, 14);
+  for (const resource of resources) {
+    const url = new URL(resource.url);
+    assert.equal(url.origin, "https://ilkoku.com");
+    assert.doesNotMatch(url.pathname, /^(\/admin|\/api|\/hesabim|\/oku\/|\/sistem-yonetimi)/);
+  }
+  assert.ok(resources.some((resource) => resource.url === "https://ilkoku.com/llms.txt"));
+  assert.ok(resources.some((resource) => resource.url === "https://ilkoku.com/agent/home.md"));
+  await runInNewContext(script, {
+    document: { modelContext: { async registerTool() { throw new Error("Preview API rejected"); } } },
+  });
 });

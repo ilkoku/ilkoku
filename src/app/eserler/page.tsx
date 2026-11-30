@@ -462,7 +462,8 @@ export default async function PublicWorkLibraryPage({
                         </div>
 
                         <h3>
-                          <Link prefetch={false} href={bookHref}>
+                          {/* Clean address for search engines; the buttons below keep the return context. */}
+                          <Link prefetch={false} href={`/kitap/${work.slug}`}>
                             {work.title}
                           </Link>
                         </h3>

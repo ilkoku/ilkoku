@@ -54,6 +54,7 @@ test("global public routes share one canonical SEO and social brand identity", (
   assertContains(ogAlt, "İlkOku — Dijital Yazar Platformu", "Open Graph alt brand");
   assertContains(ogAlt, "İlk cümle, ilk adım.", "Open Graph alt slogan");
   assert.equal(twitterAlt, ogAlt, "Twitter and Open Graph image alt text stay aligned");
+  assertContains(homepage, 'keywords: ["dijital yazar platformu", "digital yazar platformu"]', "approved homepage meta keywords remain present");
   assertContains(homepage, "const homeDescription = publicBrandDescription", "homepage keeps canonical metadata description");
   assertContains(layout, "description: publicBrandDescription", "global metadata keeps canonical brand description");
 });
@@ -130,7 +131,17 @@ test("public auth entry pages stay crawlable noindex-follow while private worksp
     ["/sifre-yenile", "src/app/sifre-yenile/page.tsx"],
   ]) {
     const page = source(pagePath);
-    assertContains(page, "robots: { index: false, follow: true }", `${route} metadata noindex-follow`);
+    if (route === "/sifre-yenile") {
+      assertContains(page, "robots: { index: false, follow: true }",
+        `${route} unchanged noindex-follow metadata`);
+    } else {
+      assertContains(page, "createPublicPageMetadata({",
+        `${route} uses the existing full-metadata helper`);
+      assertContains(page, "noIndex: true",
+        `${route} remains noindex-follow`);
+      assertContains(page, `canonical: "${route}"`,
+        `${route} canonical is stable without query parameters`);
+    }
     assertNotContains(robots, `          "${route}",`, `${route} must stay crawlable so noindex can be read`);
     assertNotContains(sitemap, `https://ilkoku.com${route}`, `${route} must stay out of sitemap`);
   }
@@ -2077,6 +2088,17 @@ test("Ahrefs historical literary-novel 404 redirects only to healthy canonical g
   assertNotContains(nextConfig,
     'destination: "/turler/tarihi-roman"',
     "do not redirect into a currently unavailable historical category");
+});
+
+
+test("historical genre redirect HTTP probe follows redirect and expects target 200", () => {
+  const config = source("next.config.ts");
+  const workflow = source(".github/workflows/seo-lcp-edge-origin-timing.yml");
+  assertContains(config, 'source: "/turler/edeb-roman"', "legacy genre redirect source");
+  assertContains(config, 'destination: "/turler/roman"', "legacy genre redirect target");
+  assertContains(workflow, 'legacy-redirect|/turler/edeb-roman|200', "follow-redirect probe expects final 200");
+  assertContains(workflow, '"$effective_url" != "https://ilkoku.com/turler/roman"', "follow-redirect probe verifies exact destination");
+  assertNotContains(workflow, 'legacy-404|/turler/edeb-roman|404', "redirected URL must not be flagged as a 404");
 });
 
 

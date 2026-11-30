@@ -9,6 +9,7 @@ import { getPublishedRoleCardsState } from "@/lib/cms-role-card-store";
 import { getHomepageAffiliatePlacement } from "@/lib/affiliate-placement";
 import { getBookIndexFooterDiscoveryEnabled } from "@/lib/book-index/public-access";
 import { cmsRoleMeta, roleCardsFromPayload } from "@/lib/cms-role-cards";
+import { WRITING_CATEGORY_HUBS } from "@/lib/writing-category-hubs";
 
 import History670 from "./history-670";
 import LiveHomepageFooter from "./live-footer";
@@ -130,6 +131,57 @@ async function HomepageRoleSection({
   );
 }
 
+const homepageFeaturedGuides = [
+  { href: "/yazarlar-icin/kurgu/roman", label: "Roman nasıl yazılır?" },
+  { href: "/yazarlar-icin/kurgu/oyku", label: "Öykü nasıl yazılır?" },
+  { href: "/yazarlar-icin/kurgu/fantastik", label: "Fantastik nasıl yazılır?" },
+  { href: "/yazarlar-icin/kurgu/bilim-kurgu", label: "Bilim kurgu nasıl yazılır?" },
+  { href: "/yazarlar-icin/kurgu/distopya", label: "Distopya nasıl yazılır?" },
+  { href: "/yazarlar-icin/kurgu/dedektif", label: "Dedektif öyküsü ve romanı nasıl yazılır?" },
+  { href: "/yazarlar-icin/edebiyat/siir", label: "Şiir nasıl yazılır?" },
+  { href: "/yazarlar-icin/akademik/tez", label: "Tez nasıl yazılır?" },
+  { href: "/yazarlar-icin/kurgu/novella", label: "Novella nasıl yazılır?" },
+  { href: "/yazarlar-icin/akademik/makale", label: "Makale nasıl yazılır?" },
+  { href: "/yazarlar-icin/cizgi-anlati/grafik-roman", label: "Grafik roman nasıl yazılır?" },
+] as const;
+
+// Sunucuda çizilen düz bağlantılar: açılır menüye veya istemci koduna bağlı değil.
+function HomepageWritingSchoolSection() {
+  return (
+    <section className="nx-writing-school" id="yazarlik-okulu" aria-labelledby="yazarlik-okulu-baslik">
+      <div className="nx-shell">
+        <header className="nx-section-heading nx-writing-school__heading">
+          <p className="nx-eyebrow nx-eyebrow--violet">Yazarlık Okulu</p>
+          <h2 id="yazarlik-okulu-baslik">Yazmayı türüne göre öğren.</h2>
+          <p>Yedi ana kategoride türe özel yazarlık rehberleri: roman ve öyküden şiire, senaryodan tez yazımına.</p>
+        </header>
+        <ul className="nx-writing-school__grid">
+          {WRITING_CATEGORY_HUBS.map((hub) => (
+            <li key={hub.slug}>
+              <Link prefetch={false} href={hub.href} className="nx-writing-school__card">
+                <strong className="nx-writing-school__title">{hub.title}</strong>
+                <span className="nx-writing-school__description">{hub.cardText}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+        <nav className="nx-writing-school__guides" aria-label="Öne çıkan yazarlık rehberleri">
+          <p className="nx-writing-school__guides-title">Öne çıkan rehberler</p>
+          <ul className="nx-writing-school__guide-list">
+            {homepageFeaturedGuides.map((guide) => (
+              <li key={guide.href}>
+                <Link prefetch={false} href={guide.href} className="nx-writing-school__guide">
+                  {guide.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      </div>
+    </section>
+  );
+}
+
 async function HomepageAffiliateSection() {
   const affiliatePlacement = await getHomepageAffiliatePlacement();
   return affiliatePlacement.enabled
@@ -185,10 +237,10 @@ export default async function HomepageExperience() {
           <div className="nx-hero__copy">
             <p className="nx-eyebrow"><LandingIcon name="book" /> Yazarları, okurları, editörleri ve yayınevlerini buluşturan dijital platform</p>
             <h1>{heroLines.length > 0 ? heroLines.map((line, index) => <span key={`${index}-${line}`}>{index > 0 ? " " : null}{line}</span>) : <span>{heroTitle}</span>}</h1>
-            <p className="nx-hero__description">{hero?.description || "Eserini yaz, okurlarla geliştir, profesyonel editör incelemesine taşı ve yayınevleri tarafından keşfedil."}</p>
+            <p className="nx-hero__description">{hero?.description || "Eserini yaz, okurlarla geliştir, profesyonel editör incelemesine taşı ve yayınevleri tarafından keşfedilsin."}</p>
             <div className="nx-hero__actions"><Link prefetch={false} href={primaryHref} className="nx-action nx-action--light">{hero?.primaryCtaLabel || "Eserini Yazmaya Başla"}<span aria-hidden="true">→</span></Link><Link prefetch={false} href={secondaryHref} className="nx-action nx-action--line">{secondaryLabel}</Link></div>
           </div>
-          <div className="nx-hero__art" aria-label="İlkOku ana görseli"><Image src="/landing/ilkoku-hero-user-final.webp" alt="Bir yazarın açık kitap ve defterlerle çalıştığı mor tonlu illüstrasyon" fill priority fetchPriority="high" quality={45} sizes="(max-width: 480px) 82vw, (max-width: 900px) 100vw, 48vw" /><div className="nx-hero__art-frame" aria-hidden="true" /></div>
+          <div className="nx-hero__art" aria-label="İlkOku ana görseli"><Image src="/landing/ilkoku-hero-user-final.webp" alt="Bir yazarın açık kitap ve defterlerle çalıştığı mor tonlu illüstrasyon" fill priority fetchPriority="high" quality={60} sizes="(max-width: 480px) 94vw, (max-width: 900px) 100vw, 48vw" /><div className="nx-hero__art-frame" aria-hidden="true" /></div>
         </div>
         <div className="nx-shell nx-hero__proof" aria-label="İlkOku temel özellikleri"><span><LandingIcon name="shield" /> Sürüm geçmişi</span><span><LandingIcon name="editor" /> Editör incelemesi</span><span><LandingIcon name="publisher" /> Yayınevi keşfi</span></div>
       </section>
@@ -198,6 +250,8 @@ export default async function HomepageExperience() {
       <Suspense fallback={null}>
         <HomepageRoleSection roleSection={roleSection} />
       </Suspense>
+
+      <HomepageWritingSchoolSection />
 
       <Suspense fallback={null}>
         <HomepageAffiliateSection />

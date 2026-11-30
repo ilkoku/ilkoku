@@ -3277,3 +3277,123 @@ test("book opening initial appears only in the first protected paragraph", async
   expect(sizes[3].initial).toBeGreaterThan(sizes[3].base * 3);
   expect(sizes[4].initial).toBeCloseTo(sizes[4].base, 1);
 });
+
+
+// The homepage school must retain its real SSR links and reuse the site's
+// established typography while gaining soft, responsive surfaces.
+for (const viewport of [viewports.phone390, viewports.desktop]) {
+  test(`writing school soft surfaces preserve links at ${viewport.width}px`, async ({ page }, testInfo) => {
+    await page.setViewportSize(viewport);
+    const response = await page.goto("/", { waitUntil: "domcontentloaded" });
+    expect(response?.status()).toBe(200);
+    const school = page.locator("#yazarlik-okulu");
+    await expect(school).toBeVisible();
+    const cards = school.locator(".nx-writing-school__card");
+    const guides = school.locator(".nx-writing-school__guide");
+    await expect(cards).toHaveCount(7);
+    await expect(guides).toHaveCount(11);
+    const facts = await school.evaluate((section) => {
+      const card = section.querySelector(".nx-writing-school__card");
+      const title = card.querySelector(".nx-writing-school__title");
+      const guide = section.querySelector(".nx-writing-school__guide");
+      const heading = section.querySelector("h2");
+      const refHeading = document.querySelector(".nx-role h3");
+      return {
+        cardRadius: parseFloat(getComputedStyle(card).borderTopLeftRadius),
+        pillRadius: parseFloat(getComputedStyle(guide).borderTopLeftRadius),
+        titleFont: getComputedStyle(title).fontFamily,
+        headingFont: getComputedStyle(heading).fontFamily,
+        roleFont: refHeading ? getComputedStyle(refHeading).fontFamily : null,
+        links: [...section.querySelectorAll("a")].map(a => a.getAttribute("href")),
+        overflow: section.scrollWidth - section.clientWidth,
+      };
+    });
+    expect(facts.cardRadius).toBeGreaterThanOrEqual(22);
+    expect(facts.pillRadius).toBeGreaterThanOrEqual(100);
+    expect(facts.titleFont).toBe(facts.headingFont);
+    expect(facts.overflow).toBeLessThanOrEqual(1);
+    expect(new Set(facts.links).size).toBe(18);
+    expect(facts.links.every(href => href.startsWith("/yazarlar-icin/"))).toBe(true);
+    await school.screenshot({ path: testInfo.outputPath("writing-school.png"), animations: "disabled" });
+  });
+}
+
+
+// Same-URL Accept negotiation remains blocked until the edge cache supports
+// Vary: Accept reliably. The direct alternate must never change homepage HTML.
+test("homepage advertises a separate Markdown representation and preserves HTML and RSC", async ({ request }) => {
+  const html = await request.get("/", { headers: { Accept: "text/html" } });
+  expect(html.status()).toBe(200);
+  expect(html.headers()["content-type"]).toContain("text/html");
+  expect((html.headers().vary || "").toLowerCase().split(",").map((name) => name.trim())).toContain("rsc");
+  expect(html.headers().link).toContain('rel="alternate"; type="text/markdown"');
+
+  const markdown = await request.get("/agent/home.md");
+  expect(markdown.status()).toBe(200);
+  expect(markdown.headers()["content-type"]).toContain("text/markdown");
+  expect(markdown.headers()["cache-control"]).toContain("no-store");
+  const body = await markdown.text();
+  expect(body).toContain("# İlkOku | Dijital Yazar Platformu");
+  expect(body).toContain("https://ilkoku.com/yazarlar-icin");
+  expect(body).not.toContain("<html");
+  const head = await request.head("/agent/home.md");
+  expect(head.status()).toBe(200);
+  expect(head.headers()["content-type"]).toContain("text/markdown");
+  expect((await head.body()).length).toBe(0);
+
+  for (const accept of ["text/html", "*/*", "text/markdown", "text/html, text/markdown;q=0"]) {
+    const response = await request.get("/", { headers: { Accept: accept } });
+    expect(response.status()).toBe(200);
+    expect(response.headers()["content-type"]).toContain("text/html");
+  }
+  const llms = await request.get("/llms.txt");
+  expect(llms.status()).toBe(200);
+  expect(llms.headers()["content-type"]).toContain("text/plain");
+  expect(await llms.text()).toContain("# İlkOku");
+});
+
+
+test("disposable DB: public discovery excludes fixture works before filtering and keeps a real work visible", async ({ request, baseURL }) => {
+  test.skip(!authFixture || !process.env.DATABASE_URL || !baseURL, "Disposable local browser database required.");
+  const dbUrl = new URL(process.env.DATABASE_URL);
+  const localHosts = ["localhost", "127.0.0.1", "::1", "[::1]"];
+  test.skip(!localHosts.includes(dbUrl.hostname) || !localHosts.includes(new URL(baseURL).hostname) ||
+    dbUrl.pathname !== "/ilkoku_recovery", "Never create QA rows outside the disposable recovery database.");
+  const db = await mysql.createConnection({
+    host: dbUrl.hostname,
+    port: Number(dbUrl.port || 3306),
+    user: decodeURIComponent(dbUrl.username),
+    password: decodeURIComponent(dbUrl.password),
+    database: decodeURIComponent(dbUrl.pathname.slice(1)),
+  });
+  const token = crypto.randomUUID().replace(/-/g, "").slice(0, 12);
+  const realSlug = "ci-discovery-" + token;
+  const demoSlug = "demo-ci-discovery-" + token;
+  const ids = [crypto.randomUUID(), crypto.randomUUID()];
+  try {
+    const [authors] = await db.execute("SELECT authorId FROM Work WHERE slug = 'ci-browser-zero-total-work'");
+    expect(authors).toHaveLength(1);
+    for (const [i, slug] of [realSlug, demoSlug].entries()) {
+      await db.execute(
+        "INSERT INTO Work (id, publicId, authorId, title, slug, genre, status, visibility, isActive, publishedAt, createdAt, updatedAt) " +
+        "VALUES (?, ?, ?, ?, ?, 'Roman', 'published', 'public', true, NOW(), NOW(), NOW())",
+        [ids[i], "CIDISC" + i + token, authors[0].authorId, "CI Discovery " + token, slug],
+      );
+    }
+    for (const path of ["/eserler?arama=" + token, "/eserler", "/eserler/yeni", "/eserler/guncellenen", "/turler/roman"]) {
+      const started = Date.now();
+      const response = await request.get(path);
+      expect(response.status(), path).toBe(200);
+      const html = await response.text();
+      expect(html, path).toContain("/kitap/" + realSlug);
+      expect(html, path).not.toContain("/kitap/" + demoSlug);
+      console.log("discovery fixture gate", path, Date.now() - started, "ms");
+    }
+    const direct = await request.get("/kitap/" + demoSlug);
+    expect(direct.status()).toBe(200);
+    expect((await direct.text()).toLowerCase()).toContain("noindex");
+  } finally {
+    await db.execute("DELETE FROM Work WHERE id IN (?, ?)", ids);
+    await db.end();
+  }
+});

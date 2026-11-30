@@ -347,8 +347,11 @@ test("three insight pages skip unrelated long-seller history while preserving so
     ],
   }];
   let historySqlCalls = 0;
+  let snapshotSqlCalls = 0;
+  // React cache lives for one server request; clearing the map starts a new one.
+  const requestMemo = new Map();
   const prisma = {
-    bookIndexList: { findMany: async () => fixtureLists },
+    bookIndexList: { findMany: async () => { snapshotSqlCalls++; return fixtureLists; } },
     $queryRaw: async () => {
       historySqlCalls++;
       return [{
@@ -365,7 +368,11 @@ test("three insight pages skip unrelated long-seller history while preserving so
   };
   const mocks = {
     "server-only": {},
-    "react": { cache: fn => fn },
+    "react": { cache: fn => (...args) => {
+      const key = JSON.stringify(args);
+      if (!requestMemo.has(key)) requestMemo.set(key, fn(...args));
+      return requestMemo.get(key);
+    } },
     "next/cache": { unstable_cache: fn => async (...args) => JSON.parse(JSON.stringify(await fn(...args))) },
     "@/lib/prisma": { prisma },
     "./performance-trace": { timeBookIndexOperation: async (_, fn) => fn() },
@@ -387,6 +394,7 @@ test("three insight pages skip unrelated long-seller history while preserving so
   const { getBookIndexInsights, getBookIndexPageInsights } = mockModule.exports;
   const full = await getBookIndexInsights(50);
   assert.equal(historySqlCalls, 1, "normal full insight consumer retains historical evidence");
+  assert.equal(snapshotSqlCalls, 1, "normal full insight consumer retains current snapshot evidence");
   assert.equal(full.longSellers.length, 1, "long-seller evidence is available to full consumer");
   assert.ok(full.longSellers[0].firstObservedAt instanceof Date, "cached first observation is revived as Date");
   assert.ok(full.longSellers[0].lastObservedAt instanceof Date, "cached last observation is revived as Date");
@@ -396,13 +404,23 @@ test("three insight pages skip unrelated long-seller history while preserving so
   assert.equal(full.everywhereSellers.length, 2, "independent-store visibility fixture is present");
 
   for (const key of ["newEntries", "risers", "everywhereSellers"]) {
+    requestMemo.clear();
     const beforeCalls = historySqlCalls;
-    const selected = await getBookIndexPageInsights(key, 50);
+    const beforeSnapshotCalls = snapshotSqlCalls;
+    // generateMetadata and the page ask for the same evidence in one request.
+    const [metadata, selected] = await Promise.all([getBookIndexPageInsights(key, 50), getBookIndexPageInsights(key, 50)]);
+    assert.equal(metadata, selected, key + " metadata and page share one request-local result");
+    assert.equal(snapshotSqlCalls, beforeSnapshotCalls + 1, key + " reads current snapshots once per request");
     assert.equal(historySqlCalls, beforeCalls, key + " must not run historical SQL");
     assert.equal(selected.longSellers.length, 0, key + " need not load unrelated long sellers");
     assert.deepEqual(JSON.parse(JSON.stringify(selected[key])), JSON.parse(JSON.stringify(full[key])), key + " visible evidence must match full computation");
   }
-  const long = await getBookIndexPageInsights("longSellers", 50);
+  requestMemo.clear();
+  const snapshotCallsBeforeLong = snapshotSqlCalls;
+  const [longMetadata, long] = await Promise.all([getBookIndexPageInsights("longSellers", 50), getBookIndexPageInsights("longSellers", 50)]);
+  assert.equal(longMetadata, long, "long-seller metadata and page share one request-local result");
+  assert.equal(snapshotSqlCalls, snapshotCallsBeforeLong, "long-seller page runs zero source snapshot SQL");
+  assert.deepEqual([long.newEntries, long.risers, long.everywhereSellers], [[], [], []], "long-seller page skips all snapshot computations");
   assert.equal(historySqlCalls, 2, "long-seller page retains full historical query");
   assert.deepEqual(JSON.parse(JSON.stringify(long.longSellers)), JSON.parse(JSON.stringify(full.longSellers)), "long-seller page retains exact historical evidence");
 });

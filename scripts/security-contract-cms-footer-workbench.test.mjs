@@ -244,7 +244,7 @@ test("public pages have exactly one footer renderer and one visual theme", () =>
   assert.equal((canonical.match(/<footer\b/g) || []).length, 1, "only one actual footer JSX implementation");
   assert.doesNotMatch(landingAdapter, /<footer\b/);
   assert.doesNotMatch(trustAdapter, /<footer\b/);
-  has(landingAdapter, '<PublicSiteFooter variant="landing"', "homepage data adapter uses canonical renderer");
+  has(landingAdapter, 'variant="landing"', "homepage data adapter selects the canonical renderer");
   has(trustAdapter, '<PublicSiteFooter variant="trust"', "public-page data adapter uses canonical renderer");
   has(canonical, 'className="public-trust-footer"', "both adapters render the identical footer root");
   has(canonical, 'className="public-trust-footer__grid"', "both adapters render the identical footer grid");

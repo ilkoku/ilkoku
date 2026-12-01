@@ -57,31 +57,33 @@ test("all seven writing category hubs and 85 guides load the compact homepage fo
   const writersLayout = source("src/app/yazarlar-icin/layout.tsx");
   const hub = source("src/components/content/WritingCategoryLandingPage.tsx");
   const guide = source("src/components/content/WritingGuideShell.tsx");
-  const pro = source("src/app/landing-footer-pro.css");
-  const tight = source("src/app/landing-footer-tight.css");
-  has(writersLayout, 'import "../landing-footer-pro.css";', "writer route loads dark footer background and logo sizing");
-  has(writersLayout, 'import "../landing-footer-tight.css";', "writer route loads responsive footer grid");
-  has(renderer, 'style={{ width: "156px", maxWidth: "100%", height: "auto" }}', "logo has independent hard sizing even if CSS is absent");
-  has(footer, 'import "./live-footer.css";', "shared footer keeps its own supplemental footer styles");
+  const sharedStyles = source("src/app/nasil-calisir/public-trust-footer.css");
+  lacks(writersLayout, "landing-footer-pro.css", "writer routes must not load a separate homepage footer theme");
+  lacks(writersLayout, "landing-footer-tight.css", "writer routes must not load a separate homepage footer grid");
+  has(renderer, 'className="public-trust-footer__logo"', "all routes use the same brand logo treatment");
+  has(footer, 'import "@/app/nasil-calisir/public-trust-footer.css";', "homepage and writing guides load the shared footer stylesheet");
+  has(sharedStyles, ".public-trust-footer__grid", "shared footer owns the desktop and responsive grid");
   has(hub, "<LiveHomepageFooter", "category hub uses footer");
   has(guide, "<LiveHomepageFooter", "all 85 guides use footer");
-  has(pro, ".landing-page .landing-footer .landing-logo--footer img", "compact image CSS guard");
-  has(tight, "@media (max-width: 27rem)", "mobile grid CSS guard");
+  has(sharedStyles, "@media (max-width: 27rem)", "mobile grid CSS guard");
 });
 
-test("homepage footer keeps its brand and separates platform from trust navigation", () => {
+test("homepage footer uses the same complete layout and legal bar as every public route", () => {
   const homepage = source("src/app/page.tsx");
   const liveFooter = source("src/features/homepage/live-footer.tsx");
   const renderer = source("src/components/content/PublicSiteFooter.tsx");
   const hydrator = source("src/components/content/PublicFooterHydrator.tsx");
   const navigation = source("src/lib/public-site-navigation.ts");
-  const styles = source("src/app/landing-footer-tight.css");
+  const styles = source("src/app/nasil-calisir/public-trust-footer.css");
   const contract = source("src/lib/cms-footer-navigation.ts");
   const validation = source("src/lib/cms-footer-validation.ts");
 
   has(homepage, "HomepageExperience", "promoted homepage composition");
   has(homepage, "<HomepageExperience />", "promoted homepage render");
-  has(renderer, 'className="landing-logo landing-logo--footer"', "homepage footer brand logo markup");
+  has(renderer, 'className="public-trust-footer"', "homepage uses the shared footer root");
+  has(renderer, 'className="public-trust-footer__logo"', "homepage uses the shared footer logo");
+  has(renderer, 'className="public-trust-footer__grid"', "homepage uses the shared footer grid");
+  lacks(source("src/features/homepage/HomepageExperience.tsx"), "HomepageTrustNav", "homepage has no duplicate trust-link strip");
   has(renderer, "publicFooterPlatformLinks", "homepage footer canonical platform source");
   has(renderer, "publicTrustLinks", "homepage footer canonical trust source");
   has(renderer, "publicSupportLinks", "homepage footer canonical support source");
@@ -205,8 +207,8 @@ test("all eight public trust pages render one homepage-aligned canonical footer"
   has(hydrator, "ensureFooterContactBlock(trustSupport)", "trust footer contact enrichment");
   has(hydrator, 'if (pathname !== "/") return;', "homepage-only navigation hydration guard");
   assert.ok(
-    hydrator.indexOf('if (pathname !== "/") return;') < hydrator.indexOf('document.querySelector<HTMLElement>(".landing-footer")'),
-    "homepage landing-footer navigation mutation must remain behind the root-path guard",
+    hydrator.indexOf('if (pathname !== "/") return;') < hydrator.indexOf('document.querySelector<HTMLElement>(".public-trust-footer")'),
+    "homepage CMS footer mutation must remain behind the root-path guard",
   );
 });
 
@@ -231,7 +233,7 @@ test("remaining public trust pages keep a consistent closing and structured-data
 });
 
 
-test("public pages have exactly one footer renderer, with two CSS themes only", () => {
+test("public pages have exactly one footer renderer and one visual theme", () => {
   const canonical = source("src/components/content/PublicSiteFooter.tsx");
   const landingAdapter = source("src/features/homepage/live-footer.tsx");
   const trustAdapter = source("src/components/content/PublicTrustFooter.tsx");
@@ -239,8 +241,10 @@ test("public pages have exactly one footer renderer, with two CSS themes only", 
   assert.equal((canonical.match(/<footer\b/g) || []).length, 1, "only one actual footer JSX implementation");
   assert.doesNotMatch(landingAdapter, /<footer\b/);
   assert.doesNotMatch(trustAdapter, /<footer\b/);
-  has(landingAdapter, '<PublicSiteFooter variant="landing"', "landing visual theme uses canonical renderer");
-  has(trustAdapter, '<PublicSiteFooter variant="trust"', "trust visual theme uses canonical renderer");
+  has(landingAdapter, '<PublicSiteFooter variant="landing"', "homepage data adapter uses canonical renderer");
+  has(trustAdapter, '<PublicSiteFooter variant="trust"', "public-page data adapter uses canonical renderer");
+  has(canonical, 'className="public-trust-footer"', "both adapters render the identical footer root");
+  has(canonical, 'className="public-trust-footer__grid"', "both adapters render the identical footer grid");
   assert.equal((canonical.match(/publicLegalLinks\.map/g) || []).length, 1, "native legal links have one owner");
   has(canonical, '<a href={item.href} key={item.href}>', "native legal click targets stay available");
   has(canonical, "siteContact.socialLinks.map", "shared renderer preserves public social links");
@@ -250,7 +254,6 @@ test("İlkOku'da shows only four role entrypoints, while Platform stays canonica
   const footer = source("src/components/content/PublicSiteFooter.tsx");
   const nav = source("src/lib/public-site-navigation.ts");
   const hydrator = source("src/components/content/PublicFooterHydrator.tsx");
-  const landingCss = source("src/app/landing-footer-tight.css");
   const trustCss = source("src/app/nasil-calisir/public-trust-footer.css");
 
   has(footer, 'title="İlkOku\'da"', "the approved heading is exact");
@@ -263,8 +266,7 @@ test("İlkOku'da shows only four role entrypoints, while Platform stays canonica
   has(nav, "publicAudienceLinks = publicPlatformLinks.filter", "audience links use canonical routes");
   has(nav, "publicFooterPlatformLinks = publicPlatformLinks.filter", "non-role platform links stay separate");
   has(hydrator, "footerPlatformSlots.find((item) => item.href === fallback.href)", "CMS hydration updates stable link identities, not array positions");
-  has(landingCss, "repeat(5, minmax(6.75rem, .72fr))", "landing desktop fits six cells");
-  has(trustCss, "repeat(5, minmax(6.75rem, 0.72fr))", "trust desktop fits six cells");
+  has(trustCss, "repeat(5, minmax(6.75rem, 0.72fr))", "all public routes share the same six-column desktop footer");
 });
 
 

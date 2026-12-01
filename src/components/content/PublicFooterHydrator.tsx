@@ -3,7 +3,6 @@
 import { useEffect } from "react";
 import { usePathname } from "next/navigation";
 import {
-  isHomepageTrustLink,
   publicLegalLinks,
   publicFooterPlatformLinks,
   publicSupportLinks,
@@ -28,7 +27,7 @@ function internalHref(value: string | undefined, fallback: string) {
 }
 
 function columns(footer: HTMLElement) {
-  return Array.from(footer.querySelectorAll<HTMLElement>(".landing-footer__grid > div"));
+  return Array.from(footer.querySelectorAll<HTMLElement>(".public-trust-footer__grid > .public-trust-footer__column"));
 }
 
 function findColumn(footer: HTMLElement, title: string) {
@@ -36,26 +35,22 @@ function findColumn(footer: HTMLElement, title: string) {
 }
 
 function ensureLegalBar(footer: HTMLElement, content: FooterContent) {
-  const copyright = footer.querySelector<HTMLElement>(".landing-footer__copyright");
+  const copyright = footer.querySelector<HTMLElement>(".public-trust-footer__bottom");
   if (!copyright) return;
 
-  for (const column of columns(footer)) {
-    if (column.querySelector("h3")?.textContent?.trim() === "Yasal") column.remove();
-  }
-
-  let copyrightText = copyright.querySelector<HTMLElement>(".landing-footer__copyright-text");
+  let copyrightText = copyright.querySelector<HTMLElement>(".public-trust-footer__copyright-text");
   if (!copyrightText) {
     const originalText = copyright.textContent?.trim() || `© ${new Date().getFullYear()} İlkOku. Tüm hakları saklıdır.`;
     copyrightText = document.createElement("span");
-    copyrightText.className = "landing-footer__copyright-text";
+    copyrightText.className = "public-trust-footer__copyright-text";
     copyrightText.textContent = originalText;
     copyright.append(copyrightText);
   }
 
-  let legal = copyright.querySelector<HTMLElement>(".landing-footer__legal");
+  let legal = copyright.querySelector<HTMLElement>(".public-trust-footer__legal");
   if (!legal) {
     legal = document.createElement("nav");
-    legal.className = "landing-footer__legal";
+    legal.className = "public-trust-footer__legal";
     copyright.append(legal);
   }
 
@@ -79,10 +74,7 @@ function ensureLegalBar(footer: HTMLElement, content: FooterContent) {
   // Reconcile content in place; CMS labels and destinations remain authoritative.
   const existingAnchors = Array.from(legal.querySelectorAll<HTMLAnchorElement>(":scope > a"));
   const keys = ["terms", "privacy", "kvkk", "cookie", "copyright"] as const;
-  // Homepage only: the trust links live in the SSR nav, so never re-add them here.
-  const entries = publicLegalLinks
-    .map((fallback, position) => ({ fallback, key: keys[position] }))
-    .filter(({ fallback }) => !isHomepageTrustLink(fallback));
+  const entries = publicLegalLinks.map((fallback, position) => ({ fallback, key: keys[position] }));
   entries.forEach(({ fallback, key }, index) => {
     const anchor = existingAnchors[index] ?? document.createElement("a");
     const label = content[`${key}Label`] || fallback.label;
@@ -99,28 +91,6 @@ function ensureLegalBar(footer: HTMLElement, content: FooterContent) {
     anchor.style.setProperty("white-space", "nowrap", "important");
   });
   for (const extra of existingAnchors.slice(entries.length)) extra.remove();
-}
-
-function reconcileHomepageTrustNav(content: FooterContent) {
-  const nav = document.querySelector<HTMLElement>(".nx-trust-links");
-  if (!nav) return;
-
-  const entries = [
-    { key: "terms", href: "/yasal/kullanim-sartlari", label: "Kullanım Şartları" },
-    { key: "privacy", href: "/yasal/gizlilik-politikasi", label: "Gizlilik Politikası" },
-    { key: "kvkk", href: "/yasal/kvkk", label: "KVKK" },
-  ] as const;
-
-  // SSR keeps canonical fallback hrefs. Once the published CMS payload arrives,
-  // reconcile the same anchors in place so custom legal labels/targets still apply.
-  for (const { key, href, label } of entries) {
-    const anchor = nav.querySelector<HTMLAnchorElement>(`a[data-footer-cms-key="${key}"]`);
-    if (!anchor) continue;
-    const nextLabel = content[`${key}Label`] || label;
-    const nextHref = internalHref(content[`${key}Href`], href);
-    if (anchor.textContent !== nextLabel) anchor.textContent = nextLabel;
-    if (anchor.getAttribute("href") !== nextHref) anchor.setAttribute("href", nextHref);
-  }
 }
 
 function resolvedPlatformLinks(content: FooterContent): readonly PublicSiteLink[] {
@@ -156,8 +126,8 @@ function ensureTrustColumn(footer: HTMLElement) {
   const platform = findColumn(footer, "Platform");
   if (!platform) return undefined;
 
-  const column = document.createElement("div");
-  column.className = "landing-footer__trust";
+  const column = document.createElement("nav");
+  column.className = "public-trust-footer__column";
   const heading = document.createElement("h3");
   heading.textContent = "Güven & Standartlar";
   column.append(heading);
@@ -361,7 +331,7 @@ export function PublicFooterHydrator() {
       if (pathname === "/iletisim") ensureContactPageBlock();
       if (pathname !== "/") return;
 
-      const footer = document.querySelector<HTMLElement>(".landing-footer");
+      const footer = document.querySelector<HTMLElement>(".public-trust-footer");
       if (!footer) return;
 
       ensureLegalBar(footer, {});
@@ -380,7 +350,6 @@ export function PublicFooterHydrator() {
           if (!active || controller.signal.aborted) return;
           if (!payload?.content || typeof payload.content !== "object") return;
           const content = payload.content as FooterContent;
-          reconcileHomepageTrustNav(content);
           ensureLegalBar(footer, content);
           rebuildPlatformColumn(findColumn(footer, "Platform"), content);
           rebuildTrustColumn(footer);
@@ -394,7 +363,7 @@ export function PublicFooterHydrator() {
     // CMS/contact DOM enhancement is unnecessary during the first viewport
     // paint; run it before the visitor reaches the footer instead.
     const target = pathname === "/"
-      ? document.querySelector(".landing-footer")
+      ? document.querySelector(".public-trust-footer")
       : pathname === "/iletisim"
         ? document.querySelector(".contact-page .contact-section__intro")
         : document.querySelector(".public-trust-footer");
@@ -420,7 +389,7 @@ export function PublicFooterHydrator() {
       // The homepage footer is streamed through a Suspense boundary and may
       // not exist when the layout-level effect first mounts.
       mountObserver = new MutationObserver(() => {
-        const streamedFooter = document.querySelector(".landing-footer");
+        const streamedFooter = document.querySelector(".public-trust-footer");
         if (!streamedFooter) return;
         mountObserver?.disconnect();
         hydrateWhenNear(streamedFooter);

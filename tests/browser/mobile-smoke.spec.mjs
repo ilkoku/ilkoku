@@ -196,7 +196,7 @@ test("shared legal page does not render the old hidden legal header", async ({ p
   await expect(page.locator("header.legal-header")).toHaveCount(0);
 });
 for (const variant of [
-  { label: "landing", path: "/", selector: ".landing-footer" },
+  { label: "homepage", path: "/", selector: ".public-trust-footer" },
   { label: "trust", path: "/yayinevleri-icin", selector: ".public-trust-footer" },
 ]) {
   for (const viewport of [viewports.desktop, viewports.phone390]) {
@@ -205,12 +205,8 @@ for (const variant of [
       const response = await page.goto(variant.path, { waitUntil: "domcontentloaded" });
       expect(response?.status()).toBe(200);
       const footer = page.locator(variant.selector);
-      const audience = variant.label === "landing"
-        ? footer.locator(".landing-footer__audience")
-        : footer.getByRole("navigation", { name: "İlkOku'da kullanıcı grupları" });
-      const platform = variant.label === "landing"
-        ? footer.locator(".landing-footer__grid > div").filter({ has: footer.getByRole("heading", { name: "Platform", exact: true }) })
-        : footer.getByRole("navigation", { name: "Platform bağlantıları" });
+      const audience = footer.getByRole("navigation", { name: "İlkOku'da kullanıcı grupları" });
+      const platform = footer.getByRole("navigation", { name: "Platform bağlantıları" });
       await expect(audience.getByRole("heading", { name: "İlkOku'da", exact: true })).toBeVisible();
       for (const href of ["/yazarlar-icin", "/okurlar-icin", "/editorler-icin", "/yayinevleri-icin"]) {
         await expect(audience.locator(`a[href="${href}"]`)).toHaveCount(1);
@@ -226,17 +222,17 @@ for (const scenario of sharedFooterScenarios) {
     await page.setViewportSize(scenario.viewport);
     const response = await page.goto(scenario.path, { waitUntil: "domcontentloaded" });
     expect(response?.status()).toBe(200);
-    const footer = page.locator(".nx-live-footer-scope .landing-footer");
+    const footer = page.locator(".public-trust-footer");
     await expect(footer).toBeVisible();
-    const logo = footer.locator(".landing-logo--footer img");
+    const logo = footer.locator(".public-trust-footer__logo img");
     await expect(logo).toBeVisible();
     const metrics = await footer.evaluate((element) => {
-      const image = element.querySelector(".landing-logo--footer img");
-      const grid = element.querySelector(".landing-footer__grid");
+      const image = element.querySelector(".public-trust-footer__logo img");
+      const grid = element.querySelector(".public-trust-footer__grid");
       const rect = element.getBoundingClientRect();
       const firstColumn = grid?.firstElementChild?.getBoundingClientRect();
       const lastColumn = grid?.lastElementChild?.getBoundingClientRect();
-      const precedingContent = element.closest(".nx-live-footer-scope")?.previousElementSibling?.getBoundingClientRect();
+      const precedingContent = element.previousElementSibling?.getBoundingClientRect();
       return {
         logoWidth: image?.getBoundingClientRect().width ?? 0,
         logoHeight: image?.getBoundingClientRect().height ?? 0,

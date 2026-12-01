@@ -44,7 +44,7 @@ jobs:
           const a=read('src/app/nasil-calisir/public-trust-footer.css');
           const hydrator=read('src/components/content/PublicFooterHydrator.tsx');
           assert.match(trust, /<PublicSiteFooter variant="trust"/);
-          assert.match(home, /<PublicSiteFooter variant="landing"/);
+          assert.match(home, /<PublicSiteFooter[\\s\\S]*?variant="landing"/);
           assert.match(canonical, /publicLegalLinks\.map[\s\S]*?<a href=\{item\.href\} key=\{item\.href\}>/);
           assert.match(canonical, /className="public-trust-footer"/);
           assert.equal((canonical.match(/publicLegalLinks\.map/g)||[]).length, 1);

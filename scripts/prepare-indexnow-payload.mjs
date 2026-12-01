@@ -10,6 +10,7 @@ const globalImpactFiles = new Set([
   "src/app/landing-account-bubble.css",
   "src/app/landing-footer-pro.css",
   "src/app/landing-footer-tight.css",
+  "src/app/nasil-calisir/public-trust-footer.css",
   "src/app/landing-header-pro.css",
   "src/app/landing-role-icons.css",
   "src/app/landing-theme.css",

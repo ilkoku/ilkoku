@@ -9,10 +9,16 @@ on:
       - src/lib/public-site-navigation.ts
       - src/app/yasal/**
       - src/features/homepage/live-footer.tsx
-      - src/features/homepage/live-footer.css
+      - src/features/homepage/HomepageExperience.tsx
+      - src/lib/site-identity.ts
       - src/components/content/PublicFooterHydrator.tsx
       - src/components/privacy/SiteConsentBanner.tsx
       - tests/browser/footer-cms-identity.spec.mjs
+  push:
+    branches:
+      - main
+    paths:
+      - .hostinger-redeploy
   workflow_dispatch:
 permissions:
   contents: read
@@ -31,7 +37,7 @@ jobs:
           npm init -y >/dev/null
           npm install --silent --no-audit --no-fund playwright-core@1.57.0
           which google-chrome || which chromium || which google-chrome-stable
-      - name: Verify both footer implementations guarantee 44px hit targets and native destinations
+      - name: Verify the single shared footer guarantees 44px hit targets and native destinations
         shell: bash
         run: |
           node <<'NODE'
@@ -41,19 +47,16 @@ jobs:
           const home=read('src/features/homepage/live-footer.tsx');
           const canonical=read('src/components/content/PublicSiteFooter.tsx');
           const a=read('src/app/nasil-calisir/public-trust-footer.css');
-          const b=read('src/features/homepage/live-footer.css');
           const hydrator=read('src/components/content/PublicFooterHydrator.tsx');
           assert.match(trust, /<PublicSiteFooter variant="trust"/);
-          assert.match(home, /<PublicSiteFooter variant="landing"/);
+          assert.match(home, /<PublicSiteFooter[\s\S]*?variant="landing"/);
           assert.match(canonical, /publicLegalLinks\.map[\s\S]*?<a href=\{item\.href\} key=\{item\.href\}>/);
+          assert.match(canonical, /className="public-trust-footer"/);
           assert.equal((canonical.match(/publicLegalLinks\.map/g)||[]).length, 1);
           assert.match(a,/\.public-trust-footer__legal a\s*\{[^}]*min-height:\s*2\.75rem/s);
-          assert.match(b,/\.nx-live-footer-scope \.landing-footer__legal a\s*\{[^}]*min-height:\s*2\.75rem/s);
           assert.match(hydrator,/anchor\.style\.setProperty\("min-height", "2\.75rem", "important"\)/);
           assert.doesNotMatch(hydrator,/legal\.replaceChildren\(/);
           assert.match(hydrator,/existingAnchors\[index\] \?\? document\.createElement\("a"\)/);
-          assert.match(b,/\.landing-page\.nx-live-footer-scope \.landing-footer \.landing-footer__copyright\s*\{/);
-          assert.match(b,/--ilkoku-consent-footer-clearance/);
           assert.match(a,/--ilkoku-consent-footer-clearance/);
           const banner=read('src/components/privacy/SiteConsentBanner.tsx');
           assert.match(banner,/ResizeObserver\(updateClearance\)/);
@@ -77,12 +80,29 @@ jobs:
           (async()=>{
             const executablePath=process.env.CHROME_PATH;
             const browser=await chromium.launch({executablePath,headless:true,args:['--no-sandbox','--disable-dev-shm-usage']});
-            const live=await (await fetch('https://ilkoku.com/api/build-info')).json();
+            const isHostingerRedeploy=process.env.GITHUB_EVENT_NAME==='push' && process.env.GITHUB_REF==='refs/heads/main';
+            const redeployText=fs.readFileSync('.hostinger-redeploy','utf8');
+            const expectedSha=redeployText.match(/^source_main=([0-9a-f]{40})$/m)?.[1]||null;
             const base='dd8f569816de9f46c5845e8184b50dbf05ccfb2f';
-            // Both known pre-fix deployments are diagnostic baselines; only
-            // a newer deployed revision activates strict 20/20 acceptance.
-            const preFix=new Set([base,'d123fc768bcaa29a4471f57d3d828080cabd7889']);
-            const enforce=!preFix.has(live.commitSha);
+            const preFix=new Set([base,'d123fc768bcaa29a4471f57d3d828080cabd7889','45504a3e34e09c723c76474314f6e6f084bc1446']);
+            const pause=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+            const deadline=Date.now()+(isHostingerRedeploy?8*60*1000:0);
+            let live=null;
+            do {
+              try {
+                live=await (await fetch('https://ilkoku.com/api/build-info',{cache:'no-store'})).json();
+              } catch(error) {
+                console.log('HOSTINGER_BUILD_INFO_RETRY',String(error.message||error));
+              }
+              if(!isHostingerRedeploy || live?.commitSha===expectedSha) break;
+              console.log('HOSTINGER_DEPLOY_WAIT',JSON.stringify({expectedSha,liveSha:live?.commitSha||null}));
+              await pause(15000);
+            } while(Date.now()<deadline);
+            if(isHostingerRedeploy && (!expectedSha || live?.commitSha!==expectedSha)) {
+              throw Error('Hostinger deployment did not serve requested main SHA '+expectedSha+'; current '+(live?.commitSha||'unavailable'));
+            }
+            if(!live?.commitSha) throw Error('Production build info did not return a commit SHA');
+            const enforce=isHostingerRedeploy || !preFix.has(live.commitSha);
             console.log('FOOTER_LIVE_VERIFICATION_MODE',JSON.stringify({liveSha:live.commitSha,enforce,reason:enforce?'Postrelease acceptance':'Pre-release baseline; known consent overlay'}));
             const data=[];
             try {
@@ -100,7 +120,7 @@ jobs:
                     const resp=await page.goto('https://ilkoku.com'+source,{waitUntil:'domcontentloaded',timeout:30000});
                     entry.pageStatus=resp.status();
                     if(entry.pageStatus!==200)throw Error('Source page HTTP '+entry.pageStatus);
-                    const selector=variant==='publisher'?'nav.public-trust-footer__legal a':'nav.landing-footer__legal a';
+                    const selector='nav.public-trust-footer__legal a';
                     const anchor=page.locator(selector).filter({hasText:label});
                     if(await anchor.count()!==1)throw Error('Expected exactly one legal anchor, got '+await anchor.count());
                     entry.linkHref=await anchor.getAttribute('href');

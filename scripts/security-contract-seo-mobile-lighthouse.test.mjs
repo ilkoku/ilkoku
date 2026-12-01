@@ -251,7 +251,7 @@ test("Homepage CSS remains route-scoped while reusable footer CSS travels with t
     "landing-header-pro.css",
     "landing-account-bubble.css",
   ];
-  const sharedFooterStyles = ["landing-footer-pro.css", "landing-footer-tight.css"];
+  const sharedFooterStyles = ["nasil-calisir/public-trust-footer.css"];
   for (const filename of homepageOnly) {
     const importStatement = 'import "./' + filename + '";';
     assert.ok(homepage.includes(importStatement), filename + " must load on the home route");
@@ -268,7 +268,7 @@ test("Homepage CSS remains route-scoped while reusable footer CSS travels with t
     assert.ok(!layout.includes('import "./' + filename + '";'),
       filename + " must not globally affect non-footer pages");
     const content = fs.readFileSync("src/app/" + filename, "utf8");
-    assert.match(content, /\.landing-page\b/u, filename + " must remain scoped to the footer surface");
+    assert.match(content, /\.public-trust-footer\b/u, filename + " must scope styles to the one shared public footer");
   }
   for (const monitored of [
     "src/app/layout.tsx",

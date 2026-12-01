@@ -1,7 +1,9 @@
 // Read-only footer regression; leaves Book Index menu and public content untouched.
 import { expect, test } from "@playwright/test";
 
-const platformHrefs = ["/eserler", "/yazarlar", "/turler", "/hakkimizda", "/nasil-calisir"];
+// "/hakkimizda" moved to the homepage trust nav, outside the streamed footer.
+const platformHrefs = ["/eserler", "/yazarlar", "/turler", "/nasil-calisir"];
+const trustHrefs = ["/hakkimizda", "/iletisim", "/yasal/kullanim-sartlari", "/yasal/gizlilik-politikasi", "/yasal/kvkk"];
 
 for (const scenario of [
   {
@@ -92,6 +94,15 @@ for (const scenario of [
     }
     expect(await platform.locator(":scope > a").count()).toBe(platformHrefs.length);
     await expect(footer.locator(".landing-footer__audience a")).toHaveCount(4);
+
+    // CMS hydration must not bring the five trust links back into the footer.
+    const trustNav = page.locator("main nav.nx-trust-links");
+    await expect(trustNav.locator("a")).toHaveCount(trustHrefs.length);
+    for (const href of trustHrefs) {
+      await expect(trustNav.locator(`a[href="${href}"]`)).toBeVisible();
+      await expect(footer.locator(`a[href="${href}"]`)).toHaveCount(0);
+    }
+    await expect(footer.locator(".landing-footer__legal a")).toHaveCount(2);
   });
 }
 

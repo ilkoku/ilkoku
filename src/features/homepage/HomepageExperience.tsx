@@ -9,6 +9,7 @@ import { getPublishedRoleCardsState } from "@/lib/cms-role-card-store";
 import { getHomepageAffiliatePlacement } from "@/lib/affiliate-placement";
 import { getBookIndexFooterDiscoveryEnabled } from "@/lib/book-index/public-access";
 import { homepageTrustLinks } from "@/lib/public-site-navigation";
+import { siteContact } from "@/lib/site-contact";
 import { getPublicWorkLibrary } from "@/features/public-discovery/library";
 import { cmsRoleMeta, roleCardsFromPayload } from "@/lib/cms-role-cards";
 import { WRITING_CATEGORY_HUBS } from "@/lib/writing-category-hubs";
@@ -249,7 +250,8 @@ function HomepageTrustNav() {
             : link.href === "/yasal/kvkk"
               ? "kvkk"
               : undefined;
-        return <a href={link.href} key={link.href} data-footer-cms-key={cmsKey}>{link.label}</a>;
+        const href = link.href === "/iletisim" ? `mailto:${siteContact.supportEmail}` : link.href;
+        return <a href={href} key={link.href} data-footer-cms-key={cmsKey}>{link.label}</a>;
       })}
     </nav>
   );

@@ -126,7 +126,7 @@ function ensureTrustColumn(footer: HTMLElement) {
   const platform = findColumn(footer, "Platform");
   if (!platform) return undefined;
 
-  const column = document.createElement("div");
+  const column = document.createElement("nav");
   column.className = "public-trust-footer__column";
   const heading = document.createElement("h3");
   heading.textContent = "Güven & Standartlar";

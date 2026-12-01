@@ -1,0 +1,41 @@
+name: Agent Markdown negotiation live proof
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - .github/workflows/agent-markdown-live-proof.yml
+      - scripts/agent-markdown-live-proof.mjs
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "enabled: rules on (live state). baseline: only after deliberately disabling the rules (test or rollback check)."
+        type: choice
+        options: [enabled, baseline]
+        default: enabled
+permissions:
+  contents: read
+jobs:
+  self-test:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - run: node scripts/agent-markdown-live-proof.mjs --self-test
+  live:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - run: node scripts/agent-markdown-live-proof.mjs ${{ inputs.mode == 'baseline' && '--baseline' || '' }}

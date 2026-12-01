@@ -81,6 +81,11 @@ for (const scenario of [
       await expect(link).toHaveCount(1);
       originalAnchors.set(href, await link.elementHandle());
     }
+    for (const href of ["/yasal/kullanim-sartlari", "/yasal/gizlilik-politikasi", "/yasal/kvkk"]) {
+      const link = footer.locator(`.public-trust-footer__legal a[href="${href}"]`);
+      await expect(link).toHaveCount(1);
+      originalAnchors.set(href, await link.elementHandle());
+    }
 
     // The hydrator deliberately waits for the footer to approach the viewport.
     await footer.scrollIntoViewIfNeeded();
@@ -114,7 +119,7 @@ for (const scenario of [
       const anchor = footer.locator(`.public-trust-footer__legal a[href="${expected.href}"]`);
       await expect(anchor).toHaveAttribute("href", expected.href);
       await expect(anchor).toHaveText(expected.label);
-      const original = originalAnchors.get(expected.href);
+      const original = originalAnchors.get(fallback.href);
       if (original) {
         expect(await original.evaluate((node, href) => node === document.querySelector(`footer.public-trust-footer a[href="${href}"]`), expected.href),
           `SSR legal anchor must survive CMS update: ${key}`).toBe(true);

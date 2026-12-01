@@ -45,7 +45,7 @@ test("Public homepage streams exactly one real footer without duplicated fallbac
   assert.ok(experience.includes("slogan={footer?.slogan"), "Homepage CMS footer copy unchanged");
 });
 
-test("Homepage trust links render once, outside every streamed boundary", () => {
+test("Homepage legal and trust links render inside the one shared footer", () => {
   const navigation = readFileSync("src/lib/public-site-navigation.ts", "utf8");
   const hydrator = readFileSync("src/components/content/PublicFooterHydrator.tsx", "utf8");
   const shell = experience.replace(/<Suspense[\s\S]*?<\/Suspense>/gu, "");

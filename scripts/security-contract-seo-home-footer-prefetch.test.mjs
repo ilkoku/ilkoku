@@ -51,6 +51,8 @@ test("Homepage trust links render once, outside every streamed boundary", () => 
   const shell = experience.replace(/<Suspense[\s\S]*?<\/Suspense>/gu, "");
   assert.equal(shell.split("<HomepageTrustNav />").length - 1, 1, "Trust nav belongs to the initial SSR HTML");
   assert.match(experience, /<nav className="nx-trust-links" aria-label="[^"]+">\s*\{homepageTrustLinks\.map/u);
+  assert.match(experience, /import \{ siteContact \} from "@\/lib\/site-contact"/u);
+  assert.ok(experience.includes('link.href === "/iletisim" ? `mailto:${siteContact.supportEmail}` : link.href'), "Homepage İletişim link must use the shared support email.");
   assert.match(navigation, /homepageTrustLinks[^=]*= \[\.\.\.publicPlatformLinks, \.\.\.publicSupportLinks, \.\.\.publicLegalLinks\]/u);
   for (const href of ["/hakkimizda", "/iletisim", "/yasal/kullanim-sartlari", "/yasal/gizlilik-politikasi", "/yasal/kvkk"]) {
     assert.match(navigation, new RegExp('homepageTrustHrefs = new Set\\([^)]*"' + href + '"', "u"), href);

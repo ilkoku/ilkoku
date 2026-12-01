@@ -250,6 +250,7 @@ function HomepageTrustNav() {
             : link.href === "/yasal/kvkk"
               ? "kvkk"
               : undefined;
+        // Keep the homepage contact shortcut aligned with the support mailbox used elsewhere.
         const href = link.href === "/iletisim" ? `mailto:${siteContact.supportEmail}` : link.href;
         return <a href={href} key={link.href} data-footer-cms-key={cmsKey}>{link.label}</a>;
       })}

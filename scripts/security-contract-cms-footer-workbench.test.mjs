@@ -84,6 +84,7 @@ test("homepage footer uses the same complete layout and legal bar as every publi
   has(renderer, 'className="public-trust-footer__logo"', "homepage uses the shared footer logo");
   has(renderer, 'className="public-trust-footer__grid"', "homepage uses the shared footer grid");
   lacks(source("src/features/homepage/HomepageExperience.tsx"), "HomepageTrustNav", "homepage has no duplicate trust-link strip");
+  has(liveFooter, 'import "@/app/nasil-calisir/public-trust-footer.css";', "home uses the canonical footer stylesheet");
   has(renderer, "publicFooterPlatformLinks", "homepage footer canonical platform source");
   has(renderer, "publicTrustLinks", "homepage footer canonical trust source");
   has(renderer, "publicSupportLinks", "homepage footer canonical support source");
@@ -95,7 +96,7 @@ test("homepage footer uses the same complete layout and legal bar as every publi
   has(hydrator, "publicLegalLinks", "canonical legal navigation source");
   has(hydrator, "ensureTrustColumn", "trust column builder");
   has(hydrator, 'heading.textContent = "Güven & Standartlar"', "trust column heading");
-  has(styles, "repeat(5, minmax(6.75rem, .72fr))", "six-area desktop footer grid");
+  has(styles, "repeat(5, minmax(6.75rem, 0.72fr))", "six-area desktop footer grid");
   has(styles, "@media (max-width: 27rem)", "single-column narrow mobile footer guard");
 
   for (const href of [

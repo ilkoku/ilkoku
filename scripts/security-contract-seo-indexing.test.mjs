@@ -1092,16 +1092,17 @@ test("Shared homepage footer must own its CSS on every public route, not only th
   const home = source("src/app/page.tsx");
   const base = source("src/features/homepage/live-footer.css");
   const qa = source("tests/browser/mobile-smoke.spec.mjs");
-  assertContains(footer, 'import "@/app/landing-footer-pro.css";',
-    "common footer imports its background, text, and structural styling");
-  assertContains(footer, 'import "@/app/landing-footer-tight.css";',
-    "common footer imports responsive grid styling");
+  assertContains(footer, 'import "@/app/nasil-calisir/public-trust-footer.css";',
+    "common footer imports the one canonical layout and responsive stylesheet");
+  assertContains(base, ".public-trust-footer__grid",
+    "shared footer css contains the canonical grid for every route");
   assertNotContains(home, 'import "./landing-footer-pro.css";',
     "footer design is not tied to homepage route-only styles");
   assertNotContains(home, 'import "./landing-footer-tight.css";',
     "mobile column behavior is not tied to homepage route");
-  assertContains(base, '.nx-live-footer-scope .landing-container',
-    "footer container has isolated layout even without landing.css");
+  assertContains(footer, 'className="public-trust-footer"',
+    "home page uses the same footer root as public inner pages");
+  assertNotContains(footer, "landing-footer", "homepage adapter has no legacy footer theme");
   assertContains(qa, '"/editorler-icin/egitim/tur-editorlugu"',
     "the user-reported editor genre page is part of visual QA");
   assertContains(qa, 'metrics.isSingleColumn',

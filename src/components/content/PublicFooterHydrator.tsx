@@ -3,6 +3,7 @@
 import { useEffect } from "react";
 import { usePathname } from "next/navigation";
 import {
+  isHomepageTrustLink,
   publicLegalLinks,
   publicFooterPlatformLinks,
   publicSupportLinks,
@@ -78,8 +79,11 @@ function ensureLegalBar(footer: HTMLElement, content: FooterContent) {
   // Reconcile content in place; CMS labels and destinations remain authoritative.
   const existingAnchors = Array.from(legal.querySelectorAll<HTMLAnchorElement>(":scope > a"));
   const keys = ["terms", "privacy", "kvkk", "cookie", "copyright"] as const;
-  publicLegalLinks.forEach((fallback, index) => {
-    const key = keys[index];
+  // Homepage only: the trust links live in the SSR nav, so never re-add them here.
+  const entries = publicLegalLinks
+    .map((fallback, position) => ({ fallback, key: keys[position] }))
+    .filter(({ fallback }) => !isHomepageTrustLink(fallback));
+  entries.forEach(({ fallback, key }, index) => {
     const anchor = existingAnchors[index] ?? document.createElement("a");
     const label = content[`${key}Label`] || fallback.label;
     const href = internalHref(content[`${key}Href`], fallback.href);
@@ -94,7 +98,7 @@ function ensureLegalBar(footer: HTMLElement, content: FooterContent) {
     anchor.style.setProperty("font-size", ".78rem", "important");
     anchor.style.setProperty("white-space", "nowrap", "important");
   });
-  for (const extra of existingAnchors.slice(keys.length)) extra.remove();
+  for (const extra of existingAnchors.slice(entries.length)) extra.remove();
 }
 
 function resolvedPlatformLinks(content: FooterContent): readonly PublicSiteLink[] {

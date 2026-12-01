@@ -4,6 +4,7 @@ import Link from "next/link";
 import logo from "@/assets/brand/ilkoku-logo-desktop-retina.png";
 import { logoutAction } from "@/features/auth/actions";
 import {
+  isHomepageTrustLink,
   publicAudienceLinks,
   publicFooterPlatformLinks,
   publicLegalLinks,
@@ -24,6 +25,8 @@ export type HomepageFooterProps = {
   bookIndexPublished?: boolean;
   slogan: string;
   copyright: string;
+  /** Homepage only: it renders these links itself, outside the streamed footer. */
+  omitHomepageTrustLinks?: boolean;
 };
 
 type PublicSiteFooterProps =
@@ -84,9 +87,9 @@ function FooterColumn({
     : <nav className="public-trust-footer__column" aria-label={label}>{inner}</nav>;
 }
 
-function LegalLinks({ landing }: { landing: boolean }) {
+function LegalLinks({ landing, omitTrust }: { landing: boolean; omitTrust: boolean }) {
   return <nav className={landing ? "landing-footer__legal" : "public-trust-footer__legal"} aria-label="Yasal bağlantılar">
-    {publicLegalLinks.map((item) => <a href={item.href} key={item.href}>{item.label}</a>)}
+    {publicLegalLinks.map((item) => omitTrust && isHomepageTrustLink(item) ? null : <a href={item.href} key={item.href}>{item.label}</a>)}
   </nav>;
 }
 
@@ -120,9 +123,11 @@ function FooterAccount({ props, landing }: { props: PublicSiteFooterProps; landi
 
 export function PublicSiteFooter(props: PublicSiteFooterProps) {
   const landing = props.variant === "landing";
+  const omitTrust = props.variant === "landing" && props.omitHomepageTrustLinks === true;
+  const visible = (links: readonly PublicSiteLink[]) => links.filter((link) => !(omitTrust && isHomepageTrustLink(link)));
   const platformLinks: PublicSiteLink[] = props.bookIndexPublished
-    ? [...publicFooterPlatformLinks, { href: "/en-cok-satanlar", label: "En Çok Satanlar" }]
-    : [...publicFooterPlatformLinks];
+    ? [...visible(publicFooterPlatformLinks), { href: "/en-cok-satanlar", label: "En Çok Satanlar" }]
+    : visible(publicFooterPlatformLinks);
 
   const footer = (
     <footer className={landing ? "landing-footer" : "public-trust-footer"} id={landing ? "iletisim" : undefined}>
@@ -150,13 +155,13 @@ export function PublicSiteFooter(props: PublicSiteFooterProps) {
         <FooterColumn landing={landing} title="İlkOku'da" label="İlkOku'da kullanıcı grupları" className="landing-footer__audience" links={publicAudienceLinks} />
         <FooterColumn landing={landing} title="Güven & Standartlar" label="Güven ve standartlar bağlantıları" className="landing-footer__trust" links={publicTrustLinks} />
         <FooterAccount props={props} landing={landing} />
-        <FooterColumn landing={landing} title="Destek" label="Destek bağlantıları" links={publicSupportLinks}>
+        <FooterColumn landing={landing} title="Destek" label="Destek bağlantıları" links={visible(publicSupportLinks)}>
           <FooterContact />
         </FooterColumn>
       </div>
       <div className={landing ? "landing-footer__copyright" : "public-trust-footer__bottom"}>
         {props.variant === "landing" ? <span className="landing-footer__copyright-text">{props.copyright}</span> : <span>© {new Date().getFullYear()} İlkOku. Tüm hakları saklıdır.</span>}
-        <LegalLinks landing={landing} />
+        <LegalLinks landing={landing} omitTrust={omitTrust} />
       </div>
     </footer>
   );

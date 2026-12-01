@@ -241,7 +241,16 @@ async function HomepageFooterSection({
 function HomepageTrustNav() {
   return (
     <nav className="nx-trust-links" aria-label="Hakkımızda, iletişim ve yasal bilgiler">
-      {homepageTrustLinks.map((link) => <a href={link.href} key={link.href}>{link.label}</a>)}
+      {homepageTrustLinks.map((link) => {
+        const cmsKey = link.href === "/yasal/kullanim-sartlari"
+          ? "terms"
+          : link.href === "/yasal/gizlilik-politikasi"
+            ? "privacy"
+            : link.href === "/yasal/kvkk"
+              ? "kvkk"
+              : undefined;
+        return <a href={link.href} key={link.href} data-footer-cms-key={cmsKey}>{link.label}</a>;
+      })}
     </nav>
   );
 }

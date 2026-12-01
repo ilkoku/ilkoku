@@ -4,7 +4,6 @@ import Link from "next/link";
 import logo from "@/assets/brand/ilkoku-logo-desktop-retina.png";
 import { logoutAction } from "@/features/auth/actions";
 import {
-  isHomepageTrustLink,
   publicAudienceLinks,
   publicFooterPlatformLinks,
   publicLegalLinks,
@@ -25,8 +24,6 @@ export type HomepageFooterProps = {
   bookIndexPublished?: boolean;
   slogan: string;
   copyright: string;
-  /** Homepage only: it renders these links itself, outside the streamed footer. */
-  omitHomepageTrustLinks?: boolean;
 };
 
 type PublicSiteFooterProps =
@@ -65,31 +62,31 @@ function SocialIcon({ id }: { id: (typeof siteContact.socialLinks)[number]["id"]
 }
 
 
-function FooterLinkItems({ links, landing }: { links: readonly PublicSiteLink[]; landing: boolean }) {
+function FooterLinkItems({ links }: { links: readonly PublicSiteLink[] }) {
   return <>{links.map((item) => (
-    <Link prefetch={landing ? false : undefined} href={item.href} key={item.href}>{item.label}</Link>
+    <Link prefetch={false} href={item.href} key={item.href}>{item.label}</Link>
   ))}</>;
 }
 
 function FooterColumn({
-  landing, title, label, links, className, children,
+  title, label, links, className, children,
 }: {
-  landing: boolean;
   title: string;
   label: string;
   links?: readonly PublicSiteLink[];
   className?: string;
   children?: React.ReactNode;
 }) {
-  const inner = <><h3>{title}</h3>{links ? <FooterLinkItems links={links} landing={landing} /> : null}{children}</>;
-  return landing
-    ? <div className={className}>{inner}</div>
-    : <nav className="public-trust-footer__column" aria-label={label}>{inner}</nav>;
+  return <nav className={["public-trust-footer__column", className].filter(Boolean).join(" ")} aria-label={label}>
+    <h3>{title}</h3>
+    {links ? <FooterLinkItems links={links} /> : null}
+    {children}
+  </nav>;
 }
 
-function LegalLinks({ landing, omitTrust }: { landing: boolean; omitTrust: boolean }) {
-  return <nav className={landing ? "landing-footer__legal" : "public-trust-footer__legal"} aria-label="Yasal bağlantılar">
-    {publicLegalLinks.map((item) => omitTrust && isHomepageTrustLink(item) ? null : <a href={item.href} key={item.href}>{item.label}</a>)}
+function LegalLinks() {
+  return <nav className="public-trust-footer__legal" aria-label="Yasal bağlantılar">
+    {publicLegalLinks.map((item) => <a href={item.href} key={item.href}>{item.label}</a>)}
   </nav>;
 }
 
@@ -102,68 +99,65 @@ function FooterContact() {
   </div>;
 }
 
-function FooterAccount({ props, landing }: { props: PublicSiteFooterProps; landing: boolean }) {
-  return <FooterColumn landing={landing} title="Hesap" label="Hesap bağlantıları">
+function FooterAccount({ props }: { props: PublicSiteFooterProps }) {
+  return <FooterColumn title="Hesap" label="Hesap bağlantıları" className="public-trust-footer__account">
     {props.variant === "landing" && props.signedIn && props.workspaceHref ? <>
       <Link prefetch={false} href="/hesabim">Hesabım</Link>
       <Link prefetch={false} href={props.workspaceHref}>Çalışma Alanım</Link>
-      <form action={logoutAction}><button className="landing-footer__logout" type="submit">Çıkış Yap</button></form>
+      <form action={logoutAction}><button className="public-trust-footer__logout" type="submit">Çıkış Yap</button></form>
     </> : props.variant === "landing" ? <>
       <Link prefetch={false} href="/giris">Giriş Yap</Link>
       <Link prefetch={false} href="/#roller">Üye Ol</Link>
       <Link prefetch={false} href="/sifremi-unuttum">Şifremi Unuttum</Link>
     </> : <>
-      <Link href="/hesabim">Hesabım</Link>
-      <Link href="/giris">Giriş Yap</Link>
-      <Link href="/kayit">Üye Ol</Link>
-      <Link href="/sifremi-unuttum">Şifremi Unuttum</Link>
+      <Link prefetch={false} href="/hesabim">Hesabım</Link>
+      <Link prefetch={false} href="/giris">Giriş Yap</Link>
+      <Link prefetch={false} href="/kayit">Üye Ol</Link>
+      <Link prefetch={false} href="/sifremi-unuttum">Şifremi Unuttum</Link>
     </>}
   </FooterColumn>;
 }
 
 export function PublicSiteFooter(props: PublicSiteFooterProps) {
   const landing = props.variant === "landing";
-  const omitTrust = props.variant === "landing" && props.omitHomepageTrustLinks === true;
-  const visible = (links: readonly PublicSiteLink[]) => links.filter((link) => !(omitTrust && isHomepageTrustLink(link)));
   const platformLinks: PublicSiteLink[] = props.bookIndexPublished
-    ? [...visible(publicFooterPlatformLinks), { href: "/en-cok-satanlar", label: "En Çok Satanlar" }]
-    : visible(publicFooterPlatformLinks);
+    ? [...publicFooterPlatformLinks, { href: "/en-cok-satanlar", label: "En Çok Satanlar" }]
+    : publicFooterPlatformLinks;
+  const identity = props.variant === "trust" ? props.identity : {
+    logoUrl: "",
+    logoAlt: "İlkOku",
+    footerTaglineLead: props.slogan,
+    footerTaglineEmphasis: "",
+  };
+  const copyright = landing
+    ? props.copyright
+    : `© ${new Date().getFullYear()} İlkOku. Tüm hakları saklıdır.`;
 
-  const footer = (
-    <footer className={landing ? "landing-footer" : "public-trust-footer"} id={landing ? "iletisim" : undefined}>
-      <div className={landing ? "landing-container landing-footer__grid" : "public-trust-footer__grid"}>
-        {props.variant === "landing" ? (
-          <div>
-            <Link prefetch={false} className="landing-logo landing-logo--footer" href="/" aria-label="İlkOku ana sayfa">
-              <Image src={logo} alt="İlkOku" sizes="(max-width: 480px) 128px, 156px" style={{ width: "156px", maxWidth: "100%", height: "auto" }} />
-            </Link>
-            <p><FooterSlogan value={props.slogan} /></p>
-          </div>
-        ) : (
-          <div className="public-trust-footer__brand">
-            <Link className="public-trust-footer__logo" href="/" aria-label="İlkOku ana sayfa">
-              {props.identity.logoUrl ? (
-                <Image src={props.identity.logoUrl} alt={props.identity.logoAlt} width={352} height={87} sizes="(max-width: 480px) 150px, 176px" />
-              ) : (
-                <Image src={logo} alt={props.identity.logoAlt} sizes="(max-width: 480px) 150px, 176px" />
-              )}
-            </Link>
-            <p>{props.identity.footerTaglineLead} <strong>{props.identity.footerTaglineEmphasis}</strong></p>
-          </div>
-        )}
-        <FooterColumn landing={landing} title="Platform" label="Platform bağlantıları" links={platformLinks} />
-        <FooterColumn landing={landing} title="İlkOku'da" label="İlkOku'da kullanıcı grupları" className="landing-footer__audience" links={publicAudienceLinks} />
-        <FooterColumn landing={landing} title="Güven & Standartlar" label="Güven ve standartlar bağlantıları" className="landing-footer__trust" links={publicTrustLinks} />
-        <FooterAccount props={props} landing={landing} />
-        <FooterColumn landing={landing} title="Destek" label="Destek bağlantıları" links={visible(publicSupportLinks)}>
+  return (
+    <footer className="public-trust-footer" id="iletisim">
+      <div className="public-trust-footer__grid">
+        <div className="public-trust-footer__brand">
+          <Link prefetch={false} className="public-trust-footer__logo" href="/" aria-label="İlkOku ana sayfa">
+            {identity.logoUrl ? (
+              <Image src={identity.logoUrl} alt={identity.logoAlt} width={352} height={87} sizes="(max-width: 480px) 150px, 176px" />
+            ) : (
+              <Image src={logo} alt={identity.logoAlt} sizes="(max-width: 480px) 150px, 176px" />
+            )}
+          </Link>
+          <p>{identity.footerTaglineLead} {identity.footerTaglineEmphasis ? <strong>{identity.footerTaglineEmphasis}</strong> : null}</p>
+        </div>
+        <FooterColumn title="Platform" label="Platform bağlantıları" links={platformLinks} />
+        <FooterColumn title="İlkOku'da" label="İlkOku'da kullanıcı grupları" className="public-trust-footer__audience" links={publicAudienceLinks} />
+        <FooterColumn title="Güven & Standartlar" label="Güven ve standartlar bağlantıları" links={publicTrustLinks} />
+        <FooterAccount props={props} />
+        <FooterColumn title="Destek" label="Destek bağlantıları" links={publicSupportLinks}>
           <FooterContact />
         </FooterColumn>
       </div>
-      <div className={landing ? "landing-footer__copyright" : "public-trust-footer__bottom"}>
-        {props.variant === "landing" ? <span className="landing-footer__copyright-text">{props.copyright}</span> : <span>© {new Date().getFullYear()} İlkOku. Tüm hakları saklıdır.</span>}
-        <LegalLinks landing={landing} omitTrust={omitTrust} />
+      <div className="public-trust-footer__bottom">
+        <span>{copyright}</span>
+        <LegalLinks />
       </div>
     </footer>
   );
-  return landing ? <div className="landing-page nx-live-footer-scope">{footer}</div> : footer;
 }

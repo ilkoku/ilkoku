@@ -15,6 +15,7 @@ import { WRITING_CATEGORY_HUBS } from "@/lib/writing-category-hubs";
 import History670 from "./history-670";
 import LiveHomepageFooter from "./live-footer";
 import MagzterAffiliateBanner from "./MagzterAffiliateBanner";
+import { HomepageTrustLinks } from "./HomepageTrustLinks";
 import "./preview.css";
 
 type IconName =
@@ -295,6 +296,8 @@ export default async function HomepageExperience() {
           <div className="nx-passport__stage" aria-label="Örnek Eser Pasaportu görünümü"><div className="nx-passport-card"><div className="nx-passport-card__head"><div><small>Örnek görünüm</small><strong>Eser Pasaportu</strong></div><span><LandingIcon name="shield" /></span></div><div className="nx-passport-card__status"><span>Süreç kaydı</span><strong>Aktif</strong></div><div className="nx-passport-card__numbers"><div><strong>41</strong><span>Yazım oturumu</span></div><div><strong>19</strong><span>Revizyon</span></div><div><strong>7</strong><span>Sürüm</span></div></div><div className="nx-passport-card__timeline"><span><i /><b>Platform üzerinde yazıldı</b><small>Kayıtlı süreç</small></span><span><i /><b>Profesyonel inceleme</b><small>Tamamlandı</small></span><span><i /><b>Yayınevi görünürlüğü</b><small>Keşfe açık</small></span></div></div></div>
         </div>
       </section>
+
+      <HomepageTrustLinks />
 
       <section className="nx-why" id="neden-ilkoku">
         <div className="nx-shell"><header className="nx-section-heading"><p className="nx-eyebrow nx-eyebrow--violet">{why?.eyebrow || "Güven, kayıt ve keşif"}</p><h2>{why?.title || "Neden İlkOku?"}</h2></header><div className="nx-benefit-grid">{benefits.map((benefit, index) => <article className={`nx-benefit nx-benefit--${index + 1}`} key={benefit.title}><span className="nx-benefit__icon" aria-hidden="true" /><h3>{benefit.title}</h3><p>{benefit.description}</p></article>)}</div>{stats.length > 0 ? <div className="nx-stats" aria-label="İlkOku platform istatistikleri">{stats.map((stat, index) => <div className={`nx-stat nx-stat--${index + 1}`} key={`${stat.label}-${stat.icon}`}><span className="nx-stat__icon" aria-hidden="true" /><strong>{stat.value}</strong><small>{stat.label}</small></div>)}</div> : null}</div>

@@ -10,7 +10,7 @@ const homepage = readFileSync("src/app/page.tsx", "utf8");
 const workflow = readFileSync(".github/workflows/seo-mobile-lighthouse-baseline.yml", "utf8");
 
 test("Single canonical footer renders crawlable links without homepage prefetch", () => {
-  assert.match(footer, /<PublicSiteFooter[\\s\\S]*?variant="landing"/u);
+  assert.match(footer, /<PublicSiteFooter[\s\S]*?variant="landing"/u);
   assert.match(renderer, /function FooterLinkItems/u);
   assert.match(renderer, /prefetch=\{false\}/u);
   assert.match(renderer, /href=\{item\.href\}/u);

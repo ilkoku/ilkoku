@@ -1,4 +1,4 @@
-redeploy_requested_at=2026-10-20T17:35:00+03:00
-source_main=13cf5b66ce8512e81037b4b5279d5b5c33096856
-reason=retry_hostinger_deploy_after_service_recovery
-include_merged_prs=1805,1806,1807
+redeploy_requested_at=2026-12-02T01:57:33+03:00
+source_main=5c678c1952dce8f3fda1eaafdb5b72da6c404aa7
+reason=deploy_shared_public_footer_pr_2147
+include_merged_prs=2147

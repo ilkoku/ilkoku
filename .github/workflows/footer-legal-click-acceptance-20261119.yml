@@ -46,6 +46,7 @@ jobs:
           assert.match(trust, /<PublicSiteFooter variant="trust"/);
           assert.match(home, /<PublicSiteFooter variant="landing"/);
           assert.match(canonical, /publicLegalLinks\.map[\s\S]*?<a href=\{item\.href\} key=\{item\.href\}>/);
+          assert.match(canonical, /className="public-trust-footer"/);
           assert.equal((canonical.match(/publicLegalLinks\.map/g)||[]).length, 1);
           assert.match(a,/\.public-trust-footer__legal a\s*\{[^}]*min-height:\s*2\.75rem/s);
           assert.match(hydrator,/anchor\.style\.setProperty\("min-height", "2\.75rem", "important"\)/);

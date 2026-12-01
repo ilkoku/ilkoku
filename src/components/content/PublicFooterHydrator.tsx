@@ -3,6 +3,7 @@
 import { useEffect } from "react";
 import { usePathname } from "next/navigation";
 import {
+  isHomepageTrustLink,
   publicLegalLinks,
   publicFooterPlatformLinks,
   publicSupportLinks,
@@ -78,8 +79,11 @@ function ensureLegalBar(footer: HTMLElement, content: FooterContent) {
   // Reconcile content in place; CMS labels and destinations remain authoritative.
   const existingAnchors = Array.from(legal.querySelectorAll<HTMLAnchorElement>(":scope > a"));
   const keys = ["terms", "privacy", "kvkk", "cookie", "copyright"] as const;
-  publicLegalLinks.forEach((fallback, index) => {
-    const key = keys[index];
+  // Homepage only: the trust links live in the SSR nav, so never re-add them here.
+  const entries = publicLegalLinks
+    .map((fallback, position) => ({ fallback, key: keys[position] }))
+    .filter(({ fallback }) => !isHomepageTrustLink(fallback));
+  entries.forEach(({ fallback, key }, index) => {
     const anchor = existingAnchors[index] ?? document.createElement("a");
     const label = content[`${key}Label`] || fallback.label;
     const href = internalHref(content[`${key}Href`], fallback.href);
@@ -94,7 +98,29 @@ function ensureLegalBar(footer: HTMLElement, content: FooterContent) {
     anchor.style.setProperty("font-size", ".78rem", "important");
     anchor.style.setProperty("white-space", "nowrap", "important");
   });
-  for (const extra of existingAnchors.slice(keys.length)) extra.remove();
+  for (const extra of existingAnchors.slice(entries.length)) extra.remove();
+}
+
+function reconcileHomepageTrustNav(content: FooterContent) {
+  const nav = document.querySelector<HTMLElement>(".nx-trust-links");
+  if (!nav) return;
+
+  const entries = [
+    { key: "terms", href: "/yasal/kullanim-sartlari", label: "Kullanım Şartları" },
+    { key: "privacy", href: "/yasal/gizlilik-politikasi", label: "Gizlilik Politikası" },
+    { key: "kvkk", href: "/yasal/kvkk", label: "KVKK" },
+  ] as const;
+
+  // SSR keeps canonical fallback hrefs. Once the published CMS payload arrives,
+  // reconcile the same anchors in place so custom legal labels/targets still apply.
+  for (const { key, href, label } of entries) {
+    const anchor = nav.querySelector<HTMLAnchorElement>(`a[data-footer-cms-key="${key}"]`);
+    if (!anchor) continue;
+    const nextLabel = content[`${key}Label`] || label;
+    const nextHref = internalHref(content[`${key}Href`], href);
+    if (anchor.textContent !== nextLabel) anchor.textContent = nextLabel;
+    if (anchor.getAttribute("href") !== nextHref) anchor.setAttribute("href", nextHref);
+  }
 }
 
 function resolvedPlatformLinks(content: FooterContent): readonly PublicSiteLink[] {
@@ -354,6 +380,7 @@ export function PublicFooterHydrator() {
           if (!active || controller.signal.aborted) return;
           if (!payload?.content || typeof payload.content !== "object") return;
           const content = payload.content as FooterContent;
+          reconcileHomepageTrustNav(content);
           ensureLegalBar(footer, content);
           rebuildPlatformColumn(findColumn(footer, "Platform"), content);
           rebuildTrustColumn(footer);

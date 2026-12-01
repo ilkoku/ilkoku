@@ -1,7 +1,9 @@
 // Read-only footer regression; leaves Book Index menu and public content untouched.
 import { expect, test } from "@playwright/test";
 
-const platformHrefs = ["/eserler", "/yazarlar", "/turler", "/hakkimizda", "/nasil-calisir"];
+// "/hakkimizda" moved to the homepage trust nav, outside the streamed footer.
+const platformHrefs = ["/eserler", "/yazarlar", "/turler", "/nasil-calisir"];
+const trustHrefs = ["/hakkimizda", "mailto:destek@ilkoku.com", "/yasal/kullanim-sartlari", "/yasal/gizlilik-politikasi", "/yasal/kvkk"];
 
 for (const scenario of [
   {
@@ -33,11 +35,22 @@ for (const scenario of [
       platform2Label: "Tür Seçimi",
       platform3Href: "/nasil-calisir",
       platform3Label: "Nasıl Çalışır?",
+      termsLabel: "Özel Kullanım",
+      termsHref: "/ozel-kullanim",
+      privacyLabel: "Özel Gizlilik",
+      privacyHref: "/ozel-gizlilik",
+      kvkkLabel: "Özel KVKK",
+      kvkkHref: "/ozel-kvkk",
     },
     expectedLabels: {
       "/yazarlar": "Yazar Rehberi",
       "/turler": "Tür Seçimi",
       "/nasil-calisir": "Nasıl Çalışır?",
+    },
+    expectedTrust: {
+      terms: { href: "/ozel-kullanim", label: "Özel Kullanım" },
+      privacy: { href: "/ozel-gizlilik", label: "Özel Gizlilik" },
+      kvkk: { href: "/ozel-kvkk", label: "Özel KVKK" },
     },
   },
 ]) {
@@ -56,6 +69,13 @@ for (const scenario of [
     expect(response?.status()).toBe(200);
 
     const footer = page.locator("footer.landing-footer");
+    const trustNav = page.locator("main nav.nx-trust-links");
+    const trustAnchors = new Map();
+    for (const key of ["terms", "privacy", "kvkk"]) {
+      const anchor = trustNav.locator(`a[data-footer-cms-key="${key}"]`);
+      await expect(anchor).toHaveCount(1);
+      trustAnchors.set(key, await anchor.elementHandle());
+    }
     const platform = footer.locator(".landing-footer__grid > div").filter({
       has: page.locator('a[href="/eserler"]'),
     });
@@ -92,6 +112,29 @@ for (const scenario of [
     }
     expect(await platform.locator(":scope > a").count()).toBe(platformHrefs.length);
     await expect(footer.locator(".landing-footer__audience a")).toHaveCount(4);
+
+    // SSR fallback links remain in place; published CMS overrides update the same anchors.
+    await expect(trustNav.locator("a")).toHaveCount(trustHrefs.length);
+    for (const href of ["/hakkimizda", "mailto:destek@ilkoku.com"]) {
+      await expect(trustNav.locator(`a[href="${href}"]`)).toBeVisible();
+      await expect(footer.locator(`a[href="${href}"]`)).toHaveCount(0);
+    }
+    await expect(trustNav.locator('a[href="mailto:destek@ilkoku.com"]')).toHaveText("İletişim");
+    for (const [key, fallback] of Object.entries({
+      terms: { href: "/yasal/kullanim-sartlari", label: "Kullanım Şartları" },
+      privacy: { href: "/yasal/gizlilik-politikasi", label: "Gizlilik Politikası" },
+      kvkk: { href: "/yasal/kvkk", label: "KVKK" },
+    })) {
+      const expected = scenario.expectedTrust?.[key] ?? fallback;
+      const anchor = trustNav.locator(`a[data-footer-cms-key="${key}"]`);
+      await expect(anchor).toHaveAttribute("href", expected.href);
+      await expect(anchor).toHaveText(expected.label);
+      const original = trustAnchors.get(key);
+      expect(await original.evaluate((node, value) => node === document.querySelector(`a[data-footer-cms-key="${value}"]`), key),
+        `SSR trust anchor must survive CMS update: ${key}`).toBe(true);
+      await expect(footer.locator(`a[href="${expected.href}"]`)).toHaveCount(0);
+    }
+    await expect(footer.locator(".landing-footer__legal a")).toHaveCount(2);
   });
 }
 

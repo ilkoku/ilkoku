@@ -50,3 +50,8 @@ export const publicLegalLinks = [
   { href: "/yasal/cerez-politikasi", label: "Çerez Politikası" },
   { href: "/yasal/telif-hakki-politikasi", label: "Telif Hakkı Politikası" },
 ] as const satisfies readonly PublicSiteLink[];
+
+// The homepage renders these in its own SSR nav; its streamed footer leaves them out.
+const homepageTrustHrefs = new Set(["/hakkimizda", "/iletisim", "/yasal/kullanim-sartlari", "/yasal/gizlilik-politikasi", "/yasal/kvkk"]);
+export const isHomepageTrustLink = (link: PublicSiteLink) => homepageTrustHrefs.has(link.href);
+export const homepageTrustLinks: PublicSiteLink[] = [...publicPlatformLinks, ...publicSupportLinks, ...publicLegalLinks].filter(isHomepageTrustLink);

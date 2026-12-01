@@ -101,6 +101,28 @@ function ensureLegalBar(footer: HTMLElement, content: FooterContent) {
   for (const extra of existingAnchors.slice(entries.length)) extra.remove();
 }
 
+function reconcileHomepageTrustNav(content: FooterContent) {
+  const nav = document.querySelector<HTMLElement>(".nx-trust-links");
+  if (!nav) return;
+
+  const entries = [
+    { key: "terms", href: "/yasal/kullanim-sartlari", label: "Kullanım Şartları" },
+    { key: "privacy", href: "/yasal/gizlilik-politikasi", label: "Gizlilik Politikası" },
+    { key: "kvkk", href: "/yasal/kvkk", label: "KVKK" },
+  ] as const;
+
+  // SSR keeps canonical fallback hrefs. Once the published CMS payload arrives,
+  // reconcile the same anchors in place so custom legal labels/targets still apply.
+  for (const { key, href, label } of entries) {
+    const anchor = nav.querySelector<HTMLAnchorElement>(`a[data-footer-cms-key="${key}"]`);
+    if (!anchor) continue;
+    const nextLabel = content[`${key}Label`] || label;
+    const nextHref = internalHref(content[`${key}Href`], href);
+    if (anchor.textContent !== nextLabel) anchor.textContent = nextLabel;
+    if (anchor.getAttribute("href") !== nextHref) anchor.setAttribute("href", nextHref);
+  }
+}
+
 function resolvedPlatformLinks(content: FooterContent): readonly PublicSiteLink[] {
   // Match CMS values by immutable href, never by the link's display position.
   // Invalid or legacy slot targets cannot delete or duplicate public links.
@@ -358,6 +380,7 @@ export function PublicFooterHydrator() {
           if (!active || controller.signal.aborted) return;
           if (!payload?.content || typeof payload.content !== "object") return;
           const content = payload.content as FooterContent;
+          reconcileHomepageTrustNav(content);
           ensureLegalBar(footer, content);
           rebuildPlatformColumn(findColumn(footer, "Platform"), content);
           rebuildTrustColumn(footer);

@@ -3,7 +3,7 @@ import { expect, test } from "@playwright/test";
 
 // "/hakkimizda" moved to the homepage trust nav, outside the streamed footer.
 const platformHrefs = ["/eserler", "/yazarlar", "/turler", "/nasil-calisir"];
-const trustHrefs = ["/hakkimizda", "/iletisim", "/yasal/kullanim-sartlari", "/yasal/gizlilik-politikasi", "/yasal/kvkk"];
+const trustHrefs = ["/hakkimizda", "mailto:destek@ilkoku.com", "/yasal/kullanim-sartlari", "/yasal/gizlilik-politikasi", "/yasal/kvkk"];
 
 for (const scenario of [
   {
@@ -115,10 +115,11 @@ for (const scenario of [
 
     // SSR fallback links remain in place; published CMS overrides update the same anchors.
     await expect(trustNav.locator("a")).toHaveCount(trustHrefs.length);
-    for (const href of ["/hakkimizda", "/iletisim"]) {
+    for (const href of ["/hakkimizda", "mailto:destek@ilkoku.com"]) {
       await expect(trustNav.locator(`a[href="${href}"]`)).toBeVisible();
       await expect(footer.locator(`a[href="${href}"]`)).toHaveCount(0);
     }
+    await expect(trustNav.locator('a[href="mailto:destek@ilkoku.com"]')).toHaveText("İletişim");
     for (const [key, fallback] of Object.entries({
       terms: { href: "/yasal/kullanim-sartlari", label: "Kullanım Şartları" },
       privacy: { href: "/yasal/gizlilik-politikasi", label: "Gizlilik Politikası" },

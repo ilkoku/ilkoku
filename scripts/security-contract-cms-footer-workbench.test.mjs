@@ -62,6 +62,8 @@ test("all seven writing category hubs and 85 guides load the compact homepage fo
   lacks(writersLayout, "landing-footer-tight.css", "writer routes must not load a separate homepage footer grid");
   has(renderer, 'className="public-trust-footer__logo"', "all routes use the same brand logo treatment");
   has(footer, 'import "@/app/nasil-calisir/public-trust-footer.css";', "homepage and writing guides load the shared footer stylesheet");
+  has(footer, "props.bookIndexPublished !== undefined", "all routes respect an explicit shared Book Index publication state");
+  has(footer, "getBookIndexFooterDiscoveryEnabled().catch(() => false)", "writing pages use the same fail-closed Book Index publication gate");
   has(sharedStyles, ".public-trust-footer__grid", "shared footer owns the desktop and responsive grid");
   has(hub, "<LiveHomepageFooter", "category hub uses footer");
   has(guide, "<LiveHomepageFooter", "all 85 guides use footer");

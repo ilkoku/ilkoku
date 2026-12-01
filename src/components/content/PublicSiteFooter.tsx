@@ -19,6 +19,7 @@ import type { SiteIdentity } from "@/lib/site-identity";
  * visual themes without duplicating navigation, legal links or components.
  */
 export type HomepageFooterProps = {
+  identity: SiteIdentity;
   signedIn: boolean;
   workspaceHref?: string;
   bookIndexPublished?: boolean;
@@ -35,14 +36,6 @@ function CloudflareSafeEmailLink() {
   const html = `<!--email_off--><a class="site-contact-footer__email" href="mailto:${email}" aria-label="Genel iletişim: ${email}">${email}</a><!--/email_off-->`;
 
   return <span style={{ display: "contents" }} dangerouslySetInnerHTML={{ __html: html }} />;
-}
-
-function FooterSlogan({ value }: { value: string }) {
-  const emphasis = "ilk adımın.";
-  if (value.toLocaleLowerCase("tr-TR").endsWith(emphasis)) {
-    return <>{value.slice(0, value.length - emphasis.length)}<strong>{value.slice(value.length - emphasis.length)}</strong></>;
-  }
-  return <>{value}</>;
 }
 
 function SocialIcon({ id }: { id: (typeof siteContact.socialLinks)[number]["id"] }) {
@@ -123,12 +116,7 @@ export function PublicSiteFooter(props: PublicSiteFooterProps) {
   const platformLinks: PublicSiteLink[] = props.bookIndexPublished
     ? [...publicFooterPlatformLinks, { href: "/en-cok-satanlar", label: "En Çok Satanlar" }]
     : publicFooterPlatformLinks;
-  const identity = props.variant === "trust" ? props.identity : {
-    logoUrl: "",
-    logoAlt: "İlkOku",
-    footerTaglineLead: props.slogan,
-    footerTaglineEmphasis: "",
-  };
+  const identity = props.identity;
   const copyright = landing
     ? props.copyright
     : `© ${new Date().getFullYear()} İlkOku. Tüm hakları saklıdır.`;

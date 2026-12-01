@@ -1,7 +1,7 @@
 // Read-only footer regression; leaves Book Index menu and public content untouched.
 import { expect, test } from "@playwright/test";
 
-const platformHrefs = ["/eserler", "/yazarlar", "/turler", "/nasil-calisir"];
+const platformHrefs = ["/eserler", "/yazarlar", "/turler", "/hakkimizda", "/nasil-calisir"];
 
 for (const scenario of [
   {
@@ -159,7 +159,7 @@ for (const viewport of [{ width: 1440, height: 900 }, { width: 390, height: 844 
     for (const href of ["/yazarlar-icin", "/okurlar-icin", "/editorler-icin", "/yayinevleri-icin"]) {
       const response = await page.goto("/", { waitUntil: "domcontentloaded" });
       expect(response?.status()).toBe(200);
-      const link = page.locator(`footer.landing-footer .landing-footer__audience a[href="${href}"]`);
+      const link = page.locator(`footer.public-trust-footer .public-trust-footer__audience a[href="${href}"]`);
       await expect(link).toHaveCount(1);
       await link.scrollIntoViewIfNeeded();
       await link.click();

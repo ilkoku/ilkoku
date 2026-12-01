@@ -14,6 +14,11 @@ on:
       - src/components/content/PublicFooterHydrator.tsx
       - src/components/privacy/SiteConsentBanner.tsx
       - tests/browser/footer-cms-identity.spec.mjs
+  push:
+    branches:
+      - main
+    paths:
+      - .hostinger-redeploy
   workflow_dispatch:
 permissions:
   contents: read
@@ -75,12 +80,29 @@ jobs:
           (async()=>{
             const executablePath=process.env.CHROME_PATH;
             const browser=await chromium.launch({executablePath,headless:true,args:['--no-sandbox','--disable-dev-shm-usage']});
-            const live=await (await fetch('https://ilkoku.com/api/build-info')).json();
+            const isHostingerRedeploy=process.env.GITHUB_EVENT_NAME==='push' && process.env.GITHUB_REF==='refs/heads/main';
+            const redeployText=fs.readFileSync('.hostinger-redeploy','utf8');
+            const expectedSha=redeployText.match(/^source_main=([0-9a-f]{40})$/m)?.[1]||null;
             const base='dd8f569816de9f46c5845e8184b50dbf05ccfb2f';
-            // Both known pre-fix deployments are diagnostic baselines; only
-            // a newer deployed revision activates strict 20/20 acceptance.
             const preFix=new Set([base,'d123fc768bcaa29a4471f57d3d828080cabd7889','45504a3e34e09c723c76474314f6e6f084bc1446']);
-            const enforce=!preFix.has(live.commitSha);
+            const pause=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+            const deadline=Date.now()+(isHostingerRedeploy?8*60*1000:0);
+            let live=null;
+            do {
+              try {
+                live=await (await fetch('https://ilkoku.com/api/build-info',{cache:'no-store'})).json();
+              } catch(error) {
+                console.log('HOSTINGER_BUILD_INFO_RETRY',String(error.message||error));
+              }
+              if(!isHostingerRedeploy || live?.commitSha===expectedSha) break;
+              console.log('HOSTINGER_DEPLOY_WAIT',JSON.stringify({expectedSha,liveSha:live?.commitSha||null}));
+              await pause(15000);
+            } while(Date.now()<deadline);
+            if(isHostingerRedeploy && (!expectedSha || live?.commitSha!==expectedSha)) {
+              throw Error('Hostinger deployment did not serve requested main SHA '+expectedSha+'; current '+(live?.commitSha||'unavailable'));
+            }
+            if(!live?.commitSha) throw Error('Production build info did not return a commit SHA');
+            const enforce=isHostingerRedeploy || !preFix.has(live.commitSha);
             console.log('FOOTER_LIVE_VERIFICATION_MODE',JSON.stringify({liveSha:live.commitSha,enforce,reason:enforce?'Postrelease acceptance':'Pre-release baseline; known consent overlay'}));
             const data=[];
             try {

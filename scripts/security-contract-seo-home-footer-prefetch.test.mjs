@@ -36,8 +36,9 @@ test("Visible cookie consent policy link does not prefetch the legal route", () 
 });
 
 
-test("Public homepage streams exactly one real footer without duplicated fallback markup", () => {
-  assert.ok(experience.includes("<Suspense fallback={null}>"), "Suspense boundary should keep stream nonblocking");
+test("Public homepage renders exactly one real footer in the initial SSR HTML", () => {
+  // A Suspense boundary streams the trust links inside <div hidden>, which non-JS readers skip.
+  assert.doesNotMatch(experience, /<Suspense[^>]*>\s*<HomepageFooterSection/u, "Footer trust links must not be streamed into a hidden container");
   assert.equal(experience.split("<HomepageFooterSection").length - 1, 1, "One server-driven footer");
   assert.equal(experience.split("<LiveHomepageFooter").length - 1, 1, "Only footer component owner renders a live footer");
   assert.ok(experience.includes("bookIndexPublished={bookIndexPublished}"), "Book Index publication visibility unchanged");

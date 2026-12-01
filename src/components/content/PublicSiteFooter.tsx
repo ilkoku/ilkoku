@@ -12,14 +12,14 @@ import {
   type PublicSiteLink,
 } from "@/lib/public-site-navigation";
 import { siteContact } from "@/lib/site-contact";
-import type { SiteIdentity } from "@/lib/site-identity";
+import { defaultSiteIdentity, type SiteIdentity } from "@/lib/site-identity";
 
 /**
  * The only public footer renderer. "landing" and "trust" preserve their
  * visual themes without duplicating navigation, legal links or components.
  */
 export type HomepageFooterProps = {
-  identity: SiteIdentity;
+  identity?: SiteIdentity;
   signedIn: boolean;
   workspaceHref?: string;
   bookIndexPublished?: boolean;
@@ -124,13 +124,13 @@ export function PublicSiteFooter(props: PublicSiteFooterProps) {
   const platformLinks: PublicSiteLink[] = props.bookIndexPublished
     ? [...publicFooterPlatformLinks, { href: "/en-cok-satanlar", label: "En Çok Satanlar" }]
     : publicFooterPlatformLinks;
-  const identity = props.identity;
+  const identity = props.identity ?? defaultSiteIdentity;
   const copyright = landing
     ? props.copyright
     : `© ${new Date().getFullYear()} İlkOku. Tüm hakları saklıdır.`;
 
   return (
-    <footer className="public-trust-footer" id="iletisim">
+    <footer className="public-trust-footer" id={landing ? "iletisim" : undefined}>
       <div className="public-trust-footer__grid">
         <div className="public-trust-footer__brand">
           <Link prefetch={false} className="public-trust-footer__logo" href="/" aria-label="İlkOku ana sayfa">

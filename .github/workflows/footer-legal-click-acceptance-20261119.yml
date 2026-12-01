@@ -9,7 +9,8 @@ on:
       - src/lib/public-site-navigation.ts
       - src/app/yasal/**
       - src/features/homepage/live-footer.tsx
-      - src/features/homepage/live-footer.css
+      - src/features/homepage/HomepageExperience.tsx
+      - src/lib/site-identity.ts
       - src/components/content/PublicFooterHydrator.tsx
       - src/components/privacy/SiteConsentBanner.tsx
       - tests/browser/footer-cms-identity.spec.mjs
@@ -31,7 +32,7 @@ jobs:
           npm init -y >/dev/null
           npm install --silent --no-audit --no-fund playwright-core@1.57.0
           which google-chrome || which chromium || which google-chrome-stable
-      - name: Verify both footer implementations guarantee 44px hit targets and native destinations
+      - name: Verify the single shared footer guarantees 44px hit targets and native destinations
         shell: bash
         run: |
           node <<'NODE'
@@ -41,7 +42,6 @@ jobs:
           const home=read('src/features/homepage/live-footer.tsx');
           const canonical=read('src/components/content/PublicSiteFooter.tsx');
           const a=read('src/app/nasil-calisir/public-trust-footer.css');
-          const b=read('src/features/homepage/live-footer.css');
           const hydrator=read('src/components/content/PublicFooterHydrator.tsx');
           assert.match(trust, /<PublicSiteFooter variant="trust"/);
           assert.match(home, /<PublicSiteFooter variant="landing"/);
@@ -100,7 +100,7 @@ jobs:
                     const resp=await page.goto('https://ilkoku.com'+source,{waitUntil:'domcontentloaded',timeout:30000});
                     entry.pageStatus=resp.status();
                     if(entry.pageStatus!==200)throw Error('Source page HTTP '+entry.pageStatus);
-                    const selector=variant==='publisher'?'nav.public-trust-footer__legal a':'nav.landing-footer__legal a';
+                    const selector='nav.public-trust-footer__legal a';
                     const anchor=page.locator(selector).filter({hasText:label});
                     if(await anchor.count()!==1)throw Error('Expected exactly one legal anchor, got '+await anchor.count());
                     entry.linkHref=await anchor.getAttribute('href');

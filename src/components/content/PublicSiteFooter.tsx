@@ -143,7 +143,7 @@ export function PublicSiteFooter(props: PublicSiteFooterProps) {
         </FooterColumn>
       </div>
       <div className="public-trust-footer__bottom">
-        <span>{copyright}</span>
+        <span className="public-trust-footer__copyright-text">{copyright}</span>
         <LegalLinks />
       </div>
     </footer>

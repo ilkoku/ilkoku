@@ -1100,7 +1100,7 @@ test("Shared homepage footer must own its CSS on every public route, not only th
     "footer design is not tied to homepage route-only styles");
   assertNotContains(home, 'import "./landing-footer-tight.css";',
     "mobile column behavior is not tied to homepage route");
-  assertContains(footer, 'className="public-trust-footer"',
+  assertContains(source("src/components/content/PublicSiteFooter.tsx"), 'className="public-trust-footer"',
     "home page uses the same footer root as public inner pages");
   assertNotContains(footer, "landing-footer", "homepage adapter has no legacy footer theme");
   assertContains(qa, '"/editorler-icin/egitim/tur-editorlugu"',

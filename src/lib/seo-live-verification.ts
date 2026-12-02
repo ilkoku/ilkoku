@@ -234,9 +234,9 @@ export const getLiveSeoVerification = cache(async (): Promise<LiveSeoVerificatio
       detail: `Canlı robots.txt okunamadı${robotsResponse.status ? ` (HTTP ${robotsResponse.status})` : ""}; PASS üretilmedi.`,
     };
   } else {
-    const contentSignalDeclared = /^Content-Signal:\\s*search=yes,\\s*ai-train=no\\s*$/imu.test(robotsResponse.text);
+    const contentSignalDeclared = /^Content-Signal:\s*search=yes,\s*ai-train=no\s*$/imu.test(robotsResponse.text);
     const sitemapDeclared = robotsResponse.text.includes(`Sitemap: ${baseUrl}/sitemap.xml`);
-    const crawlerBlocksPresent = /^Disallow:\\s*\\S+/imu.test(robotsResponse.text);
+    const crawlerBlocksPresent = /^Disallow:\s*\S+/imu.test(robotsResponse.text);
     robots = contentSignalDeclared && sitemapDeclared && !crawlerBlocksPresent
       ? { state: "ok", detail: "Canlı robots.txt doğrulandı: arama izni, AI eğitimine kapalı kullanım sinyali ve sitemap ilanı mevcut." }
       : {

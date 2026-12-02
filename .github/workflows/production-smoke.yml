@@ -295,7 +295,7 @@ jobs:
 
           # Automatic main-push smoke: nine requests total. Keep this deliberately
           # small because Hostinger rate-limits Azure/GitHub automation traffic.
-          check_body "https://ilkoku.com/" "İlk cümle" "/site-haritasi"
+          check_body "https://ilkoku.com/" "İlk cümle" "/site-haritasi" 'href="/hakkimizda"' 'href="/iletisim"' 'href="/yasal/kullanim-sartlari"'
           check_status "https://ilkoku.com/nasil-calisir" "200"
           check_body "https://ilkoku.com/robots.txt" "Allow: /" "Content-Signal: search=yes, ai-train=no" "Sitemap: https://ilkoku.com/sitemap.xml"
           check_soft_launch_sitemap

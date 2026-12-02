@@ -6,8 +6,8 @@ const robotsTxt = [
   "",
 ].join("\n");
 
-function response() {
-  return new Response(robotsTxt, {
+function response(includeBody = true) {
+  return new Response(includeBody ? robotsTxt : null, {
     headers: {
       "Content-Type": "text/plain; charset=utf-8",
       "Cache-Control": "public, max-age=300, s-maxage=300, stale-while-revalidate=600",

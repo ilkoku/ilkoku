@@ -18,6 +18,7 @@ const globalImpactFiles = new Set([
   "src/app/public-discovery-paused.css",
   "src/app/site-contact-links.css",
   "src/app/opengraph-image.tsx",
+  "src/app/robots.ts", // removed metadata route; keep deletions classified as sitewide
   "src/app/robots.txt/route.ts",
   "src/app/sitemap.xml/route.ts",
   "src/lib/seo/sitemap-data.ts",

@@ -1,4 +1,4 @@
-redeploy_requested_at=2026-12-02T23:11:31+03:00
-source_main=318f8aac7aba1074ac61a4a740b3ec4370c83a14
+redeploy_requested_at=2026-12-02T23:32:00+03:00
+source_main=9b2908cc2cc69385b99ae9242156c0dcecdddea7
 reason=deploy_agent_readiness_pr_2148
-include_merged_prs=2148
+include_merged_prs=2148,2149

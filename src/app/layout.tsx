@@ -82,6 +82,7 @@ const organizationSchema = {
   description: "İlkOku.com, dijital yazar platformudur.",
   url: baseUrl,
   email: siteContact.generalEmail,
+  telephone: "+90 216 111 11 11",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Kadıköy",

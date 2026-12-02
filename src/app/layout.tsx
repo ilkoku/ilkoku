@@ -82,6 +82,11 @@ const organizationSchema = {
   description: "İlkOku.com, dijital yazar platformudur.",
   url: baseUrl,
   email: siteContact.generalEmail,
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "İstanbul",
+    addressCountry: "TR",
+  },
   sameAs: officialEntityUrls,
   logo: {
     "@type": "ImageObject",

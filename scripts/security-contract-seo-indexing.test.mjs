@@ -80,8 +80,10 @@ test("Organization schema includes the publicly stated city-level address and co
   const layout = source("src/app/layout.tsx");
   assertContains(layout, '"@type": "Organization"', "organization entity");
   assertContains(layout, '"@type": "PostalAddress"', "postal address node");
-  assertContains(layout, 'addressLocality: "İstanbul"', "publicly stated city");
+  assertContains(layout, 'addressLocality: "Kadıköy"', "publicly stated district");
+  assertContains(layout, 'addressRegion: "İstanbul"', "publicly stated city");
   assertContains(layout, 'addressCountry: "TR"', "country code");
+  assertContains(layout, 'telephone: "+90 216 111 11 11"', "public contact phone");
   assertContains(layout, "email: siteContact.generalEmail", "public contact email");
   assertContains(layout, "email: siteContact.supportEmail", "support contact email");
 });

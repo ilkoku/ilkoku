@@ -23,5 +23,5 @@ export function GET() {
 }
 
 export function HEAD() {
-  return response();
+  return response(false);
 }

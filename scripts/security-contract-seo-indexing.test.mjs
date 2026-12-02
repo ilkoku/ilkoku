@@ -67,9 +67,23 @@ test("homepage structured data describes the real platform and links existing en
   assertContains(homepage, 'isPartOf: { "@id": "https://ilkoku.com/#website" }', "website reference");
   assertContains(homepage, 'provider: { "@id": "https://ilkoku.com/#organization" }', "organization reference");
   assertContains(homepage, 'mainEntity: { "@id": "https://ilkoku.com/#platform-service" }', "service reference");
+  assertContains(homepage, 'significantLink: [', "homepage declares significant business and legal links");
+  assertContains(homepage, '"https://ilkoku.com/hakkimizda"', "homepage structured data links about");
+  assertContains(homepage, '"https://ilkoku.com/iletisim"', "homepage structured data links contact");
+  assertContains(homepage, '"https://ilkoku.com/yasal/kullanim-sartlari"', "homepage structured data links terms");
   assertContains(homepage, 'JSON.stringify(homepageSchema)', "server-rendered JSON-LD");
   assertContains(layout, '/#website', "website identifier");
   assertContains(layout, '/#organization', "organization identifier");
+});
+
+test("Organization schema includes the publicly stated city-level address and contact email", () => {
+  const layout = source("src/app/layout.tsx");
+  assertContains(layout, '"@type": "Organization"', "organization entity");
+  assertContains(layout, '"@type": "PostalAddress"', "postal address node");
+  assertContains(layout, 'addressLocality: "İstanbul"', "publicly stated city");
+  assertContains(layout, 'addressCountry: "TR"', "country code");
+  assertContains(layout, "email: siteContact.generalEmail", "public contact email");
+  assertContains(layout, "email: siteContact.supportEmail", "support contact email");
 });
 
 test("homepage metadata uses the previously approved wording without ecosystem language", () => {

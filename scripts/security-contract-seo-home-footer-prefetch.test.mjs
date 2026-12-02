@@ -48,7 +48,7 @@ test("Public homepage streams exactly one real footer without duplicated fallbac
 test("Homepage about, contact and terms links render in initial server markup and shared footer", () => {
   const navigation = readFileSync("src/lib/public-site-navigation.ts", "utf8");
   const hydrator = readFileSync("src/components/content/PublicFooterHydrator.tsx", "utf8");
-  assert.match(experience, /<nav className="nx-trust-links" aria-label="Kurumsal ve yasal bağlantılar">[\\s\\S]*?<\\/nav>/u);
+  assert.match(experience, /<nav className="nx-trust-links" aria-label="Kurumsal ve yasal bağlantılar">[\s\S]*?<\/nav>/u);
   for (const [href, label] of [["/hakkimizda", "Hakkımızda"], ["/iletisim", "İletişim"], ["/yasal/kullanim-sartlari", "Kullanım Şartları"]]) {
     assert.ok(experience.includes("href=\"" + href + "\">" + label + "</Link>"), href + " must be a real homepage anchor");
   }

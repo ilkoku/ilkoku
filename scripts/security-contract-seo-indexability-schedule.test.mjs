@@ -60,8 +60,8 @@ test("robots.txt declares search permission and no AI-training permission", () =
   assert.equal(/^Disallow:/imu.test(robots), false, "no origin robots.txt deny rules");
   contains(robots, '"Sitemap: https://ilkoku.com/sitemap.xml"', "sitemap untouched");
   const smoke = source(".github/workflows/seo-indexability-smoke.yml");
-  contains(smoke, "grep -Eiq '^[[:space:]]*Content-Signal:[[:space:]]*search=yes,[[:space:]]*ai-train=no[[:space:]]*$' \\"$robots\\"", "live smoke requires the explicit Content-Signal");
-  contains(smoke, "grep -Eqi '^[[:space:]]*Disallow[[:space:]]*:' \\"$robots\\"", "live smoke rejects crawler blocks");
+  contains(smoke, "grep -Eiq '^[[:space:]]*Content-Signal:[[:space:]]*search=yes,[[:space:]]*ai-train=no[[:space:]]*$' \"$robots\"", "live smoke requires the explicit Content-Signal");
+  contains(smoke, "grep -Eqi '^[[:space:]]*Disallow[[:space:]]*:' \"$robots\"", "live smoke rejects crawler blocks");
   assert.equal(smoke.includes("Disallow: /(admin|icerik|api"), false, "legacy path-only restriction matcher must not come back");
 });
 
@@ -76,12 +76,12 @@ test("robots smoke rejects crawler blocks without misclassifying Content-Signal"
     { lines: ["User-agent: *", "Allow: /", "Sitemap: https://ilkoku.com/sitemap.xml"], blocked: false },
   ];
   for (const { lines, blocked } of examples) {
-    const result = spawnSync("grep", ["-Eqi", pattern], { input: lines.join("\\n") + "\\n", encoding: "utf8" });
+    const result = spawnSync("grep", ["-Eqi", pattern], { input: lines.join("\n") + "\n", encoding: "utf8" });
     assert.equal(result.error, undefined, "grep must be available to validate the live smoke pattern");
     assert.equal(result.status, blocked ? 0 : 1, "unexpected crawler block match: " + JSON.stringify(lines));
   }
   const signal = spawnSync("grep", ["-Eqi", contentSignal], {
-    input: "Content-Signal: search=yes, ai-train=no\\n",
+    input: "Content-Signal: search=yes, ai-train=no\n",
     encoding: "utf8",
   });
   assert.equal(signal.status, 0, "the declared Content-Signal must be recognized separately from crawler blocks");

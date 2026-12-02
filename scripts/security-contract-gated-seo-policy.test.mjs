@@ -45,13 +45,15 @@ test("public discovery opens while authenticated products stay outside search", 
 });
 
 test("robots keeps public discovery crawlable", () => {
-  const robots = source("src/app/robots.ts");
+  const robots = source("src/app/robots.txt/route.ts");
 
   for (const route of publicDiscoveryFamilies) {
     assert.ok(!robots.includes(`"${route}"`), `${route} should stay crawlable enough for Google to observe 404/noindex rather than be hidden only by robots.txt`);
   }
 
-  assert.match(robots, /\$\{baseUrl\}\/sitemap\.xml/u);
+  assert.match(robots, /Sitemap: https:\/\/ilkoku\.com\/sitemap\.xml/u);
+  assert.match(robots, /Content-Signal: search=yes, ai-train=no/u);
+  assert.match(robots, /Allow: \\//u);
   assert.doesNotMatch(
     robots,
     /\$\{baseUrl\}\/recent-updates\.atom/u,
@@ -75,14 +77,14 @@ test("private reader author discovery is protected at every SEO and access-contr
   const routeSecurity = source("src/lib/route-security.ts");
   const proxy = source("src/proxy.ts");
   const config = source("next.config.ts");
-  const robots = source("src/app/robots.ts");
+  const robots = source("src/app/robots.txt/route.ts");
   const productionSmoke = source(".github/workflows/production-smoke.yml");
 
   assert.match(page, /redirect\("\/giris\?sonraki=\/yazar-kesfet"\)/u, "anonymous requests redirect to login");
   assert.ok(routeSecurity.includes('"/yazar-kesfet"'), "protected path requires an active session");
   assert.ok(proxy.includes('"/yazar-kesfet/:path*"'), "request-time proxy enforces login");
   assert.ok(config.includes('"/yazar-kesfet/:path*"'), "private X-Robots-Tag response covers route");
-  assert.ok(!robots.includes("disallow:"), "robots permits crawling; proxy and HTTP noindex still protect the workspace");
+  assert.ok(!/^Disallow:/imu.test(robots), "robots permits crawling; proxy and HTTP noindex still protect the workspace");
   assert.ok(productionSmoke.includes('check_redirect_and_noindex "https://ilkoku.com/yazar-kesfet" "/giris"'), "production smoke verifies X-Robots-Tag on live redirect");
 
   for (const guide of ["/yazarlar-icin", "/yazarlar-icin/kurgu"]) {

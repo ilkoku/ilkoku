@@ -5,6 +5,15 @@ on:
     paths:
       - .github/workflows/agent-markdown-live-proof.yml
       - scripts/agent-markdown-live-proof.mjs
+      - src/app/agent/home.md/route.ts
+      - docs/agent-markdown-cloudflare.md
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/agent-markdown-live-proof.yml
+      - scripts/agent-markdown-live-proof.mjs
+      - src/app/agent/home.md/route.ts
+      - docs/agent-markdown-cloudflare.md
   workflow_dispatch:
     inputs:
       mode:
@@ -28,7 +37,7 @@ jobs:
           node-version: 22
       - run: node scripts/agent-markdown-live-proof.mjs --self-test
   live:
-    if: github.event_name == 'workflow_dispatch'
+    if: github.event_name == 'workflow_dispatch' || github.event_name == 'push'
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:

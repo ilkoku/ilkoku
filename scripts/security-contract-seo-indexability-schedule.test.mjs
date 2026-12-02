@@ -52,30 +52,37 @@ test("SEO indexability smoke runs weekly without weakening manual confirmation",
 });
 
 
-test("robots permits all AI and search crawlers; Cloudflare prepend must be disabled separately", () => {
-  const robots = source("src/app/robots.ts");
-  contains(robots, 'userAgent: "*"', "one default user-agent policy");
-  contains(robots, 'allow: "/"', "sitewide crawler permission");
-  assert.equal(robots.includes("disallow:"), false, "no origin robots.txt deny rules");
-  contains(robots, 'sitemap: `${baseUrl}/sitemap.xml`', "sitemap untouched");
-  contains(robots, '"/",', "public pages remain crawlable");
+test("robots.txt declares search permission and no AI-training permission", () => {
+  const robots = source("src/app/robots.txt/route.ts");
+  contains(robots, '"User-agent: *"', "one default user-agent policy");
+  contains(robots, '"Allow: /"', "sitewide crawler permission");
+  contains(robots, '"Content-Signal: search=yes, ai-train=no"', "explicit search and AI-training usage policy");
+  assert.equal(/^Disallow:/imu.test(robots), false, "no origin robots.txt deny rules");
+  contains(robots, '"Sitemap: https://ilkoku.com/sitemap.xml"', "sitemap untouched");
   const smoke = source(".github/workflows/seo-indexability-smoke.yml");
-  contains(smoke, "grep -Eqi '^[[:space:]]*(Disallow|Content-Signal)[[:space:]]*:' \"$robots\"", "live smoke catches all Disallow and managed Content-Signal directives");
+  contains(smoke, "grep -Eiq '^[[:space:]]*Content-Signal:[[:space:]]*search=yes,[[:space:]]*ai-train=no[[:space:]]*$' \"$robots\"", "live smoke requires the explicit Content-Signal");
+  contains(smoke, "grep -Eqi '^[[:space:]]*Disallow[[:space:]]*:' \"$robots\"", "live smoke rejects crawler blocks");
   assert.equal(smoke.includes("Disallow: /(admin|icerik|api"), false, "legacy path-only restriction matcher must not come back");
 });
 
 
-test("robots smoke rejects global blocks, AI-specific denies and managed training restrictions", () => {
-  const pattern = "^[[:space:]]*(Disallow|Content-Signal)[[:space:]]*:";
+test("robots smoke rejects crawler blocks without misclassifying Content-Signal", () => {
+  const pattern = "^[[:space:]]*Disallow[[:space:]]*:";
+  const contentSignal = "^[[:space:]]*Content-Signal:[[:space:]]*search=yes,[[:space:]]*ai-train=no[[:space:]]*$";
   const examples = [
     { lines: ["User-agent: *", "Allow: /", "Disallow: /"], blocked: true },
     { lines: ["User-agent: GPTBot", "Disallow: /"], blocked: true },
-    { lines: ["Content-Signal: search=yes,ai-train=no", "User-agent: *", "Allow: /"], blocked: true },
+    { lines: ["Content-Signal: search=yes, ai-train=no", "User-agent: *", "Allow: /"], blocked: false },
     { lines: ["User-agent: *", "Allow: /", "Sitemap: https://ilkoku.com/sitemap.xml"], blocked: false },
   ];
   for (const { lines, blocked } of examples) {
     const result = spawnSync("grep", ["-Eqi", pattern], { input: lines.join("\n") + "\n", encoding: "utf8" });
     assert.equal(result.error, undefined, "grep must be available to validate the live smoke pattern");
-    assert.equal(result.status, blocked ? 0 : 1, "unexpected crawler rule match: " + JSON.stringify(lines));
+    assert.equal(result.status, blocked ? 0 : 1, "unexpected crawler block match: " + JSON.stringify(lines));
   }
+  const signal = spawnSync("grep", ["-Eqi", contentSignal], {
+    input: "Content-Signal: search=yes, ai-train=no\n",
+    encoding: "utf8",
+  });
+  assert.equal(signal.status, 0, "the declared Content-Signal must be recognized separately from crawler blocks");
 });

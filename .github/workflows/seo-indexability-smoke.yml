@@ -142,11 +142,11 @@ jobs:
           fetch_contract_file "https://ilkoku.com/robots.txt" "$robots"
           grep -Fq 'Sitemap: https://ilkoku.com/sitemap.xml' "$robots"
           grep -Fq 'Allow: /' "$robots"
-          # Inspect the live response, including possible Cloudflare prepended directives.
-          # Checking only known private path prefixes misses a global Disallow: /
-          # or an AI bot-specific Disallow rule, and would yield a false PASS.
-          if grep -Eqi '^[[:space:]]*(Disallow|Content-Signal)[[:space:]]*:' "$robots"; then
-            echo "FAIL: live robots.txt contains a crawler restriction or Content-Signal" >&2
+          # Content-Signal is a usage declaration, not a crawler restriction.
+          grep -Eiq '^[[:space:]]*Content-Signal:[[:space:]]*search=yes,[[:space:]]*ai-train=no[[:space:]]*$' "$robots"
+          # Crawlers must be able to fetch pages and observe their HTTP noindex signals.
+          if grep -Eqi '^[[:space:]]*Disallow[[:space:]]*:' "$robots"; then
+            echo "FAIL: live robots.txt contains a crawler restriction" >&2
             exit 1
           fi
 

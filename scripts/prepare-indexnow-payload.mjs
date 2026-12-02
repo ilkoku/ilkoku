@@ -18,7 +18,7 @@ const globalImpactFiles = new Set([
   "src/app/public-discovery-paused.css",
   "src/app/site-contact-links.css",
   "src/app/opengraph-image.tsx",
-  "src/app/robots.ts",
+  "src/app/robots.txt/route.ts",
   "src/app/sitemap.xml/route.ts",
   "src/lib/seo/sitemap-data.ts",
   "src/app/twitter-image.tsx",

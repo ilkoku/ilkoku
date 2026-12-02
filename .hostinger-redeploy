@@ -1,4 +1,4 @@
-redeploy_requested_at=2026-12-02T01:57:33+03:00
-source_main=5c678c1952dce8f3fda1eaafdb5b72da6c404aa7
-reason=deploy_shared_public_footer_pr_2147
-include_merged_prs=2147
+redeploy_requested_at=2026-12-02T23:11:31+03:00
+source_main=318f8aac7aba1074ac61a4a740b3ec4370c83a14
+reason=deploy_agent_readiness_pr_2148
+include_merged_prs=2148

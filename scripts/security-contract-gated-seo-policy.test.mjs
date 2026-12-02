@@ -53,7 +53,7 @@ test("robots keeps public discovery crawlable", () => {
 
   assert.match(robots, /Sitemap: https:\/\/ilkoku\.com\/sitemap\.xml/u);
   assert.match(robots, /Content-Signal: search=yes, ai-train=no/u);
-  assert.match(robots, /Allow: \\//u);
+  assert.match(robots, /Allow: \//u);
   assert.doesNotMatch(
     robots,
     /\$\{baseUrl\}\/recent-updates\.atom/u,

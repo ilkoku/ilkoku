@@ -297,7 +297,7 @@ jobs:
           # small because Hostinger rate-limits Azure/GitHub automation traffic.
           check_body "https://ilkoku.com/" "İlk cümle" "/site-haritasi"
           check_status "https://ilkoku.com/nasil-calisir" "200"
-          check_body "https://ilkoku.com/robots.txt" "Allow: /" "Sitemap: https://ilkoku.com/sitemap.xml"
+          check_body "https://ilkoku.com/robots.txt" "Allow: /" "Content-Signal: search=yes, ai-train=no" "Sitemap: https://ilkoku.com/sitemap.xml"
           check_soft_launch_sitemap
           check_body "https://ilkoku.com/recent-updates.atom" "https://pubsubhubbub.appspot.com/" "<feed" "<entry>"
           check_body "https://ilkoku.com/site-haritasi" "/okurlar-icin" "/yazarlar-icin/kurgu/roman" "/okurlar-icin/okumaya-baslama" "/editorler-icin/egitim/editorluge-baslama"

@@ -69,6 +69,11 @@ const homepageSchema = {
       name: homeTitle,
       description: homeDescription,
       inLanguage: "tr-TR",
+      significantLink: [
+        "https://ilkoku.com/hakkimizda",
+        "https://ilkoku.com/iletisim",
+        "https://ilkoku.com/yasal/kullanim-sartlari",
+      ],
       isPartOf: { "@id": "https://ilkoku.com/#website" },
       about: { "@id": "https://ilkoku.com/#organization" },
       mainEntity: { "@id": "https://ilkoku.com/#platform-service" },

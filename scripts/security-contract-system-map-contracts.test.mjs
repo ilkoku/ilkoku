@@ -22,7 +22,7 @@ test("system map and central contract routes are private at request, server and 
   const policy = source("src/lib/route-security.ts");
   const proxy = source("src/proxy.ts");
   const nextConfig = source("next.config.ts");
-  const robots = source("src/app/robots.ts");
+  const robots = source("src/app/robots.txt/route.ts");
   const mapLayout = source("src/app/harita/layout.tsx");
   const contractLayout = source("src/app/sozlesme/layout.tsx");
   const inboxLayout = source("src/app/sozlesmelerim/layout.tsx");
@@ -30,7 +30,7 @@ test("system map and central contract routes are private at request, server and 
   for (const route of ["/harita", "/sozlesme"]) {
     contains(policy, route, "central route policy");
     contains(nextConfig, route, "private response headers");
-    contains(robots, 'allow: "/"', "crawler access does not bypass server and authentication guards");
+    contains(robots, "Allow: /", "crawler access does not bypass server and authentication guards");
   }
   contains(policy, 'contractInboxPath = "/sozlesmelerim"', "contract inbox policy");
   contains(policy, "pathname.startsWith(`${path}/`)", "nested private route inheritance");

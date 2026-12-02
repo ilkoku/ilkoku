@@ -278,6 +278,12 @@ export default async function HomepageExperience() {
         <div className="nx-shell nx-hero__proof" aria-label="İlkOku temel özellikleri"><span><LandingIcon name="shield" /> Sürüm geçmişi</span><span><LandingIcon name="editor" /> Editör incelemesi</span><span><LandingIcon name="publisher" /> Yayınevi keşfi</span></div>
       </section>
 
+      <nav className="nx-trust-links" aria-label="Kurumsal ve yasal bağlantılar">
+        <Link prefetch={false} href="/hakkimizda">Hakkımızda</Link>
+        <Link prefetch={false} href="/iletisim">İletişim</Link>
+        <Link prefetch={false} href="/yasal/kullanim-sartlari">Kullanım Şartları</Link>
+      </nav>
+
       <History670 />
 
       <Suspense fallback={null}>

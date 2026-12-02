@@ -48,7 +48,7 @@ test("Yandex cleanup remains a narrow IndexNow notification workflow", () => {
   for (const path of [
     "src/lib/soft-launch-search-policy.ts",
     "src/lib/public-page-metadata.ts",
-    "src/app/robots.ts",
+    "src/app/robots.txt/route.ts",
     "src/app/editorler/**",
     "src/app/yardim/**",
     "next.config.ts",

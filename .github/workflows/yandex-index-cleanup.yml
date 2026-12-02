@@ -10,7 +10,7 @@ on:
       - "scripts/yandex-index-cleanup.test.mjs"
       - "src/lib/soft-launch-search-policy.ts"
       - "src/lib/public-page-metadata.ts"
-      - "src/app/robots.ts"
+      - "src/app/robots.txt/route.ts"
       - "src/app/editorler/**"
       - "src/app/yardim/**"
       - "next.config.ts"

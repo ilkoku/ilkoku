@@ -81,8 +81,14 @@ jobs:
             const executablePath=process.env.CHROME_PATH;
             const browser=await chromium.launch({executablePath,headless:true,args:['--no-sandbox','--disable-dev-shm-usage']});
             const isHostingerRedeploy=process.env.GITHUB_EVENT_NAME==='push' && process.env.GITHUB_REF==='refs/heads/main';
-            const redeployText=fs.readFileSync('.hostinger-redeploy','utf8');
-            const expectedSha=redeployText.match(/^source_main=([0-9a-f]{40})$/m)?.[1]||null;
+            let expectedSha=null;
+            if(isHostingerRedeploy) {
+              const workspace=process.env.GITHUB_WORKSPACE||process.cwd();
+              const markerPath=require('node:path').join(workspace,'.hostinger-redeploy');
+              const redeployText=fs.readFileSync(markerPath,'utf8');
+              expectedSha=redeployText.match(/^source_main=([0-9a-f]{40})$/m)?.[1]||null;
+              if(!expectedSha) throw Error('Hostinger redeploy marker does not contain a valid source_main SHA: '+markerPath);
+            }
             const base='dd8f569816de9f46c5845e8184b50dbf05ccfb2f';
             const preFix=new Set([base,'d123fc768bcaa29a4471f57d3d828080cabd7889','45504a3e34e09c723c76474314f6e6f084bc1446']);
             const pause=ms=>new Promise(resolve=>setTimeout(resolve,ms));

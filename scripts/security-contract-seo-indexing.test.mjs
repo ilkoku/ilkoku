@@ -67,9 +67,23 @@ test("homepage structured data describes the real platform and links existing en
   assertContains(homepage, 'isPartOf: { "@id": "https://ilkoku.com/#website" }', "website reference");
   assertContains(homepage, 'provider: { "@id": "https://ilkoku.com/#organization" }', "organization reference");
   assertContains(homepage, 'mainEntity: { "@id": "https://ilkoku.com/#platform-service" }', "service reference");
+  assertContains(homepage, 'significantLink: [', "homepage declares significant business and legal links");
+  assertContains(homepage, '"https://ilkoku.com/hakkimizda"', "homepage structured data links about");
+  assertContains(homepage, '"https://ilkoku.com/iletisim"', "homepage structured data links contact");
+  assertContains(homepage, '"https://ilkoku.com/yasal/kullanim-sartlari"', "homepage structured data links terms");
   assertContains(homepage, 'JSON.stringify(homepageSchema)', "server-rendered JSON-LD");
   assertContains(layout, '/#website', "website identifier");
   assertContains(layout, '/#organization', "organization identifier");
+});
+
+test("Organization schema includes the publicly stated city-level address and contact email", () => {
+  const layout = source("src/app/layout.tsx");
+  assertContains(layout, '"@type": "Organization"', "organization entity");
+  assertContains(layout, '"@type": "PostalAddress"', "postal address node");
+  assertContains(layout, 'addressLocality: "İstanbul"', "publicly stated city");
+  assertContains(layout, 'addressCountry: "TR"', "country code");
+  assertContains(layout, "email: siteContact.generalEmail", "public contact email");
+  assertContains(layout, "email: siteContact.supportEmail", "support contact email");
 });
 
 test("homepage metadata uses the previously approved wording without ecosystem language", () => {
@@ -97,16 +111,17 @@ test("editor public SEO title upgrade only matches the original generic CMS titl
 });
 
 test("robots.txt permits all crawlers without removing private response protections", () => {
-  const robots = source("src/app/robots.ts");
+  const robots = source("src/app/robots.txt/route.ts");
   const nextConfig = source("next.config.ts");
   const proxy = source("src/proxy.ts");
   const footerApi = source("src/app/api/site-content/footer-navigation/route.ts");
   const announcementApi = source("src/app/api/public-announcements/route.ts");
 
-  assertContains(robots, 'userAgent: "*"', "all crawler user agents use the same rules");
-  assertContains(robots, 'allow: "/"', "all paths can be fetched so crawlers can see HTTP/noindex policy");
-  assertNotContains(robots, "disallow:", "robots.txt does not prohibit any crawler route");
-  assertContains(robots, 'sitemap: `${baseUrl}/sitemap.xml`', "sitemap remains published");
+  assertContains(robots, '"User-agent: *"', "all crawler user agents use the same rules");
+  assertContains(robots, '"Allow: /"', "all paths can be fetched so crawlers can see HTTP/noindex policy");
+  assertContains(robots, '"Content-Signal: search=yes, ai-train=no"', "crawler content usage signal");
+  assertNotContains(robots, "Disallow:", "robots.txt does not prohibit any crawler route");
+  assertContains(robots, '"Sitemap: https://ilkoku.com/sitemap.xml"', "sitemap remains published");
 
   assertContains(nextConfig, "const privateRouteHeaders", "private route index exclusion still configured");
   assertContains(nextConfig, 'value: "noindex, nofollow, noarchive"', "private HTTP noindex protection persists");
@@ -116,7 +131,7 @@ test("robots.txt permits all crawlers without removing private response protecti
 });
 
 test("public auth entry pages stay crawlable noindex-follow while private workspaces stay protected", () => {
-  const robots = source("src/app/robots.ts");
+  const robots = source("src/app/robots.txt/route.ts");
   const nextConfig = source("next.config.ts");
   const sitemap = source("src/lib/seo/sitemap-data.ts");
   const proxy = source("src/proxy.ts");
@@ -142,7 +157,7 @@ test("public auth entry pages stay crawlable noindex-follow while private worksp
       assertContains(page, `canonical: "${route}"`,
         `${route} canonical is stable without query parameters`);
     }
-    assertNotContains(robots, `          "${route}",`, `${route} must stay crawlable so noindex can be read`);
+    assertNotContains(robots, `Disallow: ${route}`, `${route} must stay crawlable so noindex can be read`);
     assertNotContains(sitemap, `https://ilkoku.com${route}`, `${route} must stay out of sitemap`);
   }
 
@@ -161,7 +176,7 @@ test("public auth entry pages stay crawlable noindex-follow while private worksp
 });
 
 test("formerly robots-blocked private routes retain independent auth and noindex protections", () => {
-  const robots = source("src/app/robots.ts");
+  const robots = source("src/app/robots.txt/route.ts");
   const nextConfig = source("next.config.ts");
   const proxy = source("src/proxy.ts");
   assertNotContains(robots, "disallow:", "crawler directives remain open");

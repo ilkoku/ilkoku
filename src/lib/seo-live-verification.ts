@@ -234,13 +234,18 @@ export const getLiveSeoVerification = cache(async (): Promise<LiveSeoVerificatio
       detail: `Canlı robots.txt okunamadı${robotsResponse.status ? ` (HTTP ${robotsResponse.status})` : ""}; PASS üretilmedi.`,
     };
   } else {
-    const missingRules = requiredRobotsDisallow.filter((path) => !robotsResponse.text!.includes(`Disallow: ${path}`));
+    const contentSignalDeclared = /^Content-Signal:\s*search=yes,\s*ai-train=no\s*$/imu.test(robotsResponse.text);
     const sitemapDeclared = robotsResponse.text.includes(`Sitemap: ${baseUrl}/sitemap.xml`);
-    robots = missingRules.length === 0 && sitemapDeclared
-      ? { state: "ok", detail: `Canlı robots.txt doğrulandı: ${requiredRobotsDisallow.length} korumalı prefix + sitemap ilanı mevcut.` }
+    const crawlerBlocksPresent = /^Disallow:\s*\S+/imu.test(robotsResponse.text);
+    robots = contentSignalDeclared && sitemapDeclared && !crawlerBlocksPresent
+      ? { state: "ok", detail: "Canlı robots.txt doğrulandı: arama izni, AI eğitimine kapalı kullanım sinyali ve sitemap ilanı mevcut." }
       : {
           state: "danger",
-          detail: `${missingRules.length} zorunlu Disallow kuralı eksik${sitemapDeclared ? "" : " · sitemap ilanı eksik"}.`,
+          detail: [
+            contentSignalDeclared ? "" : "Content-Signal eksik veya hatalı",
+            sitemapDeclared ? "" : "sitemap ilanı eksik",
+            crawlerBlocksPresent ? "crawler Disallow kuralı bulundu" : "",
+          ].filter(Boolean).join(" · ") + ".",
         };
   }
 

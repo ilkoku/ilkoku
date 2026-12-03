@@ -50,14 +50,14 @@ test("Homepage about, contact and terms links render in initial server markup an
   const hydrator = readFileSync("src/components/content/PublicFooterHydrator.tsx", "utf8");
   assert.match(experience, /<nav className="nx-trust-links" aria-label="Kurumsal ve yasal bağlantılar">[\s\S]*?<\/nav>/u);
   const nextConfig = readFileSync("next.config.ts", "utf8");
-  for (const [href, label, destination] of [
-    ["/about", "Hakkımızda", "/hakkimizda"],
-    ["/contact", "İletişim", "/iletisim"],
-    ["/terms", "Kullanım Şartları", "/yasal/kullanim-sartlari"],
+  for (const [href, label] of [
+    ["/hakkimizda", "Hakkımızda"],
+    ["/iletisim", "İletişim"],
+    ["/yasal/kullanim-sartlari", "Kullanım Şartları"],
   ]) {
-    assert.ok(experience.includes("href=\"" + href + "\">" + label + "</Link>"), href + " must be a real homepage anchor");
-    assert.ok(nextConfig.includes('source: "' + href + '"') && nextConfig.includes('destination: "' + destination + '"'), href + " must resolve to its Turkish canonical page");
+    assert.ok(experience.includes("href=\"" + href + "\">" + label + "</Link>"), href + " must be a real Turkish homepage anchor");
   }
+  assert.doesNotMatch(nextConfig, /source: "\/(about|contact|terms)"/u, "English trust aliases must not replace the Turkish public URL structure");
   assert.match(renderer, /className="public-trust-footer"/u, "homepage uses the shared footer root");
   assert.match(renderer, /className="public-trust-footer__legal"/u, "legal links are inside shared footer bottom bar");
   assert.match(renderer, /publicLegalLinks\.map/u, "all canonical legal links are rendered");

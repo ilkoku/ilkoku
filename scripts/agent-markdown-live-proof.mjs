@@ -146,10 +146,14 @@ async function proof(transport, { baseline = false, log = () => {} } = {}) {
   // Agent requests and quality values
   await root("markdown GET", { Accept: "text/markdown" }, "md");
   await root("markdown HEAD", { Accept: "text/markdown" }, "md", "HEAD");
+  await root("markdown mixed with browser media types", { Accept: "text/markdown, text/html;q=0.9,*/*;q=0.8" }, "md");
+  await root("markdown after HTML in Accept list", { Accept: "text/html, text/markdown" }, "md");
+  await root("case-insensitive Markdown media type", { Accept: "Text/Markdown" }, "md");
+  await root("Hostinger-style Markdown request (synthetic UA)", { Accept: "text/markdown", "User-Agent": "Hostinger-AI-Visibility-Checker/1.0" }, "md");
   for (const accept of [
     "text/markdown;q=0", "text/markdown; q=0", "text/markdown;q=0.0", "text/markdown;q=0.000",
-    "text/markdown;q=0, text/html", "text/html, text/markdown;q=0", "text/html, text/markdown",
-    "text/markdown;q=0.5, text/html", "text/markdown;q=1", "Text/Markdown",
+    "text/markdown;q=0, text/html", "text/html, text/markdown;q=0",
+    "text/markdown;q=0.5, text/html", "text/markdown;q=1",
   ]) await root(`stays HTML: ${accept}`, { Accept: accept });
   await root("two Accept lines stay HTML", { Accept: ["text/markdown", "text/html"] });
   await check("query string stays HTML", async () => rootHtml(await get("/?probe=1", { Accept: "text/markdown" }), "GET"));
@@ -197,9 +201,12 @@ function simulatedEdge(bug) {
     const headers = Object.fromEntries(Object.entries(rawHeaders).map(([k, v]) => [k.toLowerCase(), v]));
     const url = new URL(target, `https://${HOST}`);
     const accept = [headers.accept ?? []].flat();
-    const wantsMarkdown = bug === "qvalue"
-      ? accept.join(",").includes("text/markdown")
-      : accept.length === 1 && accept[0] === "text/markdown";
+    const acceptValue = accept.length === 1 ? String(accept[0]).toLowerCase() : "";
+    // Accept a bare Markdown media range anywhere in one Accept line. Parameters
+    // attached to text/markdown (including q=0) remain conservative HTML.
+    const wantsMarkdown = acceptValue === "text/markdown"
+      || acceptValue.includes("text/markdown,")
+      || acceptValue.endsWith("text/markdown");
     const excluded = ["cookie", "authorization", ...RSC_HEADERS]
       .filter((name) => name !== bug)
       .some((name) => name in headers);

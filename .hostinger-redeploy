@@ -1,4 +1,4 @@
-redeploy_requested_at=2026-12-03T17:30:00+03:00
-source_main=c632d1414e1a428f8a1ebe77c1296e54c102cb55
-reason=deploy_turkish_trust_links_pr_2155
-include_merged_prs=2155
+redeploy_requested_at=2026-12-03T22:10:00+03:00
+source_main=f037a7ab9de093ef928dc66c43f89d982c0eedc8
+reason=deploy_writer_hub_sitemap_lastmod_and_ssr_link_ci
+include_merged_prs=2159,2160

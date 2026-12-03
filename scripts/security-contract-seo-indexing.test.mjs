@@ -1036,11 +1036,11 @@ test("Writer hub includes the real Roman flagship and other indexable priority g
   assertContains(styles, ".writers-directory__list", "responsive directory styling");
 });
 
-test("Writer hub sitemap lastmod reflects the real November 16 Roman link update", () => {
+test("Writer hub sitemap lastmod reflects the real November 23 education-directory update", () => {
   const freshness = source("src/lib/search-content-freshness.ts");
   const sitemap = source("src/lib/seo/sitemap-data.ts");
-  assertContains(freshness, 'WRITER_HUB_PRIORITY_GUIDES_UPDATED_AT = new Date("2026-11-16T16:19:08Z")', "accurate Roman discovery shortcut update timestamp");
-  assertContains(freshness, '["/yazarlar-icin", WRITER_HUB_PRIORITY_GUIDES_UPDATED_AT]', "route-specific freshness");
+  assertContains(freshness, 'WRITER_HUB_DIRECTORY_UPDATED_AT = new Date("2026-11-23T11:56:02Z")', "accurate server-rendered education-directory update timestamp");
+  assertContains(freshness, '["/yazarlar-icin", WRITER_HUB_DIRECTORY_UPDATED_AT]', "route-specific freshness");
   assertContains(sitemap, "applySearchCodeFreshness(", "dynamic sitemap honors changed route timestamp");
 });
 

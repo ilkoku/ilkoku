@@ -78,9 +78,9 @@ jobs:
             ['Telif Hakkı Politikası','/yasal/telif-hakki-politikasi']
           ];
           const homepageTrustExpected=[
-            ['Hakkımızda','/about','/hakkimizda'],
-            ['İletişim','/contact','/iletisim'],
-            ['Kullanım Şartları','/terms','/yasal/kullanim-sartlari']
+            ['Hakkımızda','/hakkimizda','/about'],
+            ['İletişim','/iletisim','/contact'],
+            ['Kullanım Şartları','/yasal/kullanim-sartlari','/terms']
           ];
           (async()=>{
             const executablePath=process.env.CHROME_PATH;

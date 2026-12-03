@@ -1,4 +1,4 @@
-redeploy_requested_at=2026-12-02T23:32:00+03:00
-source_main=9b2908cc2cc69385b99ae9242156c0dcecdddea7
-reason=deploy_agent_readiness_pr_2148
-include_merged_prs=2148,2149
+redeploy_requested_at=2026-12-03T17:00:00+03:00
+source_main=31c8473a3265fa703f8f6f2d8caf7fb437bf03af
+reason=deploy_ai_visibility_trust_markdown_pr_2154
+include_merged_prs=2154

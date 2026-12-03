@@ -43,6 +43,8 @@ jobs:
           probe llms /llms.txt text/plain 'IlkOku-Agent-Readiness-Audit/1.0'
           probe markdown /agent/home.md text/markdown 'IlkOku-Agent-Readiness-Audit/1.0'
           probe markdown-negotiation / text/markdown 'IlkOku-Agent-Readiness-Audit/1.0'
+          probe hostinger-style-markdown / text/markdown 'Hostinger-AI-Visibility-Checker/1.0'
+          probe markdown-mixed-accept / 'text/markdown, text/html;q=0.9,*/*;q=0.8' 'IlkOku-Agent-Readiness-Audit/1.0'
           # These are synthetic User-Agent probes from a GitHub runner, not verified crawler IPs.
           # A blocked synthetic request does not demonstrate a genuine crawler blockade.
           probe synthetic-oai-search / text/html 'OAI-SearchBot/1.0'

@@ -279,9 +279,9 @@ export default async function HomepageExperience() {
       </section>
 
       <nav className="nx-trust-links" aria-label="Kurumsal ve yasal bağlantılar">
-        <Link prefetch={false} href="/hakkimizda">Hakkımızda</Link>
-        <Link prefetch={false} href="/iletisim">İletişim</Link>
-        <Link prefetch={false} href="/yasal/kullanim-sartlari">Kullanım Şartları</Link>
+        <Link prefetch={false} href="/about">Hakkımızda</Link>
+        <Link prefetch={false} href="/contact">İletişim</Link>
+        <Link prefetch={false} href="/terms">Kullanım Şartları</Link>
       </nav>
 
       <History670 />

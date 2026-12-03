@@ -78,9 +78,9 @@ jobs:
             ['Telif Hakkı Politikası','/yasal/telif-hakki-politikasi']
           ];
           const homepageTrustExpected=[
-            ['Hakkımızda','/hakkimizda'],
-            ['İletişim','/iletisim'],
-            ['Kullanım Şartları','/yasal/kullanim-sartlari']
+            ['Hakkımızda','/about','/hakkimizda'],
+            ['İletişim','/contact','/iletisim'],
+            ['Kullanım Şartları','/terms','/yasal/kullanim-sartlari']
           ];
           (async()=>{
             const executablePath=process.env.CHROME_PATH;
@@ -130,9 +130,10 @@ jobs:
                   deviceScaleFactor:1, isMobile:mode==='mobile',hasTouch:mode==='mobile'
                 });
                 try {
-                  for(const [label,href] of homepageTrustExpected) {
+                  for(const [label,href,preDeployHref] of homepageTrustExpected) {
                     const page=await ctx.newPage();
-                    const entry={mode,variant:'homepage-trust-nav',label,href};
+                    const expectedHref=isHostingerRedeploy?href:preDeployHref;
+                    const entry={mode,variant:'homepage-trust-nav',label,href:expectedHref,releaseHref:href};
                     try {
                       const resp=await page.goto('https://ilkoku.com/',{waitUntil:'domcontentloaded',timeout:30000});
                       entry.pageStatus=resp.status();
@@ -142,10 +143,10 @@ jobs:
                       const anchor=nav.getByRole('link',{name:label,exact:true});
                       if(await anchor.count()!==1) throw Error('Expected exactly one homepage trust link, got '+await anchor.count());
                       entry.linkHref=await anchor.getAttribute('href');
-                      if(entry.linkHref!==href) throw Error('Unexpected href '+entry.linkHref);
+                      if(entry.linkHref!==expectedHref) throw Error('Unexpected href '+entry.linkHref);
                       if(!(await anchor.isVisible())) throw Error('Homepage trust link is not visible');
                       await anchor.click({timeout:10000});
-                      await page.waitForURL(u=>u.pathname===href,{timeout:12000});
+                      await page.waitForURL(u=>u.pathname===expectedHref,{timeout:12000});
                       entry.actualPath=new URL(page.url()).pathname;
                       entry.heading=await page.locator('h1').first().innerText({timeout:10000});
                       if(!entry.heading || entry.heading.length<3) throw Error('Destination heading missing');

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { cache } from "react";
 
 import { NewReleasePublicView } from "@/features/book-index/public/NewReleasePublicView";
 import { getTurkeyNewReleaseRows } from "@/lib/book-index/new-releases";
@@ -10,18 +11,23 @@ const description =
 
 export const revalidate = 300;
 
-export function generateMetadata(): Metadata {
+// Keep metadata and the rendered table on the same request-scoped source snapshot.
+const loadNewReleaseRows = cache(() => getTurkeyNewReleaseRows(500));
+
+export async function generateMetadata(): Promise<Metadata> {
+  const rows = await loadNewReleaseRows();
+
   return createPublicPageMetadata({
     title: "Yeni Çıkan Kitaplar | İlkOku Kitap Endeksi",
     description,
     canonical,
     image: "/en-cok-satanlar/opengraph-image",
-    noIndex: false,
+    noIndex: rows.length === 0,
   });
 }
 
 export default async function NewReleasesPage() {
-  const rows = await getTurkeyNewReleaseRows(500);
+  const rows = await loadNewReleaseRows();
 
   return <NewReleasePublicView rows={rows} />;
 }

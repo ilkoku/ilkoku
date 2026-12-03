@@ -1,6 +1,11 @@
 import type { Metadata } from "next";
+import { cache } from "react";
+
 import { GlobalBestsellerView } from "@/features/book-index/public/GlobalBestsellerView";
-import { getGlobalBestsellerReadModel } from "@/lib/book-index/global-public-read-model";
+import {
+  getGlobalBestsellerReadModel,
+  hasGlobalBestsellerContent,
+} from "@/lib/book-index/global-public-read-model";
 import { createPublicPageMetadata } from "@/lib/public-page-metadata";
 
 const canonical = "/en-cok-satanlar/dunya";
@@ -9,18 +14,23 @@ const description =
 
 export const revalidate = 300;
 
+// Share the exact request-scoped read model between metadata and page rendering.
+const loadGlobalBestsellerModel = cache(() => getGlobalBestsellerReadModel(100));
+
 export async function generateMetadata(): Promise<Metadata> {
+  const model = await loadGlobalBestsellerModel();
+
   return createPublicPageMetadata({
     title: `Dünyada Çok Satan Kitaplar ${new Date().getFullYear()} | İlkOku`,
     description,
     canonical,
     image: "/en-cok-satanlar/opengraph-image",
-    noIndex: false,
+    noIndex: !hasGlobalBestsellerContent(model),
   });
 }
 
 export default async function GlobalBestsellersPage() {
-  const model = await getGlobalBestsellerReadModel(100);
+  const model = await loadGlobalBestsellerModel();
 
   return <GlobalBestsellerView model={model} />;
 }

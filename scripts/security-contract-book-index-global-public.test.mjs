@@ -396,13 +396,20 @@ test("Germany SPIEGEL bestseller source is fail-closed and source-native", () =>
 });
 
 
-test("global bestseller page is indexable and source-native", () => {
+test("global bestseller page is indexable only when source-native rows are available", () => {
   const page = source("src/app/en-cok-satanlar/dunya/page.tsx");
+  const model = source("src/lib/book-index/global-public-read-model.ts");
   const view = source("src/features/book-index/public/GlobalBestsellerView.tsx");
   const sitemap = source("src/lib/seo/sitemap-data.ts");
 
-  notContains(page, "notFound()", "global route is no longer gated");
-  contains(page, "noIndex: false", "global page follows soft-launch noindex policy");
+  notContains(page, "notFound()", "global route remains reachable without current rows");
+  contains(page, "const loadGlobalBestsellerModel = cache(", "global metadata and render share one request-scoped read");
+  contains(page, "noIndex: !hasGlobalBestsellerContent(model)", "global page is indexable only with usable rows");
+  contains(
+    model,
+    "list.availability === \"available\" && list.items.length > 0",
+    "global content gate requires an available source with rendered items",
+  );
   contains(
     sitemap,
     "filterSoftLaunchSitemapEntries",
@@ -527,20 +534,26 @@ test("global bestseller table groups matching source-native ranks without repeti
 });
 
 
-test("new releases page is indexable and source-native", () => {
+test("new releases page is indexable only when source-native rows are available", () => {
   const page = source("src/app/yeni-cikanlar/page.tsx");
   const sitemap = source("src/lib/seo/sitemap-data.ts");
   const navigation = source("src/lib/cms-header-navigation.ts");
 
-  contains(page, "noIndex: false", "new releases route follows soft-launch noindex policy");
-  contains(sitemap, "filterSoftLaunchSitemapEntries", "new releases XML sitemap output is soft-launch filtered");
+  contains(page, "const loadNewReleaseRows = cache(", "new-release metadata and render share one request-scoped read");
+  contains(page, "noIndex: rows.length === 0", "new releases route is indexable only when actual rows exist");
+  contains(sitemap, "newReleaseResult.value.length > 0", "new releases XML sitemap requires usable source rows");
+  notContains(
+    sitemap.slice(sitemap.indexOf("const staticDiscoveryEntries"), sitemap.indexOf("const staticFallbackEntries")),
+    "/yeni-cikanlar",
+    "new releases is not advertised by static sitemap fallback",
+  );
   const line = navigation.split("\n").find((candidate) => candidate.includes('href: "/yeni-cikanlar"'));
   assert.ok(line, "new releases route exists in HTML sitemap inventory");
   assert.equal(line.includes("indexable: false"), false, "indexable new releases route is linked from HTML sitemap");
 });
 
 
-test("Book Index discovery pages keep crawl-friendly ISR and indexable metadata", () => {
+test("Book Index discovery pages keep crawl-friendly ISR and data-backed indexability", () => {
   const globalPage = source("src/app/en-cok-satanlar/dunya/page.tsx");
   const newReleasesPage = source("src/app/yeni-cikanlar/page.tsx");
 
@@ -550,7 +563,7 @@ test("Book Index discovery pages keep crawl-friendly ISR and indexable metadata"
   ]) {
     contains(page, "export const revalidate = 300;", `${label} 5-minute ISR`);
     notContains(page, 'export const dynamic = "force-dynamic";', `${label} force-dynamic regression`);
-    contains(page, "noIndex: false", `${label} follows soft-launch noindex policy`);
+    contains(page, "noIndex:", `${label} declares a data-backed indexability policy`);
   }
 });
 

@@ -52,6 +52,9 @@ test("Book Index public pages index usable content and keep quality-gate telemet
   const overview = source("src/app/en-cok-satanlar/page.tsx");
   const turkey = source("src/app/en-cok-satanlar/turkiye/page.tsx");
   const insight = source("src/app/en-cok-satanlar/[insight]/page.tsx");
+  const world = source("src/app/en-cok-satanlar/dunya/page.tsx");
+  const globalModel = source("src/lib/book-index/global-public-read-model.ts");
+  const newReleases = source("src/app/yeni-cikanlar/page.tsx");
   const sitemap = source("src/lib/seo/sitemap-data.ts");
   const navigation = source("src/lib/public-site-navigation.ts");
   const header = source("src/components/layout/PublicSiteHeader.tsx");
@@ -172,6 +175,16 @@ test("Book Index public pages index usable content and keep quality-gate telemet
     "trend schema requires real rows",
   );
 
+  contains(world, "const loadGlobalBestsellerModel = cache(", "world list is shared between metadata and render");
+  contains(world, "noIndex: !hasGlobalBestsellerContent(model)", "world list is noindexed without usable rows");
+  contains(
+    globalModel,
+    'list.availability === "available" && list.items.length > 0',
+    "world list needs at least one available source with rendered rows",
+  );
+  contains(newReleases, "const loadNewReleaseRows = cache(", "new releases are shared between metadata and render");
+  contains(newReleases, "noIndex: rows.length === 0", "new releases are noindexed without usable rows");
+
   const view = source("src/features/book-index/public/BookIndexPublicView.tsx");
   const rankTable = source("src/features/book-index/public/BookIndexRankTable.tsx");
   contains(rankTable, '<table className={styles.rankingTable}>', "Turkey ranking uses a real table");
@@ -216,14 +229,40 @@ test("Book Index public pages index usable content and keep quality-gate telemet
   contains(sitemap, "async function loadBookIndexSitemapEntries()", "isolated sitemap gate helper");
   contains(
     sitemap,
-    "const context = await getBookIndexSoftLaunchPageContext(100);",
-    "sitemap uses content availability",
+    "Promise.allSettled([",
+    "sitemap checks independent data-backed book collections without one failure suppressing the others",
   );
   contains(
     sitemap,
-    'context.model.turkey.availability !== "available"',
-    "sitemap requires usable Turkey data",
+    "getBookIndexSoftLaunchPageContext(100)",
+    "sitemap uses Turkey index content availability",
   );
+  contains(
+    sitemap,
+    "getGlobalBestsellerReadModel(100)",
+    "sitemap checks current world list data",
+  );
+  contains(
+    sitemap,
+    "hasGlobalBestsellerContent(globalResult.value)",
+    "sitemap publishes world list only when a source has actual rows",
+  );
+  contains(
+    sitemap,
+    "getTurkeyNewReleaseRows(500)",
+    "sitemap checks current new-release rows",
+  );
+  contains(
+    sitemap,
+    "newReleaseResult.value.length > 0",
+    "sitemap publishes new releases only when rows exist",
+  );
+  const discoveryStart = sitemap.indexOf("const staticDiscoveryEntries");
+  const fallbackStart = sitemap.indexOf("const staticFallbackEntries", discoveryStart);
+  assert.ok(discoveryStart >= 0 && fallbackStart > discoveryStart, "static discovery and fallback boundaries must exist");
+  const discoveryBlock = sitemap.slice(discoveryStart, fallbackStart);
+  notContains(discoveryBlock, "/en-cok-satanlar/dunya", "world bestseller route is not unconditionally in sitemap");
+  notContains(discoveryBlock, "/yeni-cikanlar", "new-release route is not unconditionally in sitemap");
 
   notContains(
     header,
@@ -231,14 +270,19 @@ test("Book Index public pages index usable content and keep quality-gate telemet
     "public header remains independent from the SEO publication gate",
   );
 
-  const fallbackStart = sitemap.indexOf("const staticFallbackEntries");
-  const fallbackEnd = sitemap.indexOf("type CmsSitemapRow", fallbackStart);
-  assert.ok(fallbackStart >= 0 && fallbackEnd > fallbackStart, "static fallback block must exist");
-  const fallbackBlock = sitemap.slice(fallbackStart, fallbackEnd);
+  const staticFallbackStart = sitemap.indexOf("const staticFallbackEntries");
+  const fallbackEnd = sitemap.indexOf("type CmsSitemapRow", staticFallbackStart);
+  assert.ok(staticFallbackStart >= 0 && fallbackEnd > staticFallbackStart, "static fallback block must exist");
+  const fallbackBlock = sitemap.slice(staticFallbackStart, fallbackEnd);
   notContains(
     fallbackBlock,
     "/en-cok-satanlar",
     "database/error fallback must never publish Book Index",
+  );
+  notContains(
+    fallbackBlock,
+    "/yeni-cikanlar",
+    "database/error fallback must never publish empty new-release page",
   );
   notContains(navigation, "/en-cok-satanlar", "public navigation remains closed during soft launch");
 });

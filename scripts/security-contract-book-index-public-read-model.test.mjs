@@ -432,7 +432,8 @@ test("Yeni Çıkanlar page is indexable and remains source-native", () => {
   const sitemap = source("src/lib/seo/sitemap-data.ts");
 
   contains(page, 'canonical = "/yeni-cikanlar"', "stable Yeni Çıkanlar canonical");
-  contains(page, "noIndex: false", "Yeni Çıkanlar is enabled for indexing");
+  contains(page, "noIndex: rows.length === 0", "Yeni Çıkanlar is indexed only while real source rows exist");
+  contains(page, "const loadNewReleaseRows = cache(", "metadata and page share one request-scoped source snapshot");
   contains(page, "getTurkeyNewReleaseRows(500)", "Yeni Çıkanlar uses the isolated read model");
   contains(sitemap, "filterSoftLaunchSitemapEntries", "Yeni Çıkanlar sitemap output is filtered during soft launch");
 

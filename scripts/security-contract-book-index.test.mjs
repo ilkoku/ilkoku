@@ -132,8 +132,23 @@ test("foundation does not publish Book Index sitemap entries before the public g
   );
   contains(
     sitemap,
-    "if (context.model.turkey.availability !== \"available\")",
-    "Book Index sitemap fails closed without publishable Turkey data",
+    "Promise.allSettled([",
+    "Book Index sitemap evaluates data-backed collections independently",
+  );
+  contains(
+    sitemap,
+    "turkeyResult.value.model.turkey.availability === \"available\"",
+    "Turkey Book Index pages fail closed without available ranking data",
+  );
+  contains(
+    sitemap,
+    "hasGlobalBestsellerContent(globalResult.value)",
+    "world Book Index page requires available rows",
+  );
+  contains(
+    sitemap,
+    "newReleaseResult.value.length > 0",
+    "new-release page requires available rows",
   );
 
   const fallbackStart = sitemap.indexOf("const staticFallbackEntries");

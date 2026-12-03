@@ -49,6 +49,16 @@ export type GlobalBestsellerReadModel = {
   latestObservedAt: Date | null;
 };
 
+/**
+ * A world bestseller page is indexable only when at least one currently
+ * available source list contributes real rows to the rendered table.
+ */
+export function hasGlobalBestsellerContent(model: GlobalBestsellerReadModel): boolean {
+  return model.lists.some(
+    (list) => list.availability === "available" && list.items.length > 0,
+  );
+}
+
 export async function getGlobalBestsellerReadModel(
   limit = 100,
 ): Promise<GlobalBestsellerReadModel> {

@@ -132,7 +132,7 @@ jobs:
                 try {
                   for(const [label,href,preDeployHref] of homepageTrustExpected) {
                     const page=await ctx.newPage();
-                    const expectedHref=isHostingerRedeploy?href:preDeployHref;
+                    const expectedHref=enforce?href:preDeployHref;
                     const entry={mode,variant:'homepage-trust-nav',label,href:expectedHref,releaseHref:href};
                     try {
                       const resp=await page.goto('https://ilkoku.com/',{waitUntil:'domcontentloaded',timeout:30000});

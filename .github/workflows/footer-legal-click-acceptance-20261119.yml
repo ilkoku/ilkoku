@@ -121,6 +121,31 @@ jobs:
             if(!live?.commitSha) throw Error('Production build info did not return a commit SHA');
             const enforce=isHostingerRedeploy || !preFix.has(live.commitSha);
             console.log('FOOTER_LIVE_VERIFICATION_MODE',JSON.stringify({liveSha:live.commitSha,enforce,reason:enforce?'Postrelease acceptance':'Pre-release baseline; known consent overlay'}));
+            // The origin rate-limits scripted traffic. Keep every live page load and
+            // click-through at least five seconds apart, matching production-smoke.
+            let lastOriginRequestAt=Date.now();
+            let originCircuitOpen=false;
+            let originCircuitStatus=null;
+            const paceOrigin=async()=>{
+              const remaining=5000-(Date.now()-lastOriginRequestAt);
+              if(remaining>0) await pause(remaining);
+              lastOriginRequestAt=Date.now();
+            };
+            const monitorOrigin=(page,entry)=>{
+              page.on('response',response=>{
+                if(!response.url().startsWith('https://ilkoku.com')) return;
+                const status=response.status();
+                if(status>=400) {
+                  entry.originHttpStatus=status;
+                  entry.originHttpUrl=response.url();
+                }
+                if(status===403||status===429) {
+                  originCircuitOpen=true;
+                  originCircuitStatus=status;
+                  console.log('ORIGIN_RATE_LIMIT_CIRCUIT_BREAKER',JSON.stringify({status,url:response.url()}));
+                }
+              });
+            };
             const data=[];
             try {
               // Verify the homepage trust links themselves, not just the legal footer.
@@ -131,10 +156,13 @@ jobs:
                 });
                 try {
                   for(const [label,href,preDeployHref] of homepageTrustExpected) {
+                    if(originCircuitOpen) break;
                     const page=await ctx.newPage();
                     const expectedHref=enforce?href:preDeployHref;
                     const entry={mode,variant:'homepage-trust-nav',label,href:expectedHref,releaseHref:href};
+                    monitorOrigin(page,entry);
                     try {
+                      await paceOrigin();
                       const resp=await page.goto('https://ilkoku.com/',{waitUntil:'domcontentloaded',timeout:30000});
                       entry.pageStatus=resp.status();
                       if(entry.pageStatus!==200) throw Error('Homepage HTTP '+entry.pageStatus);
@@ -145,6 +173,7 @@ jobs:
                       entry.linkHref=await anchor.getAttribute('href');
                       if(entry.linkHref!==expectedHref) throw Error('Unexpected href '+entry.linkHref);
                       if(!(await anchor.isVisible())) throw Error('Homepage trust link is not visible');
+                      await paceOrigin();
                       await anchor.click({timeout:10000});
                       await page.waitForURL(u=>u.pathname===expectedHref,{timeout:12000});
                       entry.actualPath=new URL(page.url()).pathname;
@@ -152,7 +181,9 @@ jobs:
                       if(!entry.heading || entry.heading.length<3) throw Error('Destination heading missing');
                       entry.ok=true;
                     } catch(error) {
-                      entry.ok=false;entry.error=String(error.message||error).slice(0,500);
+                      entry.ok=false;
+                      entry.error=String(error.message||error).slice(0,500);
+                      if(entry.originHttpStatus) entry.error+=' [origin HTTP '+entry.originHttpStatus+': '+entry.originHttpUrl+']';
                       await page.screenshot({path:'/tmp/ilkoku-footer-click/trust-'+mode+'-'+href.split('/').filter(Boolean).join('-')+'.png',fullPage:false}).catch(()=>{});
                     } finally {
                       data.push(entry);console.log('HOMEPAGE_TRUST_LINK_RESULT',JSON.stringify(entry));
@@ -168,10 +199,13 @@ jobs:
                 });
                 for(const variant of ['publisher','homepage']) {
                 for(const [label,href] of expected) {
+                  if(originCircuitOpen) break;
                   const page=await ctx.newPage();
                   const entry={mode,variant,label,href};
+                  monitorOrigin(page,entry);
                   try {
                     const source=variant==='publisher'?'/yayinevleri-icin':'/';
+                    await paceOrigin();
                     const resp=await page.goto('https://ilkoku.com'+source,{waitUntil:'domcontentloaded',timeout:30000});
                     entry.pageStatus=resp.status();
                     if(entry.pageStatus!==200)throw Error('Source page HTTP '+entry.pageStatus);
@@ -202,6 +236,7 @@ jobs:
                       throw Error('Insufficient postrelease touch target or visible consent clearance '+JSON.stringify(entry));
                     if(entry.hit.pointerEvents==='none'||entry.hit.visibility==='hidden'||!entry.hit.hitIsAnchor)
                       throw Error('Pointer hit test failed '+JSON.stringify(entry.hit));
+                    await paceOrigin();
                     await anchor.click({timeout:8500});
                     await page.waitForURL(u=>u.pathname===href,{timeout:12000});
                     entry.actualPath=new URL(page.url()).pathname;
@@ -210,7 +245,9 @@ jobs:
                     if(!entry.heading || entry.heading.length<3)throw Error('Legal page heading missing');
                     entry.ok=true;
                   } catch(error) {
-                    entry.ok=false;entry.error=String(error.message||error).slice(0,500);
+                    entry.ok=false;
+                    entry.error=String(error.message||error).slice(0,500);
+                    if(entry.originHttpStatus) entry.error+=' [origin HTTP '+entry.originHttpStatus+': '+entry.originHttpUrl+']';
                     await page.screenshot({path:'/tmp/ilkoku-footer-click/failure-'+mode+'-'+variant+'-'+href.split('/').at(-1)+'.png',fullPage:false}).catch(()=>{});
                   } finally {
                     data.push(entry);console.log('FOOTER_CLICK_RESULT',JSON.stringify(entry));

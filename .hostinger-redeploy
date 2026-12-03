@@ -1,4 +1,4 @@
-redeploy_requested_at=2026-12-02T23:32:00+03:00
-source_main=9b2908cc2cc69385b99ae9242156c0dcecdddea7
-reason=deploy_agent_readiness_pr_2148
-include_merged_prs=2148,2149
+redeploy_requested_at=2026-12-03T17:30:00+03:00
+source_main=c632d1414e1a428f8a1ebe77c1296e54c102cb55
+reason=deploy_turkish_trust_links_pr_2155
+include_merged_prs=2155

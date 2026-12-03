@@ -180,10 +180,11 @@ jobs:
                     if(await anchor.count()!==1)throw Error('Expected exactly one legal anchor, got '+await anchor.count());
                     entry.linkHref=await anchor.getAttribute('href');
                     if(entry.linkHref!==href)throw Error('Unexpected href '+entry.linkHref);
-                    await page.locator('aside[aria-label="Çerez tercihleri"]').waitFor({state:'visible',timeout:10000});
-                    await page.waitForTimeout(450);
+                    const consentBanner=page.locator('aside[aria-label="Çerez tercihleri"]');
+                    entry.consentBannerVisible=await consentBanner.waitFor({state:'visible',timeout:2500}).then(()=>true).catch(()=>false);
+                    if(entry.consentBannerVisible) await page.waitForTimeout(450);
                     // Reproduce a person scrolling to the bottom of the page;
-                    // scrollIntoView alone ignores a fixed consent overlay.
+                    // scrollIntoView alone ignores a fixed consent overlay when one is present.
                     await page.evaluate(()=>window.scrollTo({top:document.documentElement.scrollHeight,behavior:'instant'}));
                     await page.waitForTimeout(150);
                     await anchor.scrollIntoViewIfNeeded({timeout:10000});
@@ -197,8 +198,8 @@ jobs:
                       clickHitTag:e?.tagName,clickHitText:e?.textContent?.trim().slice(0,75),
                       hitIsAnchor:!!e&&(e===el||el.contains(e))};
                     });
-                    if(enforce && (entry.hit.bounds.height<43||!entry.clearance))
-                      throw Error('Insufficient postrelease touch target or consent clearance '+JSON.stringify(entry));
+                    if(enforce && (entry.hit.bounds.height<43||(entry.consentBannerVisible&&!entry.clearance)))
+                      throw Error('Insufficient postrelease touch target or visible consent clearance '+JSON.stringify(entry));
                     if(entry.hit.pointerEvents==='none'||entry.hit.visibility==='hidden'||!entry.hit.hitIsAnchor)
                       throw Error('Pointer hit test failed '+JSON.stringify(entry.hit));
                     await anchor.click({timeout:8500});

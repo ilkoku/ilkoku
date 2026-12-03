@@ -1042,6 +1042,11 @@ test("Writer hub sitemap lastmod reflects the real November 23 education-directo
   assertContains(freshness, 'WRITER_HUB_DIRECTORY_UPDATED_AT = new Date("2026-11-23T11:56:02Z")', "accurate server-rendered education-directory update timestamp");
   assertContains(freshness, '["/yazarlar-icin", WRITER_HUB_DIRECTORY_UPDATED_AT]', "route-specific freshness");
   assertContains(sitemap, "applySearchCodeFreshness(", "dynamic sitemap honors changed route timestamp");
+
+  const smoke = source(".github/workflows/production-smoke.yml");
+  assertContains(smoke, 'target = "https://ilkoku.com/yazarlar-icin"', "live sitemap smoke selects the writer hub URL");
+  assertContains(smoke, 'datetime.fromisoformat("2026-11-23T11:56:02+00:00")', "live smoke enforces the verified directory update time");
+  assertContains(smoke, 'if lastmod < expected:', "live smoke rejects stale writer hub lastmod");
 });
 
 

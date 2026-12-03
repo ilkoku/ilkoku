@@ -246,20 +246,6 @@ const nextConfig: NextConfig = {
     return {
       beforeFiles: [
         {
-          // Stable English aliases help generic AI-readiness scanners classify
-          // corporate trust destinations while keeping Turkish canonical pages.
-          source: "/about",
-          destination: "/hakkimizda",
-        },
-        {
-          source: "/contact",
-          destination: "/iletisim",
-        },
-        {
-          source: "/terms",
-          destination: "/yasal/kullanim-sartlari",
-        },
-        {
           // Preserve existing shared Open Graph image links without a redirect or 404.
           source: "/opengraph-image",
           destination: "/og/ilkoku-social-selected-2026.webp",

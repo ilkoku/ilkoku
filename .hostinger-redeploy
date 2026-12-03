@@ -1,4 +1,4 @@
-redeploy_requested_at=2026-12-04T01:30:00+03:00
-source_main=809dd0e394da65c5812f69c11c6a31ef27dd36b1
-reason=deploy_data_backed_book_index_seo_gates
-include_merged_prs=2159,2160,2161,2162
+redeploy_requested_at=2026-12-04T01:47:00+03:00
+source_main=2401b0b59cf978c5922b64c6b238a1ec8414d13d
+reason=deploy_data_backed_book_index_and_author_query_noindex
+include_merged_prs=2159,2160,2161,2162,2163

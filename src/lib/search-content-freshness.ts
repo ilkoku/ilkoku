@@ -30,9 +30,9 @@ const INFORMATIONAL_HUB_EXPERT_NOTE_UPDATED_AT = new Date("2026-10-22T20:16:41Z"
 // Fixed at the code change time so sitemap lastmod remains stable across deploys.
 const SEO_INDEX_COHORT_TRUST_UPDATED_AT = new Date("2026-11-11T14:14:21Z");
 
-// The writer hub gained a direct link to its flagship Roman guide on 16 Nov 2026.
-// This is a real visible internal-link change, not a deploy-only timestamp bump.
-const WRITER_HUB_PRIORITY_GUIDES_UPDATED_AT = new Date("2026-11-16T16:19:08Z");
+// The writer hub's server-rendered education directory added all 85 guides and 7
+// category links on 23 Nov 2026 (commit c5601504). This is a visible HTML change.
+const WRITER_HUB_DIRECTORY_UPDATED_AT = new Date("2026-11-23T11:56:02Z");
 
 // A real HTML sitemap link update: the indexable registration agreement was added in PR #1701 (Oct 14).
 const HTML_SITE_MAP_DISCOVERY_UPDATED_AT = new Date("2026-10-14T12:56:16Z");
@@ -44,7 +44,7 @@ const REGISTRATION_AGREEMENT_METADATA_UPDATED_AT = new Date("2026-10-15T22:21:25
 const HOW_IT_WORKS_QUICK_START_UPDATED_AT = new Date("2026-10-12T13:20:00Z");
 
 const SEARCH_CODE_FRESHNESS_BY_PATH: ReadonlyMap<string, Date> = new Map([
-  ["/yazarlar-icin", WRITER_HUB_PRIORITY_GUIDES_UPDATED_AT],
+  ["/yazarlar-icin", WRITER_HUB_DIRECTORY_UPDATED_AT],
   ["/nasil-calisir", HOW_IT_WORKS_QUICK_START_UPDATED_AT],
   ["/site-haritasi", HTML_SITE_MAP_DISCOVERY_UPDATED_AT],
   ["/uyelik-sozlesmesi", REGISTRATION_AGREEMENT_METADATA_UPDATED_AT],

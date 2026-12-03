@@ -280,13 +280,13 @@ test("education sitemap lastmod uses only truthful published CMS timestamps", ()
 
   assertContains(
     sitemap,
-    "bookIndexLastModified",
-    "dynamic Book Index freshness must be available to sitemap discovery entries",
+    "globalResult.value.latestObservedAt",
+    "world bestseller sitemap lastmod comes from the source snapshot actually rendered",
   );
   assertContains(
     sitemap,
-    'entry.url === \`${baseUrl}/yeni-cikanlar\`',
-    "new releases sitemap entry must inherit live Book Index freshness",
+    "newReleaseResult.value.reduce<Date | null>",
+    "new releases sitemap lastmod comes from the latest source row actually rendered",
   );
 
   const websubWorkflow = source(".github/workflows/google-websub-publish.yml");

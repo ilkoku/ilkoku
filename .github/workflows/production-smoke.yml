@@ -168,6 +168,32 @@ jobs:
               grep -Fq "$required" "$body" || { echo "Eksik sitemap hedefi: $required" >&2; rm -f "$body"; return 1; }
             done
 
+            # The writer education directory's real server-rendered link update
+            # must be reflected in this live sitemap entry, not only in source code.
+            python3 - "$body" <<'PY'
+            import sys
+            import xml.etree.ElementTree as ET
+            from datetime import datetime
+
+            namespace = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+            root = ET.parse(sys.argv[1]).getroot()
+            target = "https://ilkoku.com/yazarlar-icin"
+            matches = [
+                item for item in root.findall("sm:url", namespace)
+                if item.findtext("sm:loc", default="", namespaces=namespace) == target
+            ]
+            if len(matches) != 1:
+                raise SystemExit(f"Expected exactly one writer hub sitemap entry, got {len(matches)}")
+            lastmod_raw = matches[0].findtext("sm:lastmod", default="", namespaces=namespace)
+            if not lastmod_raw:
+                raise SystemExit("Writer hub sitemap entry is missing lastmod")
+            lastmod = datetime.fromisoformat(lastmod_raw.replace("Z", "+00:00"))
+            expected = datetime.fromisoformat("2026-11-23T11:56:02+00:00")
+            if lastmod < expected:
+                raise SystemExit(f"Writer hub lastmod is stale: {lastmod.isoformat()} < {expected.isoformat()}")
+            print(f"PASS: /yazarlar-icin live sitemap lastmod={lastmod.isoformat()}")
+            PY
+
             grep -Fq '<loc>https://ilkoku.com/yeni-cikanlar</loc>' "$body" || {
               echo "Yeni Çıkanlar sitemap'te eksik" >&2
               rm -f "$body"

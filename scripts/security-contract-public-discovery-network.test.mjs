@@ -188,6 +188,42 @@ test("public catalogue hides unsupported legacy taxonomy links and bounds return
   );
 });
 
+test("GSC filtered author directory URLs stay canonical but noindex", () => {
+  const page = source("src/app/yazarlar/page.tsx");
+
+  contains(
+    page,
+    "type PublicAuthorsSearchParams = Record<",
+    "author directory accepts all URL query parameters for metadata classification",
+  );
+  contains(
+    page,
+    "string | string[] | undefined",
+    "author directory query type matches Next.js search parameter values",
+  );
+  contains(
+    page,
+    "const hasQueryParameters = Object.keys(query).length > 0;",
+    "any filter or sort parameter marks the directory URL as a variant",
+  );
+  contains(
+    page,
+    'robots: { index: !hasQueryParameters, follow: true }',
+    "only the clean author directory URL remains indexable",
+  );
+  contains(
+    page,
+    'alternates: { canonical: "/yazarlar" }',
+    "all variants retain the canonical author directory",
+  );
+  contains(
+    page,
+    "const search = query.arama?.trim().slice(0, 100) || undefined;",
+    "the existing user-facing author search behavior is preserved",
+  );
+});
+
+
 test("Ahrefs crawl cleanup: author directory omits QA-only authors without changing publication queries", () => {
   const library = source("src/features/public-discovery/library.ts");
   const list = source("src/app/yazarlar/page.tsx");

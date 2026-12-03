@@ -16,6 +16,11 @@ import { normalizeGenreLabel } from "@/lib/genre-system";
 import { publicTaxonomySlug } from "@/lib/public-taxonomy";
 import { GENRES } from "@/lib/genres";
 import { getBookIndexSoftLaunchPageContext } from "@/lib/book-index/public-access";
+import {
+  getGlobalBestsellerReadModel,
+  hasGlobalBestsellerContent,
+} from "@/lib/book-index/global-public-read-model";
+import { getTurkeyNewReleaseRows } from "@/lib/book-index/new-releases";
 import { getBookIndexLastObservedAt } from "@/lib/book-index/seo";
 import { getBookIndexInsights } from "@/lib/book-index/insights";
 import { getPublishedBookIndexInsightPages } from "@/lib/book-index/insight-pages";
@@ -258,16 +263,6 @@ const staticDiscoveryEntries: MetadataRoute.Sitemap = [
     changeFrequency: "monthly",
     priority: 0.5,
   },
-  {
-    url: `${baseUrl}/en-cok-satanlar/dunya`,
-    changeFrequency: "daily",
-    priority: 0.82,
-  },
-  {
-    url: `${baseUrl}/yeni-cikanlar`,
-    changeFrequency: "daily",
-    priority: 0.82,
-  },
 ];
 
 const staticFallbackEntries: MetadataRoute.Sitemap = dedupeSitemapEntries([
@@ -301,25 +296,24 @@ type EducationFreshnessRow = {
 };
 
 async function loadBookIndexSitemapEntries(): Promise<MetadataRoute.Sitemap> {
-  try {
-    // List only actually usable public ranking pages; do not require the
-    // separate historical full-publication gate for search discovery.
-    const context = await getBookIndexSoftLaunchPageContext(100);
-    if (context.model.turkey.availability !== "available") {
-      return [];
-    }
+  // Keep each public collection independent: a temporary source failure must
+  // not hide otherwise usable Turkey, world, or new-release pages.
+  const [turkeyResult, insightsResult, globalResult, newReleaseResult] =
+    await Promise.allSettled([
+      getBookIndexSoftLaunchPageContext(100),
+      getBookIndexInsights(50),
+      getGlobalBestsellerReadModel(100),
+      getTurkeyNewReleaseRows(500),
+    ]);
 
-    const lastModified = getBookIndexLastObservedAt(context.model) ?? undefined;
-    const insights = await getBookIndexInsights(50);
-    const insightEntries: MetadataRoute.Sitemap =
-      getPublishedBookIndexInsightPages(insights).map((page) => ({
-        url: `${baseUrl}/en-cok-satanlar/${page.slug}`,
-        ...(lastModified ? { lastModified } : {}),
-        changeFrequency: "daily" as const,
-        priority: 0.78,
-      }));
+  const entries: MetadataRoute.Sitemap = [];
 
-    return [
+  if (
+    turkeyResult.status === "fulfilled"
+    && turkeyResult.value.model.turkey.availability === "available"
+  ) {
+    const lastModified = getBookIndexLastObservedAt(turkeyResult.value.model) ?? undefined;
+    entries.push(
       {
         url: `${baseUrl}/en-cok-satanlar`,
         ...(lastModified ? { lastModified } : {}),
@@ -332,11 +326,50 @@ async function loadBookIndexSitemapEntries(): Promise<MetadataRoute.Sitemap> {
         changeFrequency: "daily",
         priority: 0.85,
       },
-      ...insightEntries,
-    ];
-  } catch {
-    return [];
+    );
+
+    if (insightsResult.status === "fulfilled") {
+      entries.push(
+        ...getPublishedBookIndexInsightPages(insightsResult.value).map((page) => ({
+          url: `${baseUrl}/en-cok-satanlar/${page.slug}`,
+          ...(lastModified ? { lastModified } : {}),
+          changeFrequency: "daily" as const,
+          priority: 0.78,
+        })),
+      );
+    }
   }
+
+  if (
+    globalResult.status === "fulfilled"
+    && hasGlobalBestsellerContent(globalResult.value)
+  ) {
+    const lastModified = globalResult.value.latestObservedAt ?? undefined;
+    entries.push({
+      url: `${baseUrl}/en-cok-satanlar/dunya`,
+      ...(lastModified ? { lastModified } : {}),
+      changeFrequency: "daily",
+      priority: 0.82,
+    });
+  }
+
+  if (newReleaseResult.status === "fulfilled" && newReleaseResult.value.length > 0) {
+    const lastModified = newReleaseResult.value.reduce<Date | null>(
+      (latest, row) =>
+        !latest || row.latestObservedAt.getTime() > latest.getTime()
+          ? row.latestObservedAt
+          : latest,
+      null,
+    ) ?? undefined;
+    entries.push({
+      url: `${baseUrl}/yeni-cikanlar`,
+      ...(lastModified ? { lastModified } : {}),
+      changeFrequency: "daily",
+      priority: 0.82,
+    });
+  }
+
+  return entries;
 }
 
 export async function buildSitemap(): Promise<MetadataRoute.Sitemap> {
@@ -455,33 +488,16 @@ export async function buildSitemap(): Promise<MetadataRoute.Sitemap> {
       }
     }
 
-    const bookIndexLastModifiedValue =
-      bookIndexEntries.find((entry) => entry.lastModified)?.lastModified;
-    const bookIndexLastModified =
-      bookIndexLastModifiedValue instanceof Date
-        ? bookIndexLastModifiedValue
-        : bookIndexLastModifiedValue
-          ? new Date(bookIndexLastModifiedValue)
-          : undefined;
-
     const liveStaticDiscoveryEntries: MetadataRoute.Sitemap =
       staticDiscoveryEntries.map((entry) => {
         const cmsLastModified = educationLastModifiedByUrl.get(entry.url);
         const configuredLastModified = entry.lastModified
           ? new Date(entry.lastModified)
           : undefined;
-        const runtimeLastModified =
-          entry.url === `${baseUrl}/yeni-cikanlar`
-            ? bookIndexLastModified
-            : undefined;
-
-        let lastModified = configuredLastModified;
-        if (cmsLastModified && (!lastModified || cmsLastModified > lastModified)) {
-          lastModified = cmsLastModified;
-        }
-        if (runtimeLastModified && (!lastModified || runtimeLastModified > lastModified)) {
-          lastModified = runtimeLastModified;
-        }
+        const lastModified =
+          cmsLastModified && (!configuredLastModified || cmsLastModified > configuredLastModified)
+            ? cmsLastModified
+            : configuredLastModified;
 
         return lastModified ? { ...entry, lastModified } : entry;
       });

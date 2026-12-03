@@ -204,9 +204,11 @@ function simulatedEdge(bug) {
     const acceptValue = accept.length === 1 ? String(accept[0]).toLowerCase() : "";
     // Accept a bare Markdown media range anywhere in one Accept line. Parameters
     // attached to text/markdown (including q=0) remain conservative HTML.
-    const wantsMarkdown = acceptValue === "text/markdown"
-      || acceptValue.includes("text/markdown,")
-      || acceptValue.endsWith("text/markdown");
+    const wantsMarkdown = bug === "qvalue"
+      ? acceptValue.includes("text/markdown")
+      : acceptValue === "text/markdown"
+        || acceptValue.includes("text/markdown,")
+        || acceptValue.endsWith("text/markdown");
     const excluded = ["cookie", "authorization", ...RSC_HEADERS]
       .filter((name) => name !== bug)
       .some((name) => name in headers);

@@ -32,7 +32,7 @@ Operation: **Add static** header `Vary` with value `Accept`. Never **Set static*
 ### 3. URL Rewrite Rule `ilkoku-root-explicit-markdown`
 
 ```
-(http.host eq "ilkoku.com" and http.request.uri.path eq "/" and http.request.uri.query eq "" and http.request.method in {"GET" "HEAD"} and not http.request.headers.truncated and len(http.request.headers["accept"]) eq 1 and http.request.headers["accept"][0] eq "text/markdown" and not has_key(http.request.headers, "cookie") and not has_key(http.request.headers, "authorization") and not has_key(http.request.headers, "rsc") and not has_key(http.request.headers, "next-router-state-tree") and not has_key(http.request.headers, "next-router-prefetch") and not has_key(http.request.headers, "next-router-segment-prefetch"))
+(http.host eq "ilkoku.com" and http.request.uri.path eq "/" and http.request.uri.query eq "" and http.request.method in {"GET" "HEAD"} and not http.request.headers.truncated and len(http.request.headers["accept"]) eq 1 and (lower(http.request.headers["accept"][0]) eq "text/markdown" or lower(http.request.headers["accept"][0]) contains "text/markdown," or ends_with(lower(http.request.headers["accept"][0]), "text/markdown")) and not has_key(http.request.headers, "cookie") and not has_key(http.request.headers, "authorization") and not has_key(http.request.headers, "rsc") and not has_key(http.request.headers, "next-router-state-tree") and not has_key(http.request.headers, "next-router-prefetch") and not has_key(http.request.headers, "next-router-segment-prefetch"))
 ```
 
 Path: rewrite to static `/agent/home.md`. Query: preserve. No redirect. Last updated 2026-11-29 23:09:11 UTC.
@@ -45,14 +45,15 @@ An earlier draft applied `[*]` to two different arrays (`headers["accept"]` and 
 
 | Request | Response |
 |---|---|
-| anonymous GET or HEAD, no query, one `Accept` line exactly `text/markdown` | Markdown |
-| any `q` parameter, including `q=0` and `q=1` | HTML |
-| mixed lists, two `Accept` lines, `*/*`, browser values, `Text/Markdown` | HTML |
+| anonymous GET or HEAD, no query, one `Accept` line containing a bare `text/markdown` media range | Markdown |
+| `text/markdown` mixed with HTML or wildcard media ranges in one line | Markdown |
+| a `q` parameter attached to `text/markdown` (including `q=0`, `q=0.5`, or `q=1`) | HTML (conservative; weighted Markdown preference is not parsed) |
+| two `Accept` lines, `*/*` without Markdown, or ordinary browser values | HTML |
 | `Cookie` or `Authorization` present | HTML |
 | non-empty query string | HTML |
 | any of `RSC`, `Next-Router-State-Tree`, `Next-Router-Prefetch`, `Next-Router-Segment-Prefetch` | never Markdown; the application answers (200, or 307 for RSC) |
 
-Weighted preference is intentionally not implemented; it would need a Worker. A client that sends a mixed list receives HTML.
+Weighted preference for the Markdown media range is intentionally not parsed; a `q` parameter attached to `text/markdown` receives HTML. A single Accept line that includes a bare `text/markdown` member is supported, even when HTML or wildcard media types are also listed. This keeps the Free-plan rule conservative without needing a Worker.
 
 Headers observed on 30 November 2026:
 

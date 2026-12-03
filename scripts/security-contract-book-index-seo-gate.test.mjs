@@ -270,10 +270,10 @@ test("Book Index public pages index usable content and keep quality-gate telemet
     "public header remains independent from the SEO publication gate",
   );
 
-  const fallbackStart = sitemap.indexOf("const staticFallbackEntries");
-  const fallbackEnd = sitemap.indexOf("type CmsSitemapRow", fallbackStart);
-  assert.ok(fallbackStart >= 0 && fallbackEnd > fallbackStart, "static fallback block must exist");
-  const fallbackBlock = sitemap.slice(fallbackStart, fallbackEnd);
+  const staticFallbackStart = sitemap.indexOf("const staticFallbackEntries");
+  const fallbackEnd = sitemap.indexOf("type CmsSitemapRow", staticFallbackStart);
+  assert.ok(staticFallbackStart >= 0 && fallbackEnd > staticFallbackStart, "static fallback block must exist");
+  const fallbackBlock = sitemap.slice(staticFallbackStart, fallbackEnd);
   notContains(
     fallbackBlock,
     "/en-cok-satanlar",

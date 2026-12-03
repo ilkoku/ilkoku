@@ -1,4 +1,4 @@
-redeploy_requested_at=2026-12-03T22:10:00+03:00
-source_main=f037a7ab9de093ef928dc66c43f89d982c0eedc8
-reason=deploy_writer_hub_sitemap_lastmod_and_ssr_link_ci
-include_merged_prs=2159,2160
+redeploy_requested_at=2026-12-04T01:30:00+03:00
+source_main=809dd0e394da65c5812f69c11c6a31ef27dd36b1
+reason=deploy_data_backed_book_index_seo_gates
+include_merged_prs=2159,2160,2161,2162

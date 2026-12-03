@@ -17,10 +17,15 @@ const description =
   "İlkOku’da keşfe açık Türkçe eseri bulunan yazarları ve yayımlanmış eser vitrinlerini keşfedin. Yazarların eser türlerini, bölüm sayılarını inceleyin.";
 const socialImage = "/og/ilkoku-social-selected-2026.webp";
 
+type PublicAuthorsSearchParams = Record<
+  string,
+  string | string[] | undefined
+> & {
+  arama?: string;
+};
+
 type PublicAuthorsPageProps = {
-  searchParams: Promise<{
-    arama?: string;
-  }>;
+  searchParams: Promise<PublicAuthorsSearchParams>;
 };
 
 export const dynamic = "force-dynamic";
@@ -29,12 +34,13 @@ export async function generateMetadata({
   searchParams,
 }: PublicAuthorsPageProps): Promise<Metadata> {
   const query = await searchParams;
+  const hasQueryParameters = Object.keys(query).length > 0;
 
   return {
     title,
     description,
     alternates: { canonical: "/yazarlar" },
-    robots: { index: !query.arama, follow: true },
+    robots: { index: !hasQueryParameters, follow: true },
     openGraph: {
       type: "website",
       locale: "tr_TR",

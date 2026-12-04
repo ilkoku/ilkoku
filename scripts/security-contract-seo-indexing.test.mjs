@@ -1219,7 +1219,12 @@ test("Power-SEO independent admin page does not reuse failing CMS SEO query", as
   assertContains(page, 'from "@/lib/power-seo-origin"', "use the shared allowlisted server-fetch origin");
   assertContains(page, "new URL(path, getPowerSeoFetchOrigin())", "audit local app pages in CI without Cloudflare runner egress");
   assertContains(originConfig, 'const ALLOWED_FETCH_ORIGINS = new Set([', "explicit request-origin allowlist");
+  const workflow = source(".github/workflows/ci.yml");
+  const playwright = source("playwright.config.mjs");
+  assertContains(playwright, 'const port = 3100', "Playwright starts Next.js on its known local port");
+  assertContains(workflow, 'POWER_SEO_FETCH_ORIGIN: "http://127.0.0.1:3100"', "CI Power-SEO fetch target matches the Playwright server");
   assertContains(originConfig, '"http://localhost:3000"', "loopback HTTP is limited to the CI app origin");
+  assertContains(originConfig, '"http://127.0.0.1:3100"', "Power-SEO accepts only the actual Playwright webServer origin");
   assertContains(originConfig, 'return ALLOWED_FETCH_ORIGINS.has(origin) ? origin : POWER_SEO_PUBLIC_ORIGIN',
     "untrusted configured origins fall back to canonical production origin");
   const adminNavigation = source("src/lib/admin-navigation.ts");

@@ -132,13 +132,32 @@ for (const scenario of [
 }
 
 test("trust footer: contact block is in SSR HTML and hydration keeps link count", async ({ page, request }) => {
-  const ssr = await request.get("/yazarlar-icin");
+  await page.route("**/api/site-content/footer-navigation", async (route) => {
+    await route.fulfill({
+      status: 200,
+      contentType: "application/json",
+      body: JSON.stringify({
+        content: {
+          platformTitle: "Platform",
+          supportTitle: "Footer hidratasyon kanıtı",
+          platform1Href: "/eserler",
+          platform1Label: "Eserler",
+          platform2Href: "/yazarlar",
+          platform2Label: "Yazarlar",
+          platform3Href: "/turler",
+          platform3Label: "Türler",
+        },
+      }),
+    });
+  });
+
+  const ssr = await request.get("/");
   expect(ssr.status()).toBe(200);
   const html = await ssr.text();
   // Count the rendered element only; the RSC flight payload repeats the class name with escaped quotes.
   expect(html.match(/<a class="site-contact-footer__email"/g)?.length ?? 0).toBe(1);
 
-  const response = await page.goto("/yazarlar-icin", { waitUntil: "domcontentloaded" });
+  const response = await page.goto("/", { waitUntil: "domcontentloaded" });
   expect(response?.status()).toBe(200);
 
   const footer = page.locator("footer.public-trust-footer");
@@ -146,11 +165,14 @@ test("trust footer: contact block is in SSR HTML and hydration keeps link count"
   const before = await links.count();
   await expect(footer.locator(".site-contact-footer__email")).toHaveCount(1);
 
-  // The hydrator waits for the footer to approach the viewport.
+  // The homepage footer hydrator fetches this controlled CMS response only
+  // when the footer approaches the viewport. Its distinctive label proves
+  // that the effect ran; the contact link count must remain stable.
   await footer.scrollIntoViewIfNeeded();
-  await page.waitForLoadState("networkidle");
+  await expect(footer.locator(".public-trust-footer__column[aria-label='Destek bağlantıları'] h3"))
+    .toHaveText("Footer hidratasyon kanıtı");
   await expect(footer.locator(".site-contact-footer__email")).toHaveCount(1);
-  expect(await links.count()).toBe(before);
+  await expect(links).toHaveCount(before);
 });
 
 for (const viewport of [{ width: 1440, height: 900 }, { width: 390, height: 844 }]) {

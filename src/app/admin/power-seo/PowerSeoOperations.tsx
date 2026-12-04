@@ -2,10 +2,12 @@ import Link from "next/link";
 import { validateSitemapUrl } from "@power-seo/sitemap";
 import { buildLinkGraph, analyzeLinkEquity, suggestLinks } from "@power-seo/links";
 import { isDestinationSafe, matchExact } from "@power-seo/redirects";
+import { getPowerSeoFetchOrigin, POWER_SEO_PUBLIC_ORIGIN } from "@/lib/power-seo-origin";
 import styles from "./PowerSeoDashboard.module.css";
 
 type Entry = { loc: string; lastmod?: string };
-const ORIGIN = "https://ilkoku.com";
+const ORIGIN = POWER_SEO_PUBLIC_ORIGIN;
+const FETCH_ORIGIN = getPowerSeoFetchOrigin();
 const PAGE_LIMIT = 4;
 const MAX_SLICES = 40;
 
@@ -18,7 +20,7 @@ const knownRedirects = [
 
 // Only read the site's existing sitemap. Never generate or publish a replacement.
 async function readSitemap(): Promise<Entry[]> {
-  const response = await fetch(ORIGIN + "/sitemap.xml", {
+  const response = await fetch(FETCH_ORIGIN + "/sitemap.xml", {
     cache: "no-store", redirect: "manual", signal: AbortSignal.timeout(8000),
     headers: { "User-Agent": "IlkOku-PowerSEO-Admin-Inventory/1.0" },
   });
@@ -63,7 +65,7 @@ async function readPublicHtml(url: string) {
   if (parsed.origin !== ORIGIN || parsed.search || parsed.hash || !/^\/[a-z0-9/-]*$/.test(parsed.pathname)) {
     throw new Error("Yalnız doğrulanmış aynı site URL'leri denetlenebilir.");
   }
-  const response = await fetch(parsed.toString(), {
+  const response = await fetch(new URL(parsed.pathname, FETCH_ORIGIN).toString(), {
     cache: "no-store", redirect: "manual", signal: AbortSignal.timeout(6500),
     headers: { "User-Agent": "IlkOku-PowerSEO-Admin-Links/1.0" },
   });
@@ -102,14 +104,14 @@ async function linkSample(entries: Entry[], slice: number) {
 async function checkRedirects() {
   return Promise.all(knownRedirects.map(async ({ from, to }) => {
     try {
-      const response = await fetch(ORIGIN + from, {
+      const response = await fetch(FETCH_ORIGIN + from, {
         method: "HEAD", cache: "no-store", redirect: "manual",
         signal: AbortSignal.timeout(5500),
         headers: { "User-Agent": "IlkOku-PowerSEO-Admin-Redirects/1.0" },
       });
       const location = response.headers.get("location") || "";
-      const resolved = location ? new URL(location, ORIGIN) : null;
-      const isExpected = matchExact(from, from) && resolved?.origin === ORIGIN && resolved.pathname === to;
+      const resolved = location ? new URL(location, FETCH_ORIGIN) : null;
+      const isExpected = matchExact(from, from) && resolved?.origin === FETCH_ORIGIN && resolved.pathname === to;
       const safe = location ? isDestinationSafe(to, location) : false;
       return { from, to, code: response.status, location, ok: response.status >= 300 && response.status < 400 && isExpected && safe, error: "" };
     } catch (e) {

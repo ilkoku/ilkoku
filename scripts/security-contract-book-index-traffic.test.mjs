@@ -23,7 +23,9 @@ test("Book Index public pages expose ranking and freshness SEO signals", () => {
   contains(seo, '"@type": "ItemList"', "ItemList schema");
   contains(seo, '"@type": "Book"', "Book schema");
   contains(seo, "numberOfItems: items.length", "schema item count");
-  contains(overview, "createBookIndexItemListSchema", "overview ranking schema");
+  contains(overview, '"@type": "ItemList"', "overview discovery ItemList schema");
+  contains(overview, 'name: "Türkiye Çok Satan Listeleri"', "overview links to the dedicated Turkey page");
+  contains(overview, 'name: "Dünya Çok Satan Listeleri"', "overview links to the dedicated global page");
   contains(turkey, "createBookIndexItemListSchema", "Turkey ranking schema");
   contains(overview, "dateModified", "overview freshness schema");
   contains(turkey, "dateModified", "Turkey freshness schema");

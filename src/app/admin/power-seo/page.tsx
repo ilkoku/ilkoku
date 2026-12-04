@@ -8,6 +8,7 @@ import { generateSerpPreview } from "@power-seo/preview";
 import { validateSchema, type SchemaObject } from "@power-seo/schema";
 import { buildTitlePrompt, buildMetaDescriptionPrompt } from "@power-seo/ai";
 import { createMetadata } from "@power-seo/meta";
+import { getPowerSeoFetchOrigin } from "@/lib/power-seo-origin";
 import { PowerSeoOperations } from "./PowerSeoOperations";
 import { FullSiteLinkAudit } from "./FullSiteLinkAudit";
 import { PowerSeoConnections } from "./PowerSeoConnections";
@@ -121,10 +122,13 @@ type AuditResult = {
 };
 
 async function inspectLivePage(path: string): Promise<AuditResult> {
+  // Keep the canonical URL fixed to the public site, but read from the local
+  // application origin in CI to avoid Cloudflare rejecting runner-originated
+  // requests. getPowerSeoFetchOrigin only permits known İlkOku/loopback origins.
   const url = new URL(path, "https://ilkoku.com");
+  const requestUrl = new URL(path, getPowerSeoFetchOrigin());
   const start = performance.now();
-  // The path is strictly same-origin and public. No user-provided host or redirect.
-  const response = await fetch(url.toString(), {
+  const response = await fetch(requestUrl.toString(), {
     cache: "no-store",
     redirect: "manual",
     signal: AbortSignal.timeout(8000),

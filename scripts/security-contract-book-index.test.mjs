@@ -762,7 +762,7 @@ test("public Turkey table preserves source rank instead of inventing an İlkOku 
 });
 
 
-test("Book Index public pages expose source-rank filters and overview keeps complete ranks 1-3", () => {
+test("Book Index public pages expose source-rank filters and overview is a distinct discovery page", () => {
   const rankTable = source("src/features/book-index/public/BookIndexRankTable.tsx");
   const view = source("src/features/book-index/public/BookIndexPublicView.tsx");
   const overview = source("src/app/en-cok-satanlar/page.tsx");
@@ -774,24 +774,34 @@ test("Book Index public pages expose source-rank filters and overview keeps comp
   contains(rankTable, "Tüm sıralar", "all-rank option");
   contains(rankTable, "setQuery(\"\")", "filter reset");
   contains(
-    rankTable,
-    "rows.filter((row) => row.rank <= maxRank)",
-    "rank-group preview keeps all rows inside the requested ranks",
-  );
-  contains(
-    view,
-    "<BookIndexRankTable rows={model.turkey.items} maxRank={3} />",
-    "overview renders complete source ranks 1 through 3",
-  );
-  contains(
     view,
     "<BookIndexRankTable rows={model.turkey.items} />",
     "Turkey page exposes the full filterable table",
   );
   contains(
+    view,
+    "Aradığın bilgiye göre doğru görünümü seç",
+    "overview explains how to choose a data view",
+  );
+  contains(
+    view,
+    "Bu endeks neyi gösterir, neyi göstermez?",
+    "overview defines data scope and limitations",
+  );
+  notContains(
+    view.slice(view.indexOf("export function BookIndexOverviewView"), view.indexOf("export function TurkeyBookIndexView")),
+    "<BookIndexRankTable",
+    "overview does not duplicate the detailed Turkey ranking table",
+  );
+  contains(
     overview,
-    "context.model.turkey.items.filter((item) => item.rank <= 3)",
-    "overview structured data matches the visible first three rank groups",
+    'name: "Türkiye Çok Satan Listeleri"',
+    "overview structured data links to the dedicated Turkey page",
+  );
+  contains(
+    overview,
+    'name: "Dünya Çok Satan Listeleri"',
+    "overview structured data links to the dedicated global page",
   );
 });
 

@@ -435,9 +435,10 @@ test("global bestseller overview links to the public world page", () => {
 
   contains(
     page,
-    "showGlobalPreview",
-    "overview explicitly enables the global card",
+    "<BookIndexOverviewView model={context.model} />",
+    "overview renders the discovery page without a preview-only switch",
   );
+  notContains(page, "showGlobalPreview", "overview no longer has a conditional global preview");
   contains(
     view,
     'href="/en-cok-satanlar/dunya"',
@@ -466,8 +467,13 @@ test("global preview copy avoids internal collector terminology", () => {
   notContains(overview, "native", "global overview card avoids English-native jargon");
   contains(
     overview,
-    "ilgili kitap satış kanallarının kendi",
-    "global overview card uses reader-facing Turkish wording",
+    "Dünyadaki listeleri incele",
+    "overview global discovery card uses reader-facing Turkish wording",
+  );
+  contains(
+    overview,
+    "uluslararası listelere geç",
+    "overview explains the global destination",
   );
   notContains(view, "collector", "public global view avoids collector terminology");
   notContains(view, "snapshot", "public global view avoids snapshot terminology");

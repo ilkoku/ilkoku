@@ -41,10 +41,8 @@ function formattedObservedAt(value: Date | null) {
 
 export function BookIndexOverviewView({
   model,
-  showGlobalPreview = false,
 }: {
   model: BookIndexPublicReadModel;
-  showGlobalPreview?: boolean;
 }) {
   const observedAt = latestObservedAt(model);
   const observedAtLabel = formattedObservedAt(observedAt);
@@ -55,12 +53,12 @@ export function BookIndexOverviewView({
       <BookIndexSectionNav current="overview" showAnalysis={false} />
       <header className={styles.hero}>
         <span className={styles.eyebrow}>İlkOku Kitap Endeksi</span>
-        <h1>En Çok Satan Kitaplar {currentYear}</h1>
+        <h1>Kitap Endeksi: Türkiye, Dünya ve Trendler {currentYear}</h1>
         <p>
-          Türkiye&apos;deki kitap satış kanallarının çok satan listelerini
-          aynı tabloda gösteriyoruz. Her kitap satış kanalının kendi sıra numarası korunur;
-          aynı kitap aynı sırada birden fazla kitap satış kanalında yer alıyorsa kanal adları
-          aynı satırda birlikte gösterilir.
+          İlkOku Kitap Endeksi, farklı kitap satış kanallarının yayımladığı listeleri
+          tek merkezde keşfetmen için bir araya getirir. Bu sayfa genel başlangıç
+          noktasıdır; ülke listeleri, yeni yayınlar ve sıralama hareketleri kendi
+          görünümlerinde ayrıntılı olarak sunulur.
         </p>
         {observedAt && observedAtLabel ? (
           <p className={styles.freshness}>
@@ -73,66 +71,57 @@ export function BookIndexOverviewView({
       <section className={`${styles.cards} ${styles.scopeCards}`} aria-label="Endeks kapsamı">
         <Link className={styles.card} href="/en-cok-satanlar/turkiye">
           <span>Türkiye Çok Satan Listeleri</span>
-          <strong>Türkiye’de en çok satan kitapları incele</strong>
-          <small>Kitap satış kanallarının kendi sıralamalarıyla tam listeyi görüntüle.</small>
+          <strong>Türkiye’deki kaynak listelerini karşılaştır</strong>
+          <small>Yerel kitap satış kanallarının yayımladığı sıralamaları incele.</small>
         </Link>
         <Link className={styles.card} href="/yeni-cikanlar">
           <span>Yeni Çıkanlar</span>
           <strong>Yeni çıkan kitapları keşfet</strong>
           <small>
-            Türkiye&apos;deki kitap satış kanallarının doğrulanmış yeni çıkan ve yeni gelen listeleri.
+            Yeni yayın ve yeni liste kayıtlarını çok satan sıralamalarından ayrı incele.
           </small>
         </Link>
-        {showGlobalPreview ? (
-          <Link className={styles.card} href="/en-cok-satanlar/dunya">
-            <span>Dünya Genelinde</span>
-            <strong>Dünyada çok satan kitaplar</strong>
-            <small>
-              Uluslararası çok satan listelerini ilgili kitap satış kanallarının kendi
-              sıralamalarıyla incele.
-            </small>
-          </Link>
-        ) : (
-          <article className={styles.card}>
-            <span>Dünya Genelinde</span>
-            <strong>Dünyada çok satan kitaplar</strong>
-            <small>
-              Uluslararası çok satan listelerini ilgili kitap satış kanallarının kendi
-              sıralamalarıyla incele.
-            </small>
-          </article>
-        )}
+        <Link className={styles.card} href="/en-cok-satanlar/dunya">
+          <span>Dünya Genelinde</span>
+          <strong>Dünyadaki listeleri incele</strong>
+          <small>
+            Farklı ülkelerdeki kaynakların yayımladığı uluslararası listelere geç.
+          </small>
+        </Link>
       </section>
 
       <BookIndexSectionNav current="overview" showPrimary={false} />
 
-      <section className={styles.section} id="turkey-preview">
-        <div className={styles.sectionHeading}>
-          <div>
-            <span className={styles.eyebrow}>Türkiye</span>
-            <h2>Güncel ilk 3 sıra</h2>
-            <p>
-              Kitap satış kanallarının 1., 2. ve 3. sıralarındaki kitapları incele.
-              Aynı kitap aynı sırada birden fazla kitap satış kanalında yer alıyorsa
-              kitap satış kanalı adları tek satırda birlikte gösterilir.
-            </p>
-          </div>
-          <Link href="/en-cok-satanlar/turkiye">Tüm sıralamayı gör →</Link>
-        </div>
-        <BookIndexRankTable rows={model.turkey.items} maxRank={3} />
-      </section>
-
-      <section className={styles.explainer} aria-labelledby="book-index-methodology">
-        <span className={styles.eyebrow}>Nasıl gösteriliyor?</span>
-        <h2 id="book-index-methodology">Kitap satış kanalı sıralamaları nasıl gösteriliyor?</h2>
+      <section className={styles.explainer} aria-labelledby="overview-how-to-use">
+        <span className={styles.eyebrow}>Başlangıç rehberi</span>
+        <h2 id="overview-how-to-use">Aradığın bilgiye göre doğru görünümü seç</h2>
         <p>
-          İlkOku yeni bir sıra veya bileşik puan üretmez. Her kitap satış kanalının
-          kendi çok satan sırası aynen korunur.
+          Türkiye görünümü, yerel kitap satış kanallarının listelerini yan yana
+          değerlendirmen içindir. Dünya görünümü, uluslararası kaynakların kendi
+          listelerine odaklanır. Yeni Çıkanlar sayfası ise yeni yayın ve yeni giriş
+          kayıtlarını ayrı bir akışta gösterir.
         </p>
         <p>
-          Aynı kitap aynı sıra numarasında birden fazla kitap satış kanalında yer alıyorsa
-          yalnızca kitap satış kanalı adları aynı satırda birleştirilir. Aynı kitap farklı
-          sıra numaralarındaysa tabloda ayrı satırlarda görünür.
+          Trend analizleri farklı sorulara cevap verir: yeni girenler listeye ilk kez
+          eklenenleri, yükselenler önceki gözleme göre sıra kazananları, birden fazla
+          listede olanlar farklı kaynaklarda birlikte görünenleri, uzun süredir
+          çok satanlar ise tarihsel gözlem aralığı bulunan kitapları öne çıkarır.
+        </p>
+      </section>
+
+      <section className={styles.explainer} aria-labelledby="overview-data-scope">
+        <span className={styles.eyebrow}>Veri kapsamı</span>
+        <h2 id="overview-data-scope">Bu endeks neyi gösterir, neyi göstermez?</h2>
+        <p>
+          Endeks, kaynakların yayımladığı kitap listelerinde görünen kitapları ve
+          bu listelerdeki konumlarını gösterir. Toplam satış adedi, ciro, pazar payı
+          veya bütün satış noktalarını kapsayan eksiksiz bir piyasa ölçümü sunmaz.
+        </p>
+        <p>
+          Bir kitabın listede görünmemesi, satış yapmadığı anlamına gelmez; yalnızca
+          incelenen kaynağın yayımladığı listede yer almadığını gösterir. Kaynaklar
+          farklı zamanlarda güncellenebildiği için her görünümdeki son veri tarihini
+          karşılaştırmanın parçası olarak değerlendirmek gerekir.
         </p>
       </section>
     </main>

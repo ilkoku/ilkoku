@@ -45,6 +45,62 @@ jobs:
         with:
           node-version: "22"
 
+      - name: Wait for the matching production deployment
+        env:
+          EXPECTED_SHA: ${{ github.sha }}
+        run: |
+          set -Eeuo pipefail
+          for attempt in $(seq 1 18); do
+            response="$(curl --silent --show-error --max-time 15 \
+              --user-agent 'IlkOku-GSC-Book-Index/1.0' \
+              --header 'Cache-Control: no-store' \
+              --header 'Pragma: no-cache' \
+              https://ilkoku.com/api/build-info || true)"
+            live_sha="$(printf '%s' "$response" | node -e 'let body=""; process.stdin.on("data", chunk => body += chunk); process.stdin.on("end", () => { try { const value = JSON.parse(body); if (typeof value.commitSha === "string" && /^[0-9a-f]{40}$/.test(value.commitSha)) process.stdout.write(value.commitSha); } catch {} });')"
+            if [[ "$live_sha" == "$EXPECTED_SHA" ]]; then
+              echo "Production commit confirmed: $EXPECTED_SHA"
+              break
+            fi
+            echo "Production deployment not matched ($attempt/18; live: ${live_sha:-unknown})."
+            if [[ "$attempt" == "18" ]]; then
+              echo "Live deployment not confirmed; refusing to inspect stale Google index data." >&2
+              exit 1
+            fi
+            sleep 15
+          done
+
+      - name: Verify live Book Index sitemap lastmod
+        run: |
+          set -Eeuo pipefail
+          sitemap="$(mktemp)"
+          trap 'rm -f "$sitemap"' EXIT
+          curl --silent --show-error --fail --max-time 25 \
+            --user-agent 'IlkOku-GSC-Book-Index/1.0' \
+            --header 'Cache-Control: no-store' \
+            --header 'Pragma: no-cache' \
+            --output "$sitemap" https://ilkoku.com/sitemap.xml
+
+          node - "$sitemap" <<'NODE'
+          const fs = require("node:fs");
+          const xml = fs.readFileSync(process.argv[2], "utf8");
+          const expectedLastmod = new Date("2026-12-04T18:38:54Z");
+          const targets = [
+            "https://ilkoku.com/en-cok-satanlar",
+            "https://ilkoku.com/en-cok-satanlar/turkiye",
+          ];
+
+          for (const target of targets) {
+            const entries = xml.split("<url>").slice(1).map((chunk) => chunk.split("</url>", 1)[0]);
+            const entry = entries.find((block) => block.includes(`<loc>${target}</loc>`));
+            const lastmod = entry?.split("<lastmod>")[1]?.split("</lastmod>")[0] ?? "";
+            const actualLastmod = new Date(lastmod);
+            if (!lastmod || Number.isNaN(actualLastmod.getTime()) || actualLastmod < expectedLastmod) {
+              throw new Error(`Unexpected live sitemap lastmod for ${target}: ${lastmod || "missing"}`);
+            }
+            console.log(`PASS: ${target} lastmod=${lastmod}`);
+          }
+          NODE
+
       - name: Validate Search Console OAuth secrets
         env:
           GSC_OAUTH_CLIENT_ID: ${{ secrets.GSC_PRODUCTION_OAUTH_CLIENT_ID }}

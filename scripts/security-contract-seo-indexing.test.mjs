@@ -2311,3 +2311,16 @@ test("Book Index sitemap freshness reflects the visible 4 December content updat
     "the Atom discovery feed inherits the same sitemap freshness values",
   );
 });
+
+test("GSC Book Index inspection waits for the live production commit and sitemap freshness", () => {
+  const workflow = source(".github/workflows/gsc-book-index-url-inspection.yml");
+  const waitIndex = workflow.indexOf("Wait for the matching production deployment");
+  const sitemapIndex = workflow.indexOf("Verify live Book Index sitemap lastmod");
+  const inspectIndex = workflow.indexOf("Inspect the two public Book Index URLs");
+
+  assert.ok(waitIndex >= 0 && sitemapIndex > waitIndex && inspectIndex > sitemapIndex,
+    "GSC inspection must wait for deployment and verify sitemap freshness before calling Google");
+  assertContains(workflow, "EXPECTED_SHA: ${{ github.sha }}", "deployment gate uses the triggering commit");
+  assertContains(workflow, "Cache-Control: no-store", "deployment and sitemap checks bypass stale caches");
+  assertContains(workflow, "2026-12-04T18:38:54", "live sitemap must contain the verified Book Index content timestamp");
+});

@@ -2274,3 +2274,40 @@ test("WebMCP registers only public read-only document tools and tolerates unsupp
     document: { modelContext: { async registerTool() { throw new Error("Preview API rejected"); } } },
   });
 });
+
+
+test("Book Index sitemap freshness reflects the visible 4 December content update", () => {
+  const freshness = source("src/lib/search-content-freshness.ts");
+  assertContains(
+    freshness,
+    'const BOOK_INDEX_OVERVIEW_CONTENT_UPDATED_AT = new Date("2026-12-04T18:38:54Z")',
+    "overview content freshness uses the verified PR #2164 commit time",
+  );
+  assertContains(
+    freshness,
+    'const BOOK_INDEX_TURKEY_CONTENT_UPDATED_AT = new Date("2026-12-04T18:38:54Z")',
+    "Turkey content freshness uses the verified PR #2164 commit time",
+  );
+  assertContains(
+    freshness,
+    '["/en-cok-satanlar", BOOK_INDEX_OVERVIEW_CONTENT_UPDATED_AT]',
+    "overview route has its own sitemap freshness entry",
+  );
+  assertContains(
+    freshness,
+    '["/en-cok-satanlar/turkiye", BOOK_INDEX_TURKEY_CONTENT_UPDATED_AT]',
+    "Turkey route has its own sitemap freshness entry",
+  );
+  const sitemap = source("src/lib/seo/sitemap-data.ts");
+  assertContains(
+    sitemap,
+    "applySearchCodeFreshness(filterSoftLaunchSitemapEntries",
+    "code-owned page freshness reaches the live sitemap output",
+  );
+  const atom = source("src/app/recent-updates.atom/route.ts");
+  assertContains(
+    atom,
+    "const sitemap = await buildSitemap()",
+    "the Atom discovery feed inherits the same sitemap freshness values",
+  );
+});

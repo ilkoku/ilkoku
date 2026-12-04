@@ -132,6 +132,25 @@ for (const scenario of [
 }
 
 test("trust footer: contact block is in SSR HTML and hydration keeps link count", async ({ page, request }) => {
+  await page.route("**/api/site-content/footer-navigation", async (route) => {
+    await route.fulfill({
+      status: 200,
+      contentType: "application/json",
+      body: JSON.stringify({
+        content: {
+          platformTitle: "Platform",
+          supportTitle: "Footer hidratasyon kanıtı",
+          platform1Href: "/eserler",
+          platform1Label: "Eserler",
+          platform2Href: "/yazarlar",
+          platform2Label: "Yazarlar",
+          platform3Href: "/turler",
+          platform3Label: "Türler",
+        },
+      }),
+    });
+  });
+
   const ssr = await request.get("/yazarlar-icin");
   expect(ssr.status()).toBe(200);
   const html = await ssr.text();
@@ -146,10 +165,11 @@ test("trust footer: contact block is in SSR HTML and hydration keeps link count"
   const before = await links.count();
   await expect(footer.locator(".site-contact-footer__email")).toHaveCount(1);
 
-  // The hydrator waits for the footer to approach the viewport. Do not wait for
-  // networkidle here: analytics and other long-lived requests can keep the page
-  // busy even after the footer has hydrated. Assert the observable DOM contract.
+  // The CMS label change is a deterministic signal that footer hydration ran.
+  // Avoid networkidle: analytics and long-lived requests can keep the page busy.
   await footer.scrollIntoViewIfNeeded();
+  await expect(footer.locator(".public-trust-footer__column[aria-label='Destek bağlantıları'] h3"))
+    .toHaveText("Footer hidratasyon kanıtı");
   await expect(footer.locator(".site-contact-footer__email")).toHaveCount(1);
   await expect(links).toHaveCount(before);
 });

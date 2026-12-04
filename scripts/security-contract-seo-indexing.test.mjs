@@ -1215,6 +1215,13 @@ test("Power-SEO full toolkit is explicitly pinned with verified lockfile entries
 
 test("Power-SEO independent admin page does not reuse failing CMS SEO query", async () => {
   const page = source("src/app/admin/power-seo/page.tsx");
+  const originConfig = source("src/lib/power-seo-origin.ts");
+  assertContains(page, 'from "@/lib/power-seo-origin"', "use the shared allowlisted server-fetch origin");
+  assertContains(page, "new URL(path, getPowerSeoFetchOrigin())", "audit local app pages in CI without Cloudflare runner egress");
+  assertContains(originConfig, 'const ALLOWED_FETCH_ORIGINS = new Set([', "explicit request-origin allowlist");
+  assertContains(originConfig, '"http://localhost:3000"', "loopback HTTP is limited to the CI app origin");
+  assertContains(originConfig, 'return ALLOWED_FETCH_ORIGINS.has(origin) ? origin : POWER_SEO_PUBLIC_ORIGIN',
+    "untrusted configured origins fall back to canonical production origin");
   const adminNavigation = source("src/lib/admin-navigation.ts");
   const adminLayout = source("src/app/admin/layout.tsx");
   const config = source("next.config.ts");
@@ -1247,6 +1254,10 @@ test("Power-SEO independent admin page does not reuse failing CMS SEO query", as
 test("Power-SEO independent operational tabs stay read-only and bounded", async () => {
   const dashboard = source("src/app/admin/power-seo/page.tsx");
   const operations = source("src/app/admin/power-seo/PowerSeoOperations.tsx");
+  assertContains(operations, 'from "@/lib/power-seo-origin"', "operations use the allowlisted fetch origin");
+  assertContains(operations, 'fetch(FETCH_ORIGIN + "/sitemap.xml"', "read the sitemap through the local or production site origin");
+  assertContains(operations, "new URL(parsed.pathname, FETCH_ORIGIN)", "fetch same-origin public HTML using only its validated path");
+  assertContains(operations, "const ORIGIN = POWER_SEO_PUBLIC_ORIGIN", "validate sitemap entries against canonical production origin");
   const css = source("src/app/admin/power-seo/PowerSeoDashboard.module.css");
   assertContains(dashboard, 'import { validateSchema, type SchemaObject } from "@power-seo/schema"', "real JSON-LD validator");
   assertContains(dashboard, '<PowerSeoOperations mode={scanMode} slice={requestedSlice} />', "bounded operations render only in site tools");

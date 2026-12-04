@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { BookIndexOverviewView } from "@/features/book-index/public/BookIndexPublicView";
 import { getBookIndexSoftLaunchPageContext } from "@/lib/book-index/public-access";
 import { getBookIndexLastObservedAt } from "@/lib/book-index/seo";
+import { getSearchCodeFreshness } from "@/lib/search-content-freshness";
 import { createPublicPageMetadata } from "@/lib/public-page-metadata";
 
 const baseUrl = "https://ilkoku.com";
@@ -31,6 +32,11 @@ export default async function BestsellersPage() {
   const context = await getBookIndexSoftLaunchPageContext(100);
   const searchIndexable = context.model.turkey.availability === "available";
   const lastObservedAt = getBookIndexLastObservedAt(context.model);
+  const pageContentUpdatedAt = getSearchCodeFreshness(`${baseUrl}${canonical}`);
+  const dateModified =
+    lastObservedAt && pageContentUpdatedAt
+      ? (lastObservedAt > pageContentUpdatedAt ? lastObservedAt : pageContentUpdatedAt)
+      : lastObservedAt ?? pageContentUpdatedAt;
   const schema = [
     {
       "@context": "https://schema.org",
@@ -40,7 +46,7 @@ export default async function BestsellersPage() {
       url: `${baseUrl}${canonical}`,
       inLanguage: "tr-TR",
       image: `${baseUrl}/en-cok-satanlar/opengraph-image`,
-      ...(lastObservedAt ? { dateModified: lastObservedAt.toISOString() } : {}),
+      ...(dateModified ? { dateModified: dateModified.toISOString() } : {}),
       mainEntity: {
         "@id": `${baseUrl}${canonical}#views`,
       },

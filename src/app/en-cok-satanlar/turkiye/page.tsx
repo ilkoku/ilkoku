@@ -6,6 +6,7 @@ import { TurkeyBookIndexView } from "@/features/book-index/public/BookIndexPubli
 import { collectBookIndexTimings, type BookIndexTiming } from "@/lib/book-index/performance-trace";
 import { getBookIndexSoftLaunchPageContext } from "@/lib/book-index/public-access";
 import { createBookIndexItemListSchema, getBookIndexLastObservedAt } from "@/lib/book-index/seo";
+import { getSearchCodeFreshness } from "@/lib/search-content-freshness";
 import { createPublicPageMetadata } from "@/lib/public-page-metadata";
 
 const baseUrl = "https://ilkoku.com";
@@ -109,6 +110,11 @@ export default async function TurkeyBestsellersPage() {
   if (context.model.turkey.availability !== "available") notFound();
 
   const lastObservedAt = getBookIndexLastObservedAt(context.model);
+  const pageContentUpdatedAt = getSearchCodeFreshness(`${baseUrl}${canonical}`);
+  const dateModified =
+    lastObservedAt && pageContentUpdatedAt
+      ? (lastObservedAt > pageContentUpdatedAt ? lastObservedAt : pageContentUpdatedAt)
+      : lastObservedAt ?? pageContentUpdatedAt;
   const itemListStart = timing ? nowMs() : 0;
   const itemList = createBookIndexItemListSchema({
     name: "Türkiye'de En Çok Satan Kitaplar",
@@ -125,7 +131,7 @@ export default async function TurkeyBestsellersPage() {
       url: `${baseUrl}${canonical}`,
       inLanguage: "tr-TR",
       image: `${baseUrl}/en-cok-satanlar/opengraph-image`,
-      ...(lastObservedAt ? { dateModified: lastObservedAt.toISOString() } : {}),
+      ...(dateModified ? { dateModified: dateModified.toISOString() } : {}),
       mainEntity: {
         "@id": `${baseUrl}${canonical}#ranking`,
       },

@@ -21,9 +21,6 @@
 .nx-home img { display: block; max-width: 100%; }
 .nx-shell { width: var(--shell); margin-inline: auto; }
 
-.nx-trust-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 1.5rem; padding: .4rem 1rem; background: var(--violet-dark); color: #fff; font-size: .85rem; }
-.nx-trust-links a { display: inline-flex; align-items: center; min-height: 2.75rem; }
-.nx-trust-links a:hover { text-decoration: underline; }
 
 .nx-header { position: relative; z-index: 40; background: var(--violet-dark); color: #fff; border-bottom: 1px solid rgba(255,255,255,.08); }
 .nx-header__inner { min-height: 74px; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 28px; }

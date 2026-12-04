@@ -90,10 +90,9 @@ jobs:
           ];
 
           for (const target of targets) {
-            const entry = [...xml.matchAll(/<url>([\\s\\S]*?)<\\/url>/g)]
-              .map((match) => match[1])
-              .find((block) => block.includes(`<loc>${target}</loc>`));
-            const lastmod = entry?.match(/<lastmod>([^<]+)<\\/lastmod>/)?.[1] ?? "";
+            const entries = xml.split("<url>").slice(1).map((chunk) => chunk.split("</url>", 1)[0]);
+            const entry = entries.find((block) => block.includes(`<loc>${target}</loc>`));
+            const lastmod = entry?.split("<lastmod>")[1]?.split("</lastmod>")[0] ?? "";
             if (!lastmod.startsWith(expectedLastmod)) {
               throw new Error(`Unexpected live sitemap lastmod for ${target}: ${lastmod || "missing"}`);
             }

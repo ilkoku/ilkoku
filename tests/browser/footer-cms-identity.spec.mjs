@@ -146,11 +146,12 @@ test("trust footer: contact block is in SSR HTML and hydration keeps link count"
   const before = await links.count();
   await expect(footer.locator(".site-contact-footer__email")).toHaveCount(1);
 
-  // The hydrator waits for the footer to approach the viewport.
+  // The hydrator waits for the footer to approach the viewport. Do not wait for
+  // networkidle here: analytics and other long-lived requests can keep the page
+  // busy even after the footer has hydrated. Assert the observable DOM contract.
   await footer.scrollIntoViewIfNeeded();
-  await page.waitForLoadState("networkidle");
   await expect(footer.locator(".site-contact-footer__email")).toHaveCount(1);
-  expect(await links.count()).toBe(before);
+  await expect(links).toHaveCount(before);
 });
 
 for (const viewport of [{ width: 1440, height: 900 }, { width: 390, height: 844 }]) {

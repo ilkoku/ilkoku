@@ -11,7 +11,7 @@ function pageTitle() {
 }
 
 const description =
-  "Türkiye ve dünyadaki kitap listelerini, yeni çıkanları ve trend analizlerini tek merkezden keşfedin. İlkOku, kaynakların yayımladığı liste konumlarını gösterir; toplam satış adedi veya pazar payı üretmez.";
+  "Türkiye ve dünya kitap listelerini, yeni çıkanları ve trendleri keşfedin. İlkOku kaynak sıralamalarını gösterir; satış adedi veya pazar payı hesaplamaz.";
 
 export const dynamic = "force-dynamic";
 

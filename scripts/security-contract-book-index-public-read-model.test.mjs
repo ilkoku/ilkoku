@@ -133,10 +133,14 @@ test("Book Index public read model stays independent from conditional sitemap pu
 test("Book Index public methodology describes source-rank comparison", () => {
   const view = source("src/features/book-index/public/BookIndexPublicView.tsx");
   const normalizedView = view.replace(/\s+/g, " ");
+  const turkeyView = normalizedView.slice(
+    normalizedView.indexOf("export function TurkeyBookIndexView"),
+    normalizedView.indexOf("function formattedTrendDate"),
+  );
 
-  contains(normalizedView, "İlkOku yeni bir sıra veya bileşik puan üretmez", "no invented public ranking");
-  contains(normalizedView, "Aynı kitap aynı sıra numarasında birden fazla kitap satış kanalında", "same-rank merge rule");
-  contains(normalizedView, "Aynı kitap farklı sıra numaralarındaysa", "different-rank separation rule");
+  contains(turkeyView, "İlkOku kitap satış kanallarının sıra numarasını değiştirmez", "Turkey page preserves source ranks");
+  contains(turkeyView, "Aynı eser aynı sırada birden fazla kitap satış kanalında görünüyorsa", "same-rank merge rule");
+  contains(turkeyView, "ayrı bir satır olarak yeniden görünür", "different-rank separation rule");
   contains(normalizedView, "kitap satış kanalı bazında tekilleştirme korunur", "internal insight operator deduplication");
   notContains(normalizedView, "en az üç bağımsız işletmeci grubunda görünmelidir", "stale public composite threshold copy");
 });

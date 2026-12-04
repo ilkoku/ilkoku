@@ -30,6 +30,11 @@ const INFORMATIONAL_HUB_EXPERT_NOTE_UPDATED_AT = new Date("2026-10-22T20:16:41Z"
 // Fixed at the code change time so sitemap lastmod remains stable across deploys.
 const SEO_INDEX_COHORT_TRUST_UPDATED_AT = new Date("2026-11-11T14:14:21Z");
 
+// PR #2164 updated the visible scope, titles and structured data on both public Book Index pages.
+// Keep sitemap/Atom lastmod tied to that real page update, not only source-data observation time.
+const BOOK_INDEX_OVERVIEW_CONTENT_UPDATED_AT = new Date("2026-12-04T18:38:54Z");
+const BOOK_INDEX_TURKEY_CONTENT_UPDATED_AT = new Date("2026-12-04T18:38:54Z");
+
 // The writer hub's server-rendered education directory added all 85 guides and 7
 // category links on 23 Nov 2026 (commit c5601504). This is a visible HTML change.
 const WRITER_HUB_DIRECTORY_UPDATED_AT = new Date("2026-11-23T11:56:02Z");
@@ -44,6 +49,8 @@ const REGISTRATION_AGREEMENT_METADATA_UPDATED_AT = new Date("2026-10-15T22:21:25
 const HOW_IT_WORKS_QUICK_START_UPDATED_AT = new Date("2026-10-12T13:20:00Z");
 
 const SEARCH_CODE_FRESHNESS_BY_PATH: ReadonlyMap<string, Date> = new Map([
+  ["/en-cok-satanlar", BOOK_INDEX_OVERVIEW_CONTENT_UPDATED_AT],
+  ["/en-cok-satanlar/turkiye", BOOK_INDEX_TURKEY_CONTENT_UPDATED_AT],
   ["/yazarlar-icin", WRITER_HUB_DIRECTORY_UPDATED_AT],
   ["/nasil-calisir", HOW_IT_WORKS_QUICK_START_UPDATED_AT],
   ["/site-haritasi", HTML_SITE_MAP_DISCOVERY_UPDATED_AT],

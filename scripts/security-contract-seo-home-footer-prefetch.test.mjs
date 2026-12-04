@@ -50,11 +50,11 @@ test("Homepage corporate and legal links appear only in the canonical shared foo
   const hydrator = readFileSync("src/components/content/PublicFooterHydrator.tsx", "utf8");
 
   assert.doesNotMatch(experience, /nx-trust-links|Kurumsal ve yasal bağlantılar/u, "Homepage must not render a second trust-link bar");
-  assert.doesNotMatch(experience, /href="\\/(hakkimizda|iletisim|yasal\\/kullanim-sartlari)"/u, "Corporate and legal links belong to the shared footer, not homepage body");
+  assert.doesNotMatch(experience, /href=["\']\/(hakkimizda|iletisim|yasal\/kullanim-sartlari)["\']/u, "Corporate and legal links belong to the shared footer, not homepage body");
   assert.match(renderer, /className="public-trust-footer"/u, "homepage uses the shared footer root");
   assert.match(renderer, /className="public-trust-footer__legal"/u, "legal links are inside shared footer bottom bar");
-  assert.match(renderer, /publicLegalLinks\\.map/u, "legal links render from the canonical footer data");
-  assert.match(hydrator, /const entries = publicLegalLinks\\.map/u, "CMS hydration updates legal links inside the footer");
+  assert.match(renderer, /publicLegalLinks\.map/u, "legal links render from the canonical footer data");
+  assert.match(hydrator, /const entries = publicLegalLinks\.map/u, "CMS hydration updates legal links inside the footer");
 
   for (const href of ["/hakkimizda", "/iletisim", "/yasal/kullanim-sartlari"]) {
     assert.ok(navigation.includes('href: "' + href + '"'), href + " remains in canonical public navigation data");

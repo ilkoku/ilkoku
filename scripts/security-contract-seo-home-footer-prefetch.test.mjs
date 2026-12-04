@@ -45,22 +45,21 @@ test("Public homepage streams exactly one real footer without duplicated fallbac
   assert.ok(experience.includes("slogan={footer?.slogan"), "Homepage CMS footer copy unchanged");
 });
 
-test("Homepage about, contact and terms links render in initial server markup and shared footer", () => {
+test("Homepage corporate and legal links appear only in the canonical shared footer", () => {
   const navigation = readFileSync("src/lib/public-site-navigation.ts", "utf8");
   const hydrator = readFileSync("src/components/content/PublicFooterHydrator.tsx", "utf8");
-  assert.match(experience, /<nav className="nx-trust-links" aria-label="Kurumsal ve yasal bağlantılar">[\s\S]*?<\/nav>/u);
-  const nextConfig = readFileSync("next.config.ts", "utf8");
-  for (const [href, label] of [
-    ["/hakkimizda", "Hakkımızda"],
-    ["/iletisim", "İletişim"],
-    ["/yasal/kullanim-sartlari", "Kullanım Şartları"],
-  ]) {
-    assert.ok(experience.includes("href=\"" + href + "\">" + label + "</Link>"), href + " must be a real Turkish homepage anchor");
-  }
-  assert.doesNotMatch(nextConfig, /source: "\/(about|contact|terms)"/u, "English trust aliases must not replace the Turkish public URL structure");
+
+  assert.doesNotMatch(experience, /nx-trust-links|Kurumsal ve yasal bağlantılar/u, "Homepage must not render a second trust-link bar");
+  assert.doesNotMatch(experience, /href="\\/(hakkimizda|iletisim|yasal\\/kullanim-sartlari)"/u, "Corporate and legal links belong to the shared footer, not homepage body");
   assert.match(renderer, /className="public-trust-footer"/u, "homepage uses the shared footer root");
   assert.match(renderer, /className="public-trust-footer__legal"/u, "legal links are inside shared footer bottom bar");
-  assert.match(renderer, /publicLegalLinks\.map/u, "all canonical legal links are rendered");
-  assert.match(hydrator, /const entries = publicLegalLinks\.map/u, "CMS hydration updates the legal links within the footer");
-  assert.doesNotMatch(navigation, /homepageTrustLinks|homepageTrustHrefs|isHomepageTrustLink/u, "homepage-only navigation branch is removed");
+  assert.match(renderer, /publicLegalLinks\\.map/u, "legal links render from the canonical footer data");
+  assert.match(hydrator, /const entries = publicLegalLinks\\.map/u, "CMS hydration updates legal links inside the footer");
+
+  for (const href of ["/hakkimizda", "/iletisim", "/yasal/kullanim-sartlari"]) {
+    assert.ok(navigation.includes('href: "' + href + '"'), href + " remains in canonical public navigation data");
+  }
+  assert.match(navigation, /publicFooterPlatformLinks/u, "about link is part of the footer platform group");
+  assert.match(navigation, /publicSupportLinks/u, "contact link is part of the footer support group");
+  assert.match(navigation, /publicLegalLinks/u, "terms link is part of the footer legal group");
 });

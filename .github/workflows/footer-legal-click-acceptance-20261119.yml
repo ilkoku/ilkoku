@@ -166,7 +166,9 @@ jobs:
                       const resp=await page.goto('https://ilkoku.com/',{waitUntil:'domcontentloaded',timeout:30000});
                       entry.pageStatus=resp.status();
                       if(entry.pageStatus!==200) throw Error('Homepage HTTP '+entry.pageStatus);
-                      const nav=page.locator('nav.nx-trust-links');
+                      // The standalone nav.nx-trust-links bar was removed on purpose (duplicate of the shared footer);
+                      // the corporate/legal links now live only in the shared footer root.
+                      const nav=page.locator('footer.public-trust-footer');
                       if(await nav.count()!==1) throw Error('Homepage trust navigation is missing or duplicated');
                       const anchor=nav.getByRole('link',{name:label,exact:true});
                       if(await anchor.count()!==1) throw Error('Expected exactly one homepage trust link, got '+await anchor.count());

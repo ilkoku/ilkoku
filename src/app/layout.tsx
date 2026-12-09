@@ -20,7 +20,6 @@ import "./site-contact-links.css";
 const baseUrl = "https://ilkoku.com";
 const officialEntityUrls = [
   ...siteSocialUrls,
-  "https://www.facebook.com/profile.php?id=61596595209136",
   "https://github.com/ilkoku",
 ];
 

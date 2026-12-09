@@ -26,6 +26,12 @@ export const siteContact = {
       href: "https://www.linkedin.com/in/ilkoku-com-58021a428/",
       handle: "İlkOku.com",
     },
+    {
+      id: "facebook",
+      label: "Facebook",
+      href: "https://www.facebook.com/profile.php?id=61596595209136",
+      handle: "İlkOku.com",
+    },
   ],
 } as const;
 

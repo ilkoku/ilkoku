@@ -10,7 +10,7 @@ type PriorityGuideIntent = {
 
 const PRIORITY_GUIDE_INTENTS: Readonly<Record<string, PriorityGuideIntent>> = {
   roman: {
-    eyebrow: "Roman yazarlığı · arama niyeti",
+    eyebrow: "Roman yazarlığı",
     question: "Roman nasıl yazılır ve uzun bir hikâye dağılmadan nasıl planlanır?",
     answer:
       "Romanı yalnız uzun bir metin olarak değil; karakter dönüşümü, ana çatışma, bölüm/sahne omurgası ve revizyon sırasıyla çalışan bir sistem olarak kur.",
@@ -27,7 +27,7 @@ const PRIORITY_GUIDE_INTENTS: Readonly<Record<string, PriorityGuideIntent>> = {
     ],
   },
   oyku: {
-    eyebrow: "Öykü yazarlığı · arama niyeti",
+    eyebrow: "Öykü yazarlığı",
     question: "Kısa öykü nasıl yazılır ve az sayfada güçlü etki nasıl kurulur?",
     answer:
       "Öyküyü küçültülmüş roman gibi değil; tek bir değişim, sınırlı zaman/mekân, seçilmiş ayrıntı ve final yankısı üzerinden yoğunlaştırılmış bir anlatı olarak kur.",
@@ -44,7 +44,7 @@ const PRIORITY_GUIDE_INTENTS: Readonly<Record<string, PriorityGuideIntent>> = {
     ],
   },
   fantastik: {
-    eyebrow: "Fantastik kurgu · arama niyeti",
+    eyebrow: "Fantastik kurgu",
     question: "Fantastik kurgu nasıl yazılır ve dünya kurma hikâyeyi boğmadan nasıl yapılır?",
     answer:
       "Dünyayı ansiklopedi gibi büyütmek yerine bir kural, o kuralın sınırı, bedeli ve karakterin seçimi üzerinden çalışan bir sistem kur.",
@@ -61,7 +61,7 @@ const PRIORITY_GUIDE_INTENTS: Readonly<Record<string, PriorityGuideIntent>> = {
     ],
   },
   "bilim-kurgu": {
-    eyebrow: "Bilim kurgu · arama niyeti",
+    eyebrow: "Bilim kurgu",
     question: "Bilim kurgu nasıl yazılır ve bilimsel fikir hikâyeye nasıl dönüştürülür?",
     answer:
       "Bir 'ya şöyle olsaydı?' varsayımını tek başına bırakma; kuralını, ilk sonucunu, ikinci sonucunu ve karakterin vermek zorunda kaldığı etik kararı zincir hâline getir.",
@@ -78,7 +78,7 @@ const PRIORITY_GUIDE_INTENTS: Readonly<Record<string, PriorityGuideIntent>> = {
     ],
   },
   distopya: {
-    eyebrow: "Distopya · arama niyeti",
+    eyebrow: "Distopya",
     question: "Distopya nasıl yazılır ve baskıcı sistem inandırıcı biçimde nasıl kurulur?",
     answer:
       "Kötü bir yönetim ilan etmek yerine sistemin hangi korku veya vaatle meşrulaştığını, gündelik hayatı hangi mekanizmalarla kontrol ettiğini ve karakteri hangi seçimlere zorladığını göster.",
@@ -95,7 +95,7 @@ const PRIORITY_GUIDE_INTENTS: Readonly<Record<string, PriorityGuideIntent>> = {
     ],
   },
   siir: {
-    eyebrow: "Şiir yazarlığı · arama niyeti",
+    eyebrow: "Şiir yazarlığı",
     question: "Şiir nasıl yazılır ve duygu açıklamadan nasıl hissettirilir?",
     answer:
       "Duyguyu isimlendirmek yerine onu taşıyacak imgeyi, kelime alanını, sesi, dize kırılmasını ve sessizliği birlikte çalıştır.",

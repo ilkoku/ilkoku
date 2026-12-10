@@ -34,7 +34,10 @@ export default async function EditorOwnershipPassportPage({
 
   if (!passport) notFound();
 
-  if (passport.work.contentRating === "adult_18") {
+  if (
+    passport.work.contentRating === "adult_18" &&
+    profile.actualRole !== "admin"
+  ) {
     const adultAccess = await getAdultContentAccess(profile.id);
     if (adultAccess.needsBirthDate) {
       redirect(`/yas-dogrulama?sonraki=${encodeURIComponent(path)}`);

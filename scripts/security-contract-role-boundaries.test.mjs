@@ -174,3 +174,18 @@ test("published CMS content cannot be archived through manager-only authority", 
     "FAQ archive boundary",
   );
 });
+
+test("admin role view does not loop through the age gate", () => {
+  const shell = source("src/components/layout/AppShell.tsx");
+  const editorPassport = source(
+    "src/app/editor/eserler/[workId]/pasaport/page.tsx",
+  );
+  const ageGate = source("src/app/yas-dogrulama/page.tsx");
+
+  // /yas-dogrulama sends the real admin straight back, so callers must
+  // decide on the stored role, not on the admin's preview role.
+  assert.ok(ageGate.includes('user.role === "admin") redirect(returnTo)'));
+  assert.ok(shell.includes('profile.actualRole !== "admin"'));
+  assert.ok(!shell.includes('if (profile.role !== "admin")'));
+  assert.ok(editorPassport.includes('profile.actualRole !== "admin"'));
+});

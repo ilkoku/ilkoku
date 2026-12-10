@@ -8,10 +8,9 @@ import { saveFirstEditorReviewDraftAction } from "../first-editor-review-state.a
 import {
   completeSecondEditorReviewAction,
 } from "../editor-workflow.actions";
-import {
-  completeFirstEditorReviewAction,
-  sendFirstEditorReviewToSecondAction,
-} from "../first-review-submit.actions";
+import { handOffFirstReviewToSecondEditorAction } from "../first-review-handoff.actions";
+import { completeFirstEditorReviewAction } from "../first-review-submit.actions";
+import { releaseEditorReviewAction } from "../review-pool.actions";
 import { saveSecondEditorReviewDraftAction } from "../second-editor-email.actions";
 import { initialEditorActionState } from "../types";
 import { EditorPassportDialog } from "./EditorPassportDialog";
@@ -57,7 +56,13 @@ export function ProfessionalReviewTools({
 
   const [secondState, secondFormAction, secondPending] =
     useActionState(
-      sendFirstEditorReviewToSecondAction,
+      handOffFirstReviewToSecondEditorAction,
+      initialEditorActionState,
+    );
+
+  const [releaseState, releaseFormAction, releasePending] =
+    useActionState(
+      releaseEditorReviewAction,
       initialEditorActionState,
     );
 
@@ -69,6 +74,7 @@ export function ProfessionalReviewTools({
   return (
     <form className="professional-review-tools">
       <input name="workId" type="hidden" value={workId} />
+      <input name="stage" type="hidden" value={stage} />
 
       <header>
         <p>Yalnızca size görünür</p>
@@ -166,9 +172,48 @@ export function ProfessionalReviewTools({
             </Button>
           </>
         )}
+
+        <Button
+          formAction={releaseFormAction}
+          formNoValidate
+          loading={releasePending}
+          onClick={(event) => {
+            if (
+              !window.confirm(
+                "Görevi bırakırsan eser editör havuzuna döner ve taslak raporun silinir. Devam edilsin mi?",
+              )
+            ) {
+              event.preventDefault();
+            }
+          }}
+          type="submit"
+          variant="ghost"
+        >
+          Görevi Bırak
+        </Button>
       </div>
 
-      {[draftState, completeState, secondState]
+      {stage === "first" ? (
+        <fieldset className="professional-review-tools__second">
+          <legend>2. editöre gönderirken</legend>
+          <label>
+            <input defaultChecked name="mode" type="radio" value="pool" />
+            <span>Genel editör havuzuna bırak</span>
+          </label>
+          <label>
+            <input name="mode" type="radio" value="external" />
+            <span>Dış editörü e-posta ile davet et</span>
+          </label>
+          <Field
+            label="Dış editör e-posta adresi (yalnız davette)"
+            name="externalEmail"
+            placeholder="editor@example.com"
+            type="email"
+          />
+        </fieldset>
+      ) : null}
+
+      {[draftState, completeState, secondState, releaseState]
         .filter((state) => state.message)
         .map((state) => (
           <p

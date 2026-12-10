@@ -55,7 +55,7 @@ function formatDate(value: Date | string) {
       ? new Date(value)
       : value;
 
-  return new Intl.DateTimeFormat("tr-TR", {
+  return new Intl.DateTimeFormat("tr-TR", { timeZone: "Europe/Istanbul",
     dateStyle: "medium",
     timeStyle: "short",
   }).format(date);

@@ -56,7 +56,7 @@ function readRuntimeState(provider: "Gtm" | "Ga4") {
 }
 
 function formatTime() {
-  return new Intl.DateTimeFormat("tr-TR", { hour: "2-digit", minute: "2-digit", second: "2-digit" }).format(new Date());
+  return new Intl.DateTimeFormat("tr-TR", { timeZone: "Europe/Istanbul", hour: "2-digit", minute: "2-digit", second: "2-digit" }).format(new Date());
 }
 
 function wait(ms: number) {

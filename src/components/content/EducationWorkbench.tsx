@@ -53,7 +53,7 @@ function statusLabel(count: number, target: number) {
 
 function formatUpdatedAt(value: string | null) {
   if (!value) return "—";
-  return new Intl.DateTimeFormat("tr-TR", { dateStyle: "short", timeStyle: "short" }).format(new Date(value));
+  return new Intl.DateTimeFormat("tr-TR", { timeZone: "Europe/Istanbul", dateStyle: "short", timeStyle: "short" }).format(new Date(value));
 }
 
 export function EducationWorkbench({

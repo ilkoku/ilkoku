@@ -16,7 +16,7 @@ type Props = {
 };
 
 function formatDate(value: string) {
-  return new Intl.DateTimeFormat("tr-TR", {
+  return new Intl.DateTimeFormat("tr-TR", { timeZone: "Europe/Istanbul",
     dateStyle: "long",
     timeStyle: "short",
   }).format(new Date(value));

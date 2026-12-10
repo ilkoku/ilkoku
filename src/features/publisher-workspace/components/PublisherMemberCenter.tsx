@@ -50,7 +50,7 @@ function formatDate(value: string) {
     return "Tarih bilinmiyor";
   }
 
-  return new Intl.DateTimeFormat("tr-TR", {
+  return new Intl.DateTimeFormat("tr-TR", { timeZone: "Europe/Istanbul",
     dateStyle: "medium",
     timeStyle: "short",
   }).format(date);

@@ -18,7 +18,35 @@ interface WriterDashboardProps {
     items: DashboardFeedbackItem[];
     unreadCount: number;
   };
+  fullName: string;
+  wordsWrittenToday: number;
   works: WorkWithChapterSummary[];
+}
+
+function istanbulHour(date = new Date()) {
+  const hour = new Intl.DateTimeFormat("en-GB", {
+    hour: "2-digit",
+    hourCycle: "h23",
+    timeZone: "Europe/Istanbul",
+  }).format(date);
+
+  return Number.parseInt(hour, 10);
+}
+
+function greetingFor(fullName: string) {
+  const hour = istanbulHour();
+  const { greetings } = dashboardContent;
+  const salutation =
+    hour >= 5 && hour < 11
+      ? greetings.morning
+      : hour >= 11 && hour < 17
+        ? greetings.day
+        : hour >= 17 && hour < 22
+          ? greetings.evening
+          : greetings.night;
+  const firstName = fullName.trim().split(/\s+/u)[0];
+
+  return firstName ? `${salutation}, ${firstName}` : salutation;
 }
 
 function formatDate(value: string | Date) {
@@ -31,6 +59,8 @@ function formatDate(value: string | Date) {
 export function WriterDashboard({
   engagement,
   feedback,
+  fullName,
+  wordsWrittenToday,
   works,
 }: WriterDashboardProps) {
   const latestWork = works[0] ?? null;
@@ -45,10 +75,9 @@ export function WriterDashboard({
     0,
   );
 
+  // Eserlerim ile aynı tanım: arşivlenmemiş her eser aktiftir.
   const activeWorkCount = works.filter(
-    (work) =>
-      work.status === "draft" ||
-      work.status === "in_review",
+    (work) => work.status !== "archived",
   ).length;
 
   const publishedWorkCount = works.filter(
@@ -57,7 +86,7 @@ export function WriterDashboard({
 
   const writingGoal = {
     current: Math.min(
-      totalWords,
+      wordsWrittenToday,
       dashboardContent.dailyGoalTarget,
     ),
     target: dashboardContent.dailyGoalTarget,
@@ -85,7 +114,7 @@ export function WriterDashboard({
     },
     {
       id: "published",
-      label: "Yayınlanan Eser",
+      label: "Yayımlanan Eser",
       value: publishedWorkCount.toLocaleString("tr-TR"),
       detail: "Herkese açık eserler",
     },
@@ -104,7 +133,7 @@ export function WriterDashboard({
               </p>
 
               <h1>
-                {dashboardContent.greeting}{" "}
+                {greetingFor(fullName)}{" "}
                 <span aria-hidden="true">👋</span>
               </h1>
             </div>

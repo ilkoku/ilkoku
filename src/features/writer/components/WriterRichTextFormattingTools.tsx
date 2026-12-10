@@ -290,6 +290,9 @@ export function WriterRichTextFormattingTools() {
         formattingRef.current,
         previousContentRef.current,
         identity.content,
+        // The caret after typing tells where an ambiguous insertion (such as
+        // Enter next to an existing line break) really happened.
+        readActiveSelection()?.end,
       );
       previousContentRef.current = identity.content;
       formattingRef.current = next;

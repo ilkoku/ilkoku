@@ -110,7 +110,7 @@ export default async function WriterCommerceWorkPage({
   }
 
   if (profile.role !== "writer") {
-    redirect("/erisim-reddedildi");
+    redirect("/erisim-reddedildi?kaynak=writer");
   }
 
   const { workId } = await params;

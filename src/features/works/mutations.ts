@@ -1,4 +1,6 @@
+import { ensureWriterDailyWordBaseline } from "@/lib/writer-daily-words";
 import { saveChapterFormatting } from "./chapter-formatting-repository";
+import { getAuthorActiveWordTotal } from "./queries";
 import { worksRepository } from "./repository";
 import {
   deliverPublicationNotifications,
@@ -225,6 +227,11 @@ export async function saveChapterDraft(
     );
   }
 
+  // Günün ilk kaydıysa, kayıttan önceki toplamı günlük hedefin başlangıcı yap.
+  await ensureWriterDailyWordBaseline(authorId, () =>
+    getAuthorActiveWordTotal(authorId),
+  );
+
   const keepsLivePublication =
     ownedChapter.status === "published" &&
     ownedChapter.publishedAt !== null;
@@ -259,6 +266,10 @@ export async function publishWork(
       "Boş bir bölüm yayımlanamaz. Bölüm metnini yazdıktan sonra tekrar dene.",
     );
   }
+
+  await ensureWriterDailyWordBaseline(authorId, () =>
+    getAuthorActiveWordTotal(authorId),
+  );
 
   await saveChapterFormatting(input.chapterId, input.formatting);
 

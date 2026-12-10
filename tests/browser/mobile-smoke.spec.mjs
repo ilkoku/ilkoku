@@ -1911,7 +1911,7 @@ test("authenticated contract mutation smoke: admin send, recipient response, own
   await page.getByRole("button", { name: "Kabul et" }).click();
 
   await expect(page).toHaveURL(new RegExp(`/sozlesmelerim/${contractId}\\?durum=accepted`));
-  await expect(page.getByText("Sözleşme kabulünüz kaydedildi.")).toBeVisible();
+  await expect(page.getByText("Sözleşme kabulün kaydedildi.")).toBeVisible();
   await expect(page.getByText("Sözleşme durumu: Kabul edildi")).toBeVisible();
 
   await useRole("admin");

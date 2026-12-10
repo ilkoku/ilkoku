@@ -23,7 +23,7 @@ export const dynamic = "force-dynamic";
 export default async function WriterPayoutHistoryPage() {
   const profile = await getCurrentProfile();
   if (!profile) redirect("/giris?sonraki=/satis-erisim/odemelerim");
-  if (profile.role !== "writer") redirect("/erisim-reddedildi");
+  if (profile.role !== "writer") redirect("/erisim-reddedildi?kaynak=writer");
 
   // Never accept authorId from a query parameter: this is writer-only data.
   const { balance, payouts } = await getWriterPayoutOverview(profile.id);

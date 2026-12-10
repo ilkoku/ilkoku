@@ -21,7 +21,7 @@ export default async function WriterTaxPaymentPage({
 }) {
   const profile = await getCurrentProfile();
   if (!profile) redirect("/giris?sonraki=%2Fsatis-erisim%2Fodeme-vergi-bilgileri");
-  if (profile.role !== "writer") redirect("/erisim-reddedildi");
+  if (profile.role !== "writer") redirect("/erisim-reddedildi?kaynak=writer");
 
   const query = await searchParams;
   const declared = await prisma.authorBillingProfile.findUnique({

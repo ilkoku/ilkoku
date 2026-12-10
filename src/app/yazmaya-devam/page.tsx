@@ -42,7 +42,7 @@ function statusLabel(status: string) {
 export default async function ContinueWritingPage({ searchParams }: ContinueWritingPageProps) {
   const profile = await getCurrentProfile();
   if (!profile) redirect("/giris?sonraki=/yazmaya-devam");
-  if (profile.role !== "writer") redirect("/erisim-reddedildi");
+  if (profile.role !== "writer") redirect("/erisim-reddedildi?kaynak=writer");
 
   const parameters = await searchParams;
 

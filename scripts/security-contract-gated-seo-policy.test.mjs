@@ -106,13 +106,14 @@ test("browser hardening is sitewide without changing auth and discovery index po
   assert.match(nextConfig, /const browserSecurityHeaders = \[/u);
   assert.match(nextConfig, /source: "\/:path\*"/u);
   assert.match(nextConfig, /headers: browserSecurityHeaders/u);
+  assert.match(nextConfig, /poweredByHeader: false/u);
 
   const expectedHeaders = [
     ['X-Content-Type-Options', 'nosniff'],
     ['Referrer-Policy', 'strict-origin-when-cross-origin'],
     ['X-Frame-Options', 'SAMEORIGIN'],
     ['Content-Security-Policy', "frame-ancestors 'self'; upgrade-insecure-requests"],
-    ['Strict-Transport-Security', 'max-age=300'],
+    ['Strict-Transport-Security', 'max-age=31536000'],
   ];
 
   for (const [key, value] of expectedHeaders) {

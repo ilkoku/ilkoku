@@ -32,7 +32,7 @@ export default async function FeedbackPage({
   }
 
   if (profile.role !== "writer") {
-    redirect("/erisim-reddedildi");
+    redirect("/erisim-reddedildi?kaynak=writer");
   }
 
   const requestedWorkId =

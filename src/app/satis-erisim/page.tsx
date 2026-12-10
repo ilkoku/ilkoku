@@ -12,7 +12,7 @@ import styles from "@/features/commerce/commerce.module.css";
 
 export const metadata: Metadata = {
   title: "Satış & Erişim | İlkOku",
-  description: "Eser erişimlerini ve satış modelini yönetin.",
+  description: "Eser erişimlerini ve satış modelini yönet.",
 };
 
 export const dynamic = "force-dynamic";
@@ -39,7 +39,7 @@ export default async function WriterCommercePage() {
   }
 
   if (profile.role !== "writer") {
-    redirect("/erisim-reddedildi");
+    redirect("/erisim-reddedildi?kaynak=writer");
   }
 
   const [works, checkoutEnabled] = await Promise.all([
@@ -148,7 +148,11 @@ export default async function WriterCommercePage() {
                     {configuration ? (
                       <>
                         <span>•</span>
-                        <span>{formatSaleStatus(configuration.status)}</span>
+                        <span>
+                          {work.status === "published"
+                            ? formatSaleStatus(configuration.status)
+                            : "Eser yayımlanınca satışa açılabilir"}
+                        </span>
                       </>
                     ) : null}
                   </div>

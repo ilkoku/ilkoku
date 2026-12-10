@@ -43,7 +43,7 @@ const workStatusLabels: Record<
   archived: "Arşivlendi",
   draft: "Taslak",
   in_review: "İncelemede",
-  published: "Yayında",
+  published: "Yayımlandı",
 };
 
 function formatDate(value: Date | string) {
@@ -462,7 +462,7 @@ export function WorksWorkspace({
                                       ? "Eser değerlendirmesi tamamlandı."
                                       : work.status === "published"
                                         ? "Yayımlanmış eserini bütün olarak editör incelemesine gönder."
-                                        : "Profesyonel editör incelemesi için önce eseri yayınla. Yayınlandıktan sonra gönder düğmesi burada açılır."}
+                                        : "Profesyonel editör incelemesi için önce eseri yayımla. Yayımlandıktan sonra gönder düğmesi burada açılır."}
                           </span>
                         </div>
 
@@ -476,7 +476,7 @@ export function WorksWorkspace({
                             </form>
                           ) : (
                             <span className="workspace-editor-review__status">
-                              Önce eseri yayınla
+                              Önce eseri yayımla
                             </span>
                           )
                         ) : work.editorReviewStatus === "completed" ? (

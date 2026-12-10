@@ -104,6 +104,21 @@ async function authorWorksWithFormatting(
   return works.map((work) => mapAuthorWork(work, formattingByChapter));
 }
 
+/** Panelde gösterilen toplamla aynı kapsamda (arşivsiz) yazarın kelime toplamı. */
+export async function getAuthorActiveWordTotal(authorId: string) {
+  const works = await worksRepository.getAuthorWorks(authorId, false);
+
+  return works.reduce(
+    (total, work) =>
+      total +
+      (work.chapters ?? []).reduce(
+        (sum, chapter) => sum + countWords(chapter.content),
+        0,
+      ),
+    0,
+  );
+}
+
 export const getAuthorWorks = cache(
   async (
     authorId: string,

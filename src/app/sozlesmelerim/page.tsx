@@ -38,7 +38,7 @@ export default async function UserContractsPage() {
           <div>
             <p>SÖZLEŞME YÖNETİMİ</p>
             <h1>Sözleşmelerim</h1>
-            <span>İlkOku yönetimi tarafından size gönderilen sözleşmeleri burada inceleyebilir ve yanıtlayabilirsiniz.</span>
+            <span>İlkOku yönetiminin sana gönderdiği sözleşmeleri burada inceleyebilir ve yanıtlayabilirsin.</span>
           </div>
           <strong>{pending.length} bekleyen</strong>
         </header>

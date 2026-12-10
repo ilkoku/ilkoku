@@ -20,7 +20,7 @@ const workStatusLabels: Record<
   archived: "Arşivlendi",
   draft: "Taslak",
   in_review: "İncelemede",
-  published: "Yayınlandı",
+  published: "Yayımlandı",
 };
 
 function workProgress(work: WorkWithChapterSummary) {

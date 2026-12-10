@@ -20,6 +20,20 @@ const segmentLabels: Record<string, string> = {
   "satis-erisim": "Satış & Erişim",
   incelemeler: "İncelemelerim",
   onerilenler: "Bana Önerilenler",
+  eserlerim: "Eserlerim",
+  "yazmaya-devam": "Yazmaya Devam",
+  gelirler: "Gelirler",
+  "geri-bildirimler": "Geri Bildirimler",
+  yayinevleri: "Yayınevleri",
+  sozlesmelerim: "Sözleşmelerim",
+  "sayfa-renkleri": "Sayfa Renkleri",
+  hesabim: "Hesabım",
+  odemelerim: "Ödemelerim",
+  kuponlar: "Kuponlar",
+  "kazanc-hesaplama": "Kazanç Hesaplama",
+  "odeme-vergi-bilgileri": "Ödeme ve Vergi Bilgileri",
+  "satici-yetkileri": "Satıcı Yetkileri",
+  pasaport: "Eser Pasaportu",
 };
 
 function formatSegment(segment: string, segmentOverrides: Record<string, string>) {

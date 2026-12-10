@@ -67,7 +67,7 @@ export default async function AuthorCouponsPage({
   }
 
   if (profile.role !== "writer") {
-    redirect("/erisim-reddedildi");
+    redirect("/erisim-reddedildi?kaynak=writer");
   }
 
   const query = await searchParams;

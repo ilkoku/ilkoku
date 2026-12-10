@@ -159,8 +159,8 @@ export function ProfessionalReviewGroupDialog({
 
             <p>
               {hasSecondReport
-                ? "Eseriniz birbirinden bağımsız iki platform editörü tarafından değerlendirilmiştir."
-                : "Eseriniz bir platform editörü tarafından değerlendirilmiştir."}
+                ? "Eserin birbirinden bağımsız iki platform editörü tarafından değerlendirilmiştir."
+                : "Eserin bir platform editörü tarafından değerlendirilmiştir."}
             </p>
           </div>
 

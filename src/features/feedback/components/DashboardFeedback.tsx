@@ -48,7 +48,7 @@ export function DashboardFeedback({
                   aria-hidden="true"
                 >
                   {item.isProfessionalGroup
-                    ? "2"
+                    ? "✦"
                     : item.editorName
                         .slice(0, 1)
                         .toLocaleUpperCase("tr")}

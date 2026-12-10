@@ -57,7 +57,7 @@ export const feedbackContent = {
   },
   empty: {
     title: "Geri Bildirim Bulunamadı",
-    description: "Henüz bir editör geri bildirimi almadınız.",
+    description: "Henüz bir editör geri bildirimi almadın.",
     filtered: "Seçtiğin filtrelerle eşleşen bir geri bildirim bulunmuyor.",
     dashboard: "Henüz editör geri bildirimi yok.",
   },

@@ -11,7 +11,7 @@ const deploymentId =
   undefined;
 
 // Browser-side hardening; keep this independent from route-specific SEO rules.
-// HSTS starts with a short lifetime and does not cover other subdomains.
+// HSTS uses a one-year lifetime and does not cover other subdomains.
 // A narrow CSP protects against framing without changing scripts, styles,
 // external payment integrations or auth form behaviour.
 const browserSecurityHeaders = [
@@ -33,7 +33,7 @@ const browserSecurityHeaders = [
   },
   {
     key: "Strict-Transport-Security",
-    value: "max-age=300",
+    value: "max-age=31536000",
   },
 ];
 
@@ -101,6 +101,8 @@ const searchExcludedRouteHeaders = [
 ];
 
 const nextConfig: NextConfig = {
+  // Do not advertise the framework in every response (X-Powered-By: Next.js).
+  poweredByHeader: false,
   ...(deploymentId ? { deploymentId } : {}),
   images: {
     qualities: [45, 60, 75],

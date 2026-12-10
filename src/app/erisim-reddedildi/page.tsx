@@ -23,6 +23,15 @@ const roleLabels: Record<string, string> = {
   writer: "Yazar",
 };
 
+const accessSourceLabels: Record<string, string> = {
+  ...roleLabels,
+  approved: "Onaylı rol",
+  contract_management: "Yönetici (sözleşme yönetimi)",
+  publisher_membership: "Yayınevi ekip üyeliği",
+  system_management: "Yönetici (sistem yönetimi)",
+  system_map: "Yönetici (sistem haritası)",
+};
+
 const statusLabels = {
   approved: "Onaylandı",
   cancelled: "İptal edildi",
@@ -53,7 +62,7 @@ export default async function AccessDeniedPage({ searchParams }: { searchParams:
       <header><p>{authContent.accessDenied.cardEyebrow}</p><h2 id="access-denied-title">Rol erişimi doğrulanamadı</h2><span>Hesabınız ve son rol başvurunuz aşağıda gösteriliyor.</span></header>
       <dl className="access-denied__details">
         <div><dt>Mevcut rol</dt><dd>{currentRole ? roleLabels[currentRole] : "Oturum yok"}</dd></div>
-        <div><dt>Erişilmeye çalışılan rol</dt><dd>{kaynak ? roleLabels[kaynak] || kaynak : "Belirtilmedi"}</dd></div>
+        <div><dt>Erişilmeye çalışılan rol</dt><dd>{kaynak ? accessSourceLabels[kaynak] ?? "Bilinmeyen rol" : "Belirtilmedi"}</dd></div>
         <div><dt>Son başvuru</dt><dd>{request ? roleLabels[request.requestedRole] : "Başvuru yok"}</dd></div>
         <div><dt>Başvuru durumu</dt><dd data-status={request?.status}>{request ? statusLabels[request.status] : "—"}</dd></div>
         <div><dt>Başvuru tarihi</dt><dd>{formatDate(request?.createdAt ?? null)}</dd></div>

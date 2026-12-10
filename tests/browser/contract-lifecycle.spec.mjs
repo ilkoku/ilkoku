@@ -118,7 +118,7 @@ test("disposable contract E2E: send, secure reminder, daily dedupe, rejection, r
     await page.locator('input[name="responseConfirmed"]').check();
     await page.getByRole("button", { name: "Reddet" }).click();
     await expect(page).toHaveURL(new RegExp(`/sozlesmelerim/${rejectedId}\\?durum=rejected$`));
-    await expect(page.getByText("Sözleşme ret kararınız kaydedildi.")).toBeVisible();
+    await expect(page.getByText("Sözleşme ret kararın kaydedildi.")).toBeVisible();
     await expect(page.getByText("Sözleşme durumu: Reddedildi")).toBeVisible();
     await expect(page.getByRole("button", { name: "Kabul et" })).toHaveCount(0);
 

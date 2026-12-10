@@ -7,6 +7,7 @@ import "@/features/dashboard/dashboard.css";
 import { getCurrentProfile } from "@/features/auth/profile";
 import { getAuthorWorks } from "@/features/works/queries";
 import { getDashboardFeedback } from "@/features/feedback/queries/feedback.queries";
+import { getWriterDailyWordsForWorks } from "@/features/dashboard/daily-words";
 import { getWriterEngagementPreview } from "@/lib/writer-engagement";
 
 export const metadata: Metadata = {
@@ -24,7 +25,7 @@ export default async function WriterPage() {
   }
 
   if (profile.role !== "writer") {
-    redirect("/erisim-reddedildi");
+    redirect("/erisim-reddedildi?kaynak=writer");
   }
 
   const [works, feedback, engagement] = await Promise.all([
@@ -33,11 +34,18 @@ export default async function WriterPage() {
     getWriterEngagementPreview(profile.id),
   ]);
 
+  const wordsWrittenToday = await getWriterDailyWordsForWorks(
+    profile.id,
+    works,
+  );
+
   return (
     <AppShell profile={profile}>
       <WriterDashboard
         engagement={engagement}
         feedback={feedback}
+        fullName={profile.fullName}
+        wordsWrittenToday={wordsWrittenToday}
         works={works}
       />
     </AppShell>

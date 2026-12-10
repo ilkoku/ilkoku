@@ -26,7 +26,7 @@ export default async function AuthorOwnershipPassportPage({
   }
 
   if (profile.role !== "writer") {
-    redirect("/erisim-reddedildi");
+    redirect("/erisim-reddedildi?kaynak=writer");
   }
 
   const { workId } = await params;

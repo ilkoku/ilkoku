@@ -19,7 +19,7 @@ const initials = (name: string) =>
     .toLocaleUpperCase("tr-TR");
 
 const formatDate = (value: string) =>
-  new Intl.DateTimeFormat("tr-TR", { dateStyle: "medium" }).format(new Date(value));
+  new Intl.DateTimeFormat("tr-TR", { timeZone: "Europe/Istanbul", dateStyle: "medium" }).format(new Date(value));
 
 const formatMoney = (value: string | null) => {
   if (!value) return null;

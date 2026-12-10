@@ -137,6 +137,15 @@ function normalizeFontSizes(fontSizes: ChapterInlineFontSize[], contentLength: n
   return normalized.slice(0, INLINE_FONT_SIZE_LIMIT);
 }
 
+// An empty line keeps a format only as a fresh list item (after Enter in a
+// list), so the next typed text continues the list.
+function paragraphRangeCanHoldFormat(
+  range: ChapterParagraphRange,
+  paragraph: Pick<ChapterParagraphFormat, "list">,
+) {
+  return range.end > range.start || paragraph.list !== "none";
+}
+
 function normalizeParagraphs(paragraphs: ChapterParagraphFormat[], content: string) {
   const byStart = new Map<number, ChapterParagraphFormat>();
   for (const paragraph of paragraphs) {
@@ -150,7 +159,7 @@ function normalizeParagraphs(paragraphs: ChapterParagraphFormat[], content: stri
     }
 
     const range = paragraphRangeAt(content, paragraph.start);
-    if (!range || range.end <= range.start) continue;
+    if (!range || !paragraphRangeCanHoldFormat(range, paragraph)) continue;
     const normalized = { ...paragraph, start: range.start, end: range.end };
     if (isDefaultParagraphFormat(normalized)) byStart.delete(range.start);
     else byStart.set(range.start, normalized);
@@ -487,49 +496,113 @@ export function adjustFormattingForContentChange(
   formatting: ChapterFormatting,
   previousContent: string,
   nextContent: string,
+  caretAfterEdit?: number,
 ) {
   if (previousContent === nextContent) {
     return { ...formatting, contentLength: nextContent.length };
   }
 
-  const prefix = commonPrefixLength(previousContent, nextContent);
-  const suffix = commonSuffixLength(previousContent, nextContent, prefix);
+  let prefix = commonPrefixLength(previousContent, nextContent);
+  let suffix = commonSuffixLength(previousContent, nextContent, prefix);
+  // A pure insertion next to identical characters is ambiguous: a diff puts
+  // it as far right as possible. Pressing Enter at the end of a line, for
+  // example, looks like a line break added after the existing one. When the
+  // editor reports where the caret ended up, place the insertion there.
+  if (
+    typeof caretAfterEdit === "number" &&
+    previousContent.length - suffix === prefix &&
+    nextContent.length > previousContent.length
+  ) {
+    const insertedLength = nextContent.length - previousContent.length;
+    const caretStart = caretAfterEdit - insertedLength;
+    let leftmost = prefix;
+    while (
+      leftmost > 0 &&
+      previousContent[leftmost - 1] ===
+        nextContent[leftmost - 1 + insertedLength]
+    ) {
+      leftmost -= 1;
+    }
+    if (caretStart >= leftmost && caretStart < prefix) {
+      suffix += prefix - caretStart;
+      prefix = caretStart;
+    }
+  }
   const previousEditEnd = previousContent.length - suffix;
   const nextEditEnd = nextContent.length - suffix;
   const delta = nextContent.length - previousContent.length;
 
+  // Map a range start/end across the edit. Text typed strictly inside a range
+  // joins it; text typed at its edges stays outside, as in common editors.
+  // Only the part of a range that was actually deleted disappears.
+  const mapStart = (position: number) => {
+    if (position < prefix) return position;
+    if (position >= previousEditEnd) return position + delta;
+    return nextEditEnd;
+  };
+  const mapEnd = (position: number) => {
+    if (position <= prefix) return position;
+    if (position > previousEditEnd) return position + delta;
+    return prefix;
+  };
+
   const marks = formatting.marks.flatMap((mark): ChapterInlineMark[] => {
-    if (mark.end <= prefix) return [{ ...mark }];
-    if (mark.start >= previousEditEnd) {
-      return [{ ...mark, start: mark.start + delta, end: mark.end + delta }];
-    }
-    return [];
+    const start = mapStart(mark.start);
+    const end = mapEnd(mark.end);
+    return end > start ? [{ ...mark, start, end }] : [];
   });
 
   const fontSizes = formatting.fontSizes.flatMap((item): ChapterInlineFontSize[] => {
-    if (item.end <= prefix) return [{ ...item }];
-    if (item.start >= previousEditEnd) {
-      return [{ ...item, start: item.start + delta, end: item.end + delta }];
-    }
-    return [];
+    const start = mapStart(item.start);
+    const end = mapEnd(item.end);
+    return end > start ? [{ ...item, start, end }] : [];
   });
 
+  const oldEdited = previousContent.slice(prefix, previousEditEnd);
+  const newEdited = nextContent.slice(prefix, nextEditEnd);
   const paragraphs = formatting.paragraphs.flatMap(
     (paragraph): ChapterParagraphFormat[] => {
       let anchor: number;
-      if (paragraph.end <= prefix) anchor = paragraph.start;
-      else if (paragraph.start >= previousEditEnd) anchor = paragraph.start + delta;
-      else {
-        const oldEdited = previousContent.slice(prefix, previousEditEnd);
-        const newEdited = nextContent.slice(prefix, nextEditEnd);
-        if (oldEdited.includes("\n") || newEdited.includes("\n")) return [];
-        anchor = Math.min(paragraph.start, prefix);
+      if (paragraph.end < prefix) anchor = paragraph.start;
+      else if (paragraph.start > previousEditEnd) anchor = paragraph.start + delta;
+      else if (paragraph.start <= prefix) {
+        // The edit begins inside this paragraph: it keeps its format. When
+        // Enter splits it, the new paragraphs continue a list, and a paragraph
+        // split in the middle keeps its style on both halves. A heading that
+        // ends with Enter is followed by an ordinary paragraph.
+        if (oldEdited.includes("\n") && paragraph.end > prefix) {
+          // A deleted line break merged this paragraph with the next ones.
+          anchor = paragraph.start;
+        } else if (newEdited.includes("\n")) {
+          // Enter on an empty list item ends the list there.
+          if (paragraph.end === paragraph.start && paragraph.list !== "none" && !newEdited.replace(/\n/gu, "")) {
+            return [];
+          }
+          const continues = paragraph.list !== "none" || prefix < paragraph.end;
+          const created: ChapterParagraphFormat[] = [];
+          let cursor = paragraph.start;
+          const limit = continues ? paragraph.end + delta : prefix;
+          while (cursor <= limit && cursor <= nextContent.length) {
+            const range = paragraphRangeAt(nextContent, cursor);
+            if (!range) break;
+            created.push({ ...paragraph, start: range.start, end: range.end });
+            if (range.end >= nextContent.length) break;
+            cursor = range.end + 1;
+          }
+          return created.filter((item) => paragraphRangeCanHoldFormat(item, item));
+        } else {
+          anchor = paragraph.start;
+        }
+      } else {
+        // The paragraph began inside replaced text; it merged into the
+        // paragraph where the edit started and that one's format wins.
+        return [];
       }
       const range = paragraphRangeAt(
         nextContent,
         Math.max(0, Math.min(anchor, nextContent.length)),
       );
-      if (!range || range.end <= range.start) return [];
+      if (!range || !paragraphRangeCanHoldFormat(range, paragraph)) return [];
       return [{ ...paragraph, start: range.start, end: range.end }];
     },
   );

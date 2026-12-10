@@ -1299,12 +1299,6 @@ function NewWorkFlowInstance({
                             draft.chapterTitle
                           }
                         </span>
-
-                        <small>
-                          {
-                            saveStatus
-                          }
-                        </small>
                       </div>
                     </div>
 
@@ -1696,7 +1690,11 @@ function NewWorkFlowInstance({
                         autoFocus
                       />
 
-                      <p className="writer-subtitle">
+                      {/* Sayfalı katman bu metni görünür kopyasıyla gösterir; ekran okuyucu iki kez okumasın. */}
+                      <p
+                        className="writer-subtitle"
+                        aria-hidden="true"
+                      >
                         {
                           writerContent
                             .editor

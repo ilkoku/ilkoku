@@ -788,10 +788,24 @@ test("Book Index public pages expose source-rank filters and overview is a disti
     "Bu endeks neyi gösterir, neyi göstermez?",
     "overview defines data scope and limitations",
   );
-  notContains(
-    view.slice(view.indexOf("export function BookIndexOverviewView"), view.indexOf("export function TurkeyBookIndexView")),
-    "<BookIndexRankTable",
-    "overview does not duplicate the detailed Turkey ranking table",
+  const overviewView = view.slice(
+    view.indexOf("export function BookIndexOverviewView"),
+    view.indexOf("export function TurkeyBookIndexView"),
+  );
+  contains(
+    overviewView,
+    '<section className={styles.section} id="turkey-preview">',
+    "overview restores a dedicated Turkey top-three preview",
+  );
+  contains(
+    overviewView,
+    '<BookIndexRankTable rows={model.turkey.items} maxRank={3} />',
+    "overview displays the live native first three ranks only",
+  );
+  contains(
+    overviewView,
+    'href="/en-cok-satanlar/turkiye">Tüm sıralamayı gör',
+    "overview links to the complete Turkey ranking",
   );
   contains(
     overview,

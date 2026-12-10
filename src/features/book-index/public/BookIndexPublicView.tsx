@@ -92,6 +92,22 @@ export function BookIndexOverviewView({
 
       <BookIndexSectionNav current="overview" showPrimary={false} />
 
+      <section className={styles.section} id="turkey-preview">
+        <div className={styles.sectionHeading}>
+          <div>
+            <span className={styles.eyebrow}>Türkiye</span>
+            <h2>Güncel ilk 3 sıra</h2>
+            <p>
+              Kitap satış kanallarının 1., 2. ve 3. sıralarındaki kitapları incele.
+              Aynı kitap aynı sırada birden fazla kitap satış kanalında yer alıyorsa
+              kitap satış kanalı adları tek satırda birlikte gösterilir.
+            </p>
+          </div>
+          <Link href="/en-cok-satanlar/turkiye">Tüm sıralamayı gör →</Link>
+        </div>
+        <BookIndexRankTable rows={model.turkey.items} maxRank={3} />
+      </section>
+
       <section className={styles.explainer} aria-labelledby="overview-how-to-use">
         <span className={styles.eyebrow}>Başlangıç rehberi</span>
         <h2 id="overview-how-to-use">Aradığın bilgiye göre doğru görünümü seç</h2>

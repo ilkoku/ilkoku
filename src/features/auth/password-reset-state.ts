@@ -1,5 +1,10 @@
 import "server-only";
 
+import { headers } from "next/headers";
+import {
+  consumePasswordResetAllowance,
+  requestIpFromHeaders,
+} from "@/lib/auth/login-throttle";
 import { prisma } from "@/lib/prisma";
 
 const PASSWORD_RESET_TTL_MS = 60 * 60 * 1000;
@@ -35,10 +40,29 @@ function availableUser(user: LockedResetUserRow | null) {
   );
 }
 
+async function currentRequestIp() {
+  try {
+    return requestIpFromHeaders(await headers());
+  } catch {
+    return null;
+  }
+}
+
 export async function issuePasswordReset(input: {
   email: string;
   tokenHash: string;
 }) {
+  // Deneme sınırı aşıldıysa e-posta gönderilmez; çağıran yine aynı başarı
+  // mesajını gösterir (hesap var mı yok mu anlaşılmasın).
+  const allowed = await consumePasswordResetAllowance({
+    email: input.email,
+    ipAddress: await currentRequestIp(),
+  });
+
+  if (!allowed) {
+    return null;
+  }
+
   return prisma.$transaction(async (transaction) => {
     const users = await transaction.$queryRaw<LockedResetUserRow[]>`
       SELECT id, email, fullName, status, isBanned, deletedAt

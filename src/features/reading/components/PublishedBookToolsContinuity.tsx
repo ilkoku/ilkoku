@@ -183,7 +183,14 @@ export function PublishedBookToolsContinuity({
     if (isCompact) return;
     try {
       const saved = window.localStorage.getItem(storageKey);
-      if (!saved) return;
+      if (!saved) {
+        // Default to the lower left so the box does not cover the book's
+        // view and contents buttons at the top of the reader.
+        const frame = window.requestAnimationFrame(() => {
+          setPosition({ x: 18, y: Math.max(150, window.innerHeight - 170) });
+        });
+        return () => window.cancelAnimationFrame(frame);
+      }
       const parsed = JSON.parse(saved) as { x?: unknown; y?: unknown };
       if (typeof parsed.x !== "number" || typeof parsed.y !== "number") return;
       const frame = window.requestAnimationFrame(() => {

@@ -7,6 +7,7 @@ import { sendAuthorEditorStatusEmail } from "@/lib/email/editor-emails";
 import { prisma } from "@/lib/prisma";
 import type { Prisma } from "@/generated/prisma/client";
 import type { EditorActionState } from "./types";
+import { notifyFavoriteReadersOfEditorReview } from "./reader-favorite-editor-notifications";
 
 function value(formData: FormData, key: string) {
   return String(formData.get(key) ?? "").trim();
@@ -367,6 +368,13 @@ export async function completeSecondEditorReviewAction(
           type: "editor_review",
           userId: assignment.work.authorId,
         },
+      });
+
+      await notifyFavoriteReadersOfEditorReview(transaction, {
+        authorId: assignment.work.authorId,
+        stage: "completed",
+        workId: assignment.work.id,
+        workTitle: assignment.work.title,
       });
 
       return {

@@ -12,6 +12,7 @@ import { getCurrentUser } from "@/lib/auth/current-user";
 import { prisma } from "@/lib/prisma";
 import { getSiteUrl } from "@/lib/site-url";
 import { completedPublishedWorkWhere } from "./eligibility";
+import { notifyFavoriteReadersOfEditorReview } from "./reader-favorite-editor-notifications";
 import {
   completeFirstEditorReviewStateAction,
   saveFirstEditorReviewDraftAction,
@@ -237,6 +238,13 @@ export async function claimProfessionalReviewAction(
           type: "editor_review",
           userId: work.authorId,
         },
+      });
+
+      await notifyFavoriteReadersOfEditorReview(transaction, {
+        authorId: work.authorId,
+        stage: "started",
+        workId: work.id,
+        workTitle: work.title,
       });
 
       return true;

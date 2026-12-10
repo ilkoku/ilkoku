@@ -26,6 +26,7 @@ import "@/features/writer/writer-sidebar-regressions.css";
 import "@/features/writer/writer-book-trash.css";
 import "@/features/writer/writer-classification-stats.css";
 import "@/features/writer/writer-mobile-regressions.css";
+import "@/features/writer/writer-editor-viewport-fit.css";
 
 export default function WriterDashboardLayout({
   children,

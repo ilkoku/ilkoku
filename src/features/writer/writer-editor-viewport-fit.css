@@ -1,0 +1,98 @@
+/* Yazı editörü ekran sığdırma katmanı.
+ * Yalnızca editör ekranını (.writer-screen) kapsar; geniş masaüstü (82rem üstü) düzenine dokunmaz.
+ * Diğer writer-*.css dosyalarından sonra import edilmelidir.
+ */
+
+/* Orta genişlik (768–1312 px): sabit yükseklikli grid, içerik sığmadığında
+ * satırları küçültüp araç çubuğunu, kitap yapısını ve istatistikleri üst üste bindiriyordu
+ * (alt kısım overflow:hidden ile kesiliyordu). Bu aralıkta ekran tek kaydırma yüzeyi olur. */
+@media (min-width: 48rem) and (max-width: 82rem) {
+  .writer-screen:not(.writer-screen--focus) {
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior-y: contain;
+  }
+
+  .writer-screen:not(.writer-screen--focus) > * {
+    flex-shrink: 0;
+  }
+
+  .writer-screen:not(.writer-screen--focus) .writer-editor-layout {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    overflow: visible;
+  }
+
+  .writer-screen:not(.writer-screen--focus) .writer-chapters {
+    flex: 0 0 13.5rem;
+  }
+
+  .writer-screen:not(.writer-screen--focus) .writer-editor-layout > .writer-canvas {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+
+  .writer-screen:not(.writer-screen--focus) .writer-editor-layout > .writer-footer {
+    flex: 1 0 100%;
+  }
+
+  /* Araç şeritleri yatay taşıp sağdaki düğmeleri (Yazım Denetimi, Sıfırla) gizlemesin. */
+  .writer-screen .writer-editing-tools,
+  .writer-screen .writer-rich-formatting-tools,
+  .writer-screen .writer-text-commands {
+    flex-wrap: wrap;
+    overflow: visible;
+  }
+}
+
+/* Mobil: yazma alanı ilk ekrana gelsin, kayıt durumu görünsün, dokunma hedefleri büyüsün. */
+@media (max-width: 47.99rem) {
+  /* Grid satırları sabit yükseklikte araç şeritlerini 0 px'e indiriyordu; telefonda da
+   * ekran tek sütunluk kaydırma yüzeyi olur. (form. öneki: writer-flow.css sonra yüklense de kazansın.) */
+  form.writer-screen {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .writer-screen > * {
+    flex-shrink: 0;
+  }
+
+  /* Kayıt durumu telefonda da görünür kalmalı; yazar ne zaman kaydedildiğini bilmeli. */
+  .writer-screen .writer-toolbar__session {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-width: 0;
+  }
+
+  .writer-screen .writer-save-status {
+    display: flex;
+    font-size: 0.72rem;
+    white-space: nowrap;
+  }
+
+  /* Araç şeritleri tek satırda yatay kayar; dört satıra yayılıp metni ekranın altına itmez. */
+  .writer-screen .writer-editing-tools,
+  .writer-screen .writer-rich-formatting-tools,
+  .writer-screen .writer-text-commands {
+    flex-wrap: nowrap;
+  }
+
+  .writer-screen .writer-context-bar button,
+  .writer-screen .writer-context-bar select {
+    min-height: 2.75rem;
+  }
+
+  .writer-screen .writer-context-bar button:not(.focus-mode-toggle) {
+    min-width: 2.75rem;
+  }
+
+  /* Metin, kitap yapısı listesinden önce gelir. Bölüm listesi metnin altında kalır. */
+  .writer-screen .writer-editor-layout > .writer-canvas {
+    order: -1;
+  }
+}

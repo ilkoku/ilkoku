@@ -31,7 +31,12 @@ export async function AppShell({
   children,
   profile,
 }: AppShellProps) {
-  if (profile.role !== "admin") {
+  /*
+   * Admin rol görünümünde profile.role görünüm rolüdür (örn. writer).
+   * Yaş kapısı gerçek role bakmalı: /yas-dogrulama admini geri
+   * gönderdiği için aksi halde sonsuz yönlendirme döngüsü oluşur.
+   */
+  if (profile.actualRole !== "admin") {
     const adultAccess = await getAdultContentAccess(profile.id);
     if (adultAccess.needsBirthDate) {
       const navigation = await getRoleNavigation(profile);

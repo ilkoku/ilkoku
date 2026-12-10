@@ -10,6 +10,7 @@ import {
   useState,
   type CSSProperties,
   type PointerEvent as ReactPointerEvent,
+  type TouchEvent as ReactTouchEvent,
   type SyntheticEvent,
 } from "react";
 
@@ -38,6 +39,16 @@ import {
   readerTextPages,
   sourceOffsetForPagePoint,
 } from "../reader-a5-reflow";
+import {
+  AUTHOR_PAGE_PREFERENCES,
+  parseReaderPreferences,
+  READER_BOOK_FONT_FAMILY,
+  READER_FONT_SIZES,
+  READER_PREFERENCES_STORAGE_KEY,
+  readerFontSizePx,
+  readerLineHeightRatio,
+  type ReaderPreferences,
+} from "../reader-preferences";
 import { usePublishedBookTools } from "./PublishedBookToolsContinuity";
 import styles from "./PublishedManuscriptViewport.module.css";
 
@@ -54,12 +65,21 @@ const A5_PAGE_HEIGHT_PX = 793.7;
 const READER_BODY_FONT_SIZE_PX = 14.67; // 11 pt at 96 CSS pixels/inch
 const READER_BODY_LINE_HEIGHT_PX = READER_BODY_FONT_SIZE_PX * 1.15;
 
+type PaperSize = { width: number; height: number };
+const A5_PAPER: PaperSize = { width: A5_PAGE_WIDTH_PX, height: A5_PAGE_HEIGHT_PX };
+// On phones one sheet is laid out at the screen's own size (scale 1), so the
+// chosen type size is the size the reader actually sees.
+const NARROW_PAPER_MIN_WIDTH = 280;
+const NARROW_PAPER_MIN_HEIGHT = 460;
+const NARROW_PAPER_CHROME_HEIGHT = 250;
+
 function canonicalBodyBox(
   box: { left: number; top: number; width: number; height: number },
   publication: PublicationLayoutSnapshot,
+  paper: PaperSize = A5_PAPER,
 ) {
-  const widthScale = A5_PAGE_WIDTH_PX / publication.page.width;
-  const heightScale = A5_PAGE_HEIGHT_PX / publication.page.height;
+  const widthScale = paper.width / publication.page.width;
+  const heightScale = paper.height / publication.page.height;
   const top = box.top * heightScale;
   // Use all of the available A5 body down to the footer. Earlier large
   // manuscript pages may contain more text, but their immutable pageEnds
@@ -69,7 +89,7 @@ function canonicalBodyBox(
     left: box.left * widthScale,
     top,
     width: box.width * widthScale,
-    height: Math.max(1, A5_PAGE_HEIGHT_PX - top - bodyBottomMargin),
+    height: Math.max(1, paper.height - top - bodyBottomMargin),
   };
 }
 
@@ -267,8 +287,28 @@ export function PublishedManuscriptViewport({
   const currentFormatting = currentBookItem
     ? (currentBookItem.type === "chapter" ? (currentBookItem.formatting ?? null) : null)
     : formatting;
+  // Reader display preferences; the author's preview keeps the author's page.
+  const [storedPreferences, setStoredPreferences] = useState<ReaderPreferences | null>(null);
+  const preferences = readerModesEnabled
+    ? (storedPreferences ?? parseReaderPreferences(null))
+    : AUTHOR_PAGE_PREFERENCES;
+  const [narrowPaper, setNarrowPaper] = useState<PaperSize | null>(null);
+  const sheet = readerModesEnabled && narrowPaper ? narrowPaper : A5_PAPER;
+  const bodyFontSize = preferences.typeface === "author" && preferences.fontSizeStep === 0
+    ? READER_BODY_FONT_SIZE_PX
+    : readerFontSizePx(preferences);
+  const bodyLineHeight = preferences.typeface === "author" && preferences.fontSizeStep === 0
+    ? READER_BODY_LINE_HEIGHT_PX
+    : bodyFontSize * readerLineHeightRatio(preferences);
+  const bookTypesetting = preferences.typeface === "book";
+  const bodyFontFamily = (font: PublicationFont) =>
+    bookTypesetting ? READER_BOOK_FONT_FAMILY : fontFamilies[font];
   const paginationKey = [
     currentItemId,
+    preferences.typeface,
+    bodyFontSize,
+    sheet.width,
+    sheet.height,
     content.length,
     JSON.stringify(currentFormatting?.paragraphs ?? []),
     layout.pageEnds.join(","),
@@ -296,14 +336,16 @@ export function PublishedManuscriptViewport({
     let frame = 0;
     const measure = () => {
       if (cancelled) return;
-      const fontFamily = fontFamilies[layout.typography.font];
       const ends = measureReaderA5PageEnds({
         content,
-        firstBody: canonicalBodyBox(layout.page.firstBody, layout),
-        continuationBody: canonicalBodyBox(layout.page.continuationBody, layout),
-        fontFamily,
+        firstBody: canonicalBodyBox(layout.page.firstBody, layout, sheet),
+        continuationBody: canonicalBodyBox(layout.page.continuationBody, layout, sheet),
+        fontFamily: bodyFontFamily(layout.typography.font),
+        fontSize: bodyFontSize,
         formatting: currentFormatting,
+        justify: bookTypesetting,
         letterSpacing: layout.typography.letterSpacing,
+        lineHeight: bodyLineHeight,
       });
       if (cancelled || !ends) return;
       const changed = ends.length !== layout.pageEnds.length ||
@@ -317,6 +359,8 @@ export function PublishedManuscriptViewport({
       cancelled = true;
       if (frame) window.cancelAnimationFrame(frame);
     };
+  // paginationKey covers the preferences and paper used by the measurement.
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [content, currentFormatting, isContentsItem, layout, paginationKey, readerModesEnabled]);
   const initialIndex = () => {
     if (startAtLastPage) return Math.max(0, pages.length - 1);
@@ -359,6 +403,61 @@ export function PublishedManuscriptViewport({
     return () => window.cancelAnimationFrame(frame);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [initialBookPage, startAtLastPage, bookPageStart, content, pages]);
+
+  useEffect(() => {
+    if (!readerModesEnabled) return;
+    let frame = 0;
+    try {
+      const saved = parseReaderPreferences(
+        window.localStorage.getItem(READER_PREFERENCES_STORAGE_KEY),
+      );
+      frame = window.requestAnimationFrame(() => setStoredPreferences(saved));
+    } catch {
+      // Without storage the default book preferences stay in use.
+    }
+    return () => {
+      if (frame) window.cancelAnimationFrame(frame);
+    };
+  }, [readerModesEnabled]);
+
+  function updatePreferences(patch: Partial<ReaderPreferences>) {
+    const next = { ...preferences, ...patch };
+    setStoredPreferences(next);
+    try {
+      window.localStorage.setItem(READER_PREFERENCES_STORAGE_KEY, JSON.stringify(next));
+    } catch {
+      // The choice remains available during this session.
+    }
+  }
+
+  // Phones: size the sheet to the screen so text is not shrunk below reading size.
+  useEffect(() => {
+    if (!readerModesEnabled) return;
+    let frame = 0;
+    const update = () => {
+      const stage = stageRef.current;
+      if (!stage || !isNarrow) {
+        setNarrowPaper(null);
+        return;
+      }
+      const width = Math.round(Math.max(NARROW_PAPER_MIN_WIDTH, Math.min(A5_PAGE_WIDTH_PX, stage.clientWidth - 8)));
+      const height = Math.round(Math.max(
+        NARROW_PAPER_MIN_HEIGHT,
+        Math.min(A5_PAGE_HEIGHT_PX, window.innerHeight - NARROW_PAPER_CHROME_HEIGHT),
+      ));
+      setNarrowPaper((current) =>
+        current && current.width === width && Math.abs(current.height - height) < 80
+          ? current
+          : { width, height },
+      );
+    };
+    frame = window.requestAnimationFrame(update);
+    window.addEventListener("resize", update);
+    return () => {
+      window.cancelAnimationFrame(frame);
+      window.removeEventListener("resize", update);
+    };
+  }, [isNarrow, readerModesEnabled]);
 
   function chooseMode(next: BookDisplayMode) {
     setDisplayMode(next);
@@ -447,8 +546,8 @@ export function PublishedManuscriptViewport({
   const measureScale = useCallback(() => {
     const stage = stageRef.current;
     if (!stage) return;
-    const referenceWidth = A5_PAGE_WIDTH_PX;
-    const referenceHeight = A5_PAGE_HEIGHT_PX;
+    const referenceWidth = sheet.width;
+    const referenceHeight = sheet.height;
     const availableWidth = Math.max(1, stage.clientWidth - 8);
     const availableHeight = Math.max(540, window.innerHeight - 180);
     // Facing sheets share a spine; reserve no artificial gap between them.
@@ -460,7 +559,7 @@ export function PublishedManuscriptViewport({
       availableHeight / naturalHeight,
     );
     setScale(Math.max(0.2, nextScale));
-  }, [layout.page.width, layout.page.height, readerModesEnabled, spreadMode, visiblePages]);
+  }, [sheet.height, sheet.width, readerModesEnabled, spreadMode]);
 
   useEffect(() => {
     const stage = stageRef.current;
@@ -596,6 +695,26 @@ export function PublishedManuscriptViewport({
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [readerModesEnabled, activeTool, atFirstVisiblePage, atLastVisiblePage, globalPageNumber, spreadMode]);
 
+  // Phones: swipe left/right to turn the page, unless a reading tool is active.
+  const swipeStartRef = useRef<{ x: number; y: number } | null>(null);
+  function handleSwipeStart(event: ReactTouchEvent<HTMLDivElement>) {
+    const touch = event.touches[0];
+    swipeStartRef.current = readerModesEnabled && !activeTool && event.touches.length === 1 && touch
+      ? { x: touch.clientX, y: touch.clientY }
+      : null;
+  }
+  function handleSwipeEnd(event: ReactTouchEvent<HTMLDivElement>) {
+    const start = swipeStartRef.current;
+    swipeStartRef.current = null;
+    const touch = event.changedTouches[0];
+    if (!start || !touch || activeTool) return;
+    const dx = touch.clientX - start.x;
+    const dy = touch.clientY - start.y;
+    if (Math.abs(dx) < 48 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+    if (dx < 0 && !atLastVisiblePage) goNext();
+    else if (dx > 0 && !atFirstVisiblePage) goPrevious();
+  }
+
   function handleTextSelectionEnd(
     event: ReactPointerEvent<HTMLDivElement>,
     page: BookPage,
@@ -697,8 +816,8 @@ export function PublishedManuscriptViewport({
   function paper(page: BookPage | null, slot: number) {
     const inCurrentItem = page?.itemId === currentItemId;
     const pageLayout = page?.layout ?? layout;
-    const renderWidth = A5_PAGE_WIDTH_PX * scale;
-    const renderHeight = A5_PAGE_HEIGHT_PX * scale;
+    const renderWidth = sheet.width * scale;
+    const renderHeight = sheet.height * scale;
     if (!page) {
       return (
         <div aria-hidden="true" className={styles.blankFrame} key={`blank-${slot}`}
@@ -710,8 +829,9 @@ export function PublishedManuscriptViewport({
         ? pageLayout.page.firstBody
         : pageLayout.page.continuationBody,
       pageLayout,
+      sheet,
     );
-    const fontFamily = fontFamilies[pageLayout.typography.font];
+    const fontFamily = bodyFontFamily(pageLayout.typography.font);
     const headerTop = Math.max(24, bodyBox.top - 118);
     const headerHeight = Math.max(0, bodyBox.top - headerTop - 10);
     // Publication subtitles are platform editor instructions, not authored book text.
@@ -821,8 +941,8 @@ export function PublishedManuscriptViewport({
       const position = clamp01(
         (sourceOffset - page.pageStart) / Math.max(1, page.pageEnd - page.pageStart),
       );
-      const relativeTop = bodyBox.top / A5_PAGE_HEIGHT_PX;
-      const relativeHeight = bodyBox.height / A5_PAGE_HEIGHT_PX;
+      const relativeTop = bodyBox.top / sheet.height;
+      const relativeHeight = bodyBox.height / sheet.height;
       return [{
         annotation,
         x: point.x,
@@ -848,8 +968,8 @@ export function PublishedManuscriptViewport({
           onDragStart={blockInteraction}
           onPointerUp={(event) => handlePagePoint(event, page)}
           style={{
-            width: `${A5_PAGE_WIDTH_PX}px`,
-            height: `${A5_PAGE_HEIGHT_PX}px`,
+            width: `${sheet.width}px`,
+            height: `${sheet.height}px`,
             transform: `scale(${scale})`,
           }}
         >
@@ -879,8 +999,11 @@ export function PublishedManuscriptViewport({
                 width: `${bodyBox.width}px`,
                 height: `${bodyBox.height}px`,
                 fontFamily,
-                fontSize: `${READER_BODY_FONT_SIZE_PX}px`,
-                lineHeight: `${READER_BODY_LINE_HEIGHT_PX}px`,
+                fontSize: `${bodyFontSize}px`,
+                lineHeight: `${bodyLineHeight}px`,
+                // Book typesetting: justified, hyphenated Turkish lines.
+                textAlign: bookTypesetting ? "justify" : undefined,
+                hyphens: bookTypesetting ? "auto" : undefined,
                 letterSpacing: `${pageLayout.typography.letterSpacing}px`,
               }}
             >
@@ -964,6 +1087,8 @@ export function PublishedManuscriptViewport({
       data-publication-page-count={savedPages.length}
       data-reader-page-count={pages.length}
       data-reader-reflow={usesReaderReflow ? "true" : "false"}
+      data-reader-theme={readerModesEnabled ? preferences.theme : undefined}
+      data-reader-typeface={readerModesEnabled ? preferences.typeface : undefined}
     >
       {readerModesEnabled ? <nav aria-label="Kitap görünümü ve bölümler" className={styles.bookToolbar}>
         <div aria-label="Okuma görünümü" className={styles.modeOptions} role="group">
@@ -974,13 +1099,40 @@ export function PublishedManuscriptViewport({
             Tek Sayfa
           </button>
         </div>
+        <details className={styles.readerSettings}>
+          <summary>
+            <span aria-hidden="true">Aa</span> Okuma ayarları
+          </summary>
+          <div className={styles.readerSettingsPanel}>
+            <div aria-label="Yazı görünümü" className={styles.settingsRow} role="group">
+              <span>Yazı</span>
+              <button aria-pressed={preferences.typeface === "book"} onClick={() => updatePreferences({ typeface: "book" })} type="button">Kitap</button>
+              <button aria-pressed={preferences.typeface === "author"} onClick={() => updatePreferences({ typeface: "author" })} type="button">Yazarın sayfası</button>
+            </div>
+            <div aria-label="Yazı boyutu" className={styles.settingsRow} role="group">
+              <span>Boyut</span>
+              <button aria-label="Yazıyı küçült" disabled={preferences.fontSizeStep <= 0} onClick={() => updatePreferences({ fontSizeStep: preferences.fontSizeStep - 1 })} type="button">A−</button>
+              <output aria-live="polite">{preferences.fontSizeStep + 1} / {READER_FONT_SIZES.length}</output>
+              <button aria-label="Yazıyı büyüt" disabled={preferences.fontSizeStep >= READER_FONT_SIZES.length - 1} onClick={() => updatePreferences({ fontSizeStep: preferences.fontSizeStep + 1 })} type="button">A+</button>
+            </div>
+            <div aria-label="Sayfa rengi" className={styles.settingsRow} role="group">
+              <span>Tema</span>
+              <button aria-pressed={preferences.theme === "light"} onClick={() => updatePreferences({ theme: "light" })} type="button">Açık</button>
+              <button aria-pressed={preferences.theme === "sepia"} onClick={() => updatePreferences({ theme: "sepia" })} type="button">Sepya</button>
+              <button aria-pressed={preferences.theme === "dark"} onClick={() => updatePreferences({ theme: "dark" })} type="button">Karanlık</button>
+            </div>
+          </div>
+        </details>
         <div className={styles.bookLinks}>
           {coverHref ? <button onClick={() => router.push(coverHref)} type="button">Kapak</button> : null}
           {contentsHref ? <button onClick={() => router.push(contentsHref)} type="button">İçindekiler</button> : null}
         </div>
       </nav> : null}
       <div aria-label={spreadMode ? "Açık kitap" : "Tek kitap sayfası"}
-        className={styles.stage} ref={stageRef}>
+        className={styles.stage}
+        onTouchEnd={handleSwipeEnd}
+        onTouchStart={handleSwipeStart}
+        ref={stageRef}>
         <div className={spreadMode ? styles.spread : styles.singlePage} data-page-spread={spreadMode ? "facing" : "single"}>
           {visiblePages.map((page, slot) => paper(page, slot))}
         </div>

@@ -95,6 +95,7 @@ function canonicalBodyBox(
 
 const watermarkCopies = Array.from({ length: 12 }, (_, index) => index);
 const BOOK_MODE_STORAGE_KEY = "ilkoku:published-book-display-mode:v1";
+const LAST_POSITION_STORAGE_PREFIX = "ilkoku:reader-last-position:v1:";
 type BookDisplayMode = "book" | "single";
 
 type BookPage = {
@@ -397,12 +398,68 @@ export function PublishedManuscriptViewport({
     };
   }, [readerModesEnabled]);
 
+  // Where the reader is, as a source offset: it survives re-pagination when
+  // the type size, typeface or screen changes, and is remembered per book so
+  // reopening the same section continues from the last page read.
+  const lastPositionKey = readerModesEnabled && workSlug
+    ? `${LAST_POSITION_STORAGE_PREFIX}${identity}:${workSlug}`
+    : null;
+  const routeKey = `${currentItemId}|${initialBookPage ?? ""}|${startAtLastPage ? "son" : ""}|${content.length}`;
+  const routeKeyRef = useRef<string | null>(null);
+  const readingOffsetRef = useRef<number | null>(null);
+  const pagesSeenRef = useRef(pages);
+
   useEffect(() => {
     // A route can change the physical page without remounting this component.
-    const frame = window.requestAnimationFrame(() => setPageIndex(initialIndex()));
+    const frame = window.requestAnimationFrame(() => {
+      if (routeKeyRef.current === routeKey && readingOffsetRef.current !== null) {
+        setPageIndex(findReaderPageForOffset(pages, readingOffsetRef.current));
+        return;
+      }
+      routeKeyRef.current = routeKey;
+      let index = initialIndex();
+      let offset = pages[index]?.start ?? 0;
+      if (lastPositionKey && initialBookPage === null && !startAtLastPage) {
+        try {
+          const saved = JSON.parse(window.localStorage.getItem(lastPositionKey) ?? "null") as
+            { itemId?: unknown; offset?: unknown } | null;
+          if (saved?.itemId === currentItemId && typeof saved.offset === "number") {
+            index = findReaderPageForOffset(pages, saved.offset);
+            // Keep the exact place: these may still be the author's pages
+            // until the reader's own pagination has been measured.
+            offset = saved.offset;
+          }
+        } catch {
+          // Without a readable saved place the section opens at its start.
+        }
+      }
+      readingOffsetRef.current = offset;
+      setPageIndex(index);
+    });
     return () => window.cancelAnimationFrame(frame);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [initialBookPage, startAtLastPage, bookPageStart, content, pages]);
+  }, [routeKey, bookPageStart, pages]);
+
+  useEffect(() => {
+    // A re-pagination is handled above; only real page turns move the place.
+    if (pagesSeenRef.current !== pages) {
+      pagesSeenRef.current = pages;
+      return;
+    }
+    if (routeKeyRef.current !== routeKey) return;
+    const offset = pages[pageIndex]?.start;
+    if (typeof offset !== "number") return;
+    readingOffsetRef.current = offset;
+    if (!lastPositionKey) return;
+    try {
+      window.localStorage.setItem(
+        lastPositionKey,
+        JSON.stringify({ itemId: currentItemId, offset }),
+      );
+    } catch {
+      // The place is still kept while this page stays open.
+    }
+  }, [currentItemId, lastPositionKey, pageIndex, pages, routeKey]);
 
   useEffect(() => {
     if (!readerModesEnabled) return;
@@ -539,6 +596,9 @@ export function PublishedManuscriptViewport({
   const visibleCurrentIndices = visiblePages
     .filter((page): page is BookPage => page !== null && page.itemId === currentItemId)
     .map((page) => page.localIndex);
+  const currentPublishedPage = bookPages.find(
+    (page) => page.itemId === currentItemId && page.localIndex === pageIndex,
+  )?.publishedGlobalNumber ?? null;
   const activeChapterProgress = Math.round(
     ((Math.max(pageIndex, ...visibleCurrentIndices) + 1) / Math.max(1, pages.length)) * 100,
   );
@@ -1060,10 +1120,11 @@ export function PublishedManuscriptViewport({
               <span key={copy}>{identity} · İlkOku güvenli okuma</span>
             ))}
           </div>
+          {/* A printed book shows only the folio; totals live in the status bar. */}
           <span aria-hidden="true" className={styles.pageNumber}>
             {inCurrentItem && usesReaderReflow
-              ? `${page.localIndex + 1} / ${pages.length}`
-              : `${page.globalNumber} / ${globalPageTotal}`}
+              ? page.localIndex + 1
+              : page.globalNumber}
           </span>
         </article>
         {!inCurrentItem && (
@@ -1150,13 +1211,17 @@ export function PublishedManuscriptViewport({
         </button>
         <div aria-live="polite" className={styles.status}>
           <strong>{usesReaderReflow
-            ? `${spreadMode
+            ? `Bölümde ${spreadMode
               ? visiblePages.filter((page): page is BookPage => page !== null && page.itemId === currentItemId)
                 .map((page) => page.localIndex + 1).join("–")
-              : pageIndex + 1} / ${pages.length} (bölüm)`
-            : `${spreadMode
+              : pageIndex + 1} / ${pages.length}`
+            : `Sayfa ${spreadMode
               ? visiblePages.filter((page): page is BookPage => page !== null).map((page) => page.globalNumber).join("–")
               : globalPageNumber} / ${globalPageTotal}`}</strong>
+          {usesReaderReflow && currentPublishedPage ? (
+            // Same numbering as the contents page and the book's page list.
+            <small>Kitap s. {currentPublishedPage}{bookTotalPages ? ` / ${bookTotalPages}` : ""}</small>
+          ) : null}
         </div>
         <button disabled={atLastVisiblePage}
           onClick={goNext} type="button">

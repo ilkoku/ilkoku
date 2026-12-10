@@ -24,7 +24,7 @@ export default async function WriterPage() {
   }
 
   if (profile.role !== "writer") {
-    redirect("/erisim-reddedildi");
+    redirect("/erisim-reddedildi?kaynak=writer");
   }
 
   const [works, feedback, engagement] = await Promise.all([

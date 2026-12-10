@@ -23,7 +23,7 @@ export default async function WorksPage() {
   }
 
   if (profile.role !== "writer") {
-    redirect("/erisim-reddedildi");
+    redirect("/erisim-reddedildi?kaynak=writer");
   }
 
   const workspaceWorks = await getAuthorWorkspaceWorks(profile.id);

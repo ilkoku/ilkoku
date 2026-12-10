@@ -39,7 +39,7 @@ export default async function WriterCommercePage() {
   }
 
   if (profile.role !== "writer") {
-    redirect("/erisim-reddedildi");
+    redirect("/erisim-reddedildi?kaynak=writer");
   }
 
   const [works, checkoutEnabled] = await Promise.all([

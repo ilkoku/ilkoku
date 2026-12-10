@@ -20,7 +20,7 @@ export default async function WriterPageColorsPage() {
   }
 
   if (profile.role !== "writer") {
-    redirect("/erisim-reddedildi");
+    redirect("/erisim-reddedildi?kaynak=writer");
   }
 
   return (

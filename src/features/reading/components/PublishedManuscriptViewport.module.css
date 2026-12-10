@@ -534,9 +534,14 @@
   bottom: 16px;
   left: 50%;
   z-index: 3;
-  color: var(--reader-ink-faint);
-  font: 400 10.24px/1 "Courier New", Courier, monospace;
+  color: var(--reader-ink-muted);
+  font: 400 12px/1 Georgia, "Times New Roman", serif;
+  font-variant-numeric: oldstyle-nums;
   transform: translateX(-50%);
+}
+
+.shell[data-reader-typeface="author"] .pageNumber {
+  font: 400 11px/1 "Courier New", Courier, monospace;
 }
 
 .controls {

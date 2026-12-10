@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 
@@ -11,6 +12,12 @@ import "@/features/showcase/book-showcase.css";
 import "./live-book-cover.css";
 
 const MAX_RETURN_PATH_LENGTH = 1500;
+
+export const metadata: Metadata = {
+  title: "Kitap Kapağı | İlkOku",
+  description: "Yazarın yayınladığı kitabın ön kapağı.",
+  robots: { index: false, follow: false },
+};
 
 export const dynamic = "force-dynamic";
 
@@ -73,7 +80,7 @@ export default async function LiveBookCoverPage({
     >
       <div className="live-book-cover__toolbar">
         <Link href={bookInfoHref}>← Eser bilgilerine dön</Link>
-        <span>Numarasız ön kapak</span>
+        <span>Ön kapak</span>
       </div>
 
       <section className="live-book-cover__stage">

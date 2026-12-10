@@ -216,3 +216,18 @@ test("reader exposes size, theme and typeface settings, phone-sized sheets and s
   assert.ok(css.includes('.shell[data-reader-theme="dark"]'), "dark page theme");
   assert.ok(css.includes('.shell[data-reader-theme="sepia"]'), "sepia page theme");
 });
+
+test("reader keeps a book's place, folio and page numbering consistent", () => {
+  const viewport = source("src/features/reading/components/PublishedManuscriptViewport.tsx");
+  const showcase = source("src/features/showcase/components/BookShowcase.tsx");
+  const cover = source("src/app/oku/[slug]/kapak/page.tsx");
+  const tools = source("src/features/reading/components/PublishedBookToolsContinuity.tsx");
+  assert.ok(viewport.includes('LAST_POSITION_STORAGE_PREFIX = "ilkoku:reader-last-position:v1:"'), "last place is remembered per book");
+  assert.ok(viewport.includes("readingOffsetRef"), "re-pagination keeps the reading place");
+  assert.ok(viewport.includes("Kitap s. {currentPublishedPage}"), "status shows the contents-page numbering");
+  assert.ok(!viewport.includes("(bölüm)`"), "old section-only status label is gone");
+  assert.ok(showcase.includes("publishedPageRanges"), "book page lists real published page ranges");
+  assert.ok(cover.includes('title: "Kitap Kapağı | İlkOku"'), "cover tab has its own title");
+  assert.ok(!cover.includes("Numarasız ön kapak"), "cover toolbar avoids technical wording");
+  assert.ok(tools.includes("window.innerHeight - 170"), "tools box starts below the book toolbar");
+});

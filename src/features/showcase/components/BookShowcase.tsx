@@ -137,6 +137,19 @@ export function BookShowcase({
   } = getEstimatedBookPageRanges(work.chapters);
   const displayedTotalPages =
     work.publicationBook?.totalPages ?? estimatedTotalPages;
+  // A published book has real author pages: list each chapter on the same
+  // page numbers as the book's contents page, not a word-count estimate.
+  const publishedPageRanges = new Map<string, { startPage: number; endPage: number }>();
+  if (work.publicationBook) {
+    let pageCursor = 0;
+    for (const item of work.publicationBook.items) {
+      const startPage = pageCursor + 1;
+      pageCursor += item.layout.pageEnds.length;
+      if (item.type === "chapter") {
+        publishedPageRanges.set(item.chapterId, { startPage, endPage: pageCursor });
+      }
+    }
+  }
 
   return (
     <div className="showcase-page">
@@ -455,14 +468,16 @@ export function BookShowcase({
                     const readingMinutes = readable
                       ? estimateReadingMinutes(chapter.content)
                       : null;
+                    const publishedRange = publishedPageRanges.get(chapter.id);
                     const pageRange =
                       readable && !(paidAccessActive && !hasPaidAccess)
-                        ? estimatedPageRanges.get(chapter.id)
+                        ? publishedRange ?? estimatedPageRanges.get(chapter.id)
                         : null;
+                    const pagePrefix = publishedRange ? "kitap s." : "tahmini kitap s.";
                     const pageLabel = pageRange
                       ? pageRange.startPage === pageRange.endPage
-                        ? `tahmini kitap s. ${pageRange.startPage}`
-                        : `tahmini kitap s. ${pageRange.startPage}–${pageRange.endPage}`
+                        ? `${pagePrefix} ${pageRange.startPage}`
+                        : `${pagePrefix} ${pageRange.startPage}–${pageRange.endPage}`
                       : null;
                     const chapterHref = readable
                       ? index === 0 && !readingProgress && startHref

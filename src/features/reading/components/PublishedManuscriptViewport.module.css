@@ -303,6 +303,32 @@
   white-space: pre-wrap;
 }
 
+/* One block per author line, mirroring the writer's live formatting layer:
+   an empty line still takes one line of height, as in pre-wrap text. */
+.pageLine {
+  position: relative;
+  display: block;
+  min-height: 1.15em;
+  min-height: 1lh;
+}
+
+.pageLine[data-paragraph-style="quote"] {
+  color: color-mix(in srgb, currentColor 82%, transparent);
+}
+
+/* Sits in the list item's hanging indent (READER_LIST_HANG in reader-a5-reflow.ts). */
+.listMarker {
+  position: absolute;
+  left: 0;
+  width: 1.7em;
+  font-style: normal;
+  font-weight: 700;
+  opacity: 0.72;
+  text-align: right;
+  white-space: nowrap;
+  user-select: none;
+}
+
 .contentsLink {
   color: #74551b;
   cursor: pointer;

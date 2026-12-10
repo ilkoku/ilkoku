@@ -33,6 +33,8 @@ import { READING_PAGE_PROGRESS_EVENT } from "../reading-display-mode";
 import {
   findReaderPageForOffset,
   measureReaderA5PageEnds,
+  readerParagraphBlocks,
+  readerParagraphBoxStyle,
   readerTextPages,
   sourceOffsetForPagePoint,
 } from "../reader-a5-reflow";
@@ -176,11 +178,32 @@ function buildPageSegments({
   return segments;
 }
 
-function textOffsetWithin(element: HTMLElement, node: Node, offset: number) {
-  const range = document.createRange();
-  range.selectNodeContents(element);
-  range.setEnd(node, offset);
-  return range.toString().length;
+// Page text is laid out as one block per author line, so the DOM no longer
+// holds the line breaks. Resolve a selection point to its source offset via
+// the data-source-start of the text span it falls in (or the next one).
+function sourceOffsetWithin(element: HTMLElement, node: Node, offset: number) {
+  const spans = Array.from(
+    element.querySelectorAll<HTMLElement>("[data-source-start]"),
+  );
+  const owner = (node.nodeType === Node.TEXT_NODE ? node.parentElement : node as Element)
+    ?.closest<HTMLElement>("[data-source-start]");
+  if (owner && element.contains(owner)) {
+    const range = document.createRange();
+    range.selectNodeContents(owner);
+    range.setEnd(node, offset);
+    return Number(owner.dataset.sourceStart) + range.toString().length;
+  }
+  const point = document.createRange();
+  point.setStart(node, offset);
+  for (const span of spans) {
+    const spanRange = document.createRange();
+    spanRange.selectNodeContents(span);
+    if (point.compareBoundaryPoints(Range.START_TO_START, spanRange) <= 0) {
+      return Number(span.dataset.sourceStart);
+    }
+  }
+  const last = spans.at(-1);
+  return last ? Number(last.dataset.sourceEnd) : 0;
 }
 
 export function PublishedManuscriptViewport({
@@ -240,9 +263,14 @@ export function PublishedManuscriptViewport({
     (item) => item.structureItemId === currentItemId &&
       item.type === "special" && item.kind === "toc",
   ) ?? false;
+  const currentBookItem = bookItems?.find((item) => item.structureItemId === currentItemId);
+  const currentFormatting = currentBookItem
+    ? (currentBookItem.type === "chapter" ? (currentBookItem.formatting ?? null) : null)
+    : formatting;
   const paginationKey = [
     currentItemId,
     content.length,
+    JSON.stringify(currentFormatting?.paragraphs ?? []),
     layout.pageEnds.join(","),
     layout.typography.font,
     layout.typography.letterSpacing,
@@ -274,6 +302,7 @@ export function PublishedManuscriptViewport({
         firstBody: canonicalBodyBox(layout.page.firstBody, layout),
         continuationBody: canonicalBodyBox(layout.page.continuationBody, layout),
         fontFamily,
+        formatting: currentFormatting,
         letterSpacing: layout.typography.letterSpacing,
       });
       if (cancelled || !ends) return;
@@ -288,7 +317,7 @@ export function PublishedManuscriptViewport({
       cancelled = true;
       if (frame) window.cancelAnimationFrame(frame);
     };
-  }, [content, isContentsItem, layout, paginationKey, readerModesEnabled]);
+  }, [content, currentFormatting, isContentsItem, layout, paginationKey, readerModesEnabled]);
   const initialIndex = () => {
     if (startAtLastPage) return Math.max(0, pages.length - 1);
     const publishedIndex = typeof initialBookPage === "number"
@@ -584,10 +613,10 @@ export function PublishedManuscriptViewport({
         tools.setStatus("İşaretlemek için yalnızca kitap metni içinden seçim yap.");
         return;
       }
-      const localStart = textOffsetWithin(element, range.startContainer, range.startOffset);
-      const localEnd = textOffsetWithin(element, range.endContainer, range.endOffset);
-      const startOffset = page.pageStart + Math.min(localStart, localEnd);
-      const endOffset = page.pageStart + Math.max(localStart, localEnd);
+      const sourceStart = sourceOffsetWithin(element, range.startContainer, range.startOffset);
+      const sourceEnd = sourceOffsetWithin(element, range.endContainer, range.endOffset);
+      const startOffset = Math.min(sourceStart, sourceEnd);
+      const endOffset = Math.max(sourceStart, sourceEnd);
       const selectedText = page.content.slice(startOffset, endOffset);
       if (!selectedText || endOffset <= startOffset) {
         tools.setStatus("Metin seçimi doğrulanamadı.");
@@ -727,6 +756,11 @@ export function PublishedManuscriptViewport({
             start: size.start - page.pageStart,
             end: size.end - page.pageStart,
           })),
+          paragraphs: page.formatting.paragraphs.map((paragraph) => ({
+            ...paragraph,
+            start: paragraph.start - page.pageStart,
+            end: paragraph.end - page.pageStart,
+          })),
         };
     const isPhysicalContentsPage = page.isContentsPage;
     const physicalPageItemId = page.itemId;
@@ -752,13 +786,25 @@ export function PublishedManuscriptViewport({
       });
     }
 
-    const pageSegments = buildPageSegments({
-      annotations: ownAnnotations,
-      content: visibleText,
-      formatting: segmentFormatting,
-      pageEnd: inCurrentItem ? page.pageEnd : visibleText.length,
-      pageStart: inCurrentItem ? page.pageStart : 0,
-    });
+    const textStart = inCurrentItem ? page.pageStart : 0;
+    const textEnd = inCurrentItem ? page.pageEnd : visibleText.length;
+    // One block per author line carries the writer's paragraph format
+    // (heading, alignment, indent, list, quote), exactly as in the editor.
+    const pageBlocks = readerParagraphBlocks(
+      visibleText,
+      textStart,
+      textEnd,
+      segmentFormatting,
+    ).map((block) => ({
+      ...block,
+      segments: buildPageSegments({
+        annotations: ownAnnotations,
+        content: visibleText,
+        formatting: segmentFormatting,
+        pageEnd: block.end,
+        pageStart: block.start,
+      }),
+    }));
     const pagePointAnnotations = ownAnnotations.flatMap((annotation) => {
       const point = parsePersonalPagePointAnchor(annotation.pathData);
       if (!point) return [];
@@ -838,18 +884,33 @@ export function PublishedManuscriptViewport({
                 letterSpacing: `${pageLayout.typography.letterSpacing}px`,
               }}
             >
-              {pageSegments.map((segment) => (
-                <span
-                  className={segmentClass(segment)}
-                  data-personal-book-annotation={segment.annotations.length > 0 ? "true" : undefined}
-                  key={`${segment.start}-${segment.end}`}
-                  onPointerUp={(event) => {
-                    if (inCurrentItem) handleSegmentClick(event, segment);
-                  }}
-                  style={segmentStyle(segment)}
+              {pageBlocks.map((block) => (
+                <div
+                  className={styles.pageLine}
+                  data-list={block.format?.list ?? "none"}
+                  data-paragraph-style={block.format?.style ?? "paragraph"}
+                  key={`line-${block.start}-${block.end}`}
+                  style={readerParagraphBoxStyle(block.format)}
                 >
-                  {contentsText(segment.text)}
-                </span>
+                  {block.marker ? (
+                    <span aria-hidden="true" className={styles.listMarker}>{block.marker}</span>
+                  ) : null}
+                  {block.segments.map((segment) => (
+                    <span
+                      className={segmentClass(segment)}
+                      data-personal-book-annotation={segment.annotations.length > 0 ? "true" : undefined}
+                      data-source-end={inCurrentItem ? segment.end : undefined}
+                      data-source-start={inCurrentItem ? segment.start : undefined}
+                      key={`${segment.start}-${segment.end}`}
+                      onPointerUp={(event) => {
+                        if (inCurrentItem) handleSegmentClick(event, segment);
+                      }}
+                      style={segmentStyle(segment)}
+                    >
+                      {contentsText(segment.text)}
+                    </span>
+                  ))}
+                </div>
               ))}
             </div>
           )}

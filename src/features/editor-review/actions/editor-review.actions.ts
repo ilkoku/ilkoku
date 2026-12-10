@@ -133,3 +133,88 @@ export async function submitForEditorAction(
   revalidatePath("/editor/kesfet");
   revalidatePath("/editor/talepler");
 }
+
+/**
+ * Lets the writer take back an editor review request while no editor has
+ * picked it up yet. Once an editor has claimed the work the request can
+ * only be returned to the pool by that editor or an admin.
+ */
+export async function withdrawEditorRequestAction(
+  formData: FormData,
+): Promise<void> {
+  const user = await getCurrentUser();
+
+  if (!user || user.role !== "writer") {
+    throw new Error("EDITOR_SUBMISSION_PERMISSION_DENIED");
+  }
+
+  const workId = String(formData.get("workId") ?? "").trim();
+
+  if (!workId) {
+    throw new Error("WORK_ID_REQUIRED");
+  }
+
+  const withdrawn = await prisma.$transaction(async (transaction) => {
+    const removed = await transaction.editorReviewAssignment.deleteMany({
+      where: {
+        editorId: null,
+        stage: "first",
+        status: "waiting",
+        workId,
+        work: {
+          assignedEditorId: null,
+          authorId: user.id,
+          editorReviewStatus: "requested",
+        },
+      },
+    });
+
+    if (removed.count !== 1) {
+      return false;
+    }
+
+    const updated = await transaction.work.updateMany({
+      where: {
+        assignedEditorId: null,
+        authorId: user.id,
+        editorReviewStatus: "requested",
+        id: workId,
+      },
+      data: {
+        editorReviewRequestedAt: null,
+        editorReviewStatus: "not_requested",
+      },
+    });
+
+    if (updated.count !== 1) {
+      throw new Error("EDITOR_REQUEST_STATE_CHANGED");
+    }
+
+    await transaction.auditLog.create({
+      data: {
+        action: "work_status_changed",
+        actorId: user.id,
+        entityId: workId,
+        entityType: "Work",
+        metadata: JSON.stringify({
+          newStatus: "not_requested",
+          oldStatus: "requested",
+          source: "writer_editor_request_withdrawn",
+        }),
+      },
+    });
+
+    return true;
+  });
+
+  if (!withdrawn) {
+    // An editor claimed the work in the meantime; the page will show it.
+    throw new Error("EDITOR_REQUEST_ALREADY_CLAIMED");
+  }
+
+  revalidatePath("/yazar");
+  revalidatePath("/eserlerim");
+  revalidatePath("/geri-bildirimler");
+  revalidatePath("/editor/kesfet");
+  revalidatePath("/editor/talepler");
+}

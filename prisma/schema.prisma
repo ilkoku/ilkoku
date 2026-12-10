@@ -775,6 +775,10 @@ model PublisherSubmission {
   coverLetter     String                     @db.Text
   publisherNote   String?                    @db.Text
   status          PublisherSubmissionStatus  @default(pending)
+  /// author_submission: eski yazar başvurusu (yeni başvurular kapalı).
+  /// publisher_offer: yayınevinin yazara gönderdiği teklif; pending iken
+  /// karar yazarındır (kabul/ret), yayınevi yalnız geri çekebilir.
+  origin          PublisherSubmissionOrigin  @default(author_submission)
   submittedAt     DateTime                   @default(now())
   archivedAt      DateTime?
   createdAt       DateTime                   @default(now())
@@ -791,6 +795,7 @@ model PublisherSubmission {
   @@index([authorId, status, updatedAt])
   @@index([publisherId, status])
   @@index([workId])
+  @@index([workId, origin, status])
 }
 
 model PublishingContract {
@@ -1628,6 +1633,11 @@ enum PublisherSubmissionEventType {
   decision_changed
   internal_note
   contract_requested
+}
+
+enum PublisherSubmissionOrigin {
+  author_submission
+  publisher_offer
 }
 
 enum PublisherSubmissionStatus {

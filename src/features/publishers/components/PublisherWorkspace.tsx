@@ -68,8 +68,11 @@ export function PublisherWorkspace({
   focusedSubmissionId = null,
   initialPublishers,
   initialSubmissions,
+  offers = null,
 }: {
   focusedSubmissionId?: string | null;
+  /** Yayınevi teklifleri paneli (sunucu bileşeni), bilgilendirme kartının altında. */
+  offers?: React.ReactNode;
   initialPublishers: PublisherItem[];
   initialSubmissions: SubmissionItem[];
 }) {
@@ -147,6 +150,8 @@ export function PublisherWorkspace({
         <h2>{publishersContent.legacyNoticeTitle}</h2>
         <p>{publishersContent.legacyNoticeDescription}</p>
       </Card>
+
+      {offers}
 
       <section className="publishers-stats" aria-label="Yayınevi özeti">
         <Card>

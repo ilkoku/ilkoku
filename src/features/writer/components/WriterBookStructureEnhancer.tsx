@@ -21,6 +21,7 @@ import {
 import {
   bookSectionDetails,
   specialBookSectionKinds,
+  WRITER_BOOK_EXTRA_WORDS_EVENT,
   type BookStructureItem,
   type SpecialBookSectionKind,
 } from "@/features/works/book-structure";
@@ -131,6 +132,11 @@ function subscribeWriterDom(onStoreChange: () => void) {
   });
 
   return () => observer.disconnect();
+}
+
+function countWords(value: string) {
+  const normalized = value.trim();
+  return normalized ? normalized.split(/\s+/u).length : 0;
 }
 
 function fingerprint(draft: SpecialDraft) {
@@ -300,6 +306,30 @@ export function WriterBookStructureEnhancer() {
 
     return () => window.clearTimeout(timeout);
   }, [selectedSpecialItem, specialDirty, specialDraft, workId]);
+
+  // Kitabın toplam kelimesi: bölüm dışı, elle yazılan öğeler (Önsöz vb.).
+  // Seçili öğenin kaydedilmemiş taslağı da canlı sayılır.
+  const extraBookWords = useMemo(
+    () =>
+      items.reduce((total, item) => {
+        if (item.chapterId !== null || item.isAutomatic) return total;
+        if (item.id === selectedSpecialItem?.id && specialDraft) {
+          return total + countWords(specialDraft.content);
+        }
+        return total + item.wordCount;
+      }, 0),
+    [items, selectedSpecialItem?.id, specialDraft],
+  );
+
+  useEffect(() => {
+    if (!workId || loadedWorkId !== workId) return;
+
+    window.dispatchEvent(
+      new CustomEvent(WRITER_BOOK_EXTRA_WORDS_EVENT, {
+        detail: { workId, words: extraBookWords },
+      }),
+    );
+  }, [extraBookWords, loadedWorkId, workId]);
 
   useEffect(() => {
     const currentTarget = getWriterTarget();

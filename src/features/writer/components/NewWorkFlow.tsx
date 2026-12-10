@@ -22,6 +22,7 @@ import {
   publishWorkAction,
   saveChapterDraftAction,
 } from "@/features/works/actions";
+import { WRITER_BOOK_EXTRA_WORDS_EVENT } from "@/features/works/book-structure";
 import {
   initialWorkActionState,
   type WorkWithChapterSummary,
@@ -524,6 +525,49 @@ function NewWorkFlowInstance({
     1,
     Math.ceil(wordCount / 200),
   );
+
+  // Bölüm dışı kitap metinleri (Önsöz vb.) kitap yapısı katmanından gelir.
+  const [extraBookWords, setExtraBookWords] =
+    useState<{ workId: string; words: number } | null>(null);
+
+  useEffect(() => {
+    function handleExtraWords(event: Event) {
+      const detail = (event as CustomEvent<{
+        workId?: unknown;
+        words?: unknown;
+      }>).detail;
+
+      if (
+        typeof detail?.workId !== "string" ||
+        typeof detail.words !== "number"
+      ) {
+        return;
+      }
+
+      setExtraBookWords({
+        workId: detail.workId,
+        words: Math.max(0, Math.floor(detail.words)),
+      });
+    }
+
+    window.addEventListener(
+      WRITER_BOOK_EXTRA_WORDS_EVENT,
+      handleExtraWords,
+    );
+
+    return () => {
+      window.removeEventListener(
+        WRITER_BOOK_EXTRA_WORDS_EVENT,
+        handleExtraWords,
+      );
+    };
+  }, []);
+
+  const bookWordCount =
+    totalWordCount +
+    (extraBookWords && extraBookWords.workId === workId
+      ? extraBookWords.words
+      : 0);
 
   const wordsWrittenToday = dailyWordProgress
     ? Math.max(
@@ -1523,11 +1567,11 @@ function NewWorkFlowInstance({
 
                       <div className="writer-chapters__summary">
                         <span>
-                          Toplam
+                          Kitabın toplam kelimesi
                         </span>
 
                         <strong>
-                          {totalWordCount.toLocaleString(
+                          {bookWordCount.toLocaleString(
                             "tr-TR",
                           )}{" "}
                           kelime
@@ -1813,11 +1857,11 @@ function NewWorkFlowInstance({
 
                     <div className="writer-footer__stat">
                       <span>
-                        Toplam eser
+                        Kitabın toplam kelimesi
                       </span>
 
                       <strong>
-                        {totalWordCount.toLocaleString(
+                        {bookWordCount.toLocaleString(
                           "tr-TR",
                         )}
                       </strong>

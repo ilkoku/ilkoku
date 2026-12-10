@@ -14,7 +14,7 @@ import styles from "./page.module.css";
 export const metadata: Metadata = {
   title: "Yorumlarım | İlkOku",
   description:
-    "Eserlerinize gelen okur yorumlarını görüntüleyin, analiz edin ve yanıtlayın.",
+    "Eserlerine gelen okur yorumlarını görüntüle, analiz et ve yanıtla.",
 };
 
 export const dynamic = "force-dynamic";

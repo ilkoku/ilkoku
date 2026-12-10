@@ -15,7 +15,7 @@ export default async function FeedbackLayout({
   }
 
   if (profile.role !== "writer") {
-    redirect("/erisim-reddedildi");
+    redirect("/erisim-reddedildi?kaynak=writer");
   }
 
   return <AppShell profile={profile}>{children}</AppShell>;

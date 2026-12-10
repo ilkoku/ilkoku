@@ -48,7 +48,7 @@ export default async function WriterIncomePage() {
   }
 
   if (profile.role !== "writer") {
-    redirect("/erisim-reddedildi");
+    redirect("/erisim-reddedildi?kaynak=writer");
   }
 
   const [finance, checkoutEnabled, test209Demo, billing] = await Promise.all([

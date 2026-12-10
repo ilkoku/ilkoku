@@ -44,7 +44,7 @@ export default async function WriterEarningIllustrationPage({
 }) {
   const profile = await getCurrentProfile();
   if (!profile) redirect("/giris?sonraki=/satis-erisim/kazanc-hesaplama");
-  if (profile.role !== "writer") redirect("/erisim-reddedildi");
+  if (profile.role !== "writer") redirect("/erisim-reddedildi?kaynak=writer");
 
   const query = await searchParams;
   const preview = await getWriterCommissionPreviewContext(profile.id, query.eser);

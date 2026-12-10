@@ -9,7 +9,7 @@ import { getPublishersWorkspace } from "@/features/publishers/queries";
 export const metadata: Metadata = {
   title: "Yayınevleri | İlkOku",
   description:
-    "Yayınevlerini keşfedin ve daha önce başlayan yayınevi, sözleşme ve yayın planı süreçlerinizi takip edin.",
+    "Yayınevlerini keşfet ve daha önce başlayan yayınevi, sözleşme ve yayın planı süreçlerini takip et.",
 };
 
 export const dynamic = "force-dynamic";

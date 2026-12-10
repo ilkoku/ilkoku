@@ -97,7 +97,7 @@ export default async function AuthorWorkPage({
   }
 
   if (user.role !== "writer") {
-    redirect("/erisim-reddedildi");
+    redirect("/erisim-reddedildi?kaynak=writer");
   }
 
   const work = (await getAuthorWorkspaceWorks(user.id)).find(

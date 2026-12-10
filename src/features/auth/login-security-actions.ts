@@ -266,6 +266,16 @@ export async function loginAction(
     if (
       loginError instanceof Error &&
       loginError.message ===
+        "LOGIN_RATE_LIMITED"
+    ) {
+      return error(
+        validationContent.rateLimited,
+      );
+    }
+
+    if (
+      loginError instanceof Error &&
+      loginError.message ===
         "INVALID_CREDENTIALS"
     ) {
       return error(

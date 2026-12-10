@@ -1,5 +1,10 @@
 import { prisma } from "@/lib/prisma";
 import { issueLoginSession } from "./login-session-state";
+import {
+  clearLoginFailures,
+  isLoginThrottled,
+  recordLoginFailure,
+} from "./login-throttle";
 import { verifyPassword } from "./password";
 import {
   generateSessionToken,
@@ -16,6 +21,19 @@ export async function loginUser(input: {
   const email =
     input.email.trim().toLowerCase();
 
+  const attempt = {
+    email,
+    ipAddress: input.ipAddress,
+  };
+
+  // Deneme sınırı şifre kontrolünden önce: sınırdaki bir hesabın şifresi
+  // doğru olsa bile bu pencere içinde denenemez.
+  if (await isLoginThrottled(attempt)) {
+    throw new Error(
+      "LOGIN_RATE_LIMITED",
+    );
+  }
+
   const user =
     await prisma.user.findUnique({
       where: {
@@ -24,6 +42,7 @@ export async function loginUser(input: {
     });
 
   if (!user) {
+    await recordLoginFailure(attempt);
     throw new Error(
       "INVALID_CREDENTIALS",
     );
@@ -35,6 +54,7 @@ export async function loginUser(input: {
   );
 
   if (!valid) {
+    await recordLoginFailure(attempt);
     throw new Error(
       "INVALID_CREDENTIALS",
     );
@@ -104,6 +124,7 @@ export async function loginUser(input: {
   });
 
   if (issuance.status === "invalid_credentials") {
+    await recordLoginFailure(attempt);
     throw new Error(
       "INVALID_CREDENTIALS",
     );
@@ -116,6 +137,8 @@ export async function loginUser(input: {
   }
 
   const authenticatedUser = issuance.user;
+
+  await clearLoginFailures(email);
 
   // Son giriş tarihi ve audit kaydı yardımcı telemetridir.
   // Bunlardan biri başarısız olursa geçerli oturum geri alınmaz.

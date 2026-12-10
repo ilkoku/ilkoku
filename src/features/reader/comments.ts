@@ -186,8 +186,10 @@ export async function createChapterCommentAction(
         position: true,
         work: {
           select: {
+            authorId: true,
             id: true,
             slug: true,
+            title: true,
           },
         },
       },
@@ -207,7 +209,7 @@ export async function createChapterCommentAction(
       commentCreatedAt,
     );
 
-    await transaction.comment.create({
+    const comment = await transaction.comment.create({
       data: {
         chapterId,
         content,
@@ -217,7 +219,25 @@ export async function createChapterCommentAction(
         userId: user.id,
         workId: chapter.work.id,
       },
+      select: {
+        id: true,
+      },
     });
+
+    // Let the writer know a reader commented, so the comment can be
+    // answered from the notification instead of being discovered by chance.
+    if (chapter.work.authorId !== user.id) {
+      await transaction.notification.create({
+        data: {
+          message: `"${chapter.work.title}" eserine yeni bir okur yorumu geldi.`,
+          relatedEntityId: comment.id,
+          relatedEntityType: "comment",
+          title: "Eserine yeni okur yorumu",
+          type: "system",
+          userId: chapter.work.authorId,
+        },
+      });
+    }
   });
 
   const chapterPath =

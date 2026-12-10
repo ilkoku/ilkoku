@@ -17,6 +17,13 @@ type PageSegment = {
 
 type PendingSelection = {
   absoluteOffset: number;
+  /**
+   * Length of the manuscript the offset belongs to. The `content` prop is
+   * read back from the DOM one animation frame later, so clamping against
+   * it would pull the caret to the old length (on an empty chapter: to 0,
+   * which moved the first typed letter to the end).
+   */
+  contentLength: number;
 };
 
 type PagedManuscriptEditorProps = {
@@ -234,6 +241,10 @@ export function PagedManuscriptEditor({
   const continuationProbeRef = useRef<HTMLTextAreaElement | null>(null);
   const pageRefs = useRef<Array<HTMLTextAreaElement | null>>([]);
   const pendingSelectionRef = useRef<PendingSelection | null>(null);
+  // Bumped on every edit. A caret restore scheduled for an older edit must
+  // not run after a newer keystroke, or it pulls the caret back and the next
+  // letters land in the wrong place during fast typing.
+  const selectionGenerationRef = useRef(0);
   const scheduledFrameRef = useRef<number | null>(null);
   const containerRef = useRef<HTMLDivElement | null>(null);
   const [pages, setPages] = useState<PageSegment[]>([
@@ -329,7 +340,10 @@ export function PagedManuscriptEditor({
     pendingSelectionRef.current = null;
     const absoluteOffset = Math.max(
       0,
-      Math.min(pendingSelection.absoluteOffset, content.length),
+      Math.min(
+        pendingSelection.absoluteOffset,
+        pendingSelection.contentLength,
+      ),
     );
     let targetPageIndex = pages.length - 1;
 
@@ -354,10 +368,20 @@ export function PagedManuscriptEditor({
       Math.min(absoluteOffset - page.start, page.text.length),
     );
 
+    const generation = selectionGenerationRef.current;
+
     window.requestAnimationFrame(() => {
+      if (generation !== selectionGenerationRef.current) {
+        return;
+      }
+
       setActivePageIndex(targetPageIndex);
 
       window.requestAnimationFrame(() => {
+        if (generation !== selectionGenerationRef.current) {
+          return;
+        }
+
         const textarea = pageRefs.current[targetPageIndex];
 
         if (!textarea) {
@@ -371,7 +395,11 @@ export function PagedManuscriptEditor({
   }, [content.length, pages]);
 
   function applyContent(nextContent: string, absoluteOffset: number) {
-    pendingSelectionRef.current = { absoluteOffset };
+    selectionGenerationRef.current += 1;
+    pendingSelectionRef.current = {
+      absoluteOffset,
+      contentLength: nextContent.length,
+    };
     commitPages(nextContent);
     onContentChange(nextContent);
   }
@@ -435,8 +463,10 @@ export function PagedManuscriptEditor({
     ) {
       event.preventDefault();
       const previousOffset = previousCodePointStart(content, page.start);
+      selectionGenerationRef.current += 1;
       pendingSelectionRef.current = {
         absoluteOffset: previousOffset,
+        contentLength: content.length,
       };
       commitPages(content);
       return;
@@ -449,7 +479,11 @@ export function PagedManuscriptEditor({
     ) {
       event.preventDefault();
       const nextOffset = nextCodePointEnd(content, page.end);
-      pendingSelectionRef.current = { absoluteOffset: nextOffset };
+      selectionGenerationRef.current += 1;
+      pendingSelectionRef.current = {
+        absoluteOffset: nextOffset,
+        contentLength: content.length,
+      };
       commitPages(content);
     }
   }

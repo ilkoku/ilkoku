@@ -7,6 +7,7 @@ import { getCurrentUser } from "@/lib/auth/current-user";
 import { sendAuthorEditorStatusEmail } from "@/lib/email/editor-emails";
 import { prisma } from "@/lib/prisma";
 import type { EditorActionState } from "./types";
+import { notifyFavoriteReadersOfEditorReview } from "./reader-favorite-editor-notifications";
 
 function text(formData: FormData, key: string) {
   return String(formData.get(key) ?? "").trim();
@@ -366,6 +367,13 @@ export async function completeFirstEditorReviewStateAction(
             type: "editor_review",
             userId: assignment.work.authorId,
           },
+        });
+
+        await notifyFavoriteReadersOfEditorReview(transaction, {
+          authorId: assignment.work.authorId,
+          stage: "completed",
+          workId: assignment.work.id,
+          workTitle: assignment.work.title,
         });
       }
 

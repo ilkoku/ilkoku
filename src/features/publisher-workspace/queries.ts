@@ -220,6 +220,7 @@ export const getPublisherSubmissionDetail = cache(
         version: submission.contract.version,
       } : null,
       coverLetter: submission.coverLetter,
+      origin: submission.origin,
       events: [
         ...submission.events.map((event) => ({
           actorName: event.actor ? displayName(event.actor) : null,
@@ -229,14 +230,15 @@ export const getPublisherSubmissionDetail = cache(
           title: event.title,
           type: event.type,
         })),
-        {
+        // Yayınevi teklifinde "gönderildi" olayı zaten kayıtlı (offer-state).
+        ...(submission.origin === "publisher_offer" ? [] : [{
           actorName: displayName(submission.author),
           createdAt: submission.submittedAt.toISOString(),
           detail: submission.coverLetter,
           id: `submitted-${submission.id}`,
           title: "Eser yayınevine gönderildi",
           type: "submitted" as const,
-        },
+        }]),
       ].sort((a, b) => b.createdAt.localeCompare(a.createdAt)),
       files: canViewFiles
         ? submission.files.map((file) => ({

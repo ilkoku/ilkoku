@@ -25,7 +25,11 @@ export function PublisherSubmissionDetailView({ data }: { data: PublisherSubmiss
         <div>
           <p>{data.publisher.companyName}</p>
           <h1>{data.work.title}</h1>
-          <span>{data.author.displayName} tarafından gönderildi.</span>
+          <span>
+            {data.origin === "publisher_offer"
+              ? `${data.author.displayName} yayınevinizin teklifine yanıt verdi.`
+              : `${data.author.displayName} tarafından gönderildi.`}
+          </span>
         </div>
         <span className="publisher-status" data-status={data.status}>{statusLabel[data.status]}</span>
       </header>
@@ -54,8 +58,8 @@ export function PublisherSubmissionDetailView({ data }: { data: PublisherSubmiss
           </Card>
 
           <Card>
-            <p className="publisher-eyebrow">Başvuru mektubu</p>
-            <h2>Yazarın mesajı</h2>
+            <p className="publisher-eyebrow">{data.origin === "publisher_offer" ? "Yayın teklifi" : "Başvuru mektubu"}</p>
+            <h2>{data.origin === "publisher_offer" ? "Yayınevinizin teklif mesajı" : "Yazarın mesajı"}</h2>
             <p className="publisher-cover-letter">{data.coverLetter}</p>
           </Card>
 
@@ -126,7 +130,7 @@ export function PublisherSubmissionDetailView({ data }: { data: PublisherSubmiss
             <PublisherInternalNoteForm submissionId={data.id} />
           </Card> : null}
 
-          {data.permissions.decide ? <Card>
+          {data.origin === "publisher_offer" ? <Card><p className="publisher-eyebrow">Yazarın kararı</p><p>Bu kayıt yayınevinizin teklifidir; kabul veya ret kararı yazara aittir. Yazar kabul ettiyse sözleşme ve yayın planı adımlarıyla devam edebilirsiniz.</p></Card> : data.permissions.decide ? <Card>
             <p className="publisher-eyebrow">Yayınevi kararı</p>
             <h2>Başvuruyu değerlendir</h2>
             <PublisherDecisionForm

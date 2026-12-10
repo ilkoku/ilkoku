@@ -5,6 +5,7 @@ import "@/features/publishers/publishers-layout-fix.css";
 import { getCurrentProfile } from "@/features/auth/profile";
 import { PublisherWorkspace } from "@/features/publishers/components/PublisherWorkspace";
 import { getPublishersWorkspace } from "@/features/publishers/queries";
+import { WriterPublisherOffers } from "@/features/publisher-offers/components/WriterPublisherOffers";
 
 export const metadata: Metadata = {
   title: "Yayınevleri | İlkOku",
@@ -44,6 +45,7 @@ export default async function PublishersPage({
       focusedSubmissionId={focusedSubmissionId}
       initialPublishers={workspace.publishers}
       initialSubmissions={workspace.submissions}
+      offers={<WriterPublisherOffers authorId={profile.id} />}
     />
   );
 }

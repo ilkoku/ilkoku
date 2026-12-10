@@ -7,6 +7,11 @@ import "@/features/publisher-discovery/publisher-discovery.css";
 import { OwnershipPassport } from "@/features/ownership/components/OwnershipPassport";
 import { getOwnershipPassport } from "@/features/ownership/queries";
 import { getAdultContentAccess } from "@/lib/adult-content-access";
+import { PublisherOfferPanel } from "@/features/publisher-offers/components/PublisherOfferPanel";
+import {
+  canSendPublisherOffer,
+  getPublisherOfferForWork,
+} from "@/features/publisher-offers/offer-state";
 
 export const metadata: Metadata = {
   description:
@@ -53,6 +58,15 @@ export default async function PublisherDiscoveryPassportPage({
     }
   }
 
+  // Admin rol görünümü salt okunurdur; teklif yalnız gerçek, karar yetkili
+  // yayınevi üyesine gösterilir.
+  const offerEnabled =
+    !access.profile.adminPublisherView &&
+    (await canSendPublisherOffer(access.profile.id));
+  const latestOffer = offerEnabled
+    ? await getPublisherOfferForWork(access.profile.id, workId)
+    : null;
+
   return (
     <AppShell profile={access.profile}>
       <section className="publisher-passport-access">
@@ -74,6 +88,14 @@ export default async function PublisherDiscoveryPassportPage({
             : "Genel eser keşfi"}
         </small>
       </section>
+
+      {offerEnabled ? (
+        <PublisherOfferPanel
+          latestOffer={latestOffer}
+          workId={workId}
+          workTitle={passport.work.title}
+        />
+      ) : null}
 
       <OwnershipPassport
         backHref="/yayinevi/kesfet/eserler"

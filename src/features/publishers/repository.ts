@@ -19,7 +19,13 @@ export function getPublishers() {
 
 export function getAuthorSubmissions(authorId: string, limit?: number) {
   return prisma.publisherSubmission.findMany({
-    where: { authorId, archivedAt: null },
+    where: {
+      authorId,
+      archivedAt: null,
+      // Bekleyen/kapanmış yayınevi teklifleri ayrı panelde; kabul edilen
+      // teklif normal yayınevi süreci olarak burada izlenir.
+      OR: [{ origin: "author_submission" }, { origin: "publisher_offer", status: "accepted" }],
+    },
     select: {
       contract: {
         select: {

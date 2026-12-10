@@ -123,6 +123,8 @@ export interface PublisherSubmissionDetail {
   author: { displayName: string; email: string; id: string };
   contract: PublisherContractData | null;
   coverLetter: string;
+  /** publisher_offer: yayınevinin teklifi; coverLetter yayınevinin mesajıdır. */
+  origin: "author_submission" | "publisher_offer";
   events: PublisherSubmissionTimelineEvent[];
   files: PublisherFileData[];
   id: string;

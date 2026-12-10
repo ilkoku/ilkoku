@@ -18,6 +18,7 @@ import { dashboardContent, writerContent } from "@/content";
 import {
   createNextChapterAction,
   createWorkAction,
+  getWriterDailyWordProgressAction,
   publishWorkAction,
   saveChapterDraftAction,
 } from "@/features/works/actions";
@@ -49,7 +50,7 @@ const initialDraft: WorkDraft = {
   contentWarnings: [],
 };
 
-const dailyWordGoal = 1000;
+const dailyWordGoal = dashboardContent.dailyGoalTarget;
 
 function subscribeToClient() {
   return () => {};
@@ -318,6 +319,14 @@ function NewWorkFlowInstance({
   const [isFocusMode, setIsFocusMode] =
     useState(false);
 
+  // Bugün yazılan kelime: sunucudaki günlük başlangıç noktasından gelen değer
+  // ve o andaki eser toplamı. Canlı yazım, toplamdaki farkla eklenir.
+  const [dailyWordProgress, setDailyWordProgress] =
+    useState<{
+      totalWordsAtLoad: number;
+      wordsWrittenToday: number;
+    } | null>(null);
+
   const autosaveTimeout =
     useRef<ReturnType<typeof setTimeout> | null>(
       null,
@@ -516,13 +525,59 @@ function NewWorkFlowInstance({
     Math.ceil(wordCount / 200),
   );
 
+  const wordsWrittenToday = dailyWordProgress
+    ? Math.max(
+        0,
+        dailyWordProgress.wordsWrittenToday +
+          totalWordCount -
+          dailyWordProgress.totalWordsAtLoad,
+      )
+    : 0;
+
   const goalProgress = Math.min(
     100,
     Math.round(
-      (wordCount / dailyWordGoal) *
+      (wordsWrittenToday / dailyWordGoal) *
         100,
     ),
   );
+
+  const totalWordCountRef = useRef(totalWordCount);
+
+  useEffect(() => {
+    totalWordCountRef.current = totalWordCount;
+  }, [totalWordCount]);
+
+  useEffect(() => {
+    if (
+      !isOpen ||
+      step !== "editor" ||
+      dailyWordProgress
+    ) {
+      return;
+    }
+
+    let cancelled = false;
+    const totalWordsAtLoad =
+      totalWordCountRef.current;
+
+    getWriterDailyWordProgressAction()
+      .then((result) => {
+        if (cancelled || !result) return;
+        setDailyWordProgress({
+          totalWordsAtLoad,
+          wordsWrittenToday:
+            result.wordsWrittenToday,
+        });
+      })
+      .catch(() => {
+        // Hedef okunamazsa editör çalışmaya devam eder; hedef 0'dan başlar.
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [dailyWordProgress, isOpen, step]);
 
   const saveStatus = {
     kaydedilmedi:
@@ -1362,13 +1417,13 @@ function NewWorkFlowInstance({
                         </span>
 
                         <strong>
-                          {
-                            wordCount
-                          }{" "}
+                          {wordsWrittenToday.toLocaleString(
+                            "tr-TR",
+                          )}{" "}
                           /{" "}
-                          {
-                            dailyWordGoal
-                          }
+                          {dailyWordGoal.toLocaleString(
+                            "tr-TR",
+                          )}
                         </strong>
                       </div>
 
@@ -1394,10 +1449,10 @@ function NewWorkFlowInstance({
                       </span>
 
                       <small className="writer-goal__remaining">
-                        {wordCount >= dailyWordGoal
+                        {wordsWrittenToday >= dailyWordGoal
                           ? "Bugünkü hedef tamamlandı 🎉"
                           : `${Math.max(
-                              dailyWordGoal - wordCount,
+                              dailyWordGoal - wordsWrittenToday,
                               0,
                             ).toLocaleString(
                               "tr-TR",

@@ -4,6 +4,7 @@ import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 
 import { getCurrentUser } from "@/lib/auth/current-user";
+import { getWriterWordsWrittenToday } from "@/lib/writer-daily-words";
 import { assertPaidWorkAccessPlanReadyForPublication } from "@/features/commerce/publication-guard";
 import {
   BOOK_PUBLICATION_LAYOUT_INPUT_NAME,
@@ -24,6 +25,7 @@ import {
   parsePublicationLayout,
   PUBLICATION_LAYOUT_INPUT_NAME,
 } from "./publication-layout";
+import { getAuthorActiveWordTotal } from "./queries";
 import { CHAPTER_FORMATTING_INPUT_NAME } from "./rich-text-formatting";
 import {
   initialWorkActionState,
@@ -200,6 +202,26 @@ async function updateWorkMetadata(
   }
 
   await updateWriterMetadata(authorId, parsed.data);
+}
+
+/**
+ * Editördeki "Bugünkü yazma hedefi" için: yazarın bugün (Europe/Istanbul)
+ * yazdığı kelime sayısı. Panel ile aynı günlük başlangıç noktasını kullanır.
+ */
+export async function getWriterDailyWordProgressAction(): Promise<{
+  wordsWrittenToday: number;
+} | null> {
+  const auth = await authenticatedAuthor();
+  if (!auth) return null;
+
+  const totalWords = await getAuthorActiveWordTotal(auth.authorId);
+
+  return {
+    wordsWrittenToday: await getWriterWordsWrittenToday(
+      auth.authorId,
+      totalWords,
+    ),
+  };
 }
 
 export async function saveChapterDraftAction(

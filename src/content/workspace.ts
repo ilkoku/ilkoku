@@ -44,7 +44,7 @@ export const workspaceContent = {
   statuses: {
     draft: "Taslak",
     in_progress: "Devam ediyor",
-    published: "Yayında",
+    published: "Yayımlandı",
     completed: "Tamamlandı",
     archived: "Arşivlendi",
   },

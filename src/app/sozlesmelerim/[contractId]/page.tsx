@@ -27,11 +27,11 @@ function formatDate(value: Date | null) {
 
 function messageForStatus(status: string | undefined) {
   const messages: Record<string, string> = {
-    accepted: "Sözleşme kabulünüz kaydedildi.",
-    rejected: "Sözleşme ret kararınız kaydedildi.",
-    onay_gerekli: "Kabul veya ret kararını göndermeden önce karar onay kutusunu işaretlemelisiniz.",
+    accepted: "Sözleşme kabulün kaydedildi.",
+    rejected: "Sözleşme ret kararın kaydedildi.",
+    onay_gerekli: "Kabul veya ret kararını göndermeden önce karar onay kutusunu işaretlemelisin.",
     gecersiz_islem: "Sözleşme kararı doğrulanamadı.",
-    forbidden: "Bu sözleşme için işlem yetkiniz bulunmuyor.",
+    forbidden: "Bu sözleşme için işlem yetkin bulunmuyor.",
     not_found: "Sözleşme bulunamadı veya artık hesabınıza ait değil.",
     terminal: "Bu sözleşme daha önce sonuçlandırılmış; tekrar yanıt verilemez.",
   };
@@ -94,7 +94,7 @@ export default async function UserContractDetailPage({
           ) : null}
 
           {contract.responseNote ? (
-            <aside><strong>Yanıt notunuz</strong><p>{contract.responseNote}</p></aside>
+            <aside><strong>Yanıt notun</strong><p>{contract.responseNote}</p></aside>
           ) : null}
         </article>
 
@@ -102,7 +102,7 @@ export default async function UserContractDetailPage({
           <section className="user-contract-response" aria-labelledby="contract-response-title">
             <div>
               <p>YANIT</p>
-              <h2 id="contract-response-title">Sözleşme kararınız</h2>
+              <h2 id="contract-response-title">Sözleşme kararın</h2>
               <span>
                 Karar verildikten sonra bu sürüm terminal duruma geçer; yeni işlem için yönetimin yeni bir sözleşme göndermesi gerekir.
               </span>

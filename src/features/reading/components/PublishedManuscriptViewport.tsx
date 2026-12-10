@@ -328,6 +328,10 @@ export function PublishedManuscriptViewport({
     [readerEnds, savedPages],
   );
   const usesReaderReflow = readerEnds !== null;
+  // Until the reader's own pagination is measured, the author's page ends do
+  // not fit the reader's type, so the current text stays hidden briefly
+  // instead of showing a clipped page that then jumps.
+  const [settledPaginationKey, setSettledPaginationKey] = useState<string | null>(null);
 
   // This measurement consumes only the already-authorized current item.
   // Other/locked book sections remain redacted, and published pageEnds persist.
@@ -348,16 +352,24 @@ export function PublishedManuscriptViewport({
         letterSpacing: layout.typography.letterSpacing,
         lineHeight: bodyLineHeight,
       });
-      if (cancelled || !ends) return;
-      const changed = ends.length !== layout.pageEnds.length ||
-        ends.some((end, index) => end !== layout.pageEnds[index]);
-      if (changed) setMeasuredReaderPages({ key: paginationKey, ends });
+      if (cancelled) return;
+      if (ends) {
+        const changed = ends.length !== layout.pageEnds.length ||
+          ends.some((end, index) => end !== layout.pageEnds[index]);
+        if (changed) setMeasuredReaderPages({ key: paginationKey, ends });
+      }
+      setSettledPaginationKey(paginationKey);
     };
     void document.fonts.ready.then(() => {
       if (!cancelled) frame = window.requestAnimationFrame(measure);
     });
+    // Never keep the text hidden if measuring cannot run.
+    const reveal = window.setTimeout(() => {
+      if (!cancelled) setSettledPaginationKey(paginationKey);
+    }, 2000);
     return () => {
       cancelled = true;
+      window.clearTimeout(reveal);
       if (frame) window.cancelAnimationFrame(frame);
     };
   // paginationKey covers the preferences and paper used by the measurement.
@@ -586,6 +598,8 @@ export function PublishedManuscriptViewport({
     ? bookPages.length
     : Math.max(globalPageNumber, (bookTotalPages ?? bookPageStart + savedPages.length - 1) - savedPages.length + pages.length);
   const spreadMode = readerModesEnabled && displayMode === "book" && !isNarrow;
+  const awaitingReaderLayout = readerModesEnabled && Boolean(content) && !isContentsItem &&
+    (settledPaginationKey !== paginationKey || (isNarrow && narrowPaper === null));
   const leftNumber = globalPageNumber % 2 === 0 ? globalPageNumber : globalPageNumber - 1;
   const visibleNumbers = useMemo(() => spreadMode
     ? [leftNumber, leftNumber + 1]
@@ -1064,6 +1078,7 @@ export function PublishedManuscriptViewport({
                 // Book typesetting: justified, hyphenated Turkish lines.
                 textAlign: bookTypesetting ? "justify" : undefined,
                 hyphens: bookTypesetting ? "auto" : undefined,
+                visibility: inCurrentItem && awaitingReaderLayout ? "hidden" : undefined,
                 letterSpacing: `${pageLayout.typography.letterSpacing}px`,
               }}
             >

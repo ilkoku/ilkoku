@@ -12,7 +12,10 @@ import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
 import { workspaceContent } from "@/content";
 import { NewWorkFlow } from "@/features/writer/components/NewWorkFlow";
-import { submitForEditorAction } from "@/features/editor-review/actions/editor-review.actions";
+import {
+  submitForEditorAction,
+  withdrawEditorRequestAction,
+} from "@/features/editor-review/actions/editor-review.actions";
 import { workContentRatingDetails } from "@/lib/work-content-classification";
 
 import type { WorkWithChapterSummary } from "../types";
@@ -479,6 +482,16 @@ export function WorksWorkspace({
                               Önce eseri yayımla
                             </span>
                           )
+                        ) : work.editorReviewStatus === "requested" ? (
+                          <form action={withdrawEditorRequestAction}>
+                            <input name="workId" type="hidden" value={work.id} />
+                            <span className="workspace-editor-review__status">
+                              İnceleme bekliyor
+                            </span>
+                            <Button type="submit" variant="ghost">
+                              Talebi Geri Çek
+                            </Button>
+                          </form>
                         ) : work.editorReviewStatus === "completed" ? (
                           <Link
                             className="button button--outline"
@@ -490,9 +503,7 @@ export function WorksWorkspace({
                           </Link>
                         ) : (
                           <span className="workspace-editor-review__status">
-                            {work.editorReviewStatus === "requested"
-                              ? "İnceleme bekliyor"
-                              : work.editorReviewStatus === "in_progress"
+                            {work.editorReviewStatus === "in_progress"
                                 ? "Birinci editörde"
                                 : work.editorReviewStatus === "awaiting_second_editor"
                                   ? "İkinci editör bekleniyor"

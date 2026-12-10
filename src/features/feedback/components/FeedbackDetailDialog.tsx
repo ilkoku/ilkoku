@@ -10,7 +10,7 @@ import type { FeedbackItem } from "../types";
 type Props = { item: FeedbackItem; onClose: () => void };
 
 function formatDate(value: string) {
-  return new Intl.DateTimeFormat("tr-TR", { dateStyle: "long", timeStyle: "short" }).format(new Date(value));
+  return new Intl.DateTimeFormat("tr-TR", { timeZone: "Europe/Istanbul", dateStyle: "long", timeStyle: "short" }).format(new Date(value));
 }
 
 export function FeedbackDetailDialog({ item, onClose }: Props) {

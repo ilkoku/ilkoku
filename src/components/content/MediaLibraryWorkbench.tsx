@@ -64,7 +64,7 @@ function formatBytes(input: number) {
 }
 
 function formatDate(input: string) {
-  return new Intl.DateTimeFormat("tr-TR", { dateStyle: "short", timeStyle: "short" }).format(new Date(input));
+  return new Intl.DateTimeFormat("tr-TR", { timeZone: "Europe/Istanbul", dateStyle: "short", timeStyle: "short" }).format(new Date(input));
 }
 
 function normalizedKind(value?: string): KindFilter {

@@ -36,7 +36,7 @@ export function WorkArchiveAction({
         }
 
         const confirmed = window.confirm(
-          "Bu eser arşive taşınacak. 30 gün boyunca geri yükleyebilirsin; sürenin sonunda eser ve tüm bölümleri kalıcı olarak silinecektir. Devam edilsin mi?",
+          "Bu eser arşive taşınacak ve okurlardan gizlenecek. İstediğin zaman geri yükleyebilirsin. Devam edilsin mi?",
         );
 
         if (!confirmed) {
@@ -62,7 +62,7 @@ export function WorkArchiveAction({
 
       {archived && (
         <small className="workspace-archive-retention">
-          Arşivdeki eserler 30 gün içinde geri yüklenebilir.
+          Arşivdeki eserler istediğin zaman geri yüklenebilir.
         </small>
       )}
 

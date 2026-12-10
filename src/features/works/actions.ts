@@ -459,7 +459,7 @@ export async function archiveWorkAction(
 
     return {
       message:
-        "Eser arşive taşındı. 30 gün boyunca geri yükleyebilirsin. Bu sürenin sonunda eser ve bölümleri kalıcı olarak silinecektir.",
+        "Eser arşive taşındı. Sen geri yükleyene kadar arşivde kalır; okurlar arşivdeki eseri göremez.",
       status: "success",
       workId: parsed.data.workId,
     };

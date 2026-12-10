@@ -22,7 +22,7 @@ export function ArchiveWorkButton({
       action={action}
       onSubmit={(event) => {
         const confirmed = window.confirm(
-          "Bu eser arşive taşınacak. 30 gün boyunca geri yükleyebilirsin; sürenin sonunda eser ve tüm bölümleri kalıcı olarak silinecektir. Devam edilsin mi?",
+          "Bu eser arşive taşınacak ve okurlardan gizlenecek. İstediğin zaman geri yükleyebilirsin. Devam edilsin mi?",
         );
 
         if (!confirmed) {

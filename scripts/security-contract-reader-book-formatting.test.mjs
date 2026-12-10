@@ -190,3 +190,29 @@ test("reader page renders paragraph blocks and resolves selections to source off
   assert.ok(css.includes(".pageLine"), "line block styling");
   assert.ok(css.includes(".listMarker"), "list marker styling");
 });
+
+const preferencesModule = loadModule("src/features/reading/reader-preferences.ts");
+
+test("reader preferences default to book typesetting and survive bad storage", () => {
+  const { parseReaderPreferences, readerFontSizePx, readerLineHeightRatio, DEFAULT_READER_PREFERENCES } = preferencesModule;
+  sameJson(DEFAULT_READER_PREFERENCES, { fontSizeStep: 1, theme: "light", typeface: "book" });
+  sameJson(parseReaderPreferences("{bozuk"), DEFAULT_READER_PREFERENCES);
+  sameJson(parseReaderPreferences('{"fontSizeStep":99,"theme":"mor","typeface":"author"}'), { fontSizeStep: 1, theme: "light", typeface: "author" });
+  assert.equal(readerFontSizePx({ fontSizeStep: 0 }), 14.67);
+  assert.equal(readerLineHeightRatio({ typeface: "book" }), 1.45);
+  assert.equal(readerLineHeightRatio({ typeface: "author" }), 1.15);
+});
+
+test("reader exposes size, theme and typeface settings, phone-sized sheets and swipe", () => {
+  const viewport = source("src/features/reading/components/PublishedManuscriptViewport.tsx");
+  const css = source("src/features/reading/components/PublishedManuscriptViewport.module.css");
+  for (const label of ["Okuma ayarları", "Yazarın sayfası", "Yazıyı büyüt", "Yazıyı küçült", "Sepya", "Karanlık"]) {
+    assert.ok(viewport.includes(label), `reader settings label ${label}`);
+  }
+  assert.ok(viewport.includes("AUTHOR_PAGE_PREFERENCES"), "author preview keeps the author's page");
+  assert.ok(viewport.includes("setNarrowPaper"), "phones lay out a screen-sized sheet");
+  assert.ok(viewport.includes("onTouchEnd={handleSwipeEnd}"), "swipe turns pages");
+  assert.ok(viewport.includes("lineHeight: bodyLineHeight,"), "reflow measures the chosen line height");
+  assert.ok(css.includes('.shell[data-reader-theme="dark"]'), "dark page theme");
+  assert.ok(css.includes('.shell[data-reader-theme="sepia"]'), "sepia page theme");
+});

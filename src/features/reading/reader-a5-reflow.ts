@@ -100,15 +100,24 @@ export function measureReaderA5PageEnds({
   firstBody,
   continuationBody,
   fontFamily,
+  fontSize = READER_A5_FONT_SIZE,
   formatting = null,
+  justify = false,
   letterSpacing,
+  lineHeight = READER_A5_LINE_HEIGHT,
 }: {
   content: string;
   firstBody: PublicationBox;
   continuationBody: PublicationBox;
   fontFamily: string;
+  /** Reader-chosen body size in px; defaults to the author's 11 pt. */
+  fontSize?: number;
   formatting?: Pick<ChapterFormatting, "paragraphs"> | null;
+  /** Book typesetting: justified, hyphenated Turkish text. */
+  justify?: boolean;
   letterSpacing: number;
+  /** Line height in px; defaults to Word-like 1.15. */
+  lineHeight?: number;
 }): number[] | null {
   if (typeof document === "undefined" || !document.body) return null;
   if (!content) return [0];
@@ -128,17 +137,20 @@ export function measureReaderA5PageEnds({
     whiteSpace: "pre-wrap",
     overflowWrap: "break-word",
     fontFamily,
-    fontSize: `${READER_A5_FONT_SIZE}px`,
-    lineHeight: `${READER_A5_LINE_HEIGHT}px`,
+    fontSize: `${fontSize}px`,
+    lineHeight: `${lineHeight}px`,
     letterSpacing: `${letterSpacing}px`,
     fontWeight: "400",
+    textAlign: justify ? "justify" : "",
+    hyphens: justify ? "auto" : "",
   });
+  if (justify) probe.lang = "tr";
   document.body.appendChild(probe);
 
   function fits(box: PublicationBox, value: string): boolean {
     probe.style.width = `${box.width}px`;
     // Reserve one line as slack for bold/italic fragments and browser rounding.
-    const permittedHeight = Math.max(1, box.height - READER_A5_LINE_HEIGHT);
+    const permittedHeight = Math.max(1, box.height - lineHeight);
     probe.style.height = `${permittedHeight}px`;
     probe.textContent = value;
     return probe.scrollHeight <= permittedHeight + 1;
@@ -148,14 +160,14 @@ export function measureReaderA5PageEnds({
   function fitsRange(box: PublicationBox, start: number, end: number): boolean {
     if (!formatting?.paragraphs.length) return fits(box, content.slice(start, end));
     probe.style.width = `${box.width}px`;
-    const permittedHeight = Math.max(1, box.height - READER_A5_LINE_HEIGHT);
+    const permittedHeight = Math.max(1, box.height - lineHeight);
     probe.style.height = `${permittedHeight}px`;
     probe.textContent = "";
     for (const block of readerParagraphBlocks(content, start, end, formatting)) {
       const line = document.createElement("div");
       Object.assign(line.style, {
         display: "block",
-        minHeight: `${READER_A5_LINE_HEIGHT}px`,
+        minHeight: `${lineHeight}px`,
         ...readerParagraphBoxStyle(block.format),
       });
       line.textContent = content.slice(block.start, block.end);

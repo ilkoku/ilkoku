@@ -1,7 +1,105 @@
 .shell {
+  /* Reader page themes; light matches the original paper exactly. */
+  --reader-paper: #fffefb;
+  --reader-paper-left: #fcfaf5;
+  --reader-paper-gutter: #f7f2e9;
+  --reader-ink: #2f2a24;
+  --reader-ink-muted: rgba(47, 42, 36, 0.58);
+  --reader-ink-faint: rgba(47, 42, 36, 0.34);
+  --reader-link: #74551b;
   width: 100%;
   max-width: 82rem;
   margin: 0 auto;
+}
+
+.shell[data-reader-theme="sepia"] {
+  --reader-paper: #f6eedb;
+  --reader-paper-left: #f2e9d3;
+  --reader-paper-gutter: #ece1c6;
+  --reader-ink: #4a3a26;
+  --reader-ink-muted: rgba(74, 58, 38, 0.64);
+  --reader-ink-faint: rgba(74, 58, 38, 0.42);
+}
+
+.shell[data-reader-theme="dark"] {
+  --reader-paper: #1f1d1a;
+  --reader-paper-left: #1c1a17;
+  --reader-paper-gutter: #181613;
+  --reader-ink: #ddd5c6;
+  --reader-ink-muted: rgba(221, 213, 198, 0.66);
+  --reader-ink-faint: rgba(221, 213, 198, 0.42);
+  --reader-link: #e2c27a;
+}
+
+.readerSettings {
+  position: relative;
+}
+
+.readerSettings > summary {
+  display: inline-flex;
+  min-height: 2.55rem;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.55rem 0.9rem;
+  border: 1px solid rgba(215, 180, 63, 0.38);
+  border-radius: 0.7rem;
+  background: #101216;
+  color: rgba(238, 241, 246, 0.86);
+  font-size: 0.78rem;
+  list-style: none;
+  cursor: pointer;
+}
+
+.readerSettings > summary::-webkit-details-marker {
+  display: none;
+}
+
+.readerSettings > summary span {
+  color: #f4d16a;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 0.95rem;
+}
+
+.readerSettings[open] > summary {
+  border-color: rgba(215, 180, 63, 0.78);
+}
+
+.readerSettingsPanel {
+  position: absolute;
+  z-index: 20;
+  top: calc(100% + 0.4rem);
+  left: 50%;
+  display: grid;
+  width: max-content;
+  max-width: min(22rem, calc(100vw - 2rem));
+  gap: 0.55rem;
+  padding: 0.75rem;
+  border: 1px solid rgba(215, 180, 63, 0.38);
+  border-radius: 0.8rem;
+  background: #101216;
+  box-shadow: 0 1rem 2.5rem rgba(0, 0, 0, 0.45);
+  transform: translateX(-50%);
+}
+
+.settingsRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.settingsRow > span {
+  min-width: 3rem;
+  color: rgba(238, 241, 246, 0.6);
+  font-size: 0.72rem;
+}
+
+.settingsRow output {
+  min-width: 2.6rem;
+  color: rgba(238, 241, 246, 0.86);
+  font-size: 0.78rem;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
 }
 
 .bookToolbar {
@@ -114,7 +212,7 @@
   isolation: isolate;
   gap: 0;
   border-radius: 0.32rem;
-  background: #f7f2e9;
+  background: var(--reader-paper-gutter);
   box-shadow:
     0 0 0 1px rgba(90, 72, 46, 0.22),
     0 0.45rem 0 rgba(237, 230, 215, 0.84),
@@ -157,7 +255,7 @@
   border-radius: 0.32rem 0 0 0.32rem;
   background:
     linear-gradient(to left, rgba(85, 66, 39, 0.11), transparent 12%),
-    #fcfaf5;
+    var(--reader-paper-left);
 }
 
 .spread .pageFrame:last-child .page,
@@ -165,7 +263,7 @@
   border-radius: 0 0.32rem 0.32rem 0;
   background:
     linear-gradient(to right, rgba(85, 66, 39, 0.12), transparent 12%),
-    #fffefb;
+    var(--reader-paper);
 }
 
 .singlePage {
@@ -200,7 +298,7 @@
   border-radius: 0.22rem;
   background:
     linear-gradient(110deg, rgba(156, 131, 89, 0.035), transparent 58%),
-    #f7f2e9;
+    var(--reader-paper-gutter);
   box-shadow: 0 1.3rem 3.25rem rgba(20, 16, 12, 0.25);
 }
 
@@ -211,9 +309,9 @@
   overflow: hidden;
   border: 1px solid rgba(97, 82, 60, 0.24);
   border-radius: 0.22rem;
-  background: #fffefb;
+  background: var(--reader-paper);
   box-shadow: 0 1.3rem 3.25rem rgba(20, 16, 12, 0.28);
-  color: #2f2a24;
+  color: var(--reader-ink);
   transform-origin: top left;
   -webkit-touch-callout: none;
   -webkit-user-select: none;
@@ -228,14 +326,14 @@
   flex-direction: column;
   justify-content: flex-end;
   overflow: hidden;
-  color: #2f2a24;
+  color: var(--reader-ink);
 }
 
 .pageHeader span {
   display: block;
   overflow: hidden;
   margin-bottom: 0.72rem;
-  color: rgba(47, 42, 36, 0.58);
+  color: var(--reader-ink-muted);
   font-size: 11.2px;
   line-height: 1.25;
   text-overflow: ellipsis;
@@ -245,7 +343,7 @@
 .pageHeader strong {
   display: block;
   overflow: hidden;
-  color: #2f2a24;
+  color: var(--reader-ink);
   font-size: 39.2px;
   font-weight: 400;
   letter-spacing: -0.02em;
@@ -286,7 +384,7 @@
 
 .pageHeader p {
   margin: 8.8px 0 0;
-  color: rgba(47, 42, 36, 0.58);
+  color: var(--reader-ink-muted);
   font-size: 11.2px;
   line-height: 1.45;
 }
@@ -297,7 +395,7 @@
   /* Fixed author page endings remain physical: never nest a text scroller
      inside an A5 sheet or silently create extra pages. */
   overflow: hidden;
-  color: #2f2a24;
+  color: var(--reader-ink);
   font-weight: 400;
   overflow-wrap: break-word;
   white-space: pre-wrap;
@@ -330,7 +428,7 @@
 }
 
 .contentsLink {
-  color: #74551b;
+  color: var(--reader-link);
   cursor: pointer;
   font-family: Georgia, "Times New Roman", serif;
   font-size: 1.05em;
@@ -436,7 +534,7 @@
   bottom: 16px;
   left: 50%;
   z-index: 3;
-  color: rgba(47, 42, 36, 0.34);
+  color: var(--reader-ink-faint);
   font: 400 10.24px/1 "Courier New", Courier, monospace;
   transform: translateX(-50%);
 }
@@ -585,5 +683,17 @@
   .controls button {
     padding-inline: 0.45rem;
     font-size: 0.68rem;
+  }
+}
+
+/* Phones: swipe and the buttons below turn pages; edge arrows would cover
+   text on a screen-wide sheet. Leave room for the floating tools button. */
+@media (max-width: 36rem) {
+  .shell[data-reader-theme] .pageTurnRail {
+    display: none;
+  }
+
+  .shell[data-reader-theme] {
+    padding-bottom: 4.5rem;
   }
 }

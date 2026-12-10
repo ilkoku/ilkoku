@@ -33,6 +33,7 @@ type LockedSubmissionRow = {
   authorId: string;
   id: string;
   publisherId: string;
+  origin: "author_submission" | "publisher_offer";
   publisherNote: string | null;
   status: PublisherSubmissionStatus;
   workId: string;
@@ -143,7 +144,7 @@ async function lockAuthorizedSubmission(
   }
 
   const submissions = await transaction.$queryRaw<LockedSubmissionRow[]>`
-    SELECT id, publisherId, workId, authorId, publisherNote, status, archivedAt
+    SELECT id, publisherId, workId, authorId, publisherNote, status, origin, archivedAt
     FROM PublisherSubmission
     WHERE id = ${input.submissionId}
       AND publisherId = ${publisher.id}
@@ -181,6 +182,18 @@ export async function updatePublisherSubmissionDecisionLocked(input: {
     if (authorization.status !== "authorized") return authorization;
 
     const locked = authorization.submission;
+
+    // Yayınevi teklifinde karar yazarındır; yayınevi yalnız kabul edilmiş
+    // teklifte not güncelleyebilir.
+    if (
+      locked.origin === "publisher_offer" &&
+      (locked.status !== "accepted" || input.status !== "accepted")
+    ) {
+      return {
+        currentStatus: locked.status,
+        status: "invalid_transition" as const,
+      };
+    }
 
     if (!transitionAllowed(locked.status, input.status)) {
       return {

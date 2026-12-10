@@ -58,6 +58,18 @@ export function isPublisherAdminReadOnlyMembership(
   );
 }
 
+/**
+ * Yayınevi masası yazar başvurularını ve yazarın kabul ettiği teklifleri
+ * gösterir. Yazarın yanıtını bekleyen teklifler (karar yazarda) ve
+ * reddedilen/geri çekilen teklifler masaya düşmez; eser pasaportunda izlenir.
+ */
+const publisherDeskVisibleWhere = {
+  OR: [
+    { origin: "author_submission" as const },
+    { origin: "publisher_offer" as const, status: "accepted" as const },
+  ],
+} satisfies Prisma.PublisherSubmissionWhereInput;
+
 export async function getPublisherMembership(
   userId: string,
 ) {
@@ -168,6 +180,7 @@ export async function getPublisherWorkspaceRecords(
   const where: Prisma.PublisherSubmissionWhereInput = {
     archivedAt: null,
     publisherId: membership.publisherId,
+    ...publisherDeskVisibleWhere,
     ...(statusFilter ? { status: statusFilter } : {}),
     ...(dateFrom || dateTo ? {
       submittedAt: {
@@ -215,12 +228,12 @@ export async function getPublisherWorkspaceRecords(
       orderBy: { updatedAt: "desc" },
     }),
     Promise.all([
-      prisma.publisherSubmission.count({ where: { archivedAt: null, publisherId: membership.publisherId, status: "pending" } }),
-      prisma.publisherSubmission.count({ where: { archivedAt: null, publisherId: membership.publisherId, status: "reviewing" } }),
-      prisma.publisherSubmission.count({ where: { archivedAt: null, publisherId: membership.publisherId, status: "accepted" } }),
-      prisma.publisherSubmission.count({ where: { archivedAt: null, publisherId: membership.publisherId, status: "rejected" } }),
-      prisma.publisherSubmission.count({ where: { archivedAt: null, publisherId: membership.publisherId, status: "accepted", contract: { is: null } } }),
-      prisma.publisherSubmission.count({ where: { archivedAt: null, publisherId: membership.publisherId, publicationPlan: { isNot: null } } }),
+      prisma.publisherSubmission.count({ where: { ...publisherDeskVisibleWhere, archivedAt: null, publisherId: membership.publisherId, status: "pending" } }),
+      prisma.publisherSubmission.count({ where: { ...publisherDeskVisibleWhere, archivedAt: null, publisherId: membership.publisherId, status: "reviewing" } }),
+      prisma.publisherSubmission.count({ where: { ...publisherDeskVisibleWhere, archivedAt: null, publisherId: membership.publisherId, status: "accepted" } }),
+      prisma.publisherSubmission.count({ where: { ...publisherDeskVisibleWhere, archivedAt: null, publisherId: membership.publisherId, status: "rejected" } }),
+      prisma.publisherSubmission.count({ where: { ...publisherDeskVisibleWhere, archivedAt: null, publisherId: membership.publisherId, status: "accepted", contract: { is: null } } }),
+      prisma.publisherSubmission.count({ where: { ...publisherDeskVisibleWhere, archivedAt: null, publisherId: membership.publisherId, publicationPlan: { isNot: null } } }),
     ]),
     prisma.publisherSubmissionEvent.findMany({
       where: { submission: { archivedAt: null, publisherId: membership.publisherId } },

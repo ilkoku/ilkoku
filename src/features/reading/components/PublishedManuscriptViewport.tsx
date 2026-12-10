@@ -516,61 +516,6 @@ export function PublishedManuscriptViewport({
     };
   }, [isNarrow, readerModesEnabled]);
 
-  useEffect(() => {
-    if (!readerModesEnabled) return;
-    let frame = 0;
-    try {
-      const saved = parseReaderPreferences(
-        window.localStorage.getItem(READER_PREFERENCES_STORAGE_KEY),
-      );
-      frame = window.requestAnimationFrame(() => setStoredPreferences(saved));
-    } catch {
-      // Without storage the default book preferences stay in use.
-    }
-    return () => {
-      if (frame) window.cancelAnimationFrame(frame);
-    };
-  }, [readerModesEnabled]);
-
-  function updatePreferences(patch: Partial<ReaderPreferences>) {
-    const next = { ...preferences, ...patch };
-    setStoredPreferences(next);
-    try {
-      window.localStorage.setItem(READER_PREFERENCES_STORAGE_KEY, JSON.stringify(next));
-    } catch {
-      // The choice remains available during this session.
-    }
-  }
-
-  // Phones: size the sheet to the screen so text is not shrunk below reading size.
-  useEffect(() => {
-    if (!readerModesEnabled) return;
-    let frame = 0;
-    const update = () => {
-      const stage = stageRef.current;
-      if (!stage || !isNarrow) {
-        setNarrowPaper(null);
-        return;
-      }
-      const width = Math.round(Math.max(NARROW_PAPER_MIN_WIDTH, Math.min(A5_PAGE_WIDTH_PX, stage.clientWidth - 8)));
-      const height = Math.round(Math.max(
-        NARROW_PAPER_MIN_HEIGHT,
-        Math.min(A5_PAGE_HEIGHT_PX, window.innerHeight - NARROW_PAPER_CHROME_HEIGHT),
-      ));
-      setNarrowPaper((current) =>
-        current && current.width === width && Math.abs(current.height - height) < 80
-          ? current
-          : { width, height },
-      );
-    };
-    frame = window.requestAnimationFrame(update);
-    window.addEventListener("resize", update);
-    return () => {
-      window.cancelAnimationFrame(frame);
-      window.removeEventListener("resize", update);
-    };
-  }, [isNarrow, readerModesEnabled]);
-
   function chooseMode(next: BookDisplayMode) {
     setDisplayMode(next);
     try {

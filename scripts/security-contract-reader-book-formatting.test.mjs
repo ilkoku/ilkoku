@@ -231,3 +231,10 @@ test("reader keeps a book's place, folio and page numbering consistent", () => {
   assert.ok(!cover.includes("Numarasız ön kapak"), "cover toolbar avoids technical wording");
   assert.ok(tools.includes("window.innerHeight - 170"), "tools box starts below the book toolbar");
 });
+
+test("reader hides the current text until its own pagination is measured", () => {
+  const viewport = source("src/features/reading/components/PublishedManuscriptViewport.tsx");
+  assert.ok(viewport.includes("setSettledPaginationKey(paginationKey)"), "measurement marks the layout settled");
+  assert.ok(viewport.includes('visibility: inCurrentItem && awaitingReaderLayout ? "hidden" : undefined'), "clipped author pages are not flashed");
+  assert.ok(viewport.includes("}, 2000);"), "text is revealed even if measuring cannot run");
+});

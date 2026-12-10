@@ -30,6 +30,13 @@ export const specialBookSectionKinds = [
 export type SpecialBookSectionKind =
   (typeof specialBookSectionKinds)[number];
 
+/**
+ * Editör: bölüm dışı kitap metinlerinin (Önsöz, Teşekkür vb.) kelime toplamı
+ * bu olayla yayınlanır. Otomatik oluşan öğeler (İçindekiler) sayılmaz.
+ * Detay: { workId: string; words: number }.
+ */
+export const WRITER_BOOK_EXTRA_WORDS_EVENT = "ilkoku:writer-book-extra-words";
+
 export type BookStructureItem = {
   id: string;
   chapterId: string | null;

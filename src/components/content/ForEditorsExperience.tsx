@@ -157,9 +157,9 @@ export function ForEditorsExperience({ body, summary, title, updatedAt }: { body
       {parsed.intro ? <section className="how-truth how-container" aria-label="Editörün İlkOku'daki değeri"><span><EditorIcon name="report" /></span><div><strong>Yeni bir esere yalnız yorum değil, izlenebilir profesyonel ikinci bakış kazandır.</strong><EditorialBody body={parsed.intro} /></div></section> : null}
 
       <section className="editors-flow how-container" id="editor-akisi">
-        <SectionHeading eyebrow="Profesyonel görev akışı" title="Uygun eseri seç, sürümü sabitle, değerlendirmeye odaklan." description="Görev havuzu yeni eserlerle profesyonel editörü buluşturur; sürüm kaydı raporun hangi metne dayandığını açık tutar." />
+        <SectionHeading eyebrow="Profesyonel görev akışı" title="Uygun eseri seç, sürümü sabitle, değerlendirmeye odaklan." description="Görev havuzu yeni eserlerle editörü buluşturur; sürüm kaydı raporun hangi metne dayandığını açık tutar." />
         <div className="editors-flow__grid">
-          {sectionMap.get("Editör çalışma alanına yetkili rol ile gir") ? <article><EditorIcon name="shield" /><h3>Profesyonel profilinle editör çalışma alanına katıl.</h3><EditorialBody body={sectionMap.get("Editör çalışma alanına yetkili rol ile gir")!.body} /></article> : null}
+          {sectionMap.get("Editör çalışma alanına yetkili rol ile gir") ? <article><EditorIcon name="shield" /><h3>Editör profilinle çalışma alanına katıl.</h3><EditorialBody body={sectionMap.get("Editör çalışma alanına yetkili rol ile gir")!.body} /></article> : null}
           {sectionMap.get("Genel Editör Havuzu'ndan uygun görevi al") ? <article><EditorIcon name="lock" /><h3>Uzmanlığına uygun yeni eser görevini seç.</h3><EditorialBody body={sectionMap.get("Genel Editör Havuzu'ndan uygun görevi al")!.body} /></article> : null}
           {sectionMap.get("İncelediğin sürümü ve kapsamı sabit tut") ? <article><EditorIcon name="record" /><h3>Raporunu belirli ve izlenebilir eser sürümüne bağla.</h3><EditorialBody body={sectionMap.get("İncelediğin sürümü ve kapsamı sabit tut")!.body} /></article> : null}
         </div>
@@ -167,7 +167,7 @@ export function ForEditorsExperience({ body, summary, title, updatedAt }: { body
 
       <section className="editors-report" id="rapor-standardi">
         <div className="how-container">
-          <SectionHeading eyebrow="Profesyonel değerlendirme" title="Gözlemi gerekçeye, gerekçeyi uygulanabilir seçeneğe dönüştür." description="Raporun değeri editörün unvanından değil, metinden izlenebilen profesyonel açıklamasından gelir." />
+          <SectionHeading eyebrow="Profesyonel değerlendirme" title="Gözlemi gerekçeye, gerekçeyi uygulanabilir seçeneğe dönüştür." description="Her gözlem, metindeki somut bir yere ve bir gerekçeye bağlanır." />
           <div className="editors-report__grid">
             {sectionMap.get("Gerekçeli ve uygulanabilir bir rapor hazırla") ? <article className="editors-report__primary"><EditorIcon name="report" /><span>Rapor standardı</span><h3>Metnin güçlü ve geliştirmeye açık yönlerini görünür kıl.</h3><EditorialBody body={sectionMap.get("Gerekçeli ve uygulanabilir bir rapor hazırla")!.body} /><Link href="/editoryal-standartlar">Editoryal Standartlar →</Link></article> : null}
             {sectionMap.get("Yazarın yaratıcı kararına saygı göster") ? <article><EditorIcon name="author" /><span>Yaratıcı karar</span><h3>Seçenek üret; yazarın özgün sesini koru.</h3><EditorialBody body={sectionMap.get("Yazarın yaratıcı kararına saygı göster")!.body} /></article> : null}
@@ -178,8 +178,8 @@ export function ForEditorsExperience({ body, summary, title, updatedAt }: { body
       <section className="editors-independence how-container" id="bagimsizlik">
         <SectionHeading eyebrow="İki editörlü yapı" title="Aynı esere iki bağımsız profesyonel pencere aç." description="İkinci görüş ilk raporu tekrar etmek için değil, esere gerçekten yeni bir bakış eklemek için oluşturulur." />
         <div className="editors-independence__grid">
-          {sectionMap.get("Birinci editör raporunu tamamla ve ikinci aşamayı başlat") ? <article><EditorIcon name="report" /><span>1. Editör</span><h3>İlk profesyonel değerlendirmeyi tamamla ve kayıt altına al.</h3><EditorialBody body={sectionMap.get("Birinci editör raporunu tamamla ve ikinci aşamayı başlat")!.body} /></article> : null}
-          {sectionMap.get("İkinci editör bağımsız değerlendirme yapar") ? <article className="editors-independence__night"><EditorIcon name="second" /><span>2. Editör</span><h3>İlk rapordan etkilenmeden esere kendi profesyonel bakışını ekle.</h3><EditorialBody body={sectionMap.get("İkinci editör bağımsız değerlendirme yapar")!.body} /></article> : null}
+          {sectionMap.get("Birinci editör raporunu tamamla ve ikinci aşamayı başlat") ? <article><EditorIcon name="report" /><span>1. Editör</span><h3>İlk değerlendirmeyi tamamla ve kayıt altına al.</h3><EditorialBody body={sectionMap.get("Birinci editör raporunu tamamla ve ikinci aşamayı başlat")!.body} /></article> : null}
+          {sectionMap.get("İkinci editör bağımsız değerlendirme yapar") ? <article className="editors-independence__night"><EditorIcon name="second" /><span>2. Editör</span><h3>İlk rapordan etkilenmeden esere kendi bakışını ekle.</h3><EditorialBody body={sectionMap.get("İkinci editör bağımsız değerlendirme yapar")!.body} /></article> : null}
         </div>
       </section>
 
@@ -187,14 +187,14 @@ export function ForEditorsExperience({ body, summary, title, updatedAt }: { body
         <div className="how-container">
           <SectionHeading eyebrow="Profesyonel güven" title="Güçlü editörlük, iyi rapor kadar güvenilir çalışma disiplini de ister." description="Gizlilik, çıkar çatışması ve yetki sınırı yazarın profesyonel incelemeye güvenle başvurabilmesini sağlar." />
           <div className="editors-guardrails__grid">
-            {sectionMap.get("Gizliliği görev boyunca koru") ? <article><EditorIcon name="shield" /><span>Gizlilik</span><h3>Yazarın çalışma alanını profesyonel güvenle koru.</h3><EditorialBody body={sectionMap.get("Gizliliği görev boyunca koru")!.body} /></article> : null}
+            {sectionMap.get("Gizliliği görev boyunca koru") ? <article><EditorIcon name="shield" /><span>Gizlilik</span><h3>Yazarın çalışma alanını güvenle koru.</h3><EditorialBody body={sectionMap.get("Gizliliği görev boyunca koru")!.body} /></article> : null}
             {sectionMap.get("Çıkar çatışmasını bildir") ? <article><EditorIcon name="conflict" /><span>Bağımsızlık</span><h3>Şeffaflıkla raporunun güvenilirliğini koru.</h3><EditorialBody body={sectionMap.get("Çıkar çatışmasını bildir")!.body} /></article> : null}
-            {sectionMap.get("Editör görüşünün sınırını açık tut") ? <article><EditorIcon name="lock" /><span>Profesyonel kapsam</span><h3>Raporun değerini, hangi soruya cevap verdiğini açık tutarak güçlendir.</h3><EditorialBody body={sectionMap.get("Editör görüşünün sınırını açık tut")!.body} /><Link href="/telif-bildirimi">Telif Bildirimi →</Link></article> : null}
+            {sectionMap.get("Editör görüşünün sınırını açık tut") ? <article><EditorIcon name="lock" /><span>Kapsam</span><h3>Raporun değerini, hangi soruya cevap verdiğini açık tutarak güçlendir.</h3><EditorialBody body={sectionMap.get("Editör görüşünün sınırını açık tut")!.body} /><Link href="/telif-bildirimi">Telif Bildirimi →</Link></article> : null}
           </div>
         </div>
       </section>
 
-      {sectionMap.get("Tamamlanan incelemelerini kayıt üzerinden takip et") ? <section className="editors-records how-container"><EditorIcon name="record" /><div><span>Profesyonel çalışma geçmişi</span><h2>Tamamladığın incelemeleri kendi editör çalışma alanında kayıt üzerinden takip et.</h2><EditorialBody body={sectionMap.get("Tamamlanan incelemelerini kayıt üzerinden takip et")!.body} /></div></section> : null}
+      {sectionMap.get("Tamamlanan incelemelerini kayıt üzerinden takip et") ? <section className="editors-records how-container"><EditorIcon name="record" /><div><span>Çalışma geçmişi</span><h2>Tamamladığın incelemeleri kendi editör çalışma alanında kayıt üzerinden takip et.</h2><EditorialBody body={sectionMap.get("Tamamlanan incelemelerini kayıt üzerinden takip et")!.body} /></div></section> : null}
 
       {extras.length > 0 ? <section className="how-extras how-container">{extras.map((section) => <article className="how-editorial-card" key={section.title}><h2>{section.title}</h2><EditorialBody body={section.body} /></article>)}</section> : null}
 

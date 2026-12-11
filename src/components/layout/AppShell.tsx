@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { Breadcrumb } from "@/components/layout/Breadcrumb";
 import { Sidebar } from "@/components/layout/Sidebar";
@@ -12,6 +13,7 @@ import {
 } from "@/features/publisher-discovery/access";
 import { WriterThemeHydrator } from "@/features/writer-theme/WriterThemeHydrator";
 import { getAdultContentAccess } from "@/lib/adult-content-access";
+import { CURRENT_PATH_HEADER } from "@/lib/auth/request-session";
 import styles from "@/features/admin-role-view/AdminRoleView.module.css";
 import "@/features/writer-theme/writer-theme-customization.css";
 import "@/features/writer/writer-dashboard-hero-border.css";
@@ -19,6 +21,21 @@ import "@/features/reader/reader-role-gold-frame.css";
 import "@/features/writer/writer-role-gold-frame.css";
 import "@/features/writer/writer-role-gold-frame-extra.css";
 import "@/features/editor-workspace/editor-workspace.css";
+
+/** Yalnız site içi, kapının kendisine dönmeyen bir yol kabul edilir. */
+function safeReturnPath(value: string | null) {
+  if (
+    !value ||
+    !value.startsWith("/") ||
+    value.startsWith("//") ||
+    value.startsWith("/\\") ||
+    value.startsWith("/yas-dogrulama")
+  ) {
+    return null;
+  }
+
+  return value;
+}
 
 type AppShellProps = {
   breadcrumbLabels?: Record<string, string>;
@@ -39,9 +56,13 @@ export async function AppShell({
   if (profile.actualRole !== "admin") {
     const adultAccess = await getAdultContentAccess(profile.id);
     if (adultAccess.needsBirthDate) {
-      const navigation = await getRoleNavigation(profile);
+      // Doğrulamadan sonra kullanıcı açmak istediği sayfaya dönsün;
+      // yol bilinmiyorsa rolün çalışma alanına.
+      const returnPath =
+        safeReturnPath((await headers()).get(CURRENT_PATH_HEADER)) ??
+        (await getRoleNavigation(profile)).workspaceHref;
       redirect(
-        `/yas-dogrulama?sonraki=${encodeURIComponent(navigation.workspaceHref)}`,
+        `/yas-dogrulama?sonraki=${encodeURIComponent(returnPath)}`,
       );
     }
   }

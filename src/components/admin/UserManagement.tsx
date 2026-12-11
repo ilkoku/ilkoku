@@ -54,12 +54,14 @@ function isStatus(value: string): value is UserStatus {
 
 function formatDate(value: Date) {
   return new Intl.DateTimeFormat("tr-TR", {
+    timeZone: "Europe/Istanbul",
     dateStyle: "medium",
   }).format(value);
 }
 
 function formatDateTime(value: Date) {
   return new Intl.DateTimeFormat("tr-TR", {
+    timeZone: "Europe/Istanbul",
     dateStyle: "medium",
     timeStyle: "short",
   }).format(value);

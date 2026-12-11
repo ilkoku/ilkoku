@@ -51,6 +51,7 @@ function greetingFor(fullName: string) {
 
 function formatDate(value: string | Date) {
   return new Intl.DateTimeFormat("tr-TR", {
+    timeZone: "Europe/Istanbul",
     dateStyle: "medium",
     timeStyle: "short",
   }).format(new Date(value));

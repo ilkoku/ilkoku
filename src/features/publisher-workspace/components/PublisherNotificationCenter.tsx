@@ -6,7 +6,7 @@ import {
 } from "../notification-read-actions";
 import type { PublisherNotificationData } from "../types";
 
-const formatDate = (value: string) => new Intl.DateTimeFormat("tr-TR", { dateStyle: "medium", timeStyle: "short" }).format(new Date(value));
+const formatDate = (value: string) => new Intl.DateTimeFormat("tr-TR", { timeZone: "Europe/Istanbul", dateStyle: "medium", timeStyle: "short" }).format(new Date(value));
 
 function notificationHref(notification: PublisherNotificationData) {
   if (notification.href) return notification.href;

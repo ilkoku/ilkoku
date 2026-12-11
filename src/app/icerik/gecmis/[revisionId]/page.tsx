@@ -37,7 +37,7 @@ type RevisionRow = {
 type PreviousRow = { id: string; version: number; snapshotJson: string };
 
 function formatDate(value: Date) {
-  return new Intl.DateTimeFormat("tr-TR", { dateStyle: "long", timeStyle: "short" }).format(new Date(value));
+  return new Intl.DateTimeFormat("tr-TR", { timeZone: "Europe/Istanbul", dateStyle: "long", timeStyle: "short" }).format(new Date(value));
 }
 
 function message(error?: string, restored?: string, draft?: string) {

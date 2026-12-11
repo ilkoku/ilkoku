@@ -38,6 +38,7 @@ function isStatus(value: string | undefined): value is UserStatus {
 function dateLabel(date: Date | null) {
   if (!date) return "Henüz giriş yok";
   return new Intl.DateTimeFormat("tr-TR", {
+    timeZone: "Europe/Istanbul",
     day: "2-digit",
     month: "short",
     year: "numeric",

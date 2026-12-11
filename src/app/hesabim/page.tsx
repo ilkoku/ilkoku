@@ -76,7 +76,7 @@ function getAccountSections(role: keyof typeof roleLabels) {
 }
 
 const formatDate = (value: Date | null) => value
-  ? new Intl.DateTimeFormat("tr-TR", { dateStyle: "long", timeStyle: "short" }).format(value)
+  ? new Intl.DateTimeFormat("tr-TR", { timeZone: "Europe/Istanbul", dateStyle: "long", timeStyle: "short" }).format(value)
   : "—";
 
 export default async function AccountPage({

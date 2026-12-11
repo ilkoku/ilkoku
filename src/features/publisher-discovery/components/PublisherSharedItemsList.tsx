@@ -5,6 +5,7 @@ import type { PublisherSharedItem } from "../sharing-repository";
 
 function formatDate(value: string) {
   return new Intl.DateTimeFormat("tr-TR", {
+    timeZone: "Europe/Istanbul",
     dateStyle: "medium",
     timeStyle: "short",
   }).format(new Date(value));

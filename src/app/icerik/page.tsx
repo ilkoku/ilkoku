@@ -64,7 +64,7 @@ function taskLiveImpactLabel(task: DashboardTask) {
   if (task.level === "warn") return "Canlı kabul kalitesini etkiler";
   return "Canlı yayın korunur";
 }
-function formatDate(value: Date) { return new Intl.DateTimeFormat("tr-TR", { dateStyle: "medium", timeStyle: "short" }).format(new Date(value)); }
+function formatDate(value: Date) { return new Intl.DateTimeFormat("tr-TR", { timeZone: "Europe/Istanbul", dateStyle: "medium", timeStyle: "short" }).format(new Date(value)); }
 function pendingAge(hours: number | null) {
   if (hours === null) return null;
   if (hours < 1) return "1 saatten az";

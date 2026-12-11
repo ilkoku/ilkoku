@@ -15,6 +15,7 @@ export const dynamic = "force-dynamic";
 
 function formatDate(value: Date) {
   return new Intl.DateTimeFormat("tr-TR", {
+    timeZone: "Europe/Istanbul",
     dateStyle: "medium",
     timeStyle: "short",
   }).format(value);

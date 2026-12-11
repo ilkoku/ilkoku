@@ -42,7 +42,7 @@ function formatBytes(input: number) {
 }
 
 function formatDate(input: string) {
-  return new Intl.DateTimeFormat("tr-TR", { dateStyle: "short", timeStyle: "short" }).format(new Date(input));
+  return new Intl.DateTimeFormat("tr-TR", { timeZone: "Europe/Istanbul", dateStyle: "short", timeStyle: "short" }).format(new Date(input));
 }
 
 export function EducationMediaCollection({ assets, genres, slots, filters }: Props) {

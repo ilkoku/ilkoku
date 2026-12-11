@@ -5,6 +5,7 @@ import type { DashboardFeedbackItem } from "../types";
 
 function formatDate(value: string) {
   return new Intl.DateTimeFormat("tr-TR", {
+    timeZone: "Europe/Istanbul",
     dateStyle: "short",
   }).format(new Date(value));
 }

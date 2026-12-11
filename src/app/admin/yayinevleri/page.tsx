@@ -6,7 +6,7 @@ const PAGE_SIZE = 20;
 type SearchParams = Promise<{ aktif?: string; page?: string; q?: string }>;
 
 function formatDate(value: Date) {
-  return new Intl.DateTimeFormat("tr-TR", { dateStyle: "medium" }).format(value);
+  return new Intl.DateTimeFormat("tr-TR", { timeZone: "Europe/Istanbul", dateStyle: "medium" }).format(value);
 }
 
 function pageHref(query: string, active: string, page: number) {

@@ -112,7 +112,7 @@ export default async function GuideCmsPage({ searchParams }: { searchParams: Pro
                 </div>
                 {guides.map((guide) => (
                   <div className="content-list-row" key={guide.id}>
-                    <div><strong>{guide.title}</strong><br /><small>{new Intl.DateTimeFormat("tr-TR", { dateStyle: "medium", timeStyle: "short" }).format(new Date(guide.updatedAt))}</small></div>
+                    <div><strong>{guide.title}</strong><br /><small>{new Intl.DateTimeFormat("tr-TR", { timeZone: "Europe/Istanbul", dateStyle: "medium", timeStyle: "short" }).format(new Date(guide.updatedAt))}</small></div>
                     <span>{guide.slug}</span>
                     <span>{guide.status === "published" ? "Yayında" : guide.status === "archived" ? "Arşiv" : "Taslak"}</span>
                     <Link href={`/icerik/rehber/${guide.id}?dil=${locale}`}>Düzenle →</Link>

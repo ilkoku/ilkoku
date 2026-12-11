@@ -85,6 +85,11 @@ export function BookShowcase({
   const paidAccessActive =
     commerce?.saleModel === "paid" && commerce.enforcementActive;
   const hasPaidAccess = Boolean(commerce?.hasEntitlement);
+  // Yayınevi satın almaz: teklif kabul edilip sözleşme başlayınca kilitli
+  // bölümler açılır; o zamana kadar yalnız açık bölümler okunur.
+  const publisherReadMode = commerce?.publisherReadMode ?? null;
+  const publisherPreviewOnly =
+    paidAccessActive && publisherReadMode === "preview_only";
   const purchaseAvailable = Boolean(commerce?.purchaseAvailable);
   const zeroPricePurchase =
     purchaseAvailable && commerce?.priceAmount === BigInt(0);
@@ -117,7 +122,9 @@ export function BookShowcase({
     paidAccessActive && !hasPaidAccess
       ? resumeChapter
         ? `/oku/${work.slug}/bolum-${resumeChapter.position}?from=${encodedBookContextPath}`
-        : purchaseHref
+        : publisherPreviewOnly
+          ? null
+          : purchaseHref
       : readingProgress && resumeChapter
         ? `/oku/${work.slug}/bolum-${resumeChapter.position}?from=${encodedBookContextPath}`
         : coverHref;
@@ -255,7 +262,20 @@ export function BookShowcase({
                 Ücretsiz eser. Yayımlanmış bölümler üyelikle okunabilir.
               </p>
             ) : null}
-            {paidAccessActive && !hasPaidAccess && purchaseAvailable ? (
+            {publisherPreviewOnly ? (
+              <p className="showcase-commerce-notice">
+                Yayınevi olarak bu eserin yalnız açık bölümlerini
+                okuyabilirsiniz. Kilitli bölümler, teklifiniz kabul edilip
+                sözleşme süreci başladığında açılır.
+              </p>
+            ) : null}
+            {paidAccessActive && hasPaidAccess && publisherReadMode === "contract" ? (
+              <p className="showcase-commerce-notice">
+                Teklifiniz kabul edildi ve sözleşme süreci başladı; tüm bölümler
+                yayınevinize açık.
+              </p>
+            ) : null}
+            {!publisherPreviewOnly && paidAccessActive && !hasPaidAccess && purchaseAvailable ? (
               <p className="showcase-commerce-notice">
                 Eser erişimi:{" "}
                 <strong>
@@ -269,7 +289,7 @@ export function BookShowcase({
               </p>
             ) : null}
 
-            {paidAccessActive && !hasPaidAccess && !purchaseAvailable ? (
+            {!publisherPreviewOnly && paidAccessActive && !hasPaidAccess && !purchaseAvailable ? (
               <p className="showcase-commerce-notice">
                 Satış geçici olarak kullanılamıyor. Mevcut erişim hakları korunur.
                 Kilitli bölümler erişim hakkı gerektirir. Satın alma koşulları
@@ -489,18 +509,24 @@ export function BookShowcase({
                       ? index === 0 && !readingProgress && startHref
                         ? startHref
                         : `/oku/${work.slug}/bolum-${chapter.position}?from=${encodedBookContextPath}`
-                      : purchaseHref;
+                      : publisherPreviewOnly
+                        ? null
+                        : purchaseHref;
                     const accessLabel =
                       paidAccessActive && !hasPaidAccess
                         ? accessType === "preview"
                           ? "Ön İzleme · Ücretsiz okunabilir"
-                          : purchaseAvailable
+                          : publisherPreviewOnly
+                            ? "Kilitli · Sözleşme başlayınca açılır"
+                            : purchaseAvailable
                             ? zeroPricePurchase
                               ? "Kilitli · Eser erişimi 0 TL"
                               : "Kilitli · Ücretli erişime dahildir"
                             : "Kilitli · Erişim koşulları hazırlanıyor"
                         : hasPaidAccess && paidAccessActive
-                          ? "Erişim hakkı aktif · Okunabilir"
+                          ? publisherReadMode === "contract"
+                            ? "Sözleşme süreci · Yayınevine açık"
+                            : "Erişim hakkı aktif · Okunabilir"
                           : commerce?.configured && commerce.saleModel === "paid"
                             ? accessType === "preview"
                               ? "Ön İzleme · Hazırlıkta okunabilir"
@@ -518,7 +544,9 @@ export function BookShowcase({
                           <p>
                             {readable && readingMinutes !== null
                               ? `${readingMinutes} dakika okuma${pageLabel ? ` · ${pageLabel}` : ""}`
-                              : "İçerik satın alma sonrasında açılır"}
+                              : publisherPreviewOnly
+                                ? "Teklif kabul edilip sözleşme başlayınca açılır"
+                                : "İçerik satın alma sonrasında açılır"}
                           </p>
                         </div>
 
@@ -546,7 +574,7 @@ export function BookShowcase({
                             aria-disabled="true"
                             className="button button--outline"
                           >
-                            Satış geçici olarak kapalı
+                            {publisherPreviewOnly ? "Kilitli" : "Satış geçici olarak kapalı"}
                           </span>
                         )}
                       </article>

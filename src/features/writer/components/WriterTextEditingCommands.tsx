@@ -10,6 +10,7 @@ import {
   type MouseEvent as ReactMouseEvent,
 } from "react";
 import { createPortal } from "react-dom";
+import { countWords } from "@/lib/word-count";
 
 type TextSelection = {
   start: number;
@@ -77,11 +78,6 @@ function normalizePastedText(value: string) {
     .replace(/\r\n?/gu, "\n")
     .replace(/\u00a0/gu, " ")
     .replace(/[\u200b\u200c\u200d\ufeff]/gu, "");
-}
-
-function countWords(value: string) {
-  const normalized = value.trim();
-  return normalized ? normalized.split(/\s+/u).length : 0;
 }
 
 function readActiveSelection(): TextSelection | null {

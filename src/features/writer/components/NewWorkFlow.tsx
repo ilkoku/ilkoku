@@ -39,6 +39,7 @@ import {
 import type { WorkDraft, WriterStep } from "../types";
 import "../writer-flow.css";
 import { WriterBrand } from "./WriterBrand";
+import { countWords } from "@/lib/word-count";
 
 const initialDraft: WorkDraft = {
   title: "",
@@ -84,14 +85,6 @@ type NewWorkFlowProps = {
   initialWork?: WorkWithChapters;
   triggerLabel?: string;
 };
-
-function countWords(value: string) {
-  const normalized = value.trim();
-
-  return normalized
-    ? normalized.split(/\s+/u).length
-    : 0;
-}
 
 function getInitialChapters(
   work?: WorkWithChapters,

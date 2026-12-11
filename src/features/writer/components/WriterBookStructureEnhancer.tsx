@@ -27,6 +27,7 @@ import {
 } from "@/features/works/book-structure";
 
 import { PagedManuscriptEditor } from "./PagedManuscriptEditor";
+import { countWords } from "@/lib/word-count";
 
 type WriterTarget = {
   screen: HTMLElement;
@@ -132,11 +133,6 @@ function subscribeWriterDom(onStoreChange: () => void) {
   });
 
   return () => observer.disconnect();
-}
-
-function countWords(value: string) {
-  const normalized = value.trim();
-  return normalized ? normalized.split(/\s+/u).length : 0;
 }
 
 function fingerprint(draft: SpecialDraft) {

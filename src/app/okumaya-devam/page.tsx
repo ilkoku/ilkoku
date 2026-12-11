@@ -29,6 +29,7 @@ import {
 } from "@/lib/adult-content-access";
 import { discoveryAdvancedFilterChips } from "@/lib/discovery-advanced-filters";
 import { workContentRatingDetails } from "@/lib/work-content-classification";
+import { countWords } from "@/lib/word-count";
 
 export const metadata: Metadata = {
   description: "Başladığınız eserlere kaldığınız yerden devam edin.",
@@ -42,11 +43,6 @@ const sortOptions = [
   { label: "En çok ilerlenen", value: "progress" },
   { label: "A–Z", value: "az" },
 ] as const satisfies readonly ReaderSortOption[];
-
-function countWords(content: string) {
-  const normalized = content.trim();
-  return normalized ? normalized.split(/\s+/u).length : 0;
-}
 
 export default async function ContinueReadingPage({
   searchParams,

@@ -25,6 +25,7 @@ import { getCurrentUser } from "@/lib/auth/current-user";
 import { GENRE_CATEGORIES, getGenresByCategory } from "@/lib/genres";
 
 import "./author-work-page.css";
+import { countWords } from "@/lib/word-count";
 
 export const dynamic = "force-dynamic";
 
@@ -68,15 +69,6 @@ function visibilityLabel(visibility: string) {
   if (visibility === "public") return "Herkese açık";
   if (visibility === "unlisted") return "Liste dışı";
   return "Özel";
-}
-
-function countWords(value: string) {
-  const normalized = value
-    .replace(/<[^>]*>/gu, " ")
-    .replace(/\s+/gu, " ")
-    .trim();
-
-  return normalized ? normalized.split(" ").length : 0;
 }
 
 export default async function AuthorWorkPage({

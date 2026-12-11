@@ -7,22 +7,7 @@ import type {
   OwnershipPassportData,
   OwnershipPassportScope,
 } from "./types";
-
-function normalizeText(value: string) {
-  return value
-    .replace(/<[^>]*>/g, " ")
-    .replace(/&nbsp;/gi, " ")
-    .replace(/\s+/g, " ")
-    .trim();
-}
-
-function countWords(value: string) {
-  const normalized = normalizeText(value);
-
-  return normalized
-    ? normalized.split(" ").length
-    : 0;
-}
+import { countWords } from "@/lib/word-count";
 
 function createCurrentHash(input: {
   description: string | null;

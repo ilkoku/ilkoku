@@ -15,14 +15,7 @@ import type {
   PublicWorkSummary,
   WorkWithChapterSummary,
 } from "./types";
-
-function countWords(content: string) {
-  const normalized = content.trim();
-
-  return normalized
-    ? normalized.split(/\s+/u).length
-    : 0;
-}
+import { countWords } from "@/lib/word-count";
 
 function chapterSlug(position: number) {
   return `bolum-${position}`;

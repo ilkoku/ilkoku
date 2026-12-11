@@ -1,6 +1,9 @@
 import { NextResponse, type NextRequest } from "next/server";
 import type { UserRole } from "@/features/auth/types";
-import { getRequestSession } from "@/lib/auth/request-session";
+import {
+  CURRENT_PATH_HEADER,
+  getRequestSession,
+} from "@/lib/auth/request-session";
 import {
   adminAccessSource,
   getRouteRoleRule,
@@ -77,17 +80,26 @@ export async function proxy(request: NextRequest) {
     publisherInvitationPath,
   );
   const protectedRoute = isProtectedPath(pathname);
+  const forwardedHeaders = new Headers(request.headers);
+
+  forwardedHeaders.set(
+    CURRENT_PATH_HEADER,
+    `${request.nextUrl.pathname}${request.nextUrl.search}`,
+  );
 
   const session = protectedRoute
     ? await getRequestSession(
         request,
         Boolean(roleRule) || isAdminRoute || isPublisherRoute,
+        forwardedHeaders,
       )
     : {
         authenticated: false,
         configured: true,
         profile: null,
-        response: NextResponse.next({ request }),
+        response: NextResponse.next({
+          request: { headers: forwardedHeaders },
+        }),
       };
 
   if (protectedRoute && !session.authenticated) {

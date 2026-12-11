@@ -10,8 +10,22 @@ export interface SessionProfile {
   roleApprovedAt: string | null;
 }
 
-export async function getRequestSession(request: NextRequest, includeProfile = false) {
-  const response = NextResponse.next({ request });
+/**
+ * Proxy'nin sayfaya ilettiği istek yolu (pathname + query). Sunucu
+ * bileşenleri bir kapıya (ör. yaş doğrulama) yönlendirirken kullanıcıyı
+ * sonra aynı sayfaya geri getirmek için okur. İstemciden gelen aynı adlı
+ * başlık proxy'de her zaman ezilir.
+ */
+export const CURRENT_PATH_HEADER = "x-ilkoku-current-path";
+
+export async function getRequestSession(
+  request: NextRequest,
+  includeProfile = false,
+  forwardedHeaders?: Headers,
+) {
+  const response = NextResponse.next({
+    request: { headers: forwardedHeaders ?? request.headers },
+  });
   const token = request.cookies.get(SESSION_COOKIE)?.value;
 
   if (!token) {

@@ -15,7 +15,7 @@ function isTab(value: string | undefined): value is TabKey {
 }
 
 function formatDate(value: Date | null) {
-  return value ? new Intl.DateTimeFormat("tr-TR", { dateStyle: "medium", timeStyle: "short" }).format(value) : "—";
+  return value ? new Intl.DateTimeFormat("tr-TR", { timeZone: "Europe/Istanbul", dateStyle: "medium", timeStyle: "short" }).format(value) : "—";
 }
 
 export default async function AdminApplicationsPage({ searchParams }: { searchParams: Promise<{ sekme?: string }> }) {

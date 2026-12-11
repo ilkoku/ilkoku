@@ -19,7 +19,7 @@ const formatSize = (value: string) => {
 };
 
 const formatDate = (value: string) =>
-  new Intl.DateTimeFormat("tr-TR", { dateStyle: "medium" }).format(new Date(value));
+  new Intl.DateTimeFormat("tr-TR", { timeZone: "Europe/Istanbul", dateStyle: "medium" }).format(new Date(value));
 
 export function PublisherFileCenter({
   canDownload,

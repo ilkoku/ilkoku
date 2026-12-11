@@ -24,6 +24,7 @@ import { WorkShareActions } from "./WorkShareActions";
 
 function formatDate(value: Date | string) {
   return new Intl.DateTimeFormat("tr-TR", {
+    timeZone: "Europe/Istanbul",
     dateStyle: "long",
   }).format(
     typeof value === "string"

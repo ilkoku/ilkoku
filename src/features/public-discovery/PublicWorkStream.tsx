@@ -30,6 +30,7 @@ function formatDate(value: Date | null) {
   if (!value) return "Tarih belirtilmedi";
 
   return new Intl.DateTimeFormat("tr-TR", {
+    timeZone: "Europe/Istanbul",
     dateStyle: "medium",
   }).format(value);
 }

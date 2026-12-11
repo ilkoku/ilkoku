@@ -14,6 +14,7 @@ function formatDate(value: Date | null) {
   if (!value) return "—";
 
   return new Intl.DateTimeFormat("tr-TR", {
+    timeZone: "Europe/Istanbul",
     day: "2-digit",
     month: "2-digit",
     year: "numeric",

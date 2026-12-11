@@ -69,7 +69,7 @@ function validDate(value: string | undefined) {
 }
 
 function formatDate(value: Date) {
-  return new Intl.DateTimeFormat("tr-TR", { dateStyle: "medium", timeStyle: "short" }).format(value);
+  return new Intl.DateTimeFormat("tr-TR", { timeZone: "Europe/Istanbul", dateStyle: "medium", timeStyle: "short" }).format(value);
 }
 
 function maskIp(value: string | null) {

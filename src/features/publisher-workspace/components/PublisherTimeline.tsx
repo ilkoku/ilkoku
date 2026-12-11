@@ -9,7 +9,7 @@ const eventLabel = {
 } as const;
 
 const formatDate = (value: string) =>
-  new Intl.DateTimeFormat("tr-TR", { dateStyle: "medium", timeStyle: "short" }).format(new Date(value));
+  new Intl.DateTimeFormat("tr-TR", { timeZone: "Europe/Istanbul", dateStyle: "medium", timeStyle: "short" }).format(new Date(value));
 
 export function PublisherTimeline({ events }: { events: PublisherSubmissionTimelineEvent[] }) {
   return (

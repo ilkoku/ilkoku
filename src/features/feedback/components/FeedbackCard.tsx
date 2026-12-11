@@ -13,7 +13,7 @@ type Props = {
 };
 
 function formatDate(value: string) {
-  return new Intl.DateTimeFormat("tr-TR", { dateStyle: "medium" }).format(new Date(value));
+  return new Intl.DateTimeFormat("tr-TR", { timeZone: "Europe/Istanbul", dateStyle: "medium" }).format(new Date(value));
 }
 
 export function FeedbackCard({ item, onArchive, onDetail, onRead, pending }: Props) {

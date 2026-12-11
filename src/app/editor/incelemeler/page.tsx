@@ -30,6 +30,7 @@ function formatDate(value: Date | null) {
   if (!value) return "Tarih kaydı yok";
 
   return new Intl.DateTimeFormat("tr-TR", {
+    timeZone: "Europe/Istanbul",
     day: "2-digit",
     month: "long",
     year: "numeric",

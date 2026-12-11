@@ -276,7 +276,7 @@ export default async function SellerRightsAdminPage({
         {assignments.map((entry) => (
           <div key={entry.id} className={styles.pendingItem}>
             <h3>{entry.work.title} — {entry.legalParty.legalName}</h3>
-            <p>{entry.approvedAt?.toLocaleDateString("tr-TR") ?? "—"}</p>
+            <p>{entry.approvedAt?.toLocaleDateString("tr-TR", { timeZone: "Europe/Istanbul" }) ?? "—"}</p>
             <Link href={`/kitap/${entry.work.slug}`}>Eser vitrini</Link>
             <form action={revokeWorkSellerAssignmentAction} className={styles.formGrid}>
               <input type="hidden" name="assignmentId" value={entry.id}/>

@@ -13,7 +13,7 @@ const statusLabel = {
 } as const;
 
 const formatDate = (value: string) =>
-  new Intl.DateTimeFormat("tr-TR", { dateStyle: "medium" }).format(new Date(value));
+  new Intl.DateTimeFormat("tr-TR", { timeZone: "Europe/Istanbul", dateStyle: "medium" }).format(new Date(value));
 
 function filterUrl(filters: PublisherWorkspaceFilters, page: number) {
   const params = new URLSearchParams();

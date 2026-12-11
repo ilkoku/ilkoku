@@ -228,7 +228,7 @@ export default async function Page() {
                           <td><span className={`cms-status-pill is-${page.status}`}>{page.status === "published" ? "Yayında" : page.status === "archived" ? "Arşiv" : "Taslak"}</span></td>
                           <td><span className={`cms-status-pill ${page.noIndex ? "is-noindex" : "is-index"}`}>{page.noIndex ? "Noindex" : hasCompleteSeo(page) ? "SEO hazır" : "SEO kontrol"}</span></td>
                           <td><span className={`cms-status-pill ${quality.ok ? "is-index" : "is-noindex"}`}>{quality.ok ? "Hazır" : `${quality.issues.length} eksik`}</span></td>
-                          <td>{new Intl.DateTimeFormat("tr-TR", { dateStyle: "medium", timeStyle: "short" }).format(new Date(page.updatedAt))}</td>
+                          <td>{new Intl.DateTimeFormat("tr-TR", { timeZone: "Europe/Istanbul", dateStyle: "medium", timeStyle: "short" }).format(new Date(page.updatedAt))}</td>
                           <td>
                             <div className="cms-editor-toolbar__cluster">
                               <Link href={`/icerik/sayfalar/${page.id}`}>Düzenle →</Link>

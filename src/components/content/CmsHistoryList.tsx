@@ -25,7 +25,7 @@ export function CmsHistoryList() {
           <strong>{item.id.slice(0, 8)}</strong>
           <small>{item.pageId.slice(0, 8)}</small>
           <span>v{item.version}</span>
-          <span>{new Date(item.createdAt).toLocaleString("tr-TR")}</span>
+          <span>{new Date(item.createdAt).toLocaleString("tr-TR", { timeZone: "Europe/Istanbul" })}</span>
         </div>
       ))}
     </div>

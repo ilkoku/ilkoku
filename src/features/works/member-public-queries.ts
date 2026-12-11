@@ -17,6 +17,7 @@ import { resolveEffectiveCommerceState, shouldEnforcePaidChapterAccess } from "@
 import { hasOperationalPaymentProvider } from "@/features/commerce/payment-providers";
 import { isCommerceCheckoutEnabled } from "@/features/commerce/runtime";
 import { getVerifiedWorkSeller } from "@/features/commerce/verified-seller";
+import { getPublisherWorkReadMode } from "@/features/publisher-contracts/work-read-access";
 import { BLOCKED_PUBLIC_WORK_SLUGS, relatedPublicWorks } from "@/lib/public-content-safety";
 import {
   adultContentWorkVisibility,
@@ -196,7 +197,14 @@ export async function getMemberPublicWorkBySlug(
         })
       : null;
 
-  const hasEntitlement = entitlement?.status === "active";
+  // Yayınevi: ücretli eserde yalnız açık bölümler; kilitli bölümler teklif
+  // kabul edilip sözleşme başladığında açılır (satın alma hakkı değildir).
+  const publisherReadMode =
+    commerceEnforcementActive && userId && !options.bypassCommerce
+      ? await getPublisherWorkReadMode({ userId, workId: work.id })
+      : null;
+  const hasEntitlement =
+    entitlement?.status === "active" || publisherReadMode === "contract";
   const chapterAccess = Object.fromEntries(
     work.chapters.map((chapter) => [
       chapter.id,
@@ -353,6 +361,7 @@ export async function getMemberPublicWorkBySlug(
       currency: effectiveCommerce.currency,
       enforcementActive: commerceEnforcementActive,
       hasEntitlement,
+      publisherReadMode,
       priceAmount: effectiveCommerce.priceAmount === null
         ? null
         : quoteCommercePrice({

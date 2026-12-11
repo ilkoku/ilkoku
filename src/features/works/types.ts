@@ -52,6 +52,8 @@ export type PublicWorkCommerceState = {
   currency: string;
   enforcementActive: boolean;
   hasEntitlement: boolean;
+  /** Yayınevi üyesi için okuma kipi; diğer kullanıcılarda null. */
+  publisherReadMode?: "preview_only" | "contract" | null;
   priceAmount: bigint | null;
   purchaseAvailable: boolean;
   saleModel: "free" | "paid";

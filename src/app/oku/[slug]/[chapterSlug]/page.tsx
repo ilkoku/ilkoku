@@ -110,6 +110,19 @@ export default async function DynamicReadingPage({
   );
   if (!chapter) notFound();
 
+  // Yayınevi ücretli eserde yalnız açık bölümleri okur; kilitli bölüm boş
+  // sayfa yerine eser sayfasına (kilit açıklamasıyla) döner.
+  const workCommerce = chapter.work.commerce;
+  if (
+    !isReviewReading &&
+    workCommerce?.publisherReadMode === "preview_only" &&
+    workCommerce.enforcementActive &&
+    !workCommerce.hasEntitlement &&
+    workCommerce.chapterAccess[chapter.id] !== "preview"
+  ) {
+    redirect(`/kitap/${encodeURIComponent(chapter.work.slug)}`);
+  }
+
   if (canAccessReaderWorkspace(user.role) && !isReviewReading) {
     const commerceAccess = await getCommerceChapterAccessDecision({
       chapterId: chapter.id,

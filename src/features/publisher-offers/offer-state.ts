@@ -1,6 +1,10 @@
 import "server-only";
 
 import { hasPublisherPermission } from "@/features/publisher-workspace/permissions";
+import {
+  sendPublisherOfferDecisionEmail,
+  sendWriterPublisherOfferEmail,
+} from "@/lib/email/writer-engagement-emails";
 import { prisma } from "@/lib/prisma";
 
 /*
@@ -277,6 +281,92 @@ export async function respondToPublisherOffer(input: {
 
     return { status: input.decision };
   });
+}
+
+function emailErrorMessage(error: unknown) {
+  return error instanceof Error ? error.message : "UNKNOWN_ERROR";
+}
+
+function personName(user: {
+  displayName: string | null;
+  fullName: string;
+  username: string | null;
+}) {
+  return user.displayName ?? user.username ?? user.fullName;
+}
+
+const emailRecipientSelect = {
+  displayName: true,
+  email: true,
+  emailVerified: true,
+  fullName: true,
+  status: true,
+  username: true,
+} as const;
+
+/**
+ * E-posta, teklif kaydedildikten sonra gönderilir; başarısız olursa teklif ve
+ * uygulama içi bildirim yine geçerlidir.
+ */
+export async function emailWriterAboutPublisherOffer(submissionId: string) {
+  try {
+    const offer = await prisma.publisherSubmission.findFirst({
+      where: { id: submissionId, origin: "publisher_offer" },
+      select: {
+        author: { select: emailRecipientSelect },
+        publisher: { select: { companyName: true } },
+        work: { select: { title: true } },
+      },
+    });
+
+    if (!offer?.author.emailVerified || offer.author.status !== "active") return;
+
+    await sendWriterPublisherOfferEmail({
+      email: offer.author.email,
+      publisherName: offer.publisher.companyName,
+      submissionId,
+      workTitle: offer.work.title,
+      writerName: personName(offer.author),
+    });
+  } catch (error) {
+    console.error("PUBLISHER_OFFER_EMAIL_FAILED", {
+      error: emailErrorMessage(error),
+      submissionId,
+    });
+  }
+}
+
+/** Kararı, teklifi gönderen yayınevi üyesine e-postayla bildirir. */
+export async function emailPublisherAboutOfferDecision(input: {
+  decision: "accepted" | "rejected";
+  submissionId: string;
+}) {
+  try {
+    const sentEvent = await prisma.publisherSubmissionEvent.findFirst({
+      where: { submissionId: input.submissionId, type: "submitted" },
+      orderBy: { createdAt: "asc" },
+      select: {
+        actor: { select: emailRecipientSelect },
+        submission: { select: { work: { select: { title: true } } } },
+      },
+    });
+    const sender = sentEvent?.actor;
+
+    if (!sentEvent || !sender?.emailVerified || sender.status !== "active") return;
+
+    await sendPublisherOfferDecisionEmail({
+      decision: input.decision,
+      email: sender.email,
+      fullName: personName(sender),
+      submissionId: input.submissionId,
+      workTitle: sentEvent.submission.work.title,
+    });
+  } catch (error) {
+    console.error("PUBLISHER_OFFER_DECISION_EMAIL_FAILED", {
+      error: emailErrorMessage(error),
+      submissionId: input.submissionId,
+    });
+  }
 }
 
 export async function listWriterPublisherOffers(authorId: string) {

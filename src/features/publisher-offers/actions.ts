@@ -3,6 +3,8 @@
 import { revalidatePath } from "next/cache";
 import { getCurrentUser } from "@/lib/auth/current-user";
 import {
+  emailPublisherAboutOfferDecision,
+  emailWriterAboutPublisherOffer,
   OFFER_MESSAGE_MAX,
   OFFER_MESSAGE_MIN,
   respondToPublisherOffer,
@@ -51,6 +53,7 @@ export async function sendPublisherOfferAction(
 
   switch (result.status) {
     case "sent":
+      await emailWriterAboutPublisherOffer(result.submissionId);
       refresh(workId);
       return { message: "Teklifiniz yazara gönderildi.", status: "success" };
     case "invalid_message":
@@ -102,6 +105,9 @@ export async function respondToPublisherOfferAction(formData: FormData) {
     throw new Error("INVALID_PUBLISHER_OFFER_RESPONSE");
   }
 
-  await respondToPublisherOffer({ authorId: user.id, decision, submissionId });
+  const result = await respondToPublisherOffer({ authorId: user.id, decision, submissionId });
+  if (result.status === decision) {
+    await emailPublisherAboutOfferDecision({ decision, submissionId });
+  }
   refresh();
 }

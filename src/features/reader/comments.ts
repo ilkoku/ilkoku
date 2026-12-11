@@ -6,6 +6,7 @@ import { z } from "zod";
 
 import { canAccessReaderWorkspace } from "@/features/auth/data";
 import { getCurrentUser } from "@/lib/auth/current-user";
+import { sendWriterNewReaderCommentEmail } from "@/lib/email/writer-engagement-emails";
 import { allocatePublicId } from "@/lib/public-id";
 import { prisma } from "@/lib/prisma";
 
@@ -186,6 +187,16 @@ export async function createChapterCommentAction(
         position: true,
         work: {
           select: {
+            author: {
+              select: {
+                displayName: true,
+                email: true,
+                emailVerified: true,
+                fullName: true,
+                status: true,
+                username: true,
+              },
+            },
             authorId: true,
             id: true,
             slug: true,
@@ -239,6 +250,34 @@ export async function createChapterCommentAction(
       });
     }
   });
+
+  const author = chapter.work.author;
+
+  if (
+    chapter.work.authorId !== user.id &&
+    author.emailVerified &&
+    author.status === "active"
+  ) {
+    try {
+      await sendWriterNewReaderCommentEmail({
+        email: author.email,
+        workId: chapter.work.id,
+        workTitle: chapter.work.title,
+        writerName:
+          author.displayName ?? author.username ?? author.fullName,
+      });
+    } catch (emailError) {
+      // The comment is saved and the in-app notification exists; a mail
+      // failure must not turn the reader's comment into an error page.
+      console.error("WRITER_NEW_READER_COMMENT_EMAIL_FAILED", {
+        error:
+          emailError instanceof Error
+            ? emailError.message
+            : "UNKNOWN_ERROR",
+        workId: chapter.work.id,
+      });
+    }
+  }
 
   const chapterPath =
     `/oku/${chapter.work.slug}/bolum-${chapter.position}`;

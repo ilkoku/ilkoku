@@ -201,6 +201,7 @@ export function getOptionalEmailCategory(
 ): OptionalEmailCategory | null {
   if (
     template === "reader_comment_reply" ||
+    template === "writer_new_reader_comment" ||
     template === "author_publisher_work_liked" ||
     template === "author_publisher_work_favorited" ||
     template === "author_publisher_author_liked" ||
@@ -231,7 +232,8 @@ export function getOptionalEmailCategory(
   if (
     template === "publisher_team_invitation_accepted" ||
     template === "publisher_contract_sent" ||
-    template.startsWith("publisher_submission_")
+    template.startsWith("publisher_submission_") ||
+    template.startsWith("publisher_offer_")
   ) {
     return "publisher_workflow";
   }

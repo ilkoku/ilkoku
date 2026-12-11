@@ -7,7 +7,6 @@ import { getCurrentUser } from "@/lib/auth/current-user";
 import { prisma } from "@/lib/prisma";
 import {
   createPublisherDiscoveryShare,
-  markPublisherSharedItemRead,
   type PublisherShareChannel,
   type PublisherShareEntityKind,
 } from "./sharing-repository";
@@ -188,19 +187,3 @@ export async function createPublisherDiscoveryShareAction(
   };
 }
 
-export async function markPublisherSharedItemReadAction(
-  formData: FormData,
-): Promise<void> {
-  const shareId = String(formData.get("shareId") ?? "").trim();
-
-  if (!UUID_PATTERN.test(shareId)) redirect("/yayinevi/paylasilanlar");
-
-  const user = await getCurrentUser();
-  if (!user) redirect("/giris?sonraki=/yayinevi/paylasilanlar");
-
-  await markPublisherSharedItemRead({ shareId, userId: user.id });
-
-  revalidatePath("/yayinevi/paylasilanlar");
-  revalidatePath("/yayinevi/bildirimler");
-  redirect("/yayinevi/paylasilanlar");
-}

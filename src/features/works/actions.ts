@@ -70,17 +70,6 @@ function revalidateWorkPaths(workId?: string) {
   }
 }
 
-function revalidatePublicWorkPaths(workSlug?: string) {
-  revalidatePath("/kesfet");
-  revalidatePath("/eserler");
-  revalidatePath("/okuyucu");
-  revalidatePath("/yazarlar");
-
-  if (workSlug) {
-    revalidatePath(`/kitap/${workSlug}`);
-  }
-}
-
 function workClassificationFromFormData(formData: FormData) {
   return {
     contentClassificationConfirmed:
@@ -354,78 +343,6 @@ export async function publishWorkAction(
       caughtError instanceof Error
         ? caughtError.message
         : "Eser yayınlanamadı. Lütfen tekrar dene.",
-    );
-  }
-}
-
-export async function updateWorkAction(
-  _state: WorkActionState,
-  formData: FormData,
-): Promise<WorkActionState> {
-  const statusValue = String(formData.get("status") ?? "draft");
-  const normalizedStatus =
-    statusValue === "in_review" ? "in_progress" : statusValue;
-
-  if (normalizedStatus === "archived") {
-    const archiveData = new FormData();
-    archiveData.set("workId", String(formData.get("workId") ?? ""));
-    return archiveWorkAction(_state, archiveData);
-  }
-
-  const activeState =
-    formData.get("hasIsActiveControl") === "true"
-      ? {
-          isActive:
-            formData.get("isActive") === "true" ||
-            formData.get("isActive") === "on",
-        }
-      : {};
-
-  const parsed = updateWorkSchema.safeParse({
-    id: formData.get("workId"),
-    title: formData.get("title"),
-    summary: formData.get("summary"),
-    genre: formData.get("genre"),
-    language: formData.get("language"),
-    coverUrl: formData.get("coverUrl"),
-    ...activeState,
-    status: normalizedStatus,
-    ...workClassificationFromFormData(formData),
-  });
-
-  if (!parsed.success) {
-    return error(
-      parsed.error.issues[0]?.message ??
-        "Eser bilgileri doğrulanamadı.",
-    );
-  }
-
-  const auth = await authenticatedAuthor();
-
-  if (!auth) {
-    return error(
-      "Eseri güncellemek için yazar hesabınla giriş yapmalısın.",
-    );
-  }
-
-  try {
-    const updated = await updateWork(auth.authorId, parsed.data);
-    revalidateWorkPaths(updated.id);
-    revalidatePublicWorkPaths(updated.slug);
-
-    return {
-      message: "Eser bilgileri güncellendi.",
-      status: "success",
-      workId: updated.id,
-      workSlug: updated.slug,
-    };
-  } catch (caughtError) {
-    console.error("UPDATE_WORK_ERROR:", caughtError);
-
-    return error(
-      caughtError instanceof Error
-        ? caughtError.message
-        : "Eser güncellenemedi.",
     );
   }
 }

@@ -1,4 +1,5 @@
 import { createHash, randomUUID } from "node:crypto";
+import { closeOpenProcessesForArchivedWork } from "@/features/works/archive-cleanup";
 import { allocatePublicId } from "@/lib/public-id";
 import { prisma } from "@/lib/prisma";
 import { BLOCKED_PUBLIC_WORK_SLUGS } from "@/lib/public-content-safety";
@@ -551,6 +552,7 @@ export const worksRepository = {
       },
       select: {
         id: true,
+        title: true,
       },
     });
 
@@ -558,15 +560,25 @@ export const worksRepository = {
       throw new Error("Arşivlenecek eser bulunamadı.");
     }
 
-    return prisma.work.update({
-      where: {
-        id: existingWork.id,
-      },
-      data: {
-        archivedAt: new Date(),
-        status: "archived",
-        visibility: "private",
-      },
+    return prisma.$transaction(async (transaction) => {
+      const archived = await transaction.work.update({
+        where: {
+          id: existingWork.id,
+        },
+        data: {
+          archivedAt: new Date(),
+          status: "archived",
+          visibility: "private",
+        },
+      });
+
+      await closeOpenProcessesForArchivedWork(transaction, {
+        actorId: authorId,
+        workId: existingWork.id,
+        workTitle: existingWork.title,
+      });
+
+      return archived;
     });
   },
 

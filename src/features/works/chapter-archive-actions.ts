@@ -4,7 +4,6 @@ import { revalidatePath } from "next/cache";
 
 import { getCurrentUser } from "@/lib/auth/current-user";
 import {
-  archiveChapter,
   deleteEmptyChapter,
   restoreChapter,
   rewriteChapter,
@@ -42,45 +41,6 @@ function getErrorMessage(
   return error instanceof Error
     ? error.message
     : fallback;
-}
-
-export async function archiveChapterAction(
-  formData: FormData,
-): Promise<void> {
-  const authorId = await getWriterId();
-
-  if (!authorId) {
-    throw new Error(
-      "Bölümü arşivlemek için yazar hesabınla yeniden giriş yapmalısın.",
-    );
-  }
-
-  const chapterId = readRequiredId(
-    formData,
-    "chapterId",
-  );
-
-  if (!chapterId) {
-    throw new Error(
-      "Arşivlenecek bölüm seçilemedi.",
-    );
-  }
-
-  try {
-    await archiveChapter(
-      authorId,
-      chapterId,
-    );
-
-    revalidateWriterPaths();
-  } catch (error) {
-    throw new Error(
-      getErrorMessage(
-        error,
-        "Bölüm arşivlenemedi.",
-      ),
-    );
-  }
 }
 
 export async function deleteEmptyChapterAction(

@@ -6,6 +6,7 @@ import {
   rewriteChapterAction,
 } from "@/features/works/chapter-archive-actions";
 import { getChapterVersions } from "@/features/works/chapter-management";
+import { countWords } from "@/lib/word-count";
 
 type ChapterManagementPanelProps = {
   authorId: string;
@@ -18,15 +19,6 @@ type ChapterManagementPanelProps = {
     wordCount?: number;
   }>;
 };
-
-function countWords(value: string) {
-  const normalized = value
-    .replace(/<[^>]*>/g, " ")
-    .replace(/\s+/g, " ")
-    .trim();
-
-  return normalized ? normalized.split(" ").length : 0;
-}
 
 function chapterTitle(title: string, position: number) {
   const normalized = title.trim();

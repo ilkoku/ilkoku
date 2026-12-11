@@ -1,4 +1,7 @@
 import type { Prisma } from "@/generated/prisma/client";
+import { countWords } from "@/lib/word-count";
+
+export { countWords };
 
 export const completedPublishedWorkWhere = {
   archivedAt: null,
@@ -31,8 +34,3 @@ export const completedPublishedWorkWhere = {
   },
 } satisfies Prisma.WorkWhereInput;
 
-export function countWords(content: string) {
-  const normalized = content.trim();
-
-  return normalized ? normalized.split(/\s+/u).length : 0;
-}

@@ -1,3 +1,5 @@
+import { countWords } from "@/lib/word-count";
+
 export const READING_WORDS_PER_MINUTE = 200;
 export const ESTIMATED_BOOK_PAGE_WORDS = 280;
 
@@ -7,8 +9,7 @@ export type EstimatedBookPageRange = {
 };
 
 export function countReadingWords(content: string) {
-  const normalized = content.trim();
-  return normalized ? normalized.split(/\s+/u).length : 0;
+  return countWords(content);
 }
 
 export function estimateReadingMinutes(content: string) {

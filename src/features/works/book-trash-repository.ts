@@ -9,6 +9,7 @@ import {
   type SpecialBookSectionKind,
 } from "./book-structure";
 import type { BookTrashItem } from "./book-trash";
+import { countWords } from "@/lib/word-count";
 
 type TrashRow = {
   id: string;
@@ -34,11 +35,6 @@ type ActiveStructureRow = {
   chapterContent: string | null;
   chapterArchivedAt: Date | null;
 };
-
-function countWords(value: string) {
-  const normalized = value.trim();
-  return normalized ? normalized.split(/\s+/u).length : 0;
-}
 
 function mapTrashRow(row: TrashRow): BookTrashItem {
   const kind: BookSectionKind = isBookSectionKind(row.kind) ? row.kind : "chapter";

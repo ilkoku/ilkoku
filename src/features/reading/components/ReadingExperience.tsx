@@ -21,6 +21,7 @@ import type { PublicChapterDetail } from "@/features/works/types";
 import { ProtectedChapterContent } from "./ProtectedChapterContent";
 import { ReadingProgressTracker } from "./ReadingProgressTracker";
 import { WorkShareActions } from "./WorkShareActions";
+import { countWords } from "@/lib/word-count";
 
 function formatDate(value: Date | string) {
   return new Intl.DateTimeFormat("tr-TR", {
@@ -30,13 +31,6 @@ function formatDate(value: Date | string) {
       ? new Date(value)
       : value,
   );
-}
-
-function countWords(content: string) {
-  return content
-    .trim()
-    .split(/\s+/)
-    .filter(Boolean).length;
 }
 
 export function ReadingExperience({

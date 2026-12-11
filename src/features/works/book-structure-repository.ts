@@ -10,6 +10,7 @@ import {
   type BookStructureItem,
   type SpecialBookSectionKind,
 } from "./book-structure";
+import { countWords } from "@/lib/word-count";
 
 type StructureRow = {
   id: string;
@@ -27,12 +28,6 @@ type PublicationChapterOverride = {
   chapterId: string;
   title: string;
 };
-
-function countWords(value: string) {
-  const normalized = value.trim();
-
-  return normalized ? normalized.split(/\s+/u).length : 0;
-}
 
 function mapStructureRow(row: StructureRow): BookStructureItem {
   const kind: BookSectionKind = isBookSectionKind(row.kind)

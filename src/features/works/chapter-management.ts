@@ -2,19 +2,7 @@ import { createHash } from "node:crypto";
 
 import type { Prisma } from "@/generated/prisma/client";
 import { prisma } from "@/lib/prisma";
-
-function normalizeText(value: string) {
-  return value
-    .replace(/<[^>]*>/g, " ")
-    .replace(/&nbsp;/gi, " ")
-    .replace(/\s+/g, " ")
-    .trim();
-}
-
-function countWords(value: string) {
-  const normalized = normalizeText(value);
-  return normalized ? normalized.split(" ").length : 0;
-}
+import { countWords } from "@/lib/word-count";
 
 function hashContent(value: string) {
   return createHash("sha256").update(value).digest("hex");

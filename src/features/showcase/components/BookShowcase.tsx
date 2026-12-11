@@ -122,9 +122,14 @@ export function BookShowcase({
         : coverHref;
   const contentWarnings = parseWorkContentWarnings(work.contentWarnings);
   const rating = workContentRatingDetails[work.contentRating];
+  // Kitabın toplam kelimesi yazar ekranıyla aynı kuralla: Önsöz vb. dahil,
+  // otomatik oluşan İçindekiler hariç.
   const totalWords = work.publicationBook
     ? work.publicationBook.items.reduce(
-        (sum, item) => sum + countReadingWords(item.content),
+        (sum, item) =>
+          item.type === "special" && item.kind === "toc"
+            ? sum
+            : sum + countReadingWords(item.content),
         0,
       )
     : work.chapters.reduce(

@@ -3,6 +3,7 @@
 import {
   useCallback,
   useEffect,
+  useLayoutEffect,
   useRef,
   useState,
   type ChangeEvent,
@@ -247,6 +248,19 @@ export function PagedManuscriptEditor({
   const selectionGenerationRef = useRef(0);
   const scheduledFrameRef = useRef<number | null>(null);
   const containerRef = useRef<HTMLDivElement | null>(null);
+  // The `content` prop is read back from the DOM one animation frame after
+  // an edit, so during fast typing it can be one or more keystrokes behind.
+  // Every edit and every repagination must start from the newest text, or a
+  // late frame repaints the page with the older text and the next keystroke
+  // overwrites the letters typed in between.
+  const latestContentRef = useRef(content);
+  // Caret move requested while the writer is typing; applied right after the
+  // target page is rendered as the active page (it may be display:none in
+  // page-turn mode until then).
+  const pendingFocusRef = useRef<{
+    pageIndex: number;
+    offset: number;
+  } | null>(null);
   const [pages, setPages] = useState<PageSegment[]>([
     { start: 0, end: content.length, text: content },
   ]);
@@ -272,21 +286,22 @@ export function PagedManuscriptEditor({
   );
 
   const scheduleRepagination = useCallback(
-    (value: string) => {
+    () => {
       if (scheduledFrameRef.current !== null) {
         window.cancelAnimationFrame(scheduledFrameRef.current);
       }
 
       scheduledFrameRef.current = window.requestAnimationFrame(() => {
         scheduledFrameRef.current = null;
-        commitPages(value);
+        commitPages(latestContentRef.current);
       });
     },
     [commitPages],
   );
 
   useEffect(() => {
-    scheduleRepagination(content);
+    latestContentRef.current = content;
+    scheduleRepagination();
 
     return () => {
       if (scheduledFrameRef.current !== null) {
@@ -304,7 +319,7 @@ export function PagedManuscriptEditor({
       return;
     }
 
-    const handleLayoutChange = () => scheduleRepagination(content);
+    const handleLayoutChange = () => scheduleRepagination();
     const mutationObserver = new MutationObserver(handleLayoutChange);
     const resizeObserver = new ResizeObserver(handleLayoutChange);
 
@@ -328,9 +343,13 @@ export function PagedManuscriptEditor({
         handleLayoutChange,
       );
     };
-  }, [content, scheduleRepagination]);
+  }, [scheduleRepagination]);
 
-  useEffect(() => {
+  // Layout effect: when a keystroke moves text across a page break, React
+  // rewrites the focused textarea's value and the browser drops the caret at
+  // its end. It has to be put back before the next keystroke is handled, so
+  // this runs before the browser paints or dispatches more input.
+  useLayoutEffect(() => {
     const pendingSelection = pendingSelectionRef.current;
 
     if (!pendingSelection) {
@@ -368,6 +387,27 @@ export function PagedManuscriptEditor({
       Math.min(absoluteOffset - page.start, page.text.length),
     );
 
+    const activeElement = document.activeElement;
+    const isTypingInPages = pageRefs.current.some(
+      (textarea) => textarea !== null && textarea === activeElement,
+    );
+
+    if (isTypingInPages) {
+      const targetTextarea = pageRefs.current[targetPageIndex];
+
+      if (targetTextarea && targetTextarea === activeElement) {
+        targetTextarea.setSelectionRange(localOffset, localOffset);
+      } else {
+        pendingFocusRef.current = {
+          pageIndex: targetPageIndex,
+          offset: localOffset,
+        };
+      }
+
+      setActivePageIndex(targetPageIndex);
+      return;
+    }
+
     const generation = selectionGenerationRef.current;
 
     window.requestAnimationFrame(() => {
@@ -394,7 +434,27 @@ export function PagedManuscriptEditor({
     });
   }, [content.length, pages]);
 
+  useLayoutEffect(() => {
+    const pendingFocus = pendingFocusRef.current;
+
+    // Wait for the render that makes the target page the active one.
+    if (!pendingFocus || pendingFocus.pageIndex !== activePageIndex) {
+      return;
+    }
+
+    pendingFocusRef.current = null;
+    const textarea = pageRefs.current[pendingFocus.pageIndex];
+
+    if (!textarea) {
+      return;
+    }
+
+    textarea.focus();
+    textarea.setSelectionRange(pendingFocus.offset, pendingFocus.offset);
+  });
+
   function applyContent(nextContent: string, absoluteOffset: number) {
+    latestContentRef.current = nextContent;
     selectionGenerationRef.current += 1;
     pendingSelectionRef.current = {
       absoluteOffset,
@@ -410,6 +470,7 @@ export function PagedManuscriptEditor({
   ) {
     const value = event.currentTarget.value;
     const localOffset = event.currentTarget.selectionStart ?? value.length;
+    const content = latestContentRef.current;
     const nextContent =
       content.slice(0, page.start) + value + content.slice(page.end);
 
@@ -421,6 +482,7 @@ export function PagedManuscriptEditor({
     event: KeyboardEvent<HTMLTextAreaElement>,
   ) {
     const textarea = event.currentTarget;
+    const content = latestContentRef.current;
     const selectionStart = textarea.selectionStart;
     const selectionEnd = textarea.selectionEnd;
 
@@ -512,7 +574,10 @@ export function PagedManuscriptEditor({
             data-active={
               pageIndex === visibleActivePageIndex ? "true" : "false"
             }
-            key={`${pageIndex}-${page.start}`}
+            // Keyed by position only: a key that changes with the page's
+            // start offset remounts the textarea the writer is typing in
+            // whenever an earlier page break moves, and drops its focus.
+            key={pageIndex}
             aria-label={`Sayfa ${pageIndex + 1}`}
           >
             <div className="writer-manuscript-page__inner">

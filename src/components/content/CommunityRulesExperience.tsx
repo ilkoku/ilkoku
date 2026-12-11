@@ -40,7 +40,7 @@ function formatUpdatedAt(value?: Date | string | null) {
   if (!value) return null;
   const date = value instanceof Date ? value : new Date(value);
   if (Number.isNaN(date.getTime())) return null;
-  return new Intl.DateTimeFormat("tr-TR", { dateStyle: "long" }).format(date);
+  return new Intl.DateTimeFormat("tr-TR", { timeZone: "Europe/Istanbul", dateStyle: "long" }).format(date);
 }
 
 function CommunityIcon({ name }: { name: "people" | "comment" | "shield" | "privacy" | "flag" | "spark" }) {

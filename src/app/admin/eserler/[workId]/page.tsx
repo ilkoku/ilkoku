@@ -10,7 +10,7 @@ import {
 } from "@/features/editor-workspace/review-pool.actions";
 
 function formatDate(value: Date | null) {
-  return value ? new Intl.DateTimeFormat("tr-TR", { dateStyle: "long", timeStyle: "short" }).format(value) : "—";
+  return value ? new Intl.DateTimeFormat("tr-TR", { timeZone: "Europe/Istanbul", dateStyle: "long", timeStyle: "short" }).format(value) : "—";
 }
 
 export default async function AdminWorkDetailPage({ params }: { params: Promise<{ workId: string }> }) {

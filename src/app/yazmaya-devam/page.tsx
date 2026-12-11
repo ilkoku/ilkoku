@@ -25,6 +25,7 @@ type ContinueWritingPageProps = {
 
 function formatDate(value: Date | string) {
   return new Intl.DateTimeFormat("tr-TR", {
+    timeZone: "Europe/Istanbul",
     day: "2-digit",
     month: "long",
     year: "numeric",

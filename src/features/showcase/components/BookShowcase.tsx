@@ -30,6 +30,7 @@ function formatDate(value: string | Date | null) {
   }
 
   return new Intl.DateTimeFormat("tr-TR", {
+    timeZone: "Europe/Istanbul",
     dateStyle: "long",
   }).format(new Date(value));
 }

@@ -212,6 +212,7 @@ export default async function PublicAuthorPage({
                     <time dateTime={work.publishedAt?.toISOString()}>
                       {work.publishedAt
                         ? new Intl.DateTimeFormat("tr-TR", {
+                            timeZone: "Europe/Istanbul",
                             dateStyle: "medium",
                           }).format(work.publishedAt)
                         : "Tarih belirtilmedi"}

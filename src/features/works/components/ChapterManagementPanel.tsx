@@ -128,7 +128,7 @@ export async function ChapterManagementPanel({
                           <div className="chapter-version-row" key={version.id}>
                             <div>
                               <strong>Sürüm {version.versionNumber}</strong>
-                              <small>{new Intl.DateTimeFormat("tr-TR", { dateStyle: "medium", timeStyle: "short" }).format(version.createdAt)}</small>
+                              <small>{new Intl.DateTimeFormat("tr-TR", { timeZone: "Europe/Istanbul", dateStyle: "medium", timeStyle: "short" }).format(version.createdAt)}</small>
                             </div>
                             <form action={restoreChapterAction}>
                               <input type="hidden" name="chapterId" value={chapter.id} />

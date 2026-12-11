@@ -16,7 +16,7 @@ const statusLabel = {
 } as const;
 
 const formatDate = (value: string) =>
-  new Intl.DateTimeFormat("tr-TR", { dateStyle: "long", timeStyle: "short" }).format(new Date(value));
+  new Intl.DateTimeFormat("tr-TR", { timeZone: "Europe/Istanbul", dateStyle: "long", timeStyle: "short" }).format(new Date(value));
 
 export function PublisherSubmissionDetailView({ data }: { data: PublisherSubmissionDetail }) {
   return (

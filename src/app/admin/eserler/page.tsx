@@ -68,7 +68,7 @@ function isWorkStatus(value: string | undefined): value is WorkStatus {
 }
 
 function formatDate(value: Date) {
-  return new Intl.DateTimeFormat("tr-TR", { dateStyle: "medium" }).format(value);
+  return new Intl.DateTimeFormat("tr-TR", { timeZone: "Europe/Istanbul", dateStyle: "medium" }).format(value);
 }
 
 function pageHref(

@@ -1,5 +1,6 @@
 import { randomUUID } from "node:crypto";
 
+import { Prisma } from "@/generated/prisma/client";
 import { prisma } from "@/lib/prisma";
 
 import {
@@ -510,4 +511,40 @@ export async function prepareBookForPublication(
     tocContent: content,
     tocItemId,
   };
+}
+
+/**
+ * Kitabın toplam kelimesindeki bölüm dışı pay: elle yazılan Önsöz, Teşekkür
+ * vb. Otomatik oluşan öğeler (İçindekiler) sayılmaz. Editördeki "Kitabın
+ * toplam kelimesi" ve eser sayfası aynı kuralı kullanır.
+ */
+export async function getExtraBookWordsByWork(
+  authorId: string,
+  workIds: readonly string[],
+): Promise<Map<string, number>> {
+  const totals = new Map<string, number>();
+
+  if (workIds.length === 0) {
+    return totals;
+  }
+
+  const rows = await prisma.$queryRaw<
+    Array<{ workId: string; content: string | null }>
+  >`
+    SELECT workId, content
+    FROM BookStructureItem
+    WHERE authorId = ${authorId}
+      AND workId IN (${Prisma.join([...workIds])})
+      AND chapterId IS NULL
+      AND isAutomatic = false
+  `;
+
+  for (const row of rows) {
+    totals.set(
+      row.workId,
+      (totals.get(row.workId) ?? 0) + countWords(row.content ?? ""),
+    );
+  }
+
+  return totals;
 }

@@ -1,6 +1,7 @@
 import { cache } from "react";
 
 import { relatedPublicWorks } from "@/lib/public-content-safety";
+import { getExtraBookWordsByWork } from "./book-structure-repository";
 import { getChapterFormattingMap } from "./chapter-formatting-repository";
 import {
   getLatestPublicationSnapshot,
@@ -52,6 +53,7 @@ function mapAuthorWork(
     >
   >[number],
   formattingByChapter: ReadonlyMap<string, string>,
+  extraBookWords: number,
 ): WorkWithChapterSummary {
   const chapters = (work.chapters ?? [])
     .map((chapter) => mapChapterSummary(chapter, formattingByChapter))
@@ -78,11 +80,13 @@ function mapAuthorWork(
     chapters,
     chapterCount: chapters.length,
     latestChapter,
-    totalWords: chapters.reduce(
-      (sum, chapter) =>
-        sum + chapter.wordCount,
-      0,
-    ),
+    // Kitabın toplam kelimesi: bölümler + Önsöz vb. (İçindekiler hariç).
+    totalWords:
+      chapters.reduce(
+        (sum, chapter) =>
+          sum + chapter.wordCount,
+        0,
+      ) + extraBookWords,
   };
 }
 
@@ -91,19 +95,32 @@ async function authorWorksWithFormatting(
   includeArchived: boolean,
 ) {
   const works = await worksRepository.getAuthorWorks(authorId, includeArchived);
-  const formattingByChapter = await getChapterFormattingMap(
-    works.flatMap((work) => (work.chapters ?? []).map((chapter) => chapter.id)),
+  const [formattingByChapter, extraWordsByWork] = await Promise.all([
+    getChapterFormattingMap(
+      works.flatMap((work) => (work.chapters ?? []).map((chapter) => chapter.id)),
+    ),
+    getExtraBookWordsByWork(
+      authorId,
+      works.map((work) => work.id),
+    ),
+  ]);
+  return works.map((work) =>
+    mapAuthorWork(work, formattingByChapter, extraWordsByWork.get(work.id) ?? 0),
   );
-  return works.map((work) => mapAuthorWork(work, formattingByChapter));
 }
 
 /** Panelde gösterilen toplamla aynı kapsamda (arşivsiz) yazarın kelime toplamı. */
 export async function getAuthorActiveWordTotal(authorId: string) {
   const works = await worksRepository.getAuthorWorks(authorId, false);
+  const extraWordsByWork = await getExtraBookWordsByWork(
+    authorId,
+    works.map((work) => work.id),
+  );
 
   return works.reduce(
     (total, work) =>
       total +
+      (extraWordsByWork.get(work.id) ?? 0) +
       (work.chapters ?? []).reduce(
         (sum, chapter) => sum + countWords(chapter.content),
         0,

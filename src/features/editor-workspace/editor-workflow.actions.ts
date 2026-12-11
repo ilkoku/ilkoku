@@ -11,10 +11,7 @@ import {
 } from "@/lib/email/editor-emails";
 import { prisma } from "@/lib/prisma";
 import { getSiteUrl } from "@/lib/site-url";
-import {
-  claimProfessionalReviewAction as claimProfessionalReviewCoreAction,
-  completeProfessionalReviewAction as completeProfessionalReviewCoreAction,
-} from "./actions";
+import { claimProfessionalReviewAction as claimProfessionalReviewCoreAction } from "./actions";
 import {
   claimSecondEditorReviewAction as claimSecondEditorReviewEmailAction,
   completeSecondEditorReviewAction as completeSecondEditorReviewEmailAction,
@@ -106,35 +103,6 @@ export async function claimProfessionalReviewAction(
         newStatus: "in_progress",
         oldStatus: "requested",
         source: "editor_first_review_claimed",
-        workId,
-      });
-    }
-  }
-
-  return result;
-}
-
-export async function completeProfessionalReviewAction(
-  state: EditorActionState,
-  formData: FormData,
-): Promise<EditorActionState> {
-  const workId = value(formData, "workId");
-  const intent = value(formData, "intent");
-  const result = await completeProfessionalReviewCoreAction(state, formData);
-
-  if (result.status === "success" && workId) {
-    const editor = await getCurrentUser();
-
-    if (editor) {
-      await writeEditorAuditSafely({
-        actorId: editor.id,
-        newStatus:
-          intent === "second" ? "awaiting_second_editor" : "completed",
-        oldStatus: "in_progress",
-        source:
-          intent === "second"
-            ? "editor_first_review_completed_for_second"
-            : "editor_first_review_completed",
         workId,
       });
     }

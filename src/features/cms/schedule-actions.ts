@@ -9,7 +9,6 @@ import {
   isTrSchedulableSiteNamespace,
   parseCmsSchedulePayload,
   parseIstanbulLocalDateTime,
-  runCmsPublishingScheduler,
   type CmsSchedulePayload,
   type CmsScheduleTargetType,
 } from "@/lib/cms-scheduler";
@@ -200,10 +199,3 @@ export async function cancelCmsScheduleAction(formData: FormData) {
   revalidatePath("/icerik/zamanlama");
 }
 
-export async function runCmsSchedulerNowAction() {
-  await requireCmsPublisher("/icerik/zamanlama");
-  await runCmsPublishingScheduler();
-  revalidatePath("/icerik");
-  revalidatePath("/icerik/zamanlama");
-  redirect("/icerik/zamanlama?kontrol=1");
-}

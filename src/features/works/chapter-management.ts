@@ -56,6 +56,7 @@ async function getOwnedChapter(
       content: true,
       id: true,
       position: true,
+      publishedAt: true,
       status: true,
       title: true,
       workId: true,
@@ -67,6 +68,29 @@ async function getOwnedChapter(
   }
 
   return chapter;
+}
+
+/**
+ * Yeniden yazma ve sürüm geri yükleme bölümün metnini değiştirir; normal
+ * taslak kaydı gibi yayındaki bölümü yayından düşürmez. Okur, yazar yeniden
+ * "Yayınla" diyene kadar son yayın anlık görüntüsünü okumaya devam eder.
+ */
+function statusAfterContentChange(chapter: {
+  publishedAt: Date | null;
+  status: string;
+}) {
+  const keepsLivePublication =
+    chapter.status === "published" && chapter.publishedAt !== null;
+
+  return keepsLivePublication
+    ? {
+        publishedAt: chapter.publishedAt,
+        status: "published" as const,
+      }
+    : {
+        publishedAt: null,
+        status: "draft" as const,
+      };
 }
 
 export async function deleteEmptyChapter(
@@ -139,8 +163,7 @@ export async function rewriteChapter(
       data: {
         archivedAt: null,
         content: "",
-        publishedAt: null,
-        status: "draft",
+        ...statusAfterContentChange(chapter),
       },
     });
 
@@ -185,8 +208,7 @@ export async function restoreChapter(
       data: {
         archivedAt: null,
         content: archivedVersion.content ?? "",
-        publishedAt: null,
-        status: "draft",
+        ...statusAfterContentChange(chapter),
         title: archivedVersion.title ?? chapter.title,
       },
     });

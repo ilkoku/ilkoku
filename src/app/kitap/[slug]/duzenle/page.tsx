@@ -18,6 +18,7 @@ import {
   specialBookSectionKinds,
 } from "@/features/works/book-structure";
 import { getBookStructure } from "@/features/works/book-structure-repository";
+import { ChapterVersionHistory } from "@/features/works/components/ChapterVersionHistory";
 import { WorkArchiveAction } from "@/features/works/components/WorkArchiveAction";
 import { getAuthorWorkspaceWorks } from "@/features/works/queries";
 import { NewWorkFlow } from "@/features/writer/components/NewWorkFlow";
@@ -356,12 +357,19 @@ export default async function AuthorWorkPage({
 
                         <div className="editor-review-row__report">
                           {item.kind === "chapter" && item.chapterId ? (
-                            <Link
-                              className="button button--outline"
-                              href={`/yazmaya-devam?eser=${encodeURIComponent(work.id)}&bolum=${encodeURIComponent(item.chapterId)}`}
-                            >
-                              Bölümü Düzenle
-                            </Link>
+                            <>
+                              <Link
+                                className="button button--outline"
+                                href={`/yazmaya-devam?eser=${encodeURIComponent(work.id)}&bolum=${encodeURIComponent(item.chapterId)}`}
+                              >
+                                Bölümü Düzenle
+                              </Link>
+                              <ChapterVersionHistory
+                                authorId={user.id}
+                                chapterId={item.chapterId}
+                                isEmpty={item.wordCount === 0}
+                              />
+                            </>
                           ) : item.kind === "toc" ? (
                             <span className="status-badge">Otomatik</span>
                           ) : (

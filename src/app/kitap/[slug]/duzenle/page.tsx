@@ -147,10 +147,10 @@ export default async function AuthorWorkPage({
                 id={`cover-${work.id}`}
                 name="cover"
                 type="file"
-                accept="image/jpeg,image/png,image/webp,image/gif,image/avif"
+                accept="image/jpeg,image/png,image/webp"
                 required
               />
-              <small>JPG, PNG, WEBP, GIF veya AVIF · en fazla 3 MB</small>
+              <small>JPG, PNG veya WebP · en az 800×1200 px, 2:3 oran · en fazla 3 MB</small>
               <Button type="submit">
                 {work.coverUrl ? "Yeni Kapağı Kaydet" : "Kapağı Kaydet"}
               </Button>

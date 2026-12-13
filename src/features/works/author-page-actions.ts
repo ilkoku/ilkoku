@@ -5,13 +5,9 @@ import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 
 import { getCurrentUser } from "@/lib/auth/current-user";
-import {
-  detectAllowedMediaMime,
-  MAX_CMS_MEDIA_BYTES,
-  mediaKindForMime,
-  sanitizeMediaFilename,
-} from "@/lib/cms-media";
+import { sanitizeMediaFilename } from "@/lib/cms-media";
 import { prisma } from "@/lib/prisma";
+import { inspectWorkCover, MAX_WORK_COVER_BYTES } from "@/lib/work-cover";
 
 import {
   createBookSectionAction,
@@ -119,16 +115,20 @@ export async function uploadAuthorCoverAction(formData: FormData) {
     throw new Error("Kapak görseli seçmelisin.");
   }
 
-  if (entry.size > MAX_CMS_MEDIA_BYTES) {
+  if (entry.size > MAX_WORK_COVER_BYTES) {
     throw new Error("Kapak görseli en fazla 3 MB olabilir.");
   }
 
   const bytes = new Uint8Array(await entry.arrayBuffer());
-  const detectedMime = detectAllowedMediaMime(bytes);
+  // Kapak kuralı tek yerde: /api/work-cover-upload ile aynı denetim
+  // (JPG/PNG/WebP, en az 800×1200 px, 2:3 oran).
+  const inspected = inspectWorkCover(bytes);
 
-  if (!detectedMime || mediaKindForMime(detectedMime) !== "image") {
-    throw new Error("Kapak için geçerli bir görsel dosyası seçmelisin.");
+  if (!inspected.ok) {
+    throw new Error(inspected.message);
   }
+
+  const detectedMime = inspected.mimeType;
 
   const mediaId = randomUUID();
   const filename = sanitizeMediaFilename(entry.name);

@@ -1,6 +1,7 @@
 "use server";
 
 import { revalidatePath } from "next/cache";
+import { redirect } from "next/navigation";
 import { getCurrentUser } from "@/lib/auth/current-user";
 import {
   emailPublisherAboutOfferDecision,
@@ -91,18 +92,19 @@ export async function withdrawPublisherOfferAction(
   return { message: "Teklif geri çekildi.", status: "success" };
 }
 
+/** Yazarın teklif yanıtı; sonucu /yayinevleri sayfasında mesaj olarak gösterilir. */
 export async function respondToPublisherOfferAction(formData: FormData) {
   const user = await getCurrentUser();
 
   if (!user || user.role !== "writer") {
-    throw new Error("PUBLISHER_OFFER_PERMISSION_DENIED");
+    redirect("/giris?sonraki=/yayinevleri");
   }
 
   const submissionId = text(formData, "submissionId");
   const decision = text(formData, "decision");
 
   if (!uuidPattern.test(submissionId) || (decision !== "accepted" && decision !== "rejected")) {
-    throw new Error("INVALID_PUBLISHER_OFFER_RESPONSE");
+    redirect("/yayinevleri?teklif=gecersiz#teklifler");
   }
 
   const result = await respondToPublisherOffer({ authorId: user.id, decision, submissionId });
@@ -110,4 +112,13 @@ export async function respondToPublisherOfferAction(formData: FormData) {
     await emailPublisherAboutOfferDecision({ decision, submissionId });
   }
   refresh();
+
+  const outcome =
+    result.status === "accepted"
+      ? "kabul-edildi"
+      : result.status === "rejected"
+        ? "reddedildi"
+        : "beklemede-degil";
+
+  redirect(`/yayinevleri?teklif=${outcome}#teklifler`);
 }

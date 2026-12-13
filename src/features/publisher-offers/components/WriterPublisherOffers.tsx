@@ -12,9 +12,26 @@ const closedLabel: Record<string, string> = {
   withdrawn: "Yayınevi geri çekti",
 };
 
+const responseMessages: Record<string, { text: string; tone: "error" | "success" }> = {
+  "beklemede-degil": {
+    text: "Bu teklif artık yanıt beklemiyor; yayınevi geri çekmiş ya da daha önce yanıtlamış olabilirsin.",
+    tone: "error",
+  },
+  gecersiz: { text: "Teklif yanıtı doğrulanamadı. Sayfayı yenileyip yeniden dene.", tone: "error" },
+  "kabul-edildi": { text: "Teklifi kabul ettin. Yayınevine bildirim gönderildi.", tone: "success" },
+  reddedildi: { text: "Teklifi reddettin. Yayınevine bildirim gönderildi.", tone: "success" },
+};
+
 /** Yazarın /yayinevleri sayfasındaki yayınevi teklifleri. */
-export async function WriterPublisherOffers({ authorId }: { authorId: string }) {
+export async function WriterPublisherOffers({
+  authorId,
+  responseStatus,
+}: {
+  authorId: string;
+  responseStatus?: string | null;
+}) {
   const offers = await listWriterPublisherOffers(authorId);
+  const response = responseStatus ? responseMessages[responseStatus] : undefined;
 
   if (offers.length === 0) return null;
 
@@ -25,6 +42,11 @@ export async function WriterPublisherOffers({ authorId }: { authorId: string }) 
         Yayınevleri eserlerini keşif alanında bulup teklif gönderebilir. Kabul
         edersen süreç aşağıdaki yayınevi süreçlerine taşınır.
       </p>
+      {response ? (
+        <p aria-live="polite" className={`writer-publisher-offers__response writer-publisher-offers__response--${response.tone}`} role="status">
+          {response.text}
+        </p>
+      ) : null}
       <ul>
         {offers.map((offer) => (
           <li id={`teklif-${offer.id}`} key={offer.id}>

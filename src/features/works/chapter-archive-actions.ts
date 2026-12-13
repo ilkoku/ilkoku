@@ -13,6 +13,7 @@ function revalidateWriterPaths() {
   revalidatePath("/yazar");
   revalidatePath("/eserlerim");
   revalidatePath("/yazmaya-devam");
+  revalidatePath("/kitap/[slug]/duzenle", "page");
 }
 
 async function getWriterId() {

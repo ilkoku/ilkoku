@@ -260,11 +260,16 @@ export function getPublisherPermissions(
     return [...defaults];
   }
 
-  const protectedPermissions =
-    protectedContractPermissionKeys.filter(
-      (permission) =>
-        defaults.has(permission),
-    );
+  // Özel yetki listesi yalnız ayarlanabilir yetkileri taşır. Rolün varsayılan
+  // sözleşme yetkileri ve teklif/başvuru yetkileri (decide_submission vb.)
+  // özel ayar kaydedilince düşmemeli; yoksa üye teklif gönderemez.
+  const protectedPermissions = [
+    ...protectedContractPermissionKeys,
+    ...legacyTransitionPermissionKeys,
+  ].filter(
+    (permission) =>
+      defaults.has(permission),
+  );
 
   return Array.from(
     new Set([

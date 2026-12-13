@@ -18,7 +18,7 @@ export const dynamic = "force-dynamic";
 export default async function PublishersPage({
   searchParams,
 }: {
-  searchParams: Promise<{ basvuru?: string }>;
+  searchParams: Promise<{ basvuru?: string; teklif?: string }>;
 }) {
   const [profile, params] = await Promise.all([
     getCurrentProfile(),
@@ -45,7 +45,12 @@ export default async function PublishersPage({
       focusedSubmissionId={focusedSubmissionId}
       initialPublishers={workspace.publishers}
       initialSubmissions={workspace.submissions}
-      offers={<WriterPublisherOffers authorId={profile.id} />}
+      offers={
+        <WriterPublisherOffers
+          authorId={profile.id}
+          responseStatus={typeof params.teklif === "string" ? params.teklif : null}
+        />
+      }
     />
   );
 }

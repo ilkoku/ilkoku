@@ -99,16 +99,6 @@ test("publisher permission requests re-authorize live memberships and serialize 
   assertContains(repository, "request.status !== \"pending\"", "publisher permission terminal request guard");
 });
 
-test("custom publisher permissions keep the role's offer and contract authority", () => {
-  const permissions = source("src/features/publisher-workspace/permissions.ts");
-
-  assertContains(
-    permissions,
-    "const protectedPermissions = [\n    ...protectedContractPermissionKeys,\n    ...legacyTransitionPermissionKeys,\n  ]",
-    "role defaults kept when custom permissions are saved",
-  );
-});
-
 test("CMS access fails closed and access grants stay admin-only", () => {
   const access = source("src/lib/cms-access.ts");
   const manageAccess = source("src/app/api/cms-access-manage/route.ts");

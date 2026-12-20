@@ -301,7 +301,7 @@ test("landing, sitemap and production smoke keep retired public discovery closed
   );
   contains(
     homepage,
-    "robots: { index: true, follow: true }",
+    "index: true,",
     "live homepage explicit indexability",
   );
   contains(

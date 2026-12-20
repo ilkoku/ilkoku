@@ -498,7 +498,8 @@ test("full public sitemap policy indexes education, trust and available Book Ind
     "src/app/iletisim/page.tsx",
     "src/app/site-haritasi/page.tsx",
   ]) {
-    assertContains(source(path), "robots: { index: true, follow: true }", `${path} public utility metadata`);
+    assertContains(source(path), "index: true,", `${path} public utility metadata`);
+    assertContains(source(path), "follow: true,", `${path} public utility metadata follow`);
   }
   for (const route of ["/yazarlar-icin", "/okurlar-icin", "/editorler-icin/egitim"]) {
     assertNotContains(prefixBlock, `"${route}"`, `${route} education family opens`);
@@ -679,7 +680,8 @@ test("public HTML site map remains a canonical indexable discovery graph", () =>
   const smoke = source(".github/workflows/production-smoke.yml");
 
   assertContains(page, 'alternates: { canonical: "/site-haritasi" }', "site map self canonical");
-  assertContains(page, "robots: { index: true, follow: true }", "public site map index/follow");
+  assertContains(page, "index: true,", "public site map index");
+  assertContains(page, "follow: true,", "public site map follow");
   assertContains(page, "SITE_MAP_PAGES", "code-owned public route inventory");
   assertContains(page, "loadPublishedCmsSiteMapPages()", "published CMS discovery links");
   assertContains(page, "prisma.work.findMany", "published public work discovery links");

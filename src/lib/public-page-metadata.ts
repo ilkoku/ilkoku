@@ -72,7 +72,17 @@ export function createPublicPageMetadata({
       locale: "tr_TR",
       siteName: "İlkOku",
       url: canonicalUrl,
-      images: [{ url: socialImage }],
+      images: [
+        image
+          ? { url: socialImage, alt: title }
+          : {
+              url: socialImage,
+              width: 1200,
+              height: 630,
+              type: "image/webp",
+              alt: title,
+            },
+      ],
     },
     twitter: {
       card: "summary_large_image",

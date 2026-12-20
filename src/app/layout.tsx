@@ -58,7 +58,15 @@ export const metadata: Metadata = {
     siteName: publicBrandName,
     title: publicBrandTitle,
     description: publicBrandDescription,
-    images: [{ url: publicBrandSocialImage, alt: publicBrandTitle }],
+    images: [
+      {
+        url: publicBrandSocialImage,
+        width: 1200,
+        height: 630,
+        type: "image/webp",
+        alt: publicBrandTitle,
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
@@ -85,7 +93,6 @@ const organizationSchema = {
   description: "İlkOku.com, dijital yazar platformudur.",
   url: baseUrl,
   email: siteContact.generalEmail,
-  telephone: "+90 216 111 11 11",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Kadıköy",
@@ -134,10 +141,8 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     <html lang="tr" data-scroll-behavior="smooth">
       <head>
         <meta
-          {...{
-            name: "impact-site-verification",
-            value: "7861fc39-02be-4052-92cd-f2e8a06e7ea2",
-          }}
+          name="impact-site-verification"
+          content="7861fc39-02be-4052-92cd-f2e8a06e7ea2"
         />
         <meta
           name="mitgo-verification"

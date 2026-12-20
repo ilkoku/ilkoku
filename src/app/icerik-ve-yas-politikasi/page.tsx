@@ -45,7 +45,17 @@ export async function generateMetadata(): Promise<Metadata> {
     alternates: { canonical: page.canonical },
     robots: page.noIndex || isSoftLaunchSearchExcludedPath("/icerik-ve-yas-politikasi")
       ? { index: false, follow: true }
-      : { index: true, follow: true },
+      : {
+          index: true,
+          follow: true,
+          googleBot: {
+            index: true,
+            follow: true,
+            "max-video-preview": -1,
+            "max-image-preview": "large",
+            "max-snippet": -1,
+          },
+        },
     openGraph: { title: page.seoTitle, description: page.seoDescription, type: "website", locale: "tr_TR", url: page.canonical, images: [{ url: socialImage, alt: visual.alt }] },
     twitter: { card: "summary_large_image", title: page.seoTitle, description: page.seoDescription, images: [socialImage] },
   };

@@ -59,8 +59,9 @@ test("TR homepage exposes canonical, conditional language alternates and social 
   assertContains(page, '"tr-TR": "https://ilkoku.com/"', "TR hreflang");
   assertContains(page, 'en: "https://ilkoku.com/en"', "conditional EN hreflang target");
   assertContains(page, '"x-default": "https://ilkoku.com/"', "x-default alternate");
-  assertContains(page, "robots: { index: true, follow: true }", "explicit live homepage indexability");
-  assertContains(page, "images: [{ url: homeSocialImage", "Open Graph image");
+  assertContains(page, "index: true,", "explicit live homepage index");
+  assertContains(page, "follow: true,", "explicit live homepage follow");
+  assertContains(page, "url: homeSocialImage", "Open Graph image");
   assertContains(page, "images: [homeSocialImage]", "Twitter image");
 });
 

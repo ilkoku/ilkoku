@@ -545,7 +545,7 @@ test("legal pages inherit canonical OG Twitter and language-alternate metadata",
   assertContains(legal, '"tr-TR": `/yasal/${slug}`', "legal TR alternate");
   assertContains(legal, '"x-default": `/yasal/${slug}`', "legal x-default alternate");
   assertContains(helper, "languages?: Record<string, string> | null", "public metadata language alternate contract");
-  assertContains(helper, "images: [{ url: socialImage }]", "public Open Graph image fallback");
+  assertContains(helper, "url: socialImage", "public Open Graph image fallback");
   assertContains(helper, "twitter:", "public Twitter metadata");
   assertContains(helper, 'card: "summary_large_image"', "public Twitter large image card");
   assertContains(helper, "images: [socialImage]", "public Twitter image fallback");

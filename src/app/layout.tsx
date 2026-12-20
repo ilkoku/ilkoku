@@ -58,15 +58,7 @@ export const metadata: Metadata = {
     siteName: publicBrandName,
     title: publicBrandTitle,
     description: publicBrandDescription,
-    images: [
-      {
-        url: publicBrandSocialImage,
-        width: 1200,
-        height: 630,
-        type: "image/webp",
-        alt: publicBrandTitle,
-      },
-    ],
+    images: [{ url: publicBrandSocialImage, width: 1200, height: 630, type: "image/webp", alt: publicBrandTitle }],
   },
   twitter: {
     card: "summary_large_image",
@@ -93,6 +85,7 @@ const organizationSchema = {
   description: "İlkOku.com, dijital yazar platformudur.",
   url: baseUrl,
   email: siteContact.generalEmail,
+  telephone: "+90 216 111 11 11",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Kadıköy",

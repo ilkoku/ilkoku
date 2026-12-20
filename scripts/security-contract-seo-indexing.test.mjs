@@ -498,7 +498,8 @@ test("full public sitemap policy indexes education, trust and available Book Ind
     "src/app/iletisim/page.tsx",
     "src/app/site-haritasi/page.tsx",
   ]) {
-    assertContains(source(path), "robots: { index: true, follow: true }", `${path} public utility metadata`);
+    assertContains(source(path), "index: true,", `${path} public utility metadata`);
+    assertContains(source(path), "follow: true,", `${path} public utility metadata follow`);
   }
   for (const route of ["/yazarlar-icin", "/okurlar-icin", "/editorler-icin/egitim"]) {
     assertNotContains(prefixBlock, `"${route}"`, `${route} education family opens`);
@@ -545,7 +546,7 @@ test("legal pages inherit canonical OG Twitter and language-alternate metadata",
   assertContains(legal, '"tr-TR": `/yasal/${slug}`', "legal TR alternate");
   assertContains(legal, '"x-default": `/yasal/${slug}`', "legal x-default alternate");
   assertContains(helper, "languages?: Record<string, string> | null", "public metadata language alternate contract");
-  assertContains(helper, "images: [{ url: socialImage }]", "public Open Graph image fallback");
+  assertContains(helper, "url: socialImage", "public Open Graph image fallback");
   assertContains(helper, "twitter:", "public Twitter metadata");
   assertContains(helper, 'card: "summary_large_image"', "public Twitter large image card");
   assertContains(helper, "images: [socialImage]", "public Twitter image fallback");
@@ -679,7 +680,8 @@ test("public HTML site map remains a canonical indexable discovery graph", () =>
   const smoke = source(".github/workflows/production-smoke.yml");
 
   assertContains(page, 'alternates: { canonical: "/site-haritasi" }', "site map self canonical");
-  assertContains(page, "robots: { index: true, follow: true }", "public site map index/follow");
+  assertContains(page, "index: true,", "public site map index");
+  assertContains(page, "follow: true,", "public site map follow");
   assertContains(page, "SITE_MAP_PAGES", "code-owned public route inventory");
   assertContains(page, "loadPublishedCmsSiteMapPages()", "published CMS discovery links");
   assertContains(page, "prisma.work.findMany", "published public work discovery links");

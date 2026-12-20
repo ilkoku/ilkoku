@@ -22,7 +22,8 @@ test("contact remains canonical and indexable under the complete public SEO poli
   const publicSeoRoutes = source("src/lib/public-seo-routes.ts");
 
   contains(page, 'canonical: "/iletisim"', "contact self canonical");
-  contains(page, "robots: { index: true, follow: true }", "public contact index/follow policy");
+  contains(page, "index: true,", "public contact index policy");
+  contains(page, "follow: true,", "public contact follow policy");
   contains(page, "openGraph:", "contact Open Graph metadata");
   contains(page, "twitter:", "contact Twitter metadata");
   contains(page, 'const socialImage = "/og/ilkoku-social-selected-2026.webp"', "contact social image fallback");

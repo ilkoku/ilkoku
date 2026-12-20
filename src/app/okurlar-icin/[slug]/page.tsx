@@ -34,7 +34,19 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     title: category.seoTitle,
     description: category.seoDescription,
     alternates: { canonical },
-    robots: noIndex ? { index: false, follow: true } : { index: true, follow: true },
+    robots: noIndex
+      ? { index: false, follow: true }
+      : {
+          index: true,
+          follow: true,
+          googleBot: {
+            index: true,
+            follow: true,
+            "max-video-preview": -1,
+            "max-image-preview": "large",
+            "max-snippet": -1,
+          },
+        },
     openGraph: {
       title: category.seoTitle,
       description: category.seoDescription,

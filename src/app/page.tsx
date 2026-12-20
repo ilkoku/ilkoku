@@ -5,6 +5,7 @@ import { PublicSiteHeader } from "@/components/layout/PublicSiteHeader";
 import { isCmsLocaleEnabled } from "@/lib/cms-locale-state";
 import {
   publicBrandDescription,
+  publicBrandName,
   publicBrandSocialImage,
   publicBrandTitle,
 } from "@/lib/public-brand";
@@ -41,14 +42,33 @@ export async function generateMetadata(): Promise<Metadata> {
         "x-default": "https://ilkoku.com/",
       },
     },
-    robots: { index: true, follow: true },
+    robots: {
+      index: true,
+      follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        "max-video-preview": -1,
+        "max-image-preview": "large",
+        "max-snippet": -1,
+      },
+    },
     openGraph: {
       title: homeTitle,
       description: homeDescription,
       type: "website",
       locale: "tr_TR",
+      siteName: publicBrandName,
       url: "https://ilkoku.com/",
-      images: [{ url: homeSocialImage, alt: publicBrandTitle }],
+      images: [
+        {
+          url: homeSocialImage,
+          width: 1200,
+          height: 630,
+          type: "image/webp",
+          alt: publicBrandTitle,
+        },
+      ],
     },
     twitter: {
       card: "summary_large_image",

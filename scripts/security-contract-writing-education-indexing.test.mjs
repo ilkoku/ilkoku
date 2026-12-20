@@ -40,7 +40,8 @@ test("homepage and all writing education routes stay canonical indexable and sit
   assert.equal(genres.length, 85, "writing genre inventory must stay at 85 genres");
 
   assertContains(homepage, 'canonical: "https://ilkoku.com/"', "homepage self canonical");
-  assertContains(homepage, "robots: { index: true, follow: true }", "homepage index/follow");
+  assertContains(homepage, "index: true,", "homepage index");
+  assertContains(homepage, "follow: true,", "homepage follow");
   assertContains(sitemap, 'url: `${baseUrl}/`', "homepage sitemap entry");
   assertContains(sitemap, "priority: 1", "homepage sitemap priority");
 

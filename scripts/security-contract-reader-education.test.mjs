@@ -39,7 +39,9 @@ test("reader education keeps eight live categories while search indexability fol
   }
 
   assertContains(publicRoute, "const noIndex = isSoftLaunchSearchExcludedPath(canonical);", "reader education focused index gate");
-  assertContains(publicRoute, "robots: noIndex ? { index: false, follow: true } : { index: true, follow: true }", "reader education conditional index/follow");
+  assertContains(publicRoute, "robots: noIndex", "reader education conditional noIndex");
+  assertContains(publicRoute, "index: true,", "reader education index true");
+  assertContains(publicRoute, "follow: true,", "reader education follow true");
   assertContains(publicRoute, "readerEducationPublicPath(category)", "reader education self canonical source");
   assertContains(publicRoute, "notFound()", "invalid reader education slug 404");
 

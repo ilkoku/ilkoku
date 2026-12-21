@@ -501,7 +501,7 @@ test("full public sitemap policy indexes education, trust and available Book Ind
     assertContains(source(path), "index: true,", `${path} public utility metadata`);
     assertContains(source(path), "follow: true,", `${path} public utility metadata follow`);
   }
-  for (const route of ["/yazarlar-icin", "/okurlar-icin", "/editorler-icin/egitim"]) {
+  for (const route of ["/okurlar-icin", "/editorler-icin/egitim"]) {
     assertNotContains(prefixBlock, `"${route}"`, `${route} education family opens`);
   }
   assertNotContains(prefixBlock, '"/en-cok-satanlar"', "Book Index is no longer globally excluded");

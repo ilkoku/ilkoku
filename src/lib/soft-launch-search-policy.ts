@@ -20,6 +20,10 @@ const SOFT_LAUNCH_INDEXABLE_EXACT_PATHS: ReadonlySet<string> = new Set([
   "/yazarlar-icin/kurgu/distopya",
   "/yazarlar-icin/kurgu/dedektif",
   "/yazarlar-icin/edebiyat/siir",
+  "/yazarlar-icin/kurgu/novella",
+  "/yazarlar-icin/akademik/tez",
+  "/yazarlar-icin/akademik/makale",
+  "/yazarlar-icin/cizgi-anlati/grafik-roman",
   "/okurlar-icin/okumaya-baslama",
   "/editorler-icin/egitim/editorluge-baslama",
   "/editorler-icin/egitim/dil-ve-anlatim-editorlugu",
@@ -30,7 +34,11 @@ const SOFT_LAUNCH_INDEXABLE_EXACT_PATHS: ReadonlySet<string> = new Set([
 // Route-specific data checks still protect unavailable or empty ranking pages.
 // Keep this policy for other future genuinely private/unready public routes.
 const SOFT_LAUNCH_NOINDEX_EXACT_PATHS: ReadonlySet<string> = new Set([]);
-const SOFT_LAUNCH_NOINDEX_PREFIXES: readonly string[] = [];
+// Keep only the 7 category hubs and 11 featured flagship guides indexable
+// while Google builds trust and moves the core cluster out of "Crawled - not indexed".
+const SOFT_LAUNCH_NOINDEX_PREFIXES: readonly string[] = [
+  "/yazarlar-icin",
+];
 
 function normalizePublicPath(value: string) {
   const trimmed = value.trim();

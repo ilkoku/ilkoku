@@ -203,7 +203,7 @@ export const cmsPageTemplates: readonly CmsPageTemplate[] = [
         id: "ornek-roman-ilk-sahne",
         type: "text",
         heading: "Örnek: ilk sahneyi nasıl kurarsın?",
-        body: "## Zayıf başlangıç\n\nKemal altmış iki yaşında emekli bir makinistti. Kardeşi yıllar önce kaybolmuştu ve Kemal onu çok özlüyordu.\n\n## Daha sahneli başlangıç\n\nKemal, yirmi üç yıldır kapalı olan hattın adını çizelgede görünce gözlüğünü çıkardı. Kâğıdı ışığa tuttu. Son seferin yolcu listesinde kardeşinin adı vardı. Tarih, kardeşinin cenazesinden üç gün sonraydı.\n\nİkinci örnek karakterin geçmişini açıklamak yerine okura **bir sorun yaşatıyor**. Okur bilgi almak için değil, cevabı bulmak için bir sonraki paragrafa geçiyor.",
+        body: "### Zayıf başlangıç\n\nKemal altmış iki yaşında emekli bir makinistti. Kardeşi yıllar önce kaybolmuştu ve Kemal onu çok özlüyordu.\n\n### Daha sahneli başlangıç\n\nKemal, yirmi üç yıldır kapalı olan hattın adını çizelgede görünce gözlüğünü çıkardı. Kâğıdı ışığa tuttu. Son seferin yolcu listesinde kardeşinin adı vardı. Tarih, kardeşinin cenazesinden üç gün sonraydı.\n\nİkinci örnek karakterin geçmişini açıklamak yerine okura **bir sorun yaşatıyor**. Okur bilgi almak için değil, cevabı bulmak için bir sonraki paragrafa geçiyor.",
       },
       {
         id: "ornek-roman-taslak",

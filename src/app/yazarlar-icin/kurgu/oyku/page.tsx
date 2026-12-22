@@ -201,7 +201,7 @@ function buildOykuBlocks(visuals: OykuVisuals, alts: OykuAlts, title: string, su
       id: "oyku-ilk-paragraf",
       type: "text",
       heading: "Örnek: ilk paragrafı nasıl sıkılaştırırsın?",
-      body: "## Açıklamayla başlayan sürüm\n\nDerya on yıldır ablasıyla konuşmuyordu. Anneleri öldükten sonra eski evi boşaltmak için gelmişti. O sabah çok üzgündü ve geçmişi düşünüyordu.\n\n## Sahneyle başlayan sürüm\n\nDerya son koli bandını dişiyle kopardı. Kamyoncu kırk dakika sonra gelecekti. Anahtarı cebine atarken, girişte yıllardır kapağı kapanmayan posta kutusunda kendi soyadını gördü. Zarfın üzerindeki yazıyı tanıması daha uzun sürmedi.\n\nİkinci sürüm geçmişi henüz açıklamaz. **Zaman baskısını, mekânı ve soruyu aynı anda başlatır.** Okur bilgiyi almak için değil, zarfın ne olduğunu öğrenmek için ilerler.",
+      body: "### Açıklamayla başlayan sürüm\n\nDerya on yıldır ablasıyla konuşmuyordu. Anneleri öldükten sonra eski evi boşaltmak için gelmişti. O sabah çok üzgündü ve geçmişi düşünüyordu.\n\n### Sahneyle başlayan sürüm\n\nDerya son koli bandını dişiyle kopardı. Kamyoncu kırk dakika sonra gelecekti. Anahtarı cebine atarken, girişte yıllardır kapağı kapanmayan posta kutusunda kendi soyadını gördü. Zarfın üzerindeki yazıyı tanıması daha uzun sürmedi.\n\nİkinci sürüm geçmişi henüz açıklamaz. **Zaman baskısını, mekânı ve soruyu aynı anda başlatır.** Okur bilgiyi almak için değil, zarfın ne olduğunu öğrenmek için ilerler.",
     },
     {
       id: "oyku-taslak",

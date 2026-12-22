@@ -125,12 +125,12 @@ export function PriorityGuideIntentPanel({ slug }: { slug: string }) {
       <p className="text-xs font-extrabold uppercase tracking-[0.16em] text-[#6b52c7]">
         {intent.eyebrow}
       </p>
-      <h2
+      <p
         id={`priority-guide-intent-${slug}`}
         className="mt-3 max-w-4xl font-serif text-3xl font-semibold tracking-[-0.035em] text-[#211746] sm:text-4xl"
       >
         {intent.question}
-      </h2>
+      </p>
       <p className="mt-5 max-w-4xl text-base font-semibold leading-8 text-[#3b3350]">
         {intent.answer}
       </p>

@@ -1,0 +1,424 @@
+{
+  "seoTitle": "İnceleme Nasıl Yazılır? | İlkOku",
+  "seoDescription": "Kapsam belirlemeden sistematik gözleme, bulguları sınıflandırmadan analitik sonuca kadar adım adım inceleme yazarlık eğitimi.",
+  "summary": "Bir eseri, dönemi veya malzemeyi sistemli biçimde çözümle; gözlem ile yorumu ayır ve okura tekrar izlenebilir bir analiz yolu sun.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "İnceleme, malzemeyi sistemli biçimde görme ve açıklama işidir",
+      "body": "İnceleme yazısı ilk izlenimden daha disiplinlidir; fakat her zaman akademik araştırma kadar yöntemsel olmak zorunda değildir. Kapsamını açıklar, malzemeyi sınıflandırır, tekrar eden desenleri gösterir ve yorumunu gözlenebilir örneklerle bağlar."
+    },
+    {
+      "type": "cards",
+      "heading": "İnceleme konusunu dört tür sorudan bul",
+      "intro": "‘Bunu inceleyeceğim’ yerine neyi görmek istediğini belirle.",
+      "items": [
+        {
+          "title": "Değişim",
+          "text": "Bir eser veya yayın zaman içinde nasıl değişmiş?"
+        },
+        {
+          "title": "Desen",
+          "text": "Tekrarlanan tema, biçim veya tercih ne?"
+        },
+        {
+          "title": "Karşılaştırma",
+          "text": "İki dönem, iki eser veya iki yaklaşım arasındaki fark ne?"
+        },
+        {
+          "title": "Yapı",
+          "text": "Bir bütünün parçaları nasıl birlikte çalışıyor?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Konudan inceleme kapsamına sınır koy",
+      "body": "‘Bir dergiyi incelemek’ çok geniştir. ‘2015–2025 arasında kapak konularının nasıl değiştiğini ve bunun yayın kimliğiyle ilişkisini incelemek’ ölçülebilir bir kapsam ve malzeme seti verir."
+    },
+    {
+      "type": "cards",
+      "heading": "İncelemeyi eleştiri ve akademik araştırmadan ayır",
+      "intro": "İnceleme açıklama ve analiz ağırlıklıdır.",
+      "items": [
+        {
+          "title": "İnceleme ≠ eleştiri",
+          "text": "Açık değer yargısı zorunlu değildir; önce nesneyi ve deseni açıklar."
+        },
+        {
+          "title": "İnceleme ≠ özet",
+          "text": "Malzemeyi yalnız aktarmak yerine ilişkileri ve yapıyı çözümler."
+        },
+        {
+          "title": "İnceleme ≠ akademik makale",
+          "text": "Akademik yöntem ve literatür yükü bağlama göre daha hafif olabilir; yine de kanıt düzeni gerekir."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "İncelemeyi 7 aşamada kur",
+      "intro": "Kapsam ve sınıflandırma ilk iki adımdır.",
+      "items": [
+        {
+          "title": "1 · Kapsam",
+          "text": "Nelerin içeride, nelerin dışarıda olduğunu yaz."
+        },
+        {
+          "title": "2 · Malzeme",
+          "text": "İncelenecek eser, sayı, bölüm veya veri setini topla."
+        },
+        {
+          "title": "3 · Ölçütler",
+          "text": "Hangi özellikleri takip edeceğini belirle."
+        },
+        {
+          "title": "4 · Kodlama/not",
+          "text": "Tekrar eden unsurları aynı sistemle kaydet."
+        },
+        {
+          "title": "5 · Desen",
+          "text": "Benzerlik, fark ve dönüşleri çıkar."
+        },
+        {
+          "title": "6 · İlk taslak",
+          "text": "Bulguları örneklerle açıkla."
+        },
+        {
+          "title": "7 · İzlenebilirlik kontrolü",
+          "text": "Okurun sonuca nasıl ulaştığını takip edebildiğini doğrula."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "İncelemeyi kapsam → bulgu → yorum çizgisinde kur",
+      "intro": "Her yorumun öncesinde okurun görebileceği malzeme bulunmalı.",
+      "items": [
+        {
+          "title": "Kapsam ve soru",
+          "text": "Neyi, hangi dönem veya malzemeyle inceliyorsun?"
+        },
+        {
+          "title": "Yöntem/not sistemi",
+          "text": "Neye bakacağını kısaca açıkla."
+        },
+        {
+          "title": "Bulgular",
+          "text": "Desenleri örneklerle sırala."
+        },
+        {
+          "title": "Yorum",
+          "text": "Bulguların ne anlama gelebileceğini tartış."
+        },
+        {
+          "title": "Sınır",
+          "text": "İncelemenin neyi söyleyemediğini belirt."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "İncelemenin anatomisi: kapsam, ölçüt, örnek, desen ve sınır",
+      "body": "- **Kapsam:** Hangi malzeme?\n- **Soru:** Neyi görmek istiyorsun?\n- **Ölçüt:** Neye bakıyorsun?\n- **Örnek:** Bulguyu nerede görüyorsun?\n- **Desen:** Tekrar veya fark ne?\n- **Yorum:** Bu desen ne anlama gelebilir?\n- **Karşı örnek:** Deseni bozan malzeme var mı?\n- **Sınır:** Sonucun geçerlilik alanı ne?"
+    },
+    {
+      "type": "cards",
+      "heading": "İnceleme için dört çalışma tablosu kullan",
+      "intro": "Sistematik not, sonradan seçmeci örnek toplamayı azaltır.",
+      "items": [
+        {
+          "title": "Malzeme listesi",
+          "text": "İncelenen bütün birimleri numaralandır."
+        },
+        {
+          "title": "Ölçüt tablosu",
+          "text": "Her birimde aynı özellikleri kaydet."
+        },
+        {
+          "title": "Karşı örnek",
+          "text": "Ana desene uymayan örnekleri ayrıca işaretle."
+        },
+        {
+          "title": "Yorum notu",
+          "text": "Gözlem ile çıkarımı farklı sütunlarda tut."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "İnceleme dosyasında gözlem ve yorumu ayır",
+      "intro": "Bu ayrım analizini daha dürüst ve yeniden kontrol edilebilir yapar.",
+      "items": [
+        {
+          "title": "Gözlem",
+          "text": "Malzemede doğrudan bulunan özellik."
+        },
+        {
+          "title": "Sayım/örüntü",
+          "text": "Tekrarın sıklığı veya dağılımı."
+        },
+        {
+          "title": "Yorum",
+          "text": "Bu bulgunun olası anlamı."
+        },
+        {
+          "title": "Alternatif açıklama",
+          "text": "Aynı bulgu başka nasıl yorumlanabilir?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "İncelemenin zanaatı: seçtiğin örneklerle sonucu önceden kurmamak",
+      "body": "Önce fikrini destekleyen örnekleri seçip sonra ‘desen’ ilan etmek kolaydır. Malzeme kapsamını ve ölçütleri mümkün olduğunca baştan belirle; ana fikrine uymayan örnekleri de metne dahil et."
+    },
+    {
+      "type": "steps",
+      "heading": "İncelemenin kapsamını geniş konudan cevaplanabilir soruya indir",
+      "intro": "İnceleme, malzemeyi sıralamak değil belirli bir soruya göre düzenlemek ve çözümlemektir.",
+      "items": [
+        {
+          "title": "Nesneyi sınırla",
+          "text": "Hangi eser, dönem, kavram, olay veya malzeme grubunu incelediğini netleştir."
+        },
+        {
+          "title": "Soruyu yaz",
+          "text": "‘Neyi anlatıyor?’dan daha analitik ve sınanabilir bir soru kur."
+        },
+        {
+          "title": "Kapsam dışını belirle",
+          "text": "Metnin ele almayacağı alanları baştan not ederek dağılmayı önle."
+        },
+        {
+          "title": "Okur vaadi",
+          "text": "İncelemenin sonunda okurun hangi yeni ilişkiyi veya ayrımı anlayacağını tanımla."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "İnceleme malzemesini kaynak türüne ve kanıt değerine göre düzenle",
+      "intro": "Not yığını analiz değildir; kaynakların neyi kanıtlayabildiğini bilmelisin.",
+      "items": [
+        {
+          "title": "Birincil malzeme",
+          "text": "İncelediğin eser, belge, kayıt veya nesneyi doğrudan notla."
+        },
+        {
+          "title": "Bağlam kaynağı",
+          "text": "Dönem, kavram ve üretim koşulunu açıklayan güvenilir ikincil kaynakları ayır."
+        },
+        {
+          "title": "Alıntı kaydı",
+          "text": "Sayfa, bölüm, tarih veya bağlantı bilgisini not anında ekle."
+        },
+        {
+          "title": "Karşı görüş",
+          "text": "Kendi yorumuna uymayan güçlü kaynakları da dosyada tut."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Malzemeyi aynı sorularla okuyabileceğin analitik çerçeve kur",
+      "intro": "Çerçeve, her parçayı rastgele yorumlamak yerine karşılaştırılabilir hale getirir.",
+      "items": [
+        {
+          "title": "Kategorileri belirle",
+          "text": "Tema, biçim, dönem, karakter, kavram veya teknik gibi analiz başlıklarını seç."
+        },
+        {
+          "title": "Kodla",
+          "text": "Örnekleri ilgili kategoriye işaretle; aynı parçanın birden fazla işlevi olabileceğini kabul et."
+        },
+        {
+          "title": "Örüntü ara",
+          "text": "Tek örneğe değil tekrar eden ilişki, fark ve istisnalara bak."
+        },
+        {
+          "title": "Çerçeveyi güncelle",
+          "text": "Malzeme ilk planını boşa çıkarıyorsa veriyi zorlamak yerine kategoriyi yeniden kur."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "İncelemeyi özet yığınından senteze taşı",
+      "intro": "Sonuç, daha önce yazdıklarını tekrar etmek yerine parçalar arasında ne öğrendiğini göstermelidir.",
+      "items": [
+        {
+          "title": "Benzerlik",
+          "text": "Malzemelerin ortak hareketini açık bir cümleyle kur."
+        },
+        {
+          "title": "Fark",
+          "text": "Önemli ayrımların neden sonuç değiştirdiğini açıkla."
+        },
+        {
+          "title": "İstisna",
+          "text": "Genel örüntüye uymayan güçlü örneği dışarı atma; yorumunu hassaslaştır."
+        },
+        {
+          "title": "Sınır",
+          "text": "İncelemenin hangi soruları cevaplamadığını ve hangi yeni araştırmaya kapı açtığını belirt."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "İlk taslakta bulguyu yorumdan önce yaz",
+      "intro": "Okurun senin yorumuna gelmeden malzemeyi görebilmesini sağla.",
+      "items": [
+        {
+          "title": "Bulguyu adlandır",
+          "text": "Her bölümde önce gördüğün deseni yaz."
+        },
+        {
+          "title": "Örnek göster",
+          "text": "En az iki somut örnek kullan."
+        },
+        {
+          "title": "Karşı örnek ekle",
+          "text": "Desenin sınırını göster."
+        },
+        {
+          "title": "Sonra yorumla",
+          "text": "Anlamı gözlemden ayırarak tartış."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Revizyonda incelemeyi seçicilik testine sok",
+      "intro": "Sonuç, malzemenin tamamını adil temsil etmeli.",
+      "items": [
+        {
+          "title": "Kapsam testi",
+          "text": "Başta belirlediğin malzeme gerçekten incelendi mi?"
+        },
+        {
+          "title": "Ölçüt tutarlılığı",
+          "text": "Bütün örneklerde aynı ölçütleri kullandın mı?"
+        },
+        {
+          "title": "Karşı örnek",
+          "text": "Tezine uymayan örnekleri sakladın mı?"
+        },
+        {
+          "title": "Aşırı genelleme",
+          "text": "Sınırlı malzemeden çok büyük sonuç çıkarıyor musun?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — Bir Derginin On Yılı",
+      "body": "**Malzeme:** Aynı kültür dergisinin 2015–2025 arasındaki 120 sayısı.\n\n**Soru:** Kapak konuları hangi temalara kaydı?\n\n**Ölçüt:** Kişi, eser, olay, toplumsal konu, şehir ve arşiv temaları.\n\n**Bulgu:** İlk üç yılda kişi portreleri baskınken son dört yılda şehir ve hafıza dosyaları artıyor.\n\n**Sınır:** Kapak teması, derginin bütün içeriğini temsil etmeyebilir."
+    },
+    {
+      "type": "text",
+      "heading": "Örnek bulgu paragrafı",
+      "body": "2015–2017 arasında 36 kapağın 19'u tek bir kişiyi öne çıkarıyor. 2022–2025 döneminde bu sayı 9'a düşerken şehir ve mekân dosyaları 4'ten 17'ye çıkıyor. Bu değişim, derginin bireysel portreden kolektif hafıza temasına yöneldiğini düşündürüyor; ancak iç sayfa konu dağılımı ayrıca incelenmeden bunu yayın politikasının bütünü olarak yorumlamak erken olur."
+    },
+    {
+      "type": "steps",
+      "heading": "İncelemeyi yayıma hazırlarken dört kontrol yap",
+      "intro": "Malzeme, ölçüt ve sonuç zincirini yeniden gözden geçir.",
+      "items": [
+        {
+          "title": "Malzeme tamlığı",
+          "text": "Listelediğin bütün birimleri işledin mi?"
+        },
+        {
+          "title": "Örnek doğruluğu",
+          "text": "Alıntı, sayı ve başlıklar doğru mu?"
+        },
+        {
+          "title": "Yorum sınırı",
+          "text": "Sonuç malzemenin kaldırabileceğinden büyük mü?"
+        },
+        {
+          "title": "Kaynak gösterimi",
+          "text": "Okur örnekleri yeniden bulabilir mi?"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Bu eğitimden dört somut çıktı ile çık",
+      "intro": "İnceleme projenin sistemini kur.",
+      "items": [
+        {
+          "title": "1 kapsam cümlesi",
+          "text": "Neyi ve hangi sınırda inceleyeceğini yaz."
+        },
+        {
+          "title": "1 ölçüt tablosu",
+          "text": "Takip edeceğin özellikleri belirle."
+        },
+        {
+          "title": "1 karşı örnek",
+          "text": "Ana desenini zorlayan örneği bul."
+        },
+        {
+          "title": "1 bulgu bölümü",
+          "text": "Örneklerle tam bir analiz paragrafı yaz."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "Sistematik yakın okuma ve açık kapsamla analiz kuran çalışmaları incele.",
+      "items": [
+        {
+          "title": "Umberto Eco",
+          "text": "Kültürel nesneleri yapı, işaret ve bağlam üzerinden çözümleme biçimine bak."
+        },
+        {
+          "title": "Roland Barthes",
+          "text": "Gündelik kültür malzemesinde tekrar eden anlam sistemlerini ayırt etme yaklaşımını incele."
+        },
+        {
+          "title": "Berna Moran",
+          "text": "Edebî metni farklı kuramsal merceklerle sistematik biçimde çözümleme yöntemine bak."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "İnceleme yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "İnceleme mutlaka sayısal veri içermeli mi?",
+          "answer": "Hayır. Nitel örüntüler de incelenebilir; önemli olan kapsam ve ölçütlerin tutarlı olmasıdır."
+        },
+        {
+          "question": "Eleştiri yapmadan inceleme yazılabilir mi?",
+          "answer": "Evet. İnceleme betimleyici ve analitik olabilir; değer yargısı zorunlu değildir."
+        },
+        {
+          "question": "Kaç örnek yeterli?",
+          "answer": "Sabit sayı yoktur. Kapsamını temsil edecek ve karşı örnekleri de gösterecek kadar malzeme gerekir."
+        },
+        {
+          "question": "Sonuç kesin olmak zorunda mı?",
+          "answer": "Hayır. Malzemenin sınırlarını açıkça belirten ihtiyatlı sonuç çoğu zaman daha güçlüdür."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Kapsamını ve ölçütlerini belirle; inceleme başlamış demektir.",
+      "text": "Malzemeni seç, gözlem tablonu kur ve ilk inceleme bölümünü İlkOku Yazar Alanı'nda geliştirmeye başla.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "related": [
+    "elestiri",
+    "deneme",
+    "soylesi"
+  ]
+}

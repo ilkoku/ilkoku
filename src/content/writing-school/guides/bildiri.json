@@ -1,0 +1,429 @@
+{
+  "seoTitle": "Akademik Bildiri Nasıl Hazırlanır? | İlkOku",
+  "seoDescription": "Konferans çağrısından özet yazımına, araştırma seçimi, süre planı, slayt, sunum metni ve soru-cevap hazırlığına kadar adım adım akademik bildiri eğitimi.",
+  "summary": "Araştırmanın tamamını sahneye taşımaya çalışma; tek güçlü katkıyı, sınırlı sürede anlaşılır kanıt ve iyi kurulmuş sunum akışıyla aktar.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Bildiri, makalenin yüksek sesle okunmuş hali değildir",
+      "body": "Dinleyici metne geri dönemez. Bu nedenle bildiri tek ana mesaj, kontrollü bilgi yoğunluğu, konuşulabilir cümleler ve görünür kanıt ister. Konferans kapsamına uymak, araştırmanın hangi parçasını sunacağını seçmek kadar önemlidir."
+    },
+    {
+      "type": "cards",
+      "heading": "Bildiri konusunu tek sunulabilir katkıya indir",
+      "intro": "Bir oturum süresinde aktarılabilecek araştırma parçasını seç.",
+      "items": [
+        {
+          "title": "Yeni bulgu",
+          "text": "Araştırmanın en güçlü ve tartışmaya değer tek sonucunu merkeze al."
+        },
+        {
+          "title": "Yöntem yeniliği",
+          "text": "Yeni veya uyarlanmış bir yöntemin neyi daha iyi gösterdiğini anlat."
+        },
+        {
+          "title": "Karşılaştırma",
+          "text": "İki vaka, dönem veya yaklaşım arasındaki belirgin farkı sun."
+        },
+        {
+          "title": "Kavramsal öneri",
+          "text": "Mevcut tartışmayı açıklayan sınırlı ve açık bir kavramsal katkı kur."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Araştırmadan konferans mesajına geç",
+      "body": "Tezinin veya makalenin tamamını sunmak yerine ‘Dinleyici salondan tek neyi hatırlasın?’ sorusunu cevapla. Bu cümle bildirinin başlık, özet, slayt ve sonuç seçimlerini yönetsin."
+    },
+    {
+      "type": "cards",
+      "heading": "Bildiriyi makale ve ders sunumundan ayır",
+      "intro": "Aynı araştırma, sözlü ortamda farklı biçimde kurulmalıdır.",
+      "items": [
+        {
+          "title": "Bildiri ≠ makale okuması",
+          "text": "Konuşma dili, süre ve dinleyici yönlendirmesi gerekir."
+        },
+        {
+          "title": "Bildiri ≠ tüm araştırma",
+          "text": "Tek ana katkıyı seçmek çoğu zaman daha güçlüdür."
+        },
+        {
+          "title": "Bildiri ≠ slayt gösterisi",
+          "text": "Slayt konuşmanın yerine geçmez; kanıtı görünür kılar."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Bildiriyi 9 aşamada hazırla",
+      "intro": "Çağrı metninden soru-cevap provasına kadar üretimi planla.",
+      "items": [
+        {
+          "title": "1 · Çağrı uyumu",
+          "text": "Konferans tema, kapsam, format ve son tarihini çözümle."
+        },
+        {
+          "title": "2 · Ana mesaj",
+          "text": "Tek katkı cümlesini yaz."
+        },
+        {
+          "title": "3 · Özet",
+          "text": "Problem, yöntem, temel bulgu ve katkıyı kelime sınırında kur."
+        },
+        {
+          "title": "4 · Kabul sonrası kapsam",
+          "text": "Sunacağın veri ve örneği daralt."
+        },
+        {
+          "title": "5 · Konuşma akışı",
+          "text": "Dakikalara bölünmüş bölüm planı oluştur."
+        },
+        {
+          "title": "6 · Slayt",
+          "text": "Her slayda tek iş ver; okunamayacak tabloyu çıkar."
+        },
+        {
+          "title": "7 · Konuşma metni",
+          "text": "Yüksek sesle doğal okunacak geçişler yaz."
+        },
+        {
+          "title": "8 · Süre provası",
+          "text": "Gerçek tempoyla kaydet ve taşan bölümleri kes."
+        },
+        {
+          "title": "9 · Soru-cevap",
+          "text": "Yöntem, sınır ve ana bulguya gelecek zor soruları hazırla."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Bildiriyi dinleyicinin takip edebileceği tek yol olarak kur",
+      "intro": "Sözlü sunumda yön tabelaları görünür olmalıdır.",
+      "items": [
+        {
+          "title": "Açılış",
+          "text": "Problem ve neden önemli olduğunu ilk dakikada açıkla."
+        },
+        {
+          "title": "Soru",
+          "text": "Bugün tam olarak neyi göstereceğini söyle."
+        },
+        {
+          "title": "Minimum bağlam",
+          "text": "Yalnız sonucu anlamaya gereken literatürü ver."
+        },
+        {
+          "title": "Yöntem",
+          "text": "Güven için gerekli kadar açıkla."
+        },
+        {
+          "title": "Ana bulgu",
+          "text": "En güçlü veri, örnek veya görselle sonucu göster."
+        },
+        {
+          "title": "Sonuç",
+          "text": "Tek katkı cümlesini yeniden kur ve sınırı belirt."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Bildirinin anatomisi: ana mesaj, süre, ses ve görsel kanıt",
+      "body": "- **Başlık:** Çalışmanın gerçek odağı.\n- **Özet:** Kabul için araştırmanın yoğunlaştırılmış argümanı.\n- **Ana mesaj:** Dinleyicinin hatırlaması gereken tek cümle.\n- **Konuşma akışı:** Süreye göre bölümleme.\n- **Slayt:** Görsel kanıt ve yön desteği.\n- **Geçiş:** Dinleyicinin nerede olduğunu hatırlatır.\n- **Soru-cevap:** Çalışmanın sınırlarını savunma alanı."
+    },
+    {
+      "type": "cards",
+      "heading": "Bildiri için beş prova dosyası tut",
+      "intro": "Sunum kalitesi yazı kadar zaman ve ses yönetimidir.",
+      "items": [
+        {
+          "title": "Dakika planı",
+          "text": "Her bölüm için hedef süre belirle."
+        },
+        {
+          "title": "Slayt amacı",
+          "text": "Her slaydın tek cümlelik görevini yaz."
+        },
+        {
+          "title": "Telaffuz listesi",
+          "text": "İsim, terim ve kısaltmaların söylenişini not et."
+        },
+        {
+          "title": "Zor soru listesi",
+          "text": "Yöntem ve sınır eleştirilerine kısa cevap hazırla."
+        },
+        {
+          "title": "Prova kaydı",
+          "text": "Ses, hız, tekrar ve dolgu kelimelerini dinle."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Bildiri dosyanı konuşma akışıyla eşleştir",
+      "intro": "Slayt ve metnin numaraları senkron olsun.",
+      "items": [
+        {
+          "title": "Slayt no + amaç",
+          "text": "Her slayta konuşmadaki görevini yaz."
+        },
+        {
+          "title": "Süre işareti",
+          "text": "5., 10. ve son dakika gibi kontrol noktaları koy."
+        },
+        {
+          "title": "Kesilebilir bölüm",
+          "text": "Süre daralırsa hangi örneğin güvenle atılacağını belirle."
+        },
+        {
+          "title": "Yedek slayt",
+          "text": "Soru-cevap için ayrıntılı yöntem veya ek tabloyu sona koy."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Bildirinin asıl zanaatı: akademik doğruluğu dinlenebilir sadelikle birleştirmek",
+      "body": "Basitleştirmek, bulguyu bozmak değildir. Uzun tanımı tek örnekle, karmaşık tabloyu tek mesajlı görselle ve literatür listesini yalnız gerekli karşılaştırmayla değiştir. Ama belirsizlik, sınırlılık ve kaynak gerektiren iddiaları sırf akıcılık için silme."
+    },
+    {
+      "type": "steps",
+      "heading": "Bildiri özetini başlık değil mini araştırma argümanı olarak yaz",
+      "intro": "Hakem çoğu zaman yalnız özet üzerinden çalışmanın değerini değerlendirir.",
+      "items": [
+        {
+          "title": "Problem",
+          "text": "Alan ve bilgi açığını birkaç cümlede kur."
+        },
+        {
+          "title": "Amaç / soru",
+          "text": "Çalışmanın neyi incelediğini açıkça söyle."
+        },
+        {
+          "title": "Yöntem",
+          "text": "Veri, örneklem ve yaklaşımı yeterli ayrıntıyla belirt."
+        },
+        {
+          "title": "Ana bulgu",
+          "text": "Mümkünse belirsiz vaat yerine gerçek temel sonucu yaz."
+        },
+        {
+          "title": "Katkı",
+          "text": "Bu sonucun oturum temasına ve alana ne eklediğini kapat."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Slaytı veri deposu değil görsel kanıt olarak kullan",
+      "intro": "Dinleyici aynı anda okuyup seni uzun süre dinleyemez.",
+      "items": [
+        {
+          "title": "Tek mesaj",
+          "text": "Her slaytta bir ana sonuç veya soru olsun."
+        },
+        {
+          "title": "Büyük veri",
+          "text": "Tablodaki her hücreyi göstermek yerine konuştuğun örüntüyü öne çıkar."
+        },
+        {
+          "title": "Kaynak notu",
+          "text": "Dış görsel ve verinin kaynağını görünür tut."
+        },
+        {
+          "title": "Erişilebilirlik",
+          "text": "Okunabilir yazı, yeterli kontrast ve açıklayıcı etiket kullan."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Soru-cevap bölümünü akademik savunmanın kısa biçimi olarak prova et",
+      "intro": "Her soruya cevap vermek değil, bildiğin ve bilmediğin sınırı yönetmek gerekir.",
+      "items": [
+        {
+          "title": "Soruyu yeniden kur",
+          "text": "Gerekirse doğru anladığını teyit et."
+        },
+        {
+          "title": "Kısa cevap",
+          "text": "Önce doğrudan yanıtı ver, sonra gerekçeyi ekle."
+        },
+        {
+          "title": "Sınırı kabul et",
+          "text": "Verinin cevaplamadığı noktada tahmin yürütme."
+        },
+        {
+          "title": "Takip yolu",
+          "text": "İyi eleştiriyi gelecekteki analiz veya araştırma yönüne çevir."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "İlk bildiri taslağını okuyarak değil konuşarak yaz",
+      "intro": "Metin kulağa doğal gelmeli ve süre içinde tamamlanmalıdır.",
+      "items": [
+        {
+          "title": "Ana mesajı başa koy",
+          "text": "Dinleyici sunumun yönünü erken anlasın."
+        },
+        {
+          "title": "Literatürü sıkıştır",
+          "text": "Yalnız bulguyu anlamak için gereken kaynak ilişkilerini bırak."
+        },
+        {
+          "title": "Sayıyı azalt",
+          "text": "Arka arkaya çok oran ve tarih yerine en anlamlı karşılaştırmayı seç."
+        },
+        {
+          "title": "Geçiş yaz",
+          "text": "‘Şimdi yönteme geçiyorum’ gibi yön cümlelerini gerektiğinde açıkça kullan."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Bildiri revizyonunu saatle ve ses kaydıyla yap",
+      "intro": "Ekranda kısa görünen metin konuşmada uzun sürebilir.",
+      "items": [
+        {
+          "title": "Süre testi",
+          "text": "Normal konuşma hızında hedef sürenin altında bitiyor musun?"
+        },
+        {
+          "title": "Hafıza testi",
+          "text": "Dinleyici finalde tek ana mesajı söyleyebilir mi?"
+        },
+        {
+          "title": "Slayt testi",
+          "text": "Konuşmayı dinlemeden slaytın neyi gösterdiği anlaşılabiliyor mu?"
+        },
+        {
+          "title": "Sınır testi",
+          "text": "Sunum, araştırmanın kaldırabileceğinden daha büyük sonuç iddia ediyor mu?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — On Dakikada Bir Mahalle Haritası",
+      "body": "**Ana mesaj:** Yaya davranışındaki üç tekrar eden örüntü, mahalle meydanının tasarım kararlarıyla ilişkilidir.\n\n**Süre:** 10 dakika.\n\n**Akış:** 1 dk problem → 1 dk soru → 1 dk yöntem → 5 dk üç bulgu → 1 dk tartışma → 1 dk sonuç.\n\n**Slayt:** Her bulgu için tek harita + bir kısa gözlem notu.\n\n**Yedek:** Örneklem ayrıntısı ve kodlama tablosu soru-cevap için sona eklenir."
+    },
+    {
+      "type": "text",
+      "heading": "Örnek bildiri açılışı: problem + vaat",
+      "body": "Bu meydanı her gün binlerce kişi kullanıyor; fakat insanların nerede durduğu ile bankların nerede olduğu aynı haritayı çizmiyor. Önümüzdeki on dakikada, üç aylık gözlemde tekrar eden üç yaya örüntüsünü ve bunların tasarım için ne söylediğini göstereceğim."
+    },
+    {
+      "type": "steps",
+      "heading": "Sunumdan önce teknik ve akademik kontrol yap",
+      "intro": "Dosya çalışsa bile argüman çalışmıyorsa bildiri hazır değildir.",
+      "items": [
+        {
+          "title": "Süre",
+          "text": "En az iki gerçek zamanlı prova yapıldı mı?"
+        },
+        {
+          "title": "Kaynak",
+          "text": "Dış veri, görsel ve alıntılar kaynaklı mı?"
+        },
+        {
+          "title": "Dosya",
+          "text": "Sunum formatı, yazı tipleri, video ve yedek PDF kontrol edildi mi?"
+        },
+        {
+          "title": "Q&A",
+          "text": "Yöntem, sınır ve örneklem üzerine zor sorular prova edildi mi?"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Bu eğitimden yedi somut çıktı ile çık",
+      "intro": "Araştırmanı konferans sunumuna dönüştür.",
+      "items": [
+        {
+          "title": "1 ana mesaj",
+          "text": "Dinleyicinin hatırlaması gereken cümleyi yaz."
+        },
+        {
+          "title": "1 bildiri özeti",
+          "text": "Problem, yöntem, bulgu ve katkıyı yoğunlaştır."
+        },
+        {
+          "title": "1 dakika planı",
+          "text": "Sunum süresini bölümlere ayır."
+        },
+        {
+          "title": "1 slayt haritası",
+          "text": "Slaytların tek tek görevini yaz."
+        },
+        {
+          "title": "1 konuşma taslağı",
+          "text": "Konuşulabilir cümlelerle metni kur."
+        },
+        {
+          "title": "1 prova kaydı",
+          "text": "Süre ve ses sorunlarını işaretle."
+        },
+        {
+          "title": "1 zor soru listesi",
+          "text": "Savunma noktalarını hazırla."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "Açık akademik anlatım, görsel veri sunumu ve sözlü savunma tekniklerini birlikte incele.",
+      "items": [
+        {
+          "title": "Edward Tufte",
+          "text": "Veriyi gereksiz süsten arındırarak görsel kanıt haline getirme yaklaşımını incele."
+        },
+        {
+          "title": "Nancy Duarte",
+          "text": "Sunum akışı ve dinleyici yönlendirmesi üzerine yapı ilkelerini incele."
+        },
+        {
+          "title": "Michael Alley",
+          "text": "Bilimsel sunumlarda mesaj odaklı slayt ve sözlü anlatım yaklaşımını incele."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Bildiri yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "Bildiride makaledeki tüm yöntem ayrıntılarını anlatmalı mıyım?",
+          "answer": "Hayır. Sonucun güvenilirliğini değerlendirmek için gereken temel tasarım ve örneklem bilgilerini ver; ayrıntıyı yedek slayta taşıyabilirsin."
+        },
+        {
+          "question": "Sunum metnini ezberlemek gerekir mi?",
+          "answer": "Zorunlu değil. Akışı ve ana geçişleri iyi bilmek, kelime kelime ezberden daha doğal ve dayanıklı olabilir."
+        },
+        {
+          "question": "Süre yetmiyorsa hızlı konuşmalı mıyım?",
+          "answer": "Hayır. İçeriği azaltmak, anlaşılabilirliği bozacak hızlanmadan daha doğru çözümdür."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Bildirini konferans akışına dönüştür",
+      "text": "Ana mesajın ve özetin hazırsa İlkOku Yazar Alanı'nda bildiri metnini ve sunum akışını oluşturmaya başla.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "related": [
+    "makale",
+    "arastirma",
+    "akademik-inceleme"
+  ]
+}

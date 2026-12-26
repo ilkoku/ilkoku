@@ -1,0 +1,179 @@
+{
+  "seoTitle": "Eleştirel Okuma Eğitimi | İlkOku Okurluk Okulu",
+  "seoDescription": "İddia, kanıt, kaynak güvenilirliği, önyargı, eksik bilgi ve manipülasyonu sorgulamak için eleştirel okuma eğitimi.",
+  "lead": "Eleştirel okuma, metne karşı çıkmak değil; iddiaları, kanıtları, eksikleri ve bakış açısını birbirinden ayırarak neye neden ikna olduğunu bilmektir.",
+  "summary": "Metnin ne söylediğini değil; bunu hangi kanıt, bakış açısı ve varsayımla söylediğini de sorgula.",
+  "highlights": [
+    "Öğren",
+    "Örneği incele",
+    "Metni çöz",
+    "Kendin dene",
+    "İlkOku’da uygula"
+  ],
+  "sections": [
+    {
+      "tone": "white",
+      "eyebrow": "Bu eğitim sana ne kazandıracak?",
+      "title": "Okuma davranışını görünür ve geliştirilebilir hâle getir.",
+      "text": [
+        "Bu eğitim, bilgi ile yorum arasındaki farkı görmeyi, kaynak güvenilirliğini tartmayı ve metnin seni hangi yollarla yönlendirdiğini fark etmeyi öğretir."
+      ],
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "İddia ve kanıtı ayırmak",
+              "text": "Bir cümlenin ne savunduğunu ve bunu desteklemek için ne sunduğunu ayrı ayrı gör."
+            },
+            {
+              "title": "Kaynağı tartmak",
+              "text": "Uzmanlık, güncellik, çıkar ilişkisi ve doğrulanabilirlik üzerinden kaynak güvenilirliğini değerlendir."
+            },
+            {
+              "title": "Bakış açısını görmek",
+              "text": "Her metnin bir seçim yaptığını; bazı bilgileri öne çıkarıp bazılarını dışarıda bırakabildiğini fark et."
+            },
+            {
+              "title": "Karşı görüşü aramak",
+              "text": "Bir iddianın güçlü olup olmadığını alternatif açıklamalarla sınamayı öğren."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "night",
+      "eyebrow": "Öğrenme yolu",
+      "title": "Bilgiyi okumaktan bilinçli okuma pratiğine geç.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 3,
+          "numbering": "stage",
+          "items": [
+            {
+              "title": "İddiayı bul",
+              "text": "Metnin senden kabul etmeni istediği ana düşünceyi belirle."
+            },
+            {
+              "title": "Kanıtı sınıflandır",
+              "text": "Veri, örnek, tanıklık, uzman görüşü ve çıkarımı birbirinden ayır."
+            },
+            {
+              "title": "Kaynağı sorgula",
+              "text": "Bilginin nereden geldiğini ve doğrulanabilir olup olmadığını kontrol et."
+            },
+            {
+              "title": "Eksik parçayı ara",
+              "text": "Hangi bilgi verilse yorumun değişebileceğini düşün."
+            },
+            {
+              "title": "Karşı açıklama kur",
+              "text": "Aynı veriye başka hangi anlamın verilebileceğini test et."
+            },
+            {
+              "title": "Geçici sonuç ver",
+              "text": "Kesin hüküm yerine kanıtın gücüne uygun bir sonuç oluştur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "cream",
+      "eyebrow": "Temel analiz araçları",
+      "title": "Okurken hangi işaretlere bakacağını bil.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "İddia",
+              "text": "Doğru olduğu ileri sürülen ve gerekçe gerektiren düşüncedir."
+            },
+            {
+              "title": "Kanıt",
+              "text": "İddiayı destekleyen bilgi, veri veya gözlemdir; her kanıt aynı güçte değildir."
+            },
+            {
+              "title": "Önyargı",
+              "text": "Metnin veya okurun bazı sonuçlara diğerlerinden daha kolay yönelmesine neden olan ön kabuldür."
+            },
+            {
+              "title": "Belirsizlik",
+              "text": "Yeterli bilgi olmadığında ‘bilmiyorum’ veya ‘şimdilik olası’ diyebilmek eleştirel okumanın parçasıdır."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pair": [
+        {
+          "tone": "violet",
+          "eyebrow": "Örneği incele",
+          "title": "Güçlü görünen bir iddia nasıl sınanır?",
+          "text": [
+            "‘Okurların çoğu kısa bölümleri tercih eder’ cümlesi sayı verilmeden ikna edici görünebilir. Eleştirel okur, ‘hangi okurlar?’, ‘kaç kişi?’, ‘hangi türlerde?’, ‘hangi tarihte?’ sorularıyla iddianın kapsamını test eder."
+          ]
+        },
+        {
+          "tone": "white",
+          "eyebrow": "Kendine sor",
+          "blocks": [
+            {
+              "type": "questions",
+              "items": [
+                "İddianın kaynağı nedir?",
+                "Veri hangi grubu temsil ediyor?",
+                "Başka bir açıklama aynı sonucu üretebilir mi?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "eyebrow": "Kendin dene",
+      "title": "Bir paragrafın kanıt haritasını çıkar",
+      "text": [
+        "Bilgilendirici veya tartışmacı kısa bir metin seç ve iddia–kanıt ilişkisini görünür hâle getir."
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "columns": 2,
+          "items": [
+            "Ana iddiayı tek cümleyle yaz.",
+            "Sunulan kanıtları türlerine göre ayır.",
+            "Eksik olabilecek bir bilgiyi yaz.",
+            "Karşı görüşten gelebilecek en güçlü soruyu oluştur."
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "indigo",
+      "eyebrow": "İlkOku’da uygula",
+      "title": "Okuduğun her iddiaya aynı ağırlığı verme.",
+      "text": [
+        "İlkOku’daki bilgilendirici ve düşünce odaklı metinlerde iddia, gerekçe ve eksik bilgiyi ayırarak kendi değerlendirmene ulaş."
+      ],
+      "blocks": [
+        {
+          "type": "actions",
+          "items": [
+            {
+              "label": "Metinleri keşfet",
+              "href": "/eserler"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

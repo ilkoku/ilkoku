@@ -1,0 +1,93 @@
+/* Site Haritası */
+.page {
+  composes: page from "../ui/site.module.css";
+}
+
+.hero {
+  composes: shell from "../ui/site.module.css";
+  padding-block: clamp(3.5rem, 7vw, 6.5rem) clamp(2.5rem, 5vw, 4rem);
+}
+
+.title {
+  composes: display from "../ui/site.module.css";
+  margin-top: 0.6rem;
+}
+
+.lead {
+  composes: lead from "../ui/site.module.css";
+  max-width: 54rem;
+  margin-top: 1.4rem;
+}
+
+.groups {
+  composes: shell from "../ui/site.module.css";
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding-bottom: clamp(5rem, 9vw, 8rem);
+}
+
+.groups section {
+  min-width: 0;
+  padding: clamp(1.5rem, 3vw, 2.4rem);
+  border-radius: 12px;
+  background: var(--ilk-mist);
+}
+
+.groups section:nth-child(4n + 2),
+.groups section:nth-child(4n + 3) {
+  background: var(--ilk-blush);
+}
+
+.groups h2 {
+  font-size: clamp(1.5rem, 2.2vw, 1.95rem);
+  font-weight: 650;
+  line-height: 1.16;
+  letter-spacing: -0.024em;
+}
+
+.groups ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 1.5rem;
+  margin-top: 1rem;
+}
+
+.groups a {
+  min-height: 46px;
+  display: flex;
+  align-items: center;
+  padding-block: 0.5rem;
+  line-height: 1.35;
+}
+
+.groups a:hover {
+  color: var(--ilk-accent-deep);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.groups .works:last-child {
+  grid-column: 1 / -1;
+  background: var(--ilk-lilac);
+}
+
+.works p {
+  margin-top: 0.5rem;
+}
+
+.works ul {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+@media (max-width: 62rem) {
+  .groups {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 36rem) {
+  .groups ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

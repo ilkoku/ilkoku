@@ -1,0 +1,454 @@
+{
+  "seoTitle": "Webtoon Nasıl Yazılır? | İlkOku",
+  "seoDescription": "Dikey kaydırma ritmi, mobil kadraj, bölüm kancası, seri üretim ve erişilebilir yayın düzeniyle adım adım webtoon yazarlığı eğitimi.",
+  "summary": "Sayfayı değil ekran akışını tasarla; boşluğu zaman, kaydırmayı gerilim, mobil kadrajı vurgu ve bölüm sonunu sürdürülebilir seri motoru olarak kullan.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Webtoon anlatısının temel mantığını önce doğru kur",
+      "body": "Webtoon, basılı çizgi romanı uzun şeride dizmek değildir. Okurun tek ekranda gördüğü bilgi, paneller arasındaki dikey boşluk, kaydırma hızı ve bölüm sonu kancası anlatının temel parçalarıdır. Üretim temposu da biçim kadar önemlidir."
+    },
+    {
+      "type": "cards",
+      "heading": "Webtoon fikrini görsel anlatı üretecek kaynaklardan çıkar",
+      "intro": "Fikir yalnız konu değil, görüntüye ve ritme dönüşebilen bir anlatı motoru taşımalıdır.",
+      "items": [
+        {
+          "title": "Kaydırma sürprizi",
+          "text": "Bilginin ekran dışında saklanmasının dramatik işlev taşıdığı fikir seç."
+        },
+        {
+          "title": "Dikey mekân",
+          "text": "Asansör, kule, kuyu veya katmanlı şehir gibi dikey hareketi anlatıya bağla."
+        },
+        {
+          "title": "Bölüm motoru",
+          "text": "Kısa düzenli bölümlerde yeni soru üretebilecek yapı kur."
+        },
+        {
+          "title": "Mobil yakınlık",
+          "text": "Yüz, mesaj, el veya küçük nesnenin telefonda güçlü okunacağı anlar düşün."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Ham fikri görsel anlatı çekirdeğine dönüştür",
+      "body": "‘Gizemli bir apartmanda yaşayan kurye’ fikrini ‘Teslimat uygulamasında görünmeyen Kat 0 siparişlerini almaya başlayan kurye, her bölümde başka bir dairenin kayıp kaydını açar’ biçimine getir. Dikey mekân, episodik motor ve kaydırma sürprizi aynı çekirdekte buluşsun."
+    },
+    {
+      "type": "cards",
+      "heading": "Webtoon türünü komşu biçimlerden ayır",
+      "intro": "Biçimin üretim ve okuma mantığını yanlış türden kopyalamadan önce farkları netleştir.",
+      "items": [
+        {
+          "title": "Webtoon ≠ uzun çizgi roman görseli",
+          "text": "Dikey ritim için panel aralığı ve ekran görünümü baştan tasarlanır."
+        },
+        {
+          "title": "Webtoon ≠ manga",
+          "text": "Sayfa/çift sayfa yerine sürekli kaydırma ve mobil ekran temel kompozisyon alanıdır."
+        },
+        {
+          "title": "Webtoon ≠ sosyal medya postu",
+          "text": "Bölüm ve seri ölçeğinde karakter ve dramatik devamlılık gerekir."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Webtoon projesini baştan sona aşamalı kur",
+      "intro": "Önce anlatı motorunu, sonra görsel zamanlama ve üretim kararlarını sabitle.",
+      "items": [
+        {
+          "title": "1 · Seri motoru",
+          "text": "Düzenli bölüm üretecek temel mekanizmayı belirle."
+        },
+        {
+          "title": "2 · Bölüm vaadi",
+          "text": "Okurun bu bölümde ne öğreneceğini veya hissedeceğini yaz."
+        },
+        {
+          "title": "3 · Scroll beat",
+          "text": "Bilgiyi ekran ekran açılacak vuruşlara böl."
+        },
+        {
+          "title": "4 · Mobil thumbnail",
+          "text": "Telefon genişliğinde okunacak kaba kompozisyon kur."
+        },
+        {
+          "title": "5 · Boşluk ritmi",
+          "text": "Dikey mesafeyi süre, sessizlik ve sürpriz için ayarla."
+        },
+        {
+          "title": "6 · Metin turu",
+          "text": "Balon ve yazıların küçük ekranda okunurluğunu kontrol et."
+        },
+        {
+          "title": "7 · Kanca",
+          "text": "Bölüm sonunda organik sonuçtan yeni soru üret."
+        },
+        {
+          "title": "8 · Yayın temposu",
+          "text": "Üretim kapasitesine göre bölüm boyu ve buffer planı yap."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Webtoon yapısını görsel ritim ve dramatik sonuçla kur",
+      "intro": "Yapı yalnız olay sırası değil; okurun gördüğü, beklediği ve tamamladığı zamanın düzenidir.",
+      "items": [
+        {
+          "title": "İlk ekran",
+          "text": "Okurun kaydırmaya devam etmesi için durum ve ton kur."
+        },
+        {
+          "title": "Ritim blokları",
+          "text": "Konuşma, aksiyon ve sessizliği ekran kümeleri halinde dengele."
+        },
+        {
+          "title": "Uzun boşluk",
+          "text": "Bekleme veya düşüş hissini dikey mesafeyle yarat."
+        },
+        {
+          "title": "Reveal",
+          "text": "Görüntüyü ekran dışında tutup kaydırmayla aç."
+        },
+        {
+          "title": "Bölüm sonu",
+          "text": "Sırf kesmek değil, yeni sonuç ve merak üretmek için bitir."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Webtoon anatomisi: görsel zaman, metin ve boşluk birlikte çalışır",
+      "body": "- **Viewport:** Okurun bir anda gördüğü ekran alanı.\n- **Scroll mesafesi:** Zaman ve gerilim aracı.\n- **Panel kümesi:** Aynı ritmik birime ait görüntüler.\n- **Mobil balon:** Küçük ekranda okunabilir metin.\n- **Reveal:** Kaydırmayla açılan bilgi.\n- **Bölüm kancası:** Sonraki bölüme devam dürtüsü.\n- **Buffer:** Yayın sürekliliği için önceden tamamlanmış bölüm stoğu."
+    },
+    {
+      "type": "cards",
+      "heading": "Webtoon üretiminde ayrı çalışma dosyaları tut",
+      "intro": "Görsel anlatıda fikir, sayfa/panel planı, metin ve revizyonu izlenebilir tutmak üretimi hızlandırır.",
+      "items": [
+        {
+          "title": "Viewport testi",
+          "text": "Her kritik anda ekranda hangi bilgilerin birlikte göründüğünü kontrol et."
+        },
+        {
+          "title": "Scroll haritası",
+          "text": "Uzun boşluk, hızlı seri ve reveal noktalarını işaretle."
+        },
+        {
+          "title": "Bölüm bütçesi",
+          "text": "Panel/ekran yoğunluğunu üretim kapasitesiyle eşleştir."
+        },
+        {
+          "title": "Buffer takvimi",
+          "text": "Yayın başlamadan önce gerçekçi bölüm stoğu planla."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Webtoon dosyanı üretim mantığına göre düzenle",
+      "intro": "Geri bildirimde ve revizyonda hangi anlatı biriminin değiştiği açık olmalıdır.",
+      "items": [
+        {
+          "title": "Mobil önizleme",
+          "text": "Masaüstü yerine gerçek telefon genişliğinde sık sık test et."
+        },
+        {
+          "title": "Uzun tuval bölümü",
+          "text": "Dosya performansı için çalışma tuvalini yönetilebilir parçalara ayır."
+        },
+        {
+          "title": "Metin stilleri",
+          "text": "Balon ve efekt yazılarını tutarlı boyutlarda standardize et."
+        },
+        {
+          "title": "Yayın sürümü",
+          "text": "Her bölümün teslim, yayın ve düzeltme sürümünü ayrı izle."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Webtoon türünün asıl zanaatını öğren",
+      "body": "Webtoonun zanaatı görünmeyen alanı kullanmaktır. Okur bir sonraki görüntüyü görmeden önce parmağıyla zaman üretir. Çok uzun boşluk her zaman gerilim yaratmaz; yalnız gerçekten bekleme, düşme, yalnızlık veya sürpriz işlevi olduğunda etkilidir. Mobil okunurluk estetik kadar temel bir anlatı koşuludur."
+    },
+    {
+      "type": "cards",
+      "heading": "Her kritik anı tek ekran mantığıyla test et",
+      "items": [
+        {
+          "title": "Bilgi çakışması",
+          "text": "Sürpriz panel önceki ekranın altında yanlışlıkla görünmesin."
+        },
+        {
+          "title": "Yüz okunurluğu",
+          "text": "Duygusal tepki telefonda yeterli büyüklükte mi?"
+        },
+        {
+          "title": "Balon yoğunluğu",
+          "text": "Ekranı metin duvarına çevirecek yığılmayı böl."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Kaydırmayı süre olarak yaz",
+      "items": [
+        {
+          "title": "Yaklaştır",
+          "text": "Kısa aralıklarla hızlı tempo kur."
+        },
+        {
+          "title": "Uzat",
+          "text": "Sessizlik veya bekleme için kontrollü boşluk kullan."
+        },
+        {
+          "title": "Aç",
+          "text": "Reveal panelini önceki viewport'tan tamamen sakla."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Metni telefonda gerçek boyutunda sına",
+      "items": [
+        {
+          "title": "Punto",
+          "text": "Yakınlaştırma gerektirmeyen metin boyu kullan."
+        },
+        {
+          "title": "Satır",
+          "text": "Uzun satırları dar ekranda böl; balonu gereksiz büyütme."
+        },
+        {
+          "title": "Kontrast",
+          "text": "Yazı ile balon/arka plan ayrımını erişilebilir tut."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Yayın takvimini yaratıcı karar kadar ciddiye al",
+      "items": [
+        {
+          "title": "Buffer",
+          "text": "Yayın öncesi birkaç bölüm stokla."
+        },
+        {
+          "title": "Bölüm boyu",
+          "text": "Sürdürülemeyen uzunluk yerine düzenli kaliteyi seç."
+        },
+        {
+          "title": "Sezon molası",
+          "text": "Büyük yayları sezonlara bölerek üretim ve okur beklentisini yönet."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Kancayı algoritma uğruna hikâyeyi bozacak numaraya dönüştürme",
+      "items": [
+        {
+          "title": "Sonuç",
+          "text": "Bölümün kendi mini vaadini önce karşıla."
+        },
+        {
+          "title": "Yeni soru",
+          "text": "Kanca yaşanan olayın doğal sonucu olsun."
+        },
+        {
+          "title": "Yanlış vaat",
+          "text": "Bir sonraki bölümde geri alınacak sahte şoktan kaçın."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Uzun tuvali teknik teslim koşullarıyla planla",
+      "items": [
+        {
+          "title": "Boyut",
+          "text": "Hedef platformun genişlik, dosya boyu ve parça sınırlarını baştan öğren."
+        },
+        {
+          "title": "Kesim",
+          "text": "Tuvali platform yükleme parçalarına bölerken paneli yanlış yerden kesme."
+        },
+        {
+          "title": "Yedek",
+          "text": "Kaynak dosya, font ve export sürümlerini düzenli arşivle."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Dijital yayında erişilebilirliği sonradan eklenen iş sayma",
+      "items": [
+        {
+          "title": "Alt metin",
+          "text": "Kritik görsel bilgiyi betimleyebilecek yayın altyapısını planla."
+        },
+        {
+          "title": "Renk",
+          "text": "Bilgiyi yalnız renk farkıyla kodlama."
+        },
+        {
+          "title": "Flaş / hassas içerik",
+          "text": "Gerekli içerik uyarılarını bölüm girişinde doğru konumlandır."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "İlk taslakta ayrıntıya saplanmadan görsel akışı tamamla",
+      "intro": "İlk hedef final çizim değil, baştan sona çalışan okunabilir bir anlatı prototipidir.",
+      "items": [
+        {
+          "title": "Telefon için thumbnail",
+          "text": "Kaba çizimi masaüstü genişliğinde değil mobil görünümde test et."
+        },
+        {
+          "title": "Reveal işaretle",
+          "text": "Sürprizlerin viewport dışında kaldığını taslakta doğrula."
+        },
+        {
+          "title": "Metni kısalt",
+          "text": "Uzun açıklamayı iki ekranlık görsel eyleme dönüştürmeyi dene."
+        },
+        {
+          "title": "Bölümü bitir",
+          "text": "Yayın baskısıyla ilk sahneyi sonsuz cilalamak yerine tam bölüm üret."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Revizyonda hem hikâyeyi hem görsel okunurluğu sına",
+      "intro": "İyi metin kötü görsel akışı kurtaramaz; iyi çizim de belirsiz anlatı kararını gizleyemez.",
+      "items": [
+        {
+          "title": "Mobil test",
+          "text": "Gerçek telefonda metin ve yüzler okunuyor mu?"
+        },
+        {
+          "title": "Scroll testi",
+          "text": "Boşlukların her biri anlatısal iş yapıyor mu?"
+        },
+        {
+          "title": "Kanca testi",
+          "text": "Final önceki bölüm vaadini bozmadan devam dürtüsü yaratıyor mu?"
+        },
+        {
+          "title": "Üretim testi",
+          "text": "Bu bölüm uzunluğu sürdürülebilir mi?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — Kat 0",
+      "body": "**Kahraman:** Gece çalışan kurye Mina.\n\n**Mekân:** Kat numaraları -2'den başlayan eski bir rezidans.\n\n**Seri motoru:** Uygulamada görünmeyen ‘Kat 0’ siparişleri.\n\n**Dikey motif:** Asansör kat göstergesi.\n\n**Scroll reveal:** Uzun karanlık boşluğun ardından göstergede ilk kez 0 belirir.\n\n**Sezon sorusu:** Kat 0 gerçekten fiziksel bir yer mi, yoksa binanın silinmiş sakinlerinin ortak kaydı mı?"
+    },
+    {
+      "type": "text",
+      "heading": "Örnek scroll sekansı: boşluğu zaman olarak kullan",
+      "body": "Ekran 1: Asansör paneli — B2, B1, 1.\nKısa boşluk.\nEkran 2: Mina'nın başparmağı 1'in altında boş metal yüzeye dokunur.\nUzun siyah boşluk.\nEkran 3: Metalin altında 0 rakamı yanar.\nBalon yok. Sonraki ekran: ‘Teslimata 00:59 kaldı.’"
+    },
+    {
+      "type": "steps",
+      "heading": "Yayıma veya üretim teslimine geçmeden önce son kontrolü yap",
+      "intro": "Anlatı, okunurluk, teknik teslim ve süreklilik kararlarını birlikte kapat.",
+      "items": [
+        {
+          "title": "Telefon önizleme",
+          "text": "Tüm bölümü gerçek mobil genişlikte kaydır."
+        },
+        {
+          "title": "Export",
+          "text": "Boyut, kesim ve kalite platform koşullarına uyuyor mu?"
+        },
+        {
+          "title": "Metin",
+          "text": "Balonlar yakınlaştırmasız okunuyor mu?"
+        },
+        {
+          "title": "Buffer",
+          "text": "Yayın takvimini taşıyacak stok ve mola planı var mı?"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Bu eğitimden somut üretim çıktılarıyla çık",
+      "intro": "Sayfayı yalnız okumak değil, kendi görsel anlatı projenin ilk çalışır parçasını üretmek için kullan.",
+      "items": [
+        {
+          "title": "1 seri motoru",
+          "text": "En az bir sezon taşıyacak tekrar edilebilir yapıyı yaz."
+        },
+        {
+          "title": "1 scroll haritası",
+          "text": "Reveal, sessizlik ve hızlı ritim noktalarını çıkar."
+        },
+        {
+          "title": "1 bölüm beat'i",
+          "text": "Açılıştan kancaya tam akışı kur."
+        },
+        {
+          "title": "1 mobil prototip",
+          "text": "Telefon genişliğinde kısa bir dikey sekans hazırla."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "Biçimi kopyalamadan, başarılı üreticilerin görsel zaman, kompozisyon ve anlatı problem çözme biçimini incele.",
+      "items": [
+        {
+          "title": "SIU — Tower of God",
+          "text": "Dikey mekân, seri motoru ve uzun dönem gizem yönetimini incele."
+        },
+        {
+          "title": "Yaongyi — True Beauty",
+          "text": "Mobil yakın plan, karakter ilişkileri ve bölüm kancası kullanımını incele."
+        },
+        {
+          "title": "Carnby Kim & Youngchan Hwang — Bastard",
+          "text": "Gerilimde viewport, reveal ve bölüm ritminin nasıl kullanıldığını incele."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Webtoon yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "Webtoon'u önce normal sayfa çizip sonra dikeye çevirebilir miyim?",
+          "answer": "Teknik olarak mümkün olsa da anlatı ritmi çoğu zaman bozulur. Dikey viewport ve scroll mantığını baştan tasarlamak daha sağlıklıdır."
+        },
+        {
+          "question": "Her bölüm cliffhanger ile mi bitmeli?",
+          "answer": "Hayır. Devam dürtüsü gerekir ama bu mutlaka şok değildir; duygusal karar, yeni bilgi veya değişen hedef de güçlü kanca olabilir."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Webtoon projenin ilk çalışır sekansını kur",
+      "text": "Fikrin, yapın ve görsel planın hazırsa İlkOku Yazar Alanı'nda eserini oluşturmaya başla.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "related": [
+    "cizgi-roman",
+    "manga",
+    "karikatur"
+  ]
+}

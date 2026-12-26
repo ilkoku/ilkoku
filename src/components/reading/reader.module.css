@@ -1,0 +1,481 @@
+/* Okuma ekranı: ortada kitap, okurken çekilen iki çubuk, altta kitap yorumları */
+.desk {
+  --reading-bar: 3.75rem;
+}
+
+.desk > main {
+  padding-block: var(--reading-bar) 5rem;
+}
+
+/* Kitap ve alt çubuk bir ekranı doldurur; çubuk çekilince sayfa yerinden oynamaz. */
+.reader {
+  --paper: var(--card);
+  position: relative;
+  min-height: calc(100svh - var(--reading-bar));
+  display: grid;
+  grid-template: 1fr auto / minmax(0, 1fr);
+}
+
+.stage {
+  align-self: center;
+  margin-inline: clamp(0rem, 5vw, 5rem);
+  touch-action: pan-y pinch-zoom;
+  /* Sayfa çevrilince üst çubuğun altından başlar */
+  scroll-margin-top: calc(var(--reading-bar) + 0.5rem);
+}
+
+.spread,
+.single {
+  position: relative;
+  width: fit-content;
+  display: flex;
+  margin: 0.75rem auto;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--paper);
+  box-shadow: var(--paper-shadow);
+}
+
+/* Sayfa sayısı ölçülene kadar kâğıt boş durur; metin yer değiştirerek görünmez. */
+:is(.spread, .single)[data-ready="false"] {
+  visibility: hidden;
+}
+
+/* Metin yalnız işaretleme sürerken seçilebilir. */
+:is(.spread, .single)[data-tool] [data-markable] {
+  cursor: text;
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+:is(.spread, .single)[data-tool="eraser"] [data-marks] {
+  cursor: crosshair;
+}
+
+.spread > :first-child {
+  background: linear-gradient(to left, var(--paper-shade), transparent 9%), var(--paper);
+}
+
+.spread > :last-child {
+  background: linear-gradient(to right, var(--paper-shade), transparent 9%), var(--paper);
+}
+
+.spread::after {
+  position: absolute;
+  inset-block: 0;
+  left: 50%;
+  z-index: 5;
+  width: 1px;
+  background: var(--line);
+  content: "";
+  pointer-events: none;
+}
+
+.arrows {
+  position: absolute;
+  inset: 0 0 var(--reading-bar);
+  z-index: 7;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-inline: clamp(0.25rem, 1.6vw, 1.75rem);
+  transition: opacity 260ms ease;
+  pointer-events: none;
+}
+
+.arrows button {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  color: var(--gold);
+  background: var(--outline-surface);
+  font-size: 1.15rem;
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+.arrows button:hover {
+  background: var(--outline-hover);
+}
+
+.arrows button:disabled {
+  visibility: hidden;
+}
+
+/* Araç kutusu soldaki okun yerinde durur; alt çubuktaki düğme kalır. */
+.arrows[data-tools="side"] > :first-child {
+  visibility: hidden;
+}
+
+.arrows[data-quiet="true"] {
+  opacity: 0;
+}
+
+.arrows[data-quiet="true"] button {
+  pointer-events: none;
+}
+
+.arrows:focus-within {
+  opacity: 1;
+}
+
+.foot {
+  position: sticky;
+  bottom: var(--consent-space, 0px);
+  z-index: 55;
+}
+
+.controls {
+  height: var(--reading-bar);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 1rem;
+  padding-inline: 1rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  background: var(--night);
+  font-size: 0.95rem;
+  transition: opacity 260ms ease;
+}
+
+.controls[data-quiet="true"] {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.controls > button {
+  min-height: 2.75rem;
+  display: inline-flex;
+  align-items: center;
+  justify-self: start;
+  gap: 0.5rem;
+  padding-inline: 0.8rem;
+  border-radius: 999px;
+  color: var(--gold);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.controls > button:last-child {
+  justify-self: end;
+}
+
+.controls > button:hover:not(:disabled) {
+  background: var(--outline-surface);
+}
+
+.controls > button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.place,
+.place p {
+  display: flex;
+  align-items: baseline;
+  gap: 0.35rem 1.4rem;
+}
+
+.place p + p {
+  gap: 0.45rem;
+}
+
+.place strong {
+  color: var(--text);
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+
+.quick {
+  display: none;
+}
+
+/* Çubuk çekilse de kalan ince çizgi: eserin ne kadarı okundu */
+.line {
+  position: absolute;
+  inset: auto 0 0;
+  width: 100%;
+  height: 3px;
+  display: block;
+  overflow: hidden;
+  appearance: none;
+  border: 0;
+  background: var(--progress-track);
+}
+
+.line::-webkit-progress-bar {
+  background: transparent;
+}
+
+.line::-webkit-progress-value {
+  background: var(--trace);
+}
+
+.line::-moz-progress-bar {
+  background: var(--trace);
+}
+
+/* Yayındaki son sayfanın altındaki kapanış */
+.ending,
+.review,
+.comments {
+  width: min(100% - 2.5rem, 52rem);
+  margin-inline: auto;
+}
+
+.ending {
+  display: grid;
+  justify-items: center;
+  gap: 0.6rem;
+  padding-block: 2.5rem 0;
+  text-align: center;
+}
+
+.ending strong {
+  font-size: 1.25rem;
+}
+
+.ending p {
+  max-width: 34rem;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.ending a {
+  min-height: 2.75rem;
+  display: inline-flex;
+  align-items: center;
+  color: var(--gold);
+  font-weight: 600;
+}
+
+.ending a:hover {
+  text-decoration: underline;
+}
+
+.comments {
+  margin-top: 3rem;
+  border-block: 1px solid var(--line);
+  scroll-margin-top: 6rem;
+}
+
+.comments > summary {
+  min-height: 5.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 1rem;
+  list-style: none;
+  cursor: pointer;
+}
+
+.comments > summary::-webkit-details-marker {
+  display: none;
+}
+
+.comments > summary h2 {
+  margin-top: 0.15rem;
+  color: var(--text);
+  font-size: 1.5rem;
+  font-weight: 650;
+}
+
+.comments > summary > span:last-child {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.comments > summary > span:last-child::after {
+  width: 0.45rem;
+  height: 0.45rem;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  content: "";
+  transform: translateY(-2px) rotate(45deg);
+}
+
+.comments[open] > summary > span:last-child::after {
+  transform: translateY(2px) rotate(225deg);
+}
+
+.commentsBody {
+  display: grid;
+  gap: 2rem;
+  padding-bottom: 2rem;
+}
+
+.commentForm h3 {
+  margin-bottom: 0.8rem;
+  font-size: 1.25rem;
+  font-weight: 650;
+}
+
+.commentForm label {
+  display: grid;
+  gap: 0.5rem;
+  font-weight: 600;
+}
+
+.commentForm textarea {
+  width: 100%;
+  min-height: 8rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--field-line);
+  border-radius: 12px;
+  color: var(--text);
+  background: var(--field);
+  font-size: 1rem;
+  font-weight: 400;
+  resize: vertical;
+}
+
+.commentForm form button {
+  width: fit-content;
+  padding-inline: 1.75rem;
+}
+
+.commentForm p {
+  color: var(--muted);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
+
+:is(.commentForm p, .noComments) a {
+  color: var(--gold);
+  font-weight: 600;
+}
+
+:is(.commentForm p, .noComments) a:hover {
+  text-decoration: underline;
+}
+
+.commentForm label small {
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 400;
+}
+
+.noComments {
+  color: var(--muted);
+}
+
+.commentList {
+  display: grid;
+}
+
+/* İnceleme görünümünde rapora inen satır */
+.review {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem 1rem;
+  padding-block: 0.6rem;
+  color: var(--muted);
+}
+
+@media (max-width: 64rem) {
+  .place {
+    align-items: center;
+    flex-direction: column;
+    gap: 0.1rem;
+    font-size: 0.875rem;
+  }
+}
+
+@media (max-width: 36rem) {
+  .stage {
+    margin-inline: 0;
+  }
+
+  /* Telefonda bütün ekran kâğıttır. */
+  .reader {
+    --paper: var(--night);
+  }
+
+  .single {
+    margin-block: 0;
+    border: 0;
+    box-shadow: none;
+  }
+
+  /* Sayfa kaydırarak çevrilir; kenar okları metnin üstünü örterdi. */
+  .arrows {
+    display: none;
+  }
+
+  .controls {
+    position: relative;
+    grid-template-columns: auto minmax(0, 1fr) auto auto;
+    gap: 0;
+    padding-inline: 0.35rem;
+  }
+
+  .controls > button {
+    width: 2.75rem;
+    justify-content: center;
+    padding: 0;
+    font-size: 1.15rem;
+  }
+
+  .controls > button > span:not([aria-hidden]) {
+    display: none;
+  }
+
+  .place {
+    font-size: 0.8125rem;
+    text-align: center;
+  }
+
+  .place p {
+    gap: 0.6rem;
+    white-space: nowrap;
+  }
+
+  .place p + p {
+    gap: 0.35rem;
+  }
+
+  .quick {
+    display: flex;
+    font-weight: 600;
+  }
+
+  .quick > button {
+    width: 2.75rem;
+    justify-content: center;
+    padding: 0;
+  }
+
+  .quick > button span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+}
+
+/* En dar telefonlarda sayfa bilgisi okların arasına alt alta sığar */
+@media (max-width: 23rem) {
+  .place p {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0 0.5rem;
+    line-height: 1.25;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .arrows,
+  .controls {
+    transition: none;
+  }
+}

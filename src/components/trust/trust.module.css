@@ -1,0 +1,282 @@
+/* Dört güven sayfasına özgü bölümler; açılış, konu kartları ve kutular components/audience içindedir. */
+.section {
+  padding-block: var(--section-space);
+}
+
+.section[data-tint] {
+  background: linear-gradient(#fff, var(--ilk-mist) 18%, var(--ilk-mist) 82%, #fff);
+}
+
+.section[data-flush] {
+  padding-top: 0;
+}
+
+.stack,
+.pair {
+  display: grid;
+  gap: 12px;
+}
+
+.pair {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.pair[data-align="start"] {
+  align-items: stretch;
+}
+
+.subtitle {
+  composes: subtitle from "../ui/site.module.css";
+}
+
+/* Büyük başlıklı kart */
+.card {
+  padding: clamp(1.7rem, 4vw, 3.2rem);
+  border-radius: 12px;
+  background: var(--ilk-mist);
+}
+
+.card:nth-child(even) {
+  background: var(--ilk-blush);
+}
+
+.section[data-tint] .card {
+  background: #fff;
+}
+
+.section .card[data-night] {
+  background: var(--ilk-lilac);
+}
+
+.card[data-layout="row"] {
+  display: grid;
+  grid-template-columns: 4rem minmax(0, 1fr);
+  gap: 1.6rem;
+}
+
+.cardTitle {
+  composes: title from "../ui/site.module.css";
+}
+
+.card .cardTitle,
+.splitNote .cardTitle {
+  font-size: clamp(1.8rem, 3vw, 2.7rem);
+}
+
+.card .cardLabel {
+  color: var(--ilk-accent-deep);
+  font-size: 1.0625rem;
+}
+
+.cardLabel {
+  composes: eyebrow from "../ui/site.module.css";
+}
+
+.card img + div {
+  margin-top: 1rem;
+}
+
+.card[data-layout="row"] img + div {
+  margin-top: 0;
+}
+
+.cardLabel + .cardTitle {
+  margin-top: 0.4rem;
+}
+
+.cardTitle ~ :is(p, ul) {
+  margin-top: 1rem;
+  color: var(--ilk-soft-muted);
+}
+
+.cardLink {
+  composes: textLink from "../ui/site.module.css";
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  margin-top: 0.7rem;
+}
+
+/* Editoryal ölçütler */
+.criteria {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.criteria li,
+.ratings li {
+  padding: clamp(1.4rem, 2.2vw, 1.9rem);
+  border-radius: 12px;
+  background: #fff;
+}
+
+.criteria h3,
+.ratings h3 {
+  margin-top: 1rem;
+  font-size: 1.4rem;
+}
+
+.criteria p,
+.ratings p {
+  margin-top: 0.6rem;
+  color: var(--ilk-soft-muted);
+}
+
+/* Tablo ve metin panosu */
+.panel {
+  padding: clamp(1.2rem, 3.4vw, 2.6rem);
+  border-radius: 12px;
+  color: var(--ilk-soft-muted);
+  background: var(--ilk-mist);
+}
+
+.section[data-tint] .panel {
+  background: #fff;
+}
+
+.panel > * + * {
+  margin-top: 1.4rem;
+}
+
+/* Yaş sınıfları */
+.ratings {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.ratings strong {
+  width: 4.2rem;
+  height: 4.2rem;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--ilk-accent-deep);
+  background: var(--ilk-lilac);
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.ratings li:last-child {
+  background: var(--ilk-lilac);
+}
+
+.ratings li:last-child strong {
+  color: #fff;
+  background: var(--ilk-accent);
+}
+
+/* İçerik uyarıları */
+.warnings {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.warnings li {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.1rem 1.4rem;
+  border-radius: 12px;
+  background: var(--ilk-mist);
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+/* Özet kutusu ve açıklaması */
+.splitNote {
+  composes: shell from "../ui/site.module.css";
+  display: grid;
+  grid-template-columns: minmax(22rem, 0.7fr) minmax(0, 1.3fr);
+  align-items: center;
+  gap: clamp(2rem, 5vw, 5rem);
+  padding-bottom: var(--section-space);
+}
+
+.splitNote[data-last] {
+  padding-bottom: clamp(2.5rem, 5vw, 4rem);
+}
+
+.splitNote > div {
+  padding: clamp(1.4rem, 3vw, 2.4rem);
+  border-radius: 12px;
+  background: var(--ilk-lilac);
+  text-align: center;
+}
+
+.emblem {
+  min-height: 8.4rem;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 0.8rem;
+  font-size: 1.3rem;
+  font-weight: 650;
+  line-height: 1.2;
+}
+
+.change {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.change strong {
+  padding: 0.9rem 0.6rem;
+  border-radius: 12px;
+  background: #fff;
+  font-weight: 600;
+  line-height: 1.25;
+  overflow-wrap: break-word;
+}
+
+.change span {
+  color: var(--ilk-accent-deep);
+  font-size: 1.5rem;
+}
+
+@media (max-width: 64rem) {
+  .criteria,
+  .ratings {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .splitNote {
+    grid-template-columns: minmax(18rem, 0.9fr) minmax(0, 1.1fr);
+  }
+}
+
+@media (max-width: 53rem) {
+  .pair,
+  .splitNote {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .warnings {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 42rem) {
+  .criteria {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .card[data-layout="row"] {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 34rem) {
+  .ratings,
+  .warnings {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

@@ -1,0 +1,436 @@
+{
+  "seoTitle": "Karikatür Nasıl Yazılır? | İlkOku",
+  "seoDescription": "Gözlemden tek kare fikrine, kurulum–dönüş mekanizmasından görsel ekonomi, etik ve seri karakter üretimine kadar adım adım karikatür eğitimi.",
+  "summary": "Az çizgi ve az sözle güçlü fikir kur; şakayı açıklama, görüntü ile metin arasındaki gerilimden doğur ve hedefi aşağılamaya değil davranışın çelişkisine yönelt.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Karikatür anlatısının temel mantığını önce doğru kur",
+      "body": "Karikatür yalnız komik çizim değildir. Tek karede veya kısa şeritte fikir, bakış açısı ve zamanlama çok sıkışık çalışır. En iyi karikatürde çizim ve yazı birbirini tekrar etmez; biri diğerinin anlamını değiştirir."
+    },
+    {
+      "type": "cards",
+      "heading": "Karikatür fikrini görsel anlatı üretecek kaynaklardan çıkar",
+      "intro": "Fikir yalnız konu değil, görüntüye ve ritme dönüşebilen bir anlatı motoru taşımalıdır.",
+      "items": [
+        {
+          "title": "Gündelik çelişki",
+          "text": "Söylenen ile yapılan arasındaki farkı yakala."
+        },
+        {
+          "title": "Dil klişesi",
+          "text": "Sık kullanılan kurumsal, ailevi veya kamusal cümleyi başka bağlamda sına."
+        },
+        {
+          "title": "Nesne mantığı",
+          "text": "Bir nesnenin işlevini tersine çevirerek fikir üret."
+        },
+        {
+          "title": "Rol değişimi",
+          "text": "Güçlü ve güçsüz, insan ve nesne veya uzman ve acemi rollerini bilinçli ters çevir."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Ham fikri görsel anlatı çekirdeğine dönüştür",
+      "body": "‘Toplantılar gereksiz uzun’ bir şikâyettir. ‘Verimlilik toplantısında herkesin önünde kalan süreyi gösteren bir kronometre vardır ama kronometre de söz almak için el kaldırır’ görsel bir karikatür çekirdeğidir. Fikir, tek görüntüde okunabilecek çelişkiye dönüşmeli."
+    },
+    {
+      "type": "cards",
+      "heading": "Karikatür türünü komşu biçimlerden ayır",
+      "intro": "Biçimin üretim ve okuma mantığını yanlış türden kopyalamadan önce farkları netleştir.",
+      "items": [
+        {
+          "title": "Karikatür ≠ meme",
+          "text": "Meme hazır kültürel şablona dayanabilir; karikatür kendi görsel fikrini ve kompozisyonunu kurar."
+        },
+        {
+          "title": "Karikatür ≠ çizgi roman",
+          "text": "Tek kare veya çok kısa şerit, uzun olay örgüsünden çok tek fikir ve dönüş üzerine yoğunlaşır."
+        },
+        {
+          "title": "Karikatür ≠ hakaret",
+          "text": "Eleştiri hedefin görünüşüne veya kimliğine saldırmak yerine davranış, güç ve çelişkiyi görünür kılmalıdır."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Karikatür projesini baştan sona aşamalı kur",
+      "intro": "Önce anlatı motorunu, sonra görsel zamanlama ve üretim kararlarını sabitle.",
+      "items": [
+        {
+          "title": "1 · Gözlem",
+          "text": "Gerçek bir çelişki veya davranışı tek cümlede kaydet."
+        },
+        {
+          "title": "2 · Hedef",
+          "text": "Neyi eleştirdiğini açıkça belirle."
+        },
+        {
+          "title": "3 · Mekanizma",
+          "text": "Abartma, tersine çevirme, benzetme veya literal yorumdan birini seç."
+        },
+        {
+          "title": "4 · Görsel çekirdek",
+          "text": "Şaka metinsiz de kısmen anlaşılabilecek görüntüyü kur."
+        },
+        {
+          "title": "5 · Caption / balon",
+          "text": "Görüntünün söylemediği tek ek bilgiyi yaz."
+        },
+        {
+          "title": "6 · Kesme",
+          "text": "Gereksiz karakter, eşya ve kelimeyi çıkar."
+        },
+        {
+          "title": "7 · Etik test",
+          "text": "Punchline'ın kime vurduğunu ve nedenini kontrol et."
+        },
+        {
+          "title": "8 · Soğuk okuma",
+          "text": "Fikri bağlam açıklamadan başka birine göster; anlaşılıyor mu bak."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Karikatür yapısını görsel ritim ve dramatik sonuçla kur",
+      "intro": "Yapı yalnız olay sırası değil; okurun gördüğü, beklediği ve tamamladığı zamanın düzenidir.",
+      "items": [
+        {
+          "title": "Kurulum",
+          "text": "Normal durumu tek bakışta anlaşılır kıl."
+        },
+        {
+          "title": "Beklenti",
+          "text": "Okurun zihninde olası anlamı kur."
+        },
+        {
+          "title": "Dönüş",
+          "text": "Görsel veya metin ikinci anlamı açsın."
+        },
+        {
+          "title": "Artçı düşünce",
+          "text": "Şaka bittikten sonra eleştirel fikir bir an daha kalsın."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Karikatür anatomisi: görsel zaman, metin ve boşluk birlikte çalışır",
+      "body": "- **Hedef:** Eleştirinin yöneldiği davranış veya güç.\n- **Kurulum:** Okurun ilk okuduğu normal durum.\n- **Dönüş:** Anlamı değiştiren ayrıntı.\n- **Siluet:** Karakter ve nesnenin ilk bakışta okunurluğu.\n- **Caption / balon:** Görüntünün yapamadığı tek işi yapar.\n- **Negatif alan:** Kalabalığı azaltıp fikri öne çıkarır.\n- **Etik mesafe:** Şakanın aşağıya mı yukarıya mı vurduğunu sorgular."
+    },
+    {
+      "type": "cards",
+      "heading": "Karikatür üretiminde ayrı çalışma dosyaları tut",
+      "intro": "Görsel anlatıda fikir, sayfa/panel planı, metin ve revizyonu izlenebilir tutmak üretimi hızlandırır.",
+      "items": [
+        {
+          "title": "Gözlem defteri",
+          "text": "Günde en az üç çelişki veya garip ifade kaydet."
+        },
+        {
+          "title": "Mekanizma listesi",
+          "text": "Aynı fikri abartma, tersine çevirme ve literal yorumla ayrı ayrı dene."
+        },
+        {
+          "title": "10 thumbnail",
+          "text": "Tek fikrin on küçük kompozisyonunu çiz; ilk çözüme bağlanma."
+        },
+        {
+          "title": "Kesme turu",
+          "text": "Her çizgi ve kelime için ‘olmasa ne kaybolur?’ sorusunu sor."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Karikatür dosyanı üretim mantığına göre düzenle",
+      "intro": "Geri bildirimde ve revizyonda hangi anlatı biriminin değiştiği açık olmalıdır.",
+      "items": [
+        {
+          "title": "Fikir kartı",
+          "text": "Hedef, mekanizma ve dönüşü tek satırda tut."
+        },
+        {
+          "title": "Thumbnail sayfası",
+          "text": "Kompozisyon alternatiflerini yan yana gör."
+        },
+        {
+          "title": "Metin varyantı",
+          "text": "Aynı görsel için birkaç caption dene ve en az açıklayanı seç."
+        },
+        {
+          "title": "Yayın bağlamı",
+          "text": "Gazete, sosyal medya veya kitap formatına göre boyut ve okunurluğu kontrol et."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Karikatür türünün asıl zanaatını öğren",
+      "body": "Karikatür zanaatı sıkıştırmadır. Şakanın açıklanması gerekiyorsa görsel fikir yeterince net olmayabilir. En etkili dönüş, okurun ilk varsayımını tek ayrıntıyla değiştirir. Özellikle toplumsal konularda kişiyi kimliği üzerinden küçültmek yerine davranış, kurum ve güç ilişkisini hedefle."
+    },
+    {
+      "type": "cards",
+      "heading": "Aynı fikri farklı mizah mekanizmalarıyla dene",
+      "items": [
+        {
+          "title": "Abartma",
+          "text": "Gerçek eğilimi mantıksal ucuna götür."
+        },
+        {
+          "title": "Tersine çevirme",
+          "text": "Rolleri değiştirerek görünmeyen güç ilişkisini aç."
+        },
+        {
+          "title": "Literal yorum",
+          "text": "Soyut ifadeyi fiziksel olarak gerçek kabul et."
+        },
+        {
+          "title": "Yan yana koyma",
+          "text": "İki normal görüntüyü birlikte göstererek çelişki üret."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Tek karede göz rotasını kur",
+      "items": [
+        {
+          "title": "İlk okuma",
+          "text": "Okur önce neyi görmeli?"
+        },
+        {
+          "title": "İkinci bilgi",
+          "text": "Dönüşü sağlayan ayrıntı nerede?"
+        },
+        {
+          "title": "Metin",
+          "text": "Caption göz rotasını bozuyor mu, tamamlıyor mu?"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Punchline'ın hedefini etik açıdan test et",
+      "items": [
+        {
+          "title": "Kimlik",
+          "text": "Şaka kişinin değiştirilemez kimliğini mi hedef alıyor?"
+        },
+        {
+          "title": "Güç",
+          "text": "Eleştiri gücü görünür kılıyor mu, güçsüzü mü aşağılıyor?"
+        },
+        {
+          "title": "Bağlam",
+          "text": "Görsel klişe yanlış grubu hedef gibi gösterebilir mi?"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Tekrarlanan karakter için seri motoru kur",
+      "items": [
+        {
+          "title": "Sabit kusur",
+          "text": "Karakterin tekrar eden bakış hatasını belirle."
+        },
+        {
+          "title": "Değişen durum",
+          "text": "Her şeritte farklı ortam aynı kusuru başka sonuçla sınasın."
+        },
+        {
+          "title": "Tanınırlık",
+          "text": "Siluet ve davranış karakteri ilk bakışta tanıtsın."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Caption'ı üç kesme turundan geçir",
+      "items": [
+        {
+          "title": "Tekrarı sil",
+          "text": "Görüntünün gösterdiği bilgiyi çıkar."
+        },
+        {
+          "title": "Kurulumu kısalt",
+          "text": "Şaka için zorunlu olmayan bağlamı sil."
+        },
+        {
+          "title": "Son kelime",
+          "text": "Mümkünse dönüşü cümlenin sonuna taşı."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Güncel olayı çizerken hız uğruna doğruluğu bırakma",
+      "items": [
+        {
+          "title": "Olgu",
+          "text": "Şakanın dayandığı haber veya söz gerçekten doğru mu kontrol et."
+        },
+        {
+          "title": "Zaman",
+          "text": "Bağlam hızla değişiyorsa tarih veya olay referansını netleştir."
+        },
+        {
+          "title": "Kişi",
+          "text": "İsnat ve suçlama içeren görsel/metinde doğrulanmamış iddiayı gerçek gibi kurma."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "İlk taslakta ayrıntıya saplanmadan görsel akışı tamamla",
+      "intro": "İlk hedef final çizim değil, baştan sona çalışan okunabilir bir anlatı prototipidir.",
+      "items": [
+        {
+          "title": "10 çözüm çiz",
+          "text": "İlk thumbnail'ı final kabul etme; aynı fikrin farklı kompozisyonlarını dene."
+        },
+        {
+          "title": "Metinsiz test",
+          "text": "Caption'ı kapatınca temel kurulum okunuyor mu?"
+        },
+        {
+          "title": "Tek dönüş",
+          "text": "Aynı karede üç ayrı şaka yarışıyorsa ana fikri seç."
+        },
+        {
+          "title": "Sadeleştir",
+          "text": "Dekor ve ayrıntıyı fikrin hizmetinde tut."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Revizyonda hem hikâyeyi hem görsel okunurluğu sına",
+      "intro": "İyi metin kötü görsel akışı kurtaramaz; iyi çizim de belirsiz anlatı kararını gizleyemez.",
+      "items": [
+        {
+          "title": "3 saniye testi",
+          "text": "İlk bakışta kim, nerede ve ne oluyor anlaşılabiliyor mu?"
+        },
+        {
+          "title": "Dönüş testi",
+          "text": "İkinci anlam gerçekten ilk beklentiyi değiştiriyor mu?"
+        },
+        {
+          "title": "Metin testi",
+          "text": "Caption açıklıyor mu, anlamı mı dönüştürüyor?"
+        },
+        {
+          "title": "Etik test",
+          "text": "Şakanın hedefi davranış/güç mü, kimlik mi?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — Toplantı Odası",
+      "body": "**Seri ortamı:** Büyük bir şirketin toplantı odası.\n\n**Tekrarlanan karakter:** ‘Verimlilik Direktörü’ Selim.\n\n**Sabit kusur:** Verimlilik hakkında konuşurken her süreci uzatması.\n\n**İlk kare fikri:** Masadaki herkesin önünde üç dakikalık kum saati vardır; Selim'in önündeki kum saati söz ister gibi el kaldırmıştır.\n\n**Seri motoru:** Her karikatürde başka bir kurumsal kavram fiziksel olarak toplantıya katılır."
+    },
+    {
+      "type": "text",
+      "heading": "Örnek tek kare: görüntü ile caption birbirini tekrar etmesin",
+      "body": "Görsel: Toplantı odasında duvardaki dev ekranda ‘KISA TOPLANTI KÜLTÜRÜ’ yazıyor. Masanın etrafında uyuyakalmış on kişi. Sunumu yapan Selim'in arkasında ‘Slayt 147 / 320’. Caption: ‘İkinci bölümde süre yönetimine geçeceğiz.’"
+    },
+    {
+      "type": "steps",
+      "heading": "Yayıma veya üretim teslimine geçmeden önce son kontrolü yap",
+      "intro": "Anlatı, okunurluk, teknik teslim ve süreklilik kararlarını birlikte kapat.",
+      "items": [
+        {
+          "title": "İlk bakış",
+          "text": "Kompozisyon üç saniyede okunuyor mu?"
+        },
+        {
+          "title": "Caption",
+          "text": "Metin mümkün olan en kısa hâlinde mi?"
+        },
+        {
+          "title": "Hedef",
+          "text": "Eleştirinin yönü ve bağlamı adil mi?"
+        },
+        {
+          "title": "Teknik export",
+          "text": "Yayın platformunda çizgi ve yazılar net kalıyor mu?"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Bu eğitimden somut üretim çıktılarıyla çık",
+      "intro": "Sayfayı yalnız okumak değil, kendi görsel anlatı projenin ilk çalışır parçasını üretmek için kullan.",
+      "items": [
+        {
+          "title": "10 gözlem",
+          "text": "Gündelik çelişkileri kısa notlarla topla."
+        },
+        {
+          "title": "3 mekanizma denemesi",
+          "text": "Tek fikri üç farklı mizah yöntemiyle çöz."
+        },
+        {
+          "title": "10 thumbnail",
+          "text": "Tek karikatür için kompozisyon seçenekleri üret."
+        },
+        {
+          "title": "1 final kare",
+          "text": "Görsel, caption ve etik testleri tamamlanmış karikatür oluştur."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "Biçimi kopyalamadan, başarılı üreticilerin görsel zaman, kompozisyon ve anlatı problem çözme biçimini incele.",
+      "items": [
+        {
+          "title": "Sempe",
+          "text": "Az çizgiyle karakter, sosyal gözlem ve görsel ekonomi kurmayı incele."
+        },
+        {
+          "title": "Saul Steinberg",
+          "text": "Çizginin kendisini fikir ve metafor aracına dönüştürme biçimini incele."
+        },
+        {
+          "title": "Turhan Selçuk",
+          "text": "Siluet, sade kompozisyon ve toplumsal eleştirinin görsel dilini incele."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Karikatür yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "Karikatür mutlaka komik olmak zorunda mı?",
+          "answer": "Hayır. İronik, rahatsız edici veya düşündürücü olabilir; önemli olan yoğunlaştırılmış görsel fikir ve bakış açısıdır."
+        },
+        {
+          "question": "Güncel olay karikatüründe ne kadar hızlı olmalıyım?",
+          "answer": "Hız değerlidir ama yanlış bilgi daha büyük zarar verir. Fikrin dayandığı temel olguyu yayın öncesi doğrula."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Karikatür projenin ilk çalışır sekansını kur",
+      "text": "Fikrin, yapın ve görsel planın hazırsa İlkOku Yazar Alanı'nda eserini oluşturmaya başla.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "related": [
+    "cizgi-roman",
+    "grafik-roman",
+    "webtoon"
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "seoTitle": "Yapısal Editörlük | İlkOku Editörlük Okulu",
+  "seoDescription": "Bir eseri olay örgüsü, sahne ve bölüm işlevi, karakter dönüşümü, tempo, bakış açısı ve bilgi akışı üzerinden değerlendirip yeniden yapılandırmayı öğren.",
+  "lead": "Cümleleri düzeltmeden önce eserin omurgasının gerçekten çalışıp çalışmadığını görmeyi öğren.",
+  "summary": "Yapısal editörlük, metnin en büyük kararlarıyla ilgilenir: hikâye nerede başlıyor, olaylar neden birbirini doğuruyor, karakter neden değişiyor, hangi sahneler gerçekten gerekli ve final önceki bütün seçimlerin sonucu gibi hissediliyor mu?",
+  "sections": [
+    {
+      "tone": "white",
+      "eyebrow": "Bu eğitim sana ne kazandıracak?",
+      "title": "Metni satır satır değil, sistem olarak okumayı öğren.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Büyük resmi koru",
+              "text": "Cümlelere ve yerel ayrıntılara inmeden önce eserin ne anlattığını, hangi değişimi kurduğunu ve okuru hangi yolculuğa çıkardığını görünür hale getir."
+            },
+            {
+              "title": "Sahne işlevini sorgula",
+              "text": "Her sahne ve bölümün olay, karakter, bilgi, gerilim veya tema açısından ne işe yaradığını belirle; işlevsiz tekrarları ayırt et."
+            },
+            {
+              "title": "Neden-sonuç zinciri kur",
+              "text": "Olayların yalnız art arda gelmesini değil, birbirini doğurmasını ara. Kararların sonuç üretip üretmediğini ve yeni kararları tetikleyip tetiklemediğini kontrol et."
+            },
+            {
+              "title": "Revizyon sırası belirle",
+              "text": "Önce omurgayı, sonra bölüm ve sahne düzeyini, en son yerel ayrıntıları ele alarak yazarın emeğini boşa çıkaracak ters revizyon sırasından kaçın."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "lavender",
+      "eyebrow": "Omurga haritası",
+      "title": "Önce eserin büyük hareketini görünür hale getir.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 3,
+          "items": [
+            {
+              "title": "Eserin çekirdeği",
+              "text": "Ana çatışma, temel soru, karakterin istediği şey ve eserin okura verdiği temel vaat birbiriyle uyumlu mu?"
+            },
+            {
+              "title": "Başlangıç",
+              "text": "Okur kiminle, hangi durumda ve hangi değişim baskısıyla karşı karşıya olduğunu yeterince erken anlayabiliyor mu?"
+            },
+            {
+              "title": "Gelişme",
+              "text": "Engeller büyüyor, kararlar zorlaşıyor ve karakterin seçenekleri daralıyor mu; yoksa orta bölüm aynı gerilimi tekrar mı ediyor?"
+            },
+            {
+              "title": "Dönüm noktaları",
+              "text": "Önemli kırılmalar gerçekten hikâyenin yönünü değiştiriyor mu, yoksa yalnız yeni bilgi ekleyip eski düzeni sürdürüyor mu?"
+            },
+            {
+              "title": "Doruk ve sonuç",
+              "text": "Finaldeki karar, çatışma veya yüzleşme eserin başından beri kurulan soruların sonucu gibi mi hissediliyor?"
+            },
+            {
+              "title": "Tema ve anlam",
+              "text": "Eserin söylediği şey, karakter seçimleri ve olayların sonuçları içinden mi doğuyor; yoksa sonradan açıklanan bir mesaj olarak mı kalıyor?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "eyebrow": "Sahne işlevi",
+      "title": "Her sahne hikâyede bir şeyi değiştirmeli.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Bu sahne ne değiştiriyor?",
+              "text": "Sahne bittiğinde karakterin bilgisi, amacı, ilişkisi, riski veya seçenekleri başlangıca göre farklı mı?"
+            },
+            {
+              "title": "Çatışma nerede?",
+              "text": "Karakterin istediği şeyin önünde gerçek bir direnç var mı; yoksa sahne yalnız bilgi aktarımıyla mı ilerliyor?"
+            },
+            {
+              "title": "Giriş ve çıkış doğru yerde mi?",
+              "text": "Sahne gereğinden erken başlayıp geç mi bitiyor? Okur için gerekli olmayan hazırlık ve kapanışlar tempoyu düşürüyor mu?"
+            },
+            {
+              "title": "Sonraki sahneyi doğuruyor mu?",
+              "text": "Bu sahnenin sonucu bir sonraki karar veya probleme bağlanıyor mu, yoksa bölümler birbirinden bağımsız adacıklar gibi mi duruyor?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pair": [
+        {
+          "tone": "indigo",
+          "eyebrow": "Örnek vaka",
+          "title": "“Orta bölüm sıkıcı” demek yapısal teşhis değildir.",
+          "text": [
+            "Daha güçlü teşhis şöyle kurulabilir: Kahraman üçüncü bölümde önemli bir karar veriyor; fakat sonraki dört bölümde bu karar hiçbir yeni risk veya sonuç üretmiyor. Aynı hedef tekrar ediliyor, karşı güç büyümüyor ve karakterin seçenekleri daralmıyor.",
+            "Böylece sorun “sıkıcılık” olmaktan çıkar ve **karar → sonuç → yeni baskı** zincirindeki kopukluk olarak tanımlanır."
+          ]
+        },
+        {
+          "tone": "amber",
+          "eyebrow": "Kontrol sorusu",
+          "title": "Bu bölüm olmasa hikâye değişir mi?",
+          "text": [
+            "Bir bölüm çıkarıldığında olay örgüsü, karakter ilişkisi, risk, bilgi veya tema açısından hiçbir şey değişmiyorsa o bölümün işlevi zayıf olabilir. Çözüm her zaman silmek değildir; bazen eksik işlevi güçlendirmek gerekir."
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "eyebrow": "Anlatı mimarisi",
+      "title": "Yapı yalnız olay örgüsünden ibaret değildir.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "surface": "sand",
+          "items": [
+            {
+              "title": "Karakter yayı",
+              "text": "Başlangıçtaki ihtiyaç, yanlış inanç veya eksiklik; olaylar boyunca sınanıyor ve finalde anlamlı bir dönüşüme bağlanıyor mu?"
+            },
+            {
+              "title": "Tempo",
+              "text": "Önemli olaylara yeterli alan ayrılırken tekrar eden veya sonuç üretmeyen bölümler gereğinden fazla yer kaplıyor mu?"
+            },
+            {
+              "title": "Bakış açısı",
+              "text": "Hikâyenin bilgi düzeni seçilen bakış açısıyla tutarlı mı; okurun bilmesi gerekenler doğru zamanda ve doğru karakter üzerinden geliyor mu?"
+            },
+            {
+              "title": "Bilgi akışı",
+              "text": "Açıklamalar, geçmiş bilgiler ve dünya kuralları sahnenin ihtiyacına göre mi dağıtılmış; yoksa anlatıyı durduran bilgi blokları mı oluşmuş?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "lavender",
+      "eyebrow": "Revizyon sırası",
+      "title": "Büyük kararlar çözülmeden küçük kararları cilalama.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Omurgayı düzelt",
+              "text": "Ana çatışma, karakter amacı, önemli dönüm noktaları ve final arasındaki ilişkiyi sağlamlaştır."
+            },
+            {
+              "title": "Bölüm sırasını düzelt",
+              "text": "Eksik, erken, geç veya tekrar eden bölümleri taşı, birleştir, ayır ya da gerektiğinde çıkar."
+            },
+            {
+              "title": "Sahne işlevini düzelt",
+              "text": "Her sahnenin amaç, çatışma ve sonuç üretmesini sağla; aynı işi yapan sahneleri azalt."
+            },
+            {
+              "title": "Yerel düzenlemeyi sona bırak",
+              "text": "Yapı sabitlenmeden cümle cilasına, kelime seçimine ve mikro düzeltmeye büyük zaman harcama."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "night",
+      "eyebrow": "Kendin dene",
+      "title": "Bir metnin yapısal haritasını çıkar.",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Kullanma iznin olan kısa bir öykü, bölüm veya kendi metnin için tek cümlelik ana çatışma ve ana karakter amacı yaz.",
+            "Metindeki sahneleri ayrı satırlara çıkar ve her biri için yalnız üç şey yaz: amaç, çatışma, sonuç.",
+            "Sonuç üretmeyen, aynı bilgiyi tekrarlayan veya sonraki sahneyi doğurmayan yerleri işaretle.",
+            "Karakterin en önemli üç kararını bul ve bu kararların hangi sonuçları doğurduğunu zincir halinde göster.",
+            "Bir sahneyi çıkarırsan hikâyede ne değişeceğini test et. Hiçbir şey değişmiyorsa o sahnenin işlevini yeniden düşün.",
+            "Son olarak yalnız üç yapısal revizyon önerisi yaz ve bunları etki sırasına göre düzenle."
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "eyebrow": "İlkOku’da uygula",
+      "title": "Yapısal teşhisi profesyonel editör notuna dönüştür.",
+      "text": [
+        "İlkOku editör alanında bir eseri değerlendirirken önce büyük yapısal sorunları görünür kıl. Tespitini metinden kanıtla, okur üzerindeki etkisini açıkla ve yazara tek bir zorunlu çözüm dayatmak yerine uygulanabilir seçenekler sun."
+      ],
+      "blocks": [
+        {
+          "type": "actions",
+          "items": [
+            {
+              "label": "Editör olarak başvur",
+              "href": "/kayit?rol=editor"
+            },
+            {
+              "label": "Editoryal standartları aç",
+              "href": "/editoryal-standartlar"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

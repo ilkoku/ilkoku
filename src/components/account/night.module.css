@@ -1,0 +1,51 @@
+/* Kitap sayfalarıyla aynı altın-gece renkleri: hesap sayfaları ve 404 */
+.night {
+  --gold: #d4af37;
+  --gold-bright: #e5c75a;
+  --gold-soft: color-mix(in srgb, var(--gold) 10%, transparent);
+  --on-gold: #0b0d10;
+  --text: #fff;
+  --muted: #9ca3af;
+  --night: #0b0d10;
+  --surface: #13161b;
+  --card: #1a1f27;
+  --line: rgba(255, 255, 255, 0.08);
+  --line-strong: rgba(255, 255, 255, 0.16);
+  min-height: 100vh;
+  color: var(--text);
+  color-scheme: dark;
+  background: var(--night);
+}
+
+.night a:focus-visible,
+.night button:focus-visible {
+  outline: 3px solid var(--focus, rgba(212, 175, 55, 0.6));
+  outline-offset: 3px;
+}
+
+.eyebrow {
+  color: var(--accent, var(--gold));
+  font-size: var(--eyebrow-size, 0.6875rem);
+  font-weight: 700;
+  letter-spacing: var(--eyebrow-spacing, 0.14em);
+  line-height: 1.5;
+  text-transform: var(--eyebrow-case, uppercase);
+}
+
+.button {
+  min-height: 2.75rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding-inline: 1.25rem;
+  border-radius: var(--button-radius, 10px);
+  color: var(--on-gold);
+  background: var(--button, var(--gold));
+  cursor: pointer;
+  transition: background-color 180ms ease, transform 180ms ease;
+}
+
+.button:hover {
+  background: var(--button-hover, var(--gold-bright));
+  transform: translateY(-1px);
+}

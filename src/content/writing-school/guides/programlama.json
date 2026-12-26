@@ -1,0 +1,222 @@
+{
+  "seoTitle": "Programlama Eğitimi Nasıl Yazılır? | İlkOku",
+  "seoDescription": "Çalışan kod örneğinden sürüm yönetimine, güvenli koddan test ve hata ayıklamaya kadar adım adım programlama içerik yazarlığı eğitimi.",
+  "summary": "Okura yalnız kod kopyalatmadan; neden çalıştığını, hangi sürümde çalıştığını, nasıl test edileceğini ve nerede hata vereceğini öğreten programlama rehberi yaz.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Programlama yazısı, bilgi yığmak değil güvenilir bir açıklama yolu kurmaktır",
+      "body": "Programlama yazısı ekran görüntüsü ve kod bloğu yığını değildir. Okurun örneği temiz ortamda çalıştırabilmesini, beklenen çıktıyı görebilmesini, yaygın hata yolunu anlayabilmesini ve güvenlik açısından tehlikeli kısayolları normal çözüm sanmamasını sağlar."
+    },
+    {
+      "type": "cards",
+      "heading": "Programlama yazısı için güçlü konu nereden gelir?",
+      "intro": "Başlangıç noktası geniş alan değil, açıklanabilir ve kaynaklanabilir bir okur sorusudur.",
+      "items": [
+        {
+          "title": "Tek görev",
+          "text": "Dosya okuma, API isteği veya form doğrulama gibi somut bir işi seç."
+        },
+        {
+          "title": "Yaygın hata",
+          "text": "Aynı konuda sürekli görülen hata mesajını eğitim çekirdeğine dönüştür."
+        },
+        {
+          "title": "Kavram eşiği",
+          "text": "Okurun sözdizimini bildiği halde kavrayamadığı state, async veya ownership gibi kavramı seç."
+        },
+        {
+          "title": "Kötü örneği düzelt",
+          "text": "Çalışan ama güvensiz veya bakım maliyeti yüksek kodu adım adım iyileştir."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Konuyu programlama yazısı çekirdeğine dönüştür",
+      "body": "Ham konu başlığıyla başlama. Önce okurun sorusunu, kapsamı, kullanılacak ana kaynak türlerini ve metnin sonunda verilecek cevabı tek sayfada yaz. Dil sürümü, işletim sistemi, runtime, paket sürümü ve başlangıç bilgisi düzeyini açık yaz. Ardından iddia–kanıt eşleşmesini kur; kaynak bulamadığın güçlü cümleyi taslağın merkezine yerleştirme."
+    },
+    {
+      "type": "cards",
+      "heading": "Programlama yazısını komşu metinlerden ayır",
+      "intro": "Biçim benzer görünse bile kanıt, kapsam ve okur vaadi farklı olabilir.",
+      "items": [
+        {
+          "title": "Programlama eğitimi ≠ kod dökümü",
+          "text": "Her satırın görevi ve karar nedeni açıklanır."
+        },
+        {
+          "title": "Programlama eğitimi ≠ Stack Overflow kopyası",
+          "text": "Sürüm, bağlam ve güvenlik kontrolü olmadan çözüm taşımaz."
+        },
+        {
+          "title": "Programlama eğitimi ≠ API referansı",
+          "text": "Referansı gerçek görev ve hata yoluyla öğretir."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Ortak araştırma ve doğrulama sistemi",
+      "body": "Kaynak planı, iddia–kanıt eşleştirme, taslak düzeni ve yayın öncesi doğrulamanın bütün Bilgilendirici eserlerde ortak olan adımları **[Bilgilendirici Yazarlık Eğitimleri](/yazarlar-icin/bilgilendirici)** sayfasında tek çatı altında anlatılır. Bu sayfa ise **Programlama** alanına özgü kaynak sorunlarına, yöntemlere, risklere, örnek projeye ve uygulama kararlarına odaklanır."
+    },
+    {
+      "type": "text",
+      "heading": "Programlama yazısının zanaatı: doğru cümleyi doğru büyüklükte kurmak",
+      "body": "Kolay çalışsın diye sırları koda gömme, girdi doğrulamayı kaldırma veya yönetici yetkisini varsayılan hale getirme. Bir kaynak yalnız olasılık gösteriyorsa cümleni kesin hükme büyütme; bir örnek yalnızca örnekse onu genelleme yapacak kanıt gibi kullanma. İyi bilgilendirici yazı, okuru etkileyen değil okurun tekrar kontrol edebileceği kadar açık metindir."
+    },
+    {
+      "type": "steps",
+      "heading": "Kod örneğini yayımlamadan gerçekten çalıştır",
+      "items": [
+        {
+          "title": "Temiz ortam",
+          "text": "Örneği açıklanmamış yerel bağımlılıklardan arındırılmış ortamda dene."
+        },
+        {
+          "title": "Girdi / çıktı",
+          "text": "Okurun beklenen sonucu karşılaştırabilmesi için örnek girdi ve çıktıyı göster."
+        },
+        {
+          "title": "Hata yolu",
+          "text": "Yalnız mutlu yolu değil temel hata durumunu da test et."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Dil, framework ve bağımlılık sürümlerini sabitle",
+      "items": [
+        {
+          "title": "Dil sürümü",
+          "text": "Sözdiziminin hangi sürümde çalıştığını belirt."
+        },
+        {
+          "title": "Paket sürümü",
+          "text": "API değişikliğini önlemek için kullanılan sürümü kaydet."
+        },
+        {
+          "title": "Kurulum",
+          "text": "Okurun örneği çalıştırması için minimum kurulum bilgisini ver."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Kolay örnek uğruna güvenliği bozma",
+      "items": [
+        {
+          "title": "Girdi doğrulama",
+          "text": "Kullanıcı girdisini güvenilir kabul eden örnekleri uyarısız verme."
+        },
+        {
+          "title": "Sır yönetimi",
+          "text": "API anahtarı ve parola kod içine gömülmemeli."
+        },
+        {
+          "title": "Yetki",
+          "text": "Örneği gereksiz yönetici ayrıcalığıyla çalıştırmayı normalleştirme."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Kodun yalnız ne yaptığını değil maliyetini de öğret",
+      "items": [
+        {
+          "title": "Zaman",
+          "text": "Algoritmik maliyet önemliyse yaklaşık karmaşıklığı açıkla."
+        },
+        {
+          "title": "Bellek",
+          "text": "Büyük veri setinde bellek davranışını hesaba kat."
+        },
+        {
+          "title": "Bakım",
+          "text": "Kısa ama kırılgan hile ile okunabilir çözüm arasındaki farkı tartış."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Okura hata ayıklama yolu bırak",
+      "items": [
+        {
+          "title": "Beklenen durum",
+          "text": "Doğru çalışmanın işaretlerini belirt."
+        },
+        {
+          "title": "Yaygın hata",
+          "text": "En sık görülen hata mesajını ve nedenini açıkla."
+        },
+        {
+          "title": "Doğrulama testi",
+          "text": "Okurun kendi çözümünü sınayabileceği küçük test ekle."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — Güvenli Dosya Yükleme API'si",
+      "body": "**Görev:** Küçük bir web API'sinde dosya yükleme.\n\n**Adımlar:** Basit endpoint → dosya tipi ve boyut doğrulama → rastgele güvenli ad → saklama yolu kontrolü → hata testleri.\n\n**Ortam:** Sürüm ve bağımlılıklar başta sabitlenecek.\n\n**Başarı:** Okur örneği temiz projede çalıştırıp hatalı dosya senaryolarını test edebilecek."
+    },
+    {
+      "type": "text",
+      "heading": "Örnek programlama açıklaması",
+      "body": "Dosya adını doğrudan kullanıcı girdisinden almak kısa görünür ama güvenli değildir; ad içinde beklenmeyen yol karakterleri bulunabilir. Daha güvenli yaklaşım, yüklenen içeriğe uygulama içinde yeni bir ad üretmek ve izin verilen tür ile boyutu sunucu tarafında doğrulamaktır. İstemci kontrolü yalnız kullanıcı deneyimidir; güvenlik sınırı değildir."
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "Programlama alanında güçlü açıklamanın, kaynak disiplininin ve okurla güven ilişkisinin nasıl kurulduğunu incele.",
+      "items": [
+        {
+          "title": "Martin Fowler",
+          "text": "Kod tasarım kararlarını örnek ve yeniden düzenleme üzerinden açıklama biçimini incele."
+        },
+        {
+          "title": "Robert C. Martin",
+          "text": "Okunabilirlik ve bakım tartışmalarını somut kod ilkelerine dönüştürme yaklaşımını eleştirel incele."
+        },
+        {
+          "title": "Julia Evans",
+          "text": "Zor sistem konularını küçük deney, diyagram ve merak sorularıyla açıklama biçimine bak."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Programlama yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "Her kod örneğini çalıştırmalı mıyım?",
+          "answer": "Evet; özellikle öğretici içerikte yayınlanan örneğin belirtilen sürümde çalıştığını doğrulamak temel kalite kontrolüdür."
+        },
+        {
+          "question": "Çok uzun kod bloğu koyabilir miyim?",
+          "answer": "Gerekliyse koyabilirsin; öğrenme için kritik kısmı küçük parçalara ayırıp bağlamı korumak daha etkilidir."
+        },
+        {
+          "question": "Eski framework sürümünü anlatabilir miyim?",
+          "answer": "Evet; sürümü açıkça etiketle ve güvenlik desteği sona ermişse bunu belirt."
+        },
+        {
+          "question": "Güvenlik detayına ne kadar girmeliyim?",
+          "answer": "Örneğin doğrudan etkilediği temel riskleri mutlaka anlat; tehlikeli kısayolu normal çözüm gibi bırakma."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Sorunun ve kaynak planın hazırsa programlama taslağına başlayabilirsin.",
+      "text": "Araştırma dosyanı kur, ilk doğrulanmış bölümünü yaz ve programlama eserini İlkOku Yazar Alanı'nda geliştirmeye başla.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "related": [
+    "teknoloji",
+    "yapay-zeka",
+    "egitim"
+  ]
+}

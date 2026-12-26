@@ -1,0 +1,341 @@
+.panel {
+  position: sticky;
+  /* Araç çubuğu Bul/Değiştir ile uzayınca panel de kısalır; alttaki sayıların altına girmez. */
+  --above: calc(var(--tools-top) + var(--tools-height, 3.25rem) + 1rem);
+  top: var(--above);
+  max-height: calc(100dvh - var(--above) - 5.25rem);
+  display: grid;
+  gap: 0.6rem;
+  overflow-y: auto;
+  padding: 0.75rem;
+  border: 1px solid var(--edge);
+  border-radius: 20px;
+  background: var(--panel);
+  box-shadow: var(--lift);
+  font-size: 0.875rem;
+}
+
+.panel[data-busy="true"] {
+  cursor: progress;
+}
+
+.panel > header {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--edge);
+}
+
+.panel h2 {
+  font-size: 0.9375rem;
+  font-weight: 650;
+}
+
+.panel h2 span {
+  margin-left: 0.25rem;
+  color: var(--accent);
+}
+
+.toggle {
+  display: none;
+  margin-left: auto;
+  margin-right: 0.6rem;
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.add > summary {
+  width: 1.9rem;
+  height: 1.9rem;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--edge);
+  border-radius: 9px;
+  background: var(--page);
+  font-size: 1.1rem;
+  list-style: none;
+  cursor: pointer;
+}
+
+.add > summary::-webkit-details-marker {
+  display: none;
+}
+
+.add > div {
+  position: absolute;
+  top: 100%;
+  inset-inline: 0;
+  z-index: 10;
+  max-height: 24rem;
+  display: grid;
+  gap: 0.2rem;
+  overflow-y: auto;
+  padding: 0.45rem;
+  border: 1px solid var(--edge);
+  border-radius: 12px;
+  background: var(--page);
+  box-shadow: 0 1rem 2.8rem rgba(24, 20, 48, 0.22);
+}
+
+/* Kapalı menü yer kaplamaz; yoksa dar ekranda sayfayı yana kaydırır. */
+.add:not([open]) > div {
+  display: none;
+}
+
+.add > div > span {
+  padding: 0.5rem 0.5rem 0.1rem;
+  color: var(--faint);
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.add > div > button {
+  display: grid;
+  gap: 0.15rem;
+  padding: 0.5rem;
+  border-radius: 9px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.add > div > button:hover:enabled {
+  background: var(--accent-soft);
+}
+
+.add > div > button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.add small {
+  color: var(--muted);
+  font-size: 0.8125rem;
+  line-height: 1.35;
+}
+
+.total {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  color: var(--muted);
+}
+
+.total strong {
+  color: var(--accent);
+  text-align: right;
+}
+
+.panel ol {
+  display: grid;
+  gap: 0.3rem;
+}
+
+.panel ol li {
+  border-radius: 11px;
+}
+
+.panel ol li[data-over="true"] {
+  box-shadow: 0 -2px 0 var(--accent);
+}
+
+.panel ol button {
+  width: 100%;
+  display: grid;
+  grid-template-columns: auto auto minmax(0, 1fr);
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.4rem;
+  border: 1px solid transparent;
+  border-radius: 11px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.panel ol button:hover {
+  border-color: var(--edge);
+}
+
+.panel ol button[aria-current] {
+  border-color: var(--edge-strong);
+  background: var(--accent-soft);
+}
+
+.panel ol button > span:first-child {
+  color: var(--faint);
+  letter-spacing: -0.2em;
+  cursor: grab;
+}
+
+.panel ol button > span:nth-child(2) {
+  width: 1.55rem;
+  height: 1.55rem;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--edge);
+  border-radius: 7px;
+  color: var(--muted);
+  font-size: 0.8125rem;
+}
+
+.panel ol button > span:last-child {
+  display: grid;
+  gap: 0.1rem;
+}
+
+.panel ol strong {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.panel ol small,
+.saved {
+  color: var(--muted);
+  font-size: 0.8125rem;
+}
+
+.move {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.4rem;
+}
+
+.move button,
+.action {
+  min-height: 2.4rem;
+  border: 1px solid var(--edge);
+  border-radius: 10px;
+  background: var(--page);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.action {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-height: 2.35rem;
+}
+
+.action span {
+  min-width: 1.4rem;
+  padding: 0.15rem 0.35rem;
+  border-radius: 999px;
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.move button:not([aria-disabled="true"]):hover,
+.action:not([aria-disabled="true"]):hover {
+  border-color: var(--edge-strong);
+}
+
+.panel button:is(:disabled, [aria-disabled="true"]) {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.dialog {
+  width: min(30rem, calc(100vw - 2rem));
+  max-height: 80dvh;
+  margin: auto;
+  padding: 1.5rem;
+  border: 1px solid var(--edge);
+  border-radius: 16px;
+  color: var(--ink);
+  background: var(--page);
+  font-size: 0.875rem;
+  line-height: 1.55;
+}
+
+.dialog::backdrop {
+  background: rgba(24, 20, 48, 0.45);
+}
+
+.dialog h3 {
+  margin-bottom: 0.5rem;
+  font-size: 1.15rem;
+}
+
+.dialog > p {
+  color: var(--muted);
+}
+
+.dialog ul {
+  display: grid;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.dialog li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.7rem 0.8rem;
+  border: 1px solid var(--edge);
+  border-radius: 11px;
+}
+
+.dialog li span {
+  min-width: 0;
+  display: grid;
+}
+
+.dialog small {
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+.dialog button {
+  min-height: 2.5rem;
+  flex: none;
+  padding-inline: 0.9rem;
+  border: 1px solid var(--edge);
+  border-radius: 10px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.dialog button:hover:enabled {
+  background: var(--panel);
+}
+
+.dialog button[data-danger] {
+  border-color: var(--danger);
+  color: var(--danger);
+}
+
+.dialog form {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.6rem;
+  margin-top: 1.25rem;
+}
+
+/* Dar ekranda panel yazının üstünde durur; kâğıt hemen görünsün diye kapalı başlar. */
+@media (max-width: 64rem) {
+  .panel {
+    position: static;
+    max-height: none;
+  }
+
+  .toggle {
+    display: block;
+  }
+
+  .panel[data-open="false"] > :not(header, dialog) {
+    display: none;
+  }
+
+  .panel ol {
+    max-height: 17rem;
+    overflow-y: auto;
+  }
+}

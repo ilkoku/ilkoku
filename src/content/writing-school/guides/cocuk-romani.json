@@ -1,0 +1,464 @@
+{
+  "seoTitle": "Çocuk Romanı Nasıl Yazılır? | İlkOku",
+  "seoDescription": "Yaş bandı ve ana çatışmadan bölüm motoru, karakter yayı, yan hikâye ve uzun taslak revizyonuna kadar adım adım çocuk romanı eğitimi.",
+  "summary": "Uzun anlatıyı yetişkin romanının küçültülmüş hali gibi değil; çocuk okurun hafızası, merakı ve özerkliğiyle çalışan bölüm bölüm ilerleyen bir dünya olarak kur.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Çocuk romanı uzunluk değil, sürdürülebilir çocuk bakışı ve bölüm motorudur",
+      "body": "Roman ölçeği daha fazla karakter ve olay taşır; fakat çocuk okurun izlemesi gereken bağlantıların açık olması gerekir. Ana karakterin isteği ve kararları bölümler boyunca kaybolmamalı, yan hikâyeler ana duygusal yayı desteklemelidir."
+    },
+    {
+      "type": "cards",
+      "heading": "Çocuk romanı fikrini uzun süre taşıyacak motordan çıkar",
+      "intro": "Tek olay değil, her bölüm yeni soru üretecek bir durum ara.",
+      "items": [
+        {
+          "title": "Mekân sırrı",
+          "text": "Apartman, okul, mahalle veya yazlık gibi tekrar dönebileceğin bir alan kur."
+        },
+        {
+          "title": "Uzun hedef",
+          "text": "Takım kurmak, kayıp geçmişi bulmak veya bir projeyi tamamlamak gibi çok adımlı amaç seç."
+        },
+        {
+          "title": "İlişki değişimi",
+          "text": "Arkadaşlık, kardeşlik veya aile ilişkisinin bölüm bölüm dönüşebileceği gerilim kur."
+        },
+        {
+          "title": "Seri problem",
+          "text": "Her çözümün yeni bir soru açabildiği oyun, kulüp veya gizem motoru tasarla."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Tek fikri bölüm üreten motora dönüştür",
+      "body": "‘Eski apartmanda gizem’ tek başına roman taşımaz. ‘Üç çocuk, apartmanın çatı katında her dairenin geçmişine ait bir eşya bulur; her eşya bugünkü bir komşuluk sorununu açar ve finalde binanın yıkım kararına bağlanır’ gibi tekrar üretilebilen bir bölüm motoru kur."
+    },
+    {
+      "type": "cards",
+      "heading": "Çocuk romanını yakın türlerden ayır",
+      "intro": "Uzunluk arttıkça yalnız sahne sayısı değil yapı sorumluluğu da büyür.",
+      "items": [
+        {
+          "title": "Çocuk romanı ≠ uzun çocuk hikâyesi",
+          "text": "Bölüm motoru, yan karakter gelişimi ve orta bölüm dönüşleri gerekir."
+        },
+        {
+          "title": "Çocuk romanı ≠ yetişkin romanını sadeleştirmek",
+          "text": "Bakış, bilgi yükü ve problem ölçeği çocuk okura göre yeniden tasarlanır."
+        },
+        {
+          "title": "Çocuk romanı ≠ YA",
+          "text": "Yaş, bağımsızlık alanı, ilişki yoğunluğu ve tema işleme biçimi farklı olabilir."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Çocuk romanını 9 aşamada kur",
+      "intro": "Uzun metinde önce omurgayı ve bölüm motorunu kur.",
+      "items": [
+        {
+          "title": "1 · Okur ve ton",
+          "text": "Okuma seviyesi, mizah ve duygusal yoğunluğu belirle."
+        },
+        {
+          "title": "2 · Ana arzu",
+          "text": "Roman boyunca kahramanı taşıyacak hedefi seç."
+        },
+        {
+          "title": "3 · Dünya / mekân",
+          "text": "Tekrar döneceğin alanların kurallarını yaz."
+        },
+        {
+          "title": "4 · Karakter ekibi",
+          "text": "Her ana karaktere farklı işlev, arzu ve çatışma ver."
+        },
+        {
+          "title": "5 · Bölüm motoru",
+          "text": "Her bölümün yeni problem ve sonuç üretme mantığını kur."
+        },
+        {
+          "title": "6 · Orta dönüş",
+          "text": "Romanın ortasında hedef veya bilgi dengesini değiştir."
+        },
+        {
+          "title": "7 · Ana kriz",
+          "text": "Kahramanın değerini test eden zor seçimi getir."
+        },
+        {
+          "title": "8 · İlk taslak",
+          "text": "Bölüm bölüm sona ulaş."
+        },
+        {
+          "title": "9 · Büyük revizyon",
+          "text": "Yapı, yaş uygunluğu, süreklilik ve karakter yayı turu yap."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Çocuk romanını bölüm sözleriyle kur",
+      "intro": "Her bölüm okura küçük bir sonuç ve yeni bir merak borçludur.",
+      "items": [
+        {
+          "title": "Kurulum bölümleri",
+          "text": "Kahraman, dünya ve ana problem hızlıca yerleşir."
+        },
+        {
+          "title": "İlk girişim",
+          "text": "Çocuk ekibi hedefe kendi yöntemiyle yaklaşır."
+        },
+        {
+          "title": "Büyüyen ağ",
+          "text": "Yan karakterler ve alt sorunlar ana hedefe bağlanır."
+        },
+        {
+          "title": "Orta kırılma",
+          "text": "Yeni bilgi eski planı geçersiz kılar."
+        },
+        {
+          "title": "Ayrışma",
+          "text": "Arkadaşlık veya ekip içinde değer çatışması görünür olur."
+        },
+        {
+          "title": "Kriz",
+          "text": "Kahraman yalnız becerisini değil değerini de seçmek zorunda kalır."
+        },
+        {
+          "title": "Final ve yankı",
+          "text": "Ana problem çözülürken karakter ilişkileri yeni dengeye gelir."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Çocuk romanının anatomisi: ana arzu, bölüm motoru, ekip ve hafıza yükü",
+      "body": "- **Hedef okur:** Dil, tema ve bölüm uzunluğunu etkiler.\n- **Ana arzu:** Roman boyunca yön kaybolmaz.\n- **Bölüm motoru:** Her bölümün ürettiği soru ve sonuç.\n- **Karakter ekibi:** Farklı işlev ve çatışmalar.\n- **Yan hikâye:** Ana temayı destekler.\n- **Orta dönüş:** Okurun beklentisini yeniler.\n- **Süreklilik:** Nesne, zaman, mekân ve bilgi takibi.\n- **Final seçimi:** Çocuğun gelişimini eylemde gösterir."
+    },
+    {
+      "type": "cards",
+      "heading": "Çocuk romanı için beş çalışma dosyası tut",
+      "intro": "Uzun metinde hafıza yükünü yazara bırakma; sistemi dışarı taşı.",
+      "items": [
+        {
+          "title": "Bölüm tablosu",
+          "text": "Her bölümün amaç, engel, sonuç ve yeni sorusunu yaz."
+        },
+        {
+          "title": "Karakter kartı",
+          "text": "Arzu, korku, değişim ve ilişkileri takip et."
+        },
+        {
+          "title": "Süreklilik listesi",
+          "text": "Gün, saat, eşya, mekân ve kim-ne-biliyor bilgisini kaydet."
+        },
+        {
+          "title": "Okur yükü",
+          "text": "Yeni isim, kavram ve bilgilerin hangi bölümde tanıtıldığını izle."
+        },
+        {
+          "title": "Duygu yayı",
+          "text": "Gerilim ile rahatlama bölümlerini dengeli dağıt."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Uzun taslağı bölüm ve süreklilik sistemiyle yönet",
+      "intro": "Roman büyüdükçe hafızaya güvenme.",
+      "items": [
+        {
+          "title": "Bölüm özeti",
+          "text": "Her bölüm bittikten sonra 2–3 cümlelik gerçekleşen olay kaydı tut."
+        },
+        {
+          "title": "Açık soru listesi",
+          "text": "Okura verdiğin sözleri ve cevaplanmamış gizemleri yaz."
+        },
+        {
+          "title": "Karakter ilişkisi",
+          "text": "Dostluk, rekabet ve güven değişimini bölüm numarasıyla izle."
+        },
+        {
+          "title": "Revizyon turu",
+          "text": "Yapı, dil, süreklilik ve hassas içerik kontrollerini ayrı geçişlerde yap."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Çocuk romanının asıl zanaatı: uzun anlatıda merakı ve çocuğun karar gücünü kaybetmemek",
+      "body": "Bölümleri yalnız ‘sonunda sürpriz olsun’ diye kurma. Her bölüm kahramanın planını, ilişkisini veya bilgisini değiştirsin. Yetişkinler dünyada bulunsun ama ana araştırmayı, riski ve çözümü sürekli onların devralmasına izin verme."
+    },
+    {
+      "type": "cards",
+      "heading": "Yaş bandını bölüm mimarisine kadar taşı",
+      "items": [
+        {
+          "title": "Bölüm uzunluğu",
+          "text": "Tek bir sabit sayı yoktur; hedef okurun okuma akışı ve sahne yoğunluğuyla birlikte değerlendir."
+        },
+        {
+          "title": "Hatırlatma",
+          "text": "Uzun aradan sonra dönen bilgi için doğal bağlam hatırlatması kullan."
+        },
+        {
+          "title": "İsim yükü",
+          "text": "Aynı anda çok sayıda yeni karakter ve terim tanıtma."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Her bölümün küçük bir dramatik sözünü kur",
+      "items": [
+        {
+          "title": "Soru",
+          "text": "Bölüm başında okur neyi merak ediyor?"
+        },
+        {
+          "title": "Değişim",
+          "text": "Bölüm sonunda bilgi, ilişki veya hedef nasıl değişiyor?"
+        },
+        {
+          "title": "Devam enerjisi",
+          "text": "Yeni soru doğal olarak bir sonraki bölümü çağırıyor mu?"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Sürekliliği editörlük aşamasına bırakma",
+      "items": [
+        {
+          "title": "Zaman",
+          "text": "Okul günü, hafta sonu, tatil ve gece-gündüz akışını kaydet."
+        },
+        {
+          "title": "Bilgi",
+          "text": "Karakterin henüz öğrenmediği şeyi biliyormuş gibi davranmasını önle."
+        },
+        {
+          "title": "Nesne",
+          "text": "Anahtar, telefon, mektup gibi olay nesnelerinin nerede olduğunu takip et."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Uzun anlatıda yetişkin yardımını sınırla",
+      "items": [
+        {
+          "title": "Destek",
+          "text": "Yetişkin bilgi veya güvenlik sağlayabilir."
+        },
+        {
+          "title": "Seçim",
+          "text": "Ana ahlaki ve dramatik seçimi çocuk versin."
+        },
+        {
+          "title": "Sonuç",
+          "text": "Çocuğun kararının gerçek sonucu olsun; yetişkin her bedeli silmesin."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Uzun metinde zor temayı tek sahnede çözme",
+      "items": [
+        {
+          "title": "İşleme süresi",
+          "text": "Kayıp, boşanma, zorbalık veya korkunun etkisi sonraki bölümlerde de sürsün."
+        },
+        {
+          "title": "Destek ağı",
+          "text": "Çocuğun güvenilir kişi ve kurumlarla ilişki kurabilmesini görünür kıl."
+        },
+        {
+          "title": "Sorumluluk",
+          "text": "Çocuğu yetişkin sorunlarının tek kurtarıcısı haline getirme."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Seri düşünüyorsan ilk kitabı yarım bırakma",
+      "items": [
+        {
+          "title": "Kitap yayı",
+          "text": "Ana duygusal ve dramatik problem ilk kitapta karşılık bulsun."
+        },
+        {
+          "title": "Açık kapı",
+          "text": "Dünya veya ilişki düzeyinde yeni soru bırakabilirsin."
+        },
+        {
+          "title": "Tekrar motoru",
+          "text": "Sonraki kitapta neyin doğal olarak yeniden üretilebileceğini tanımla."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "İlk taslakta bölüm bölüm sona ulaş",
+      "intro": "Orta bölümleri sürekli yeniden yazmak yerine bütün yayı gör.",
+      "items": [
+        {
+          "title": "Bölüm sözü",
+          "text": "Her bölüme başlamadan o bölümün değişimini tek cümlede yaz."
+        },
+        {
+          "title": "Sona işaret koy",
+          "text": "Eksik araştırma veya kelime için not bırakıp ilerle."
+        },
+        {
+          "title": "Orta kısmı geç",
+          "text": "Enerji düştüğünde yeni olay eklemek yerine hedef ve baskıyı netleştir."
+        },
+        {
+          "title": "Finale ulaş",
+          "text": "Romanın tamamını görmeden ilk üç bölümü sonsuz cilalama."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Çocuk romanını dört ayrı turda yeniden yaz",
+      "intro": "Uzun metinde her sorunu aynı anda çözmeye çalışma.",
+      "items": [
+        {
+          "title": "Yapı turu",
+          "text": "Bölüm motoru ve ana arzu kesintisiz mi?"
+        },
+        {
+          "title": "Karakter turu",
+          "text": "İlişkiler ve çocuğun özerkliği gerçekten değişiyor mu?"
+        },
+        {
+          "title": "Süreklilik turu",
+          "text": "Zaman, bilgi ve nesne hatalarını temizle."
+        },
+        {
+          "title": "Okur turu",
+          "text": "Dil, duygusal yoğunluk ve bilgi yükü hedef okura uygun mu?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — Mavi Apartmanın Çatı Katı",
+      "body": "**Kahraman:** 11 yaşındaki Duru ve iki arkadaşı.\n\n**Motor:** Çatı katında buldukları her eşya, apartmandaki bir dairenin geçmişine açılır.\n\n**Ana hedef:** Binanın neden yıkılmak istendiğini ve eski ortak alanların neden kaybolduğunu anlamak.\n\n**Orta dönüş:** Çocuklar, Duru'nun dedesinin eski yönetim kurulunda olduğunu öğrenir.\n\n**Kriz:** Buldukları belgeleri yayımlamak apartmandaki bir komşunun mahremiyetini ihlal edecektir.\n\n**Final seçimi:** Belgeleri ifşa etmek yerine komşuları açık toplantıya çağıracak kanıtları seçerler."
+    },
+    {
+      "type": "text",
+      "heading": "Örnek bölüm çıkışı: cevap + yeni soru",
+      "body": "Duru kasetin üzerine yazılmış tarihi deftere geçirdi: 14 Mayıs 1987. Tam kutuyu kapatırken kapağın iç tarafında kendi soyadını gördü. Bu kez çatıdaki sır başkasının ailesine ait değildi."
+    },
+    {
+      "type": "steps",
+      "heading": "Romanı paylaşmadan önce büyük resim kontrolü yap",
+      "intro": "Bölümlerin tek tek iyi olması yetmez; bütün roman aynı sözü tutmalı.",
+      "items": [
+        {
+          "title": "Ana arzu",
+          "text": "Kahramanın hedefi ortada kayboluyor mu?"
+        },
+        {
+          "title": "Bölüm motoru",
+          "text": "Her bölüm sonuç ve yeni merak üretiyor mu?"
+        },
+        {
+          "title": "Özerklik",
+          "text": "Final çözümünde çocuk karakter belirleyici mi?"
+        },
+        {
+          "title": "Süreklilik",
+          "text": "Zaman, bilgi ve eşya izleri temiz mi?"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Bu eğitimden beş somut çıktı ile çık",
+      "intro": "Roman fikrini bölüm üretmeye hazır hale getir.",
+      "items": [
+        {
+          "title": "1 okur kartı",
+          "text": "Dil, ton ve okuma bağlamını tanımla."
+        },
+        {
+          "title": "1 ana arzu",
+          "text": "Romanı taşıyan hedefi yaz."
+        },
+        {
+          "title": "1 bölüm motoru",
+          "text": "Her bölümün nasıl yeni soru üreteceğini tanımla."
+        },
+        {
+          "title": "10 bölüm özeti",
+          "text": "İlk on bölümün amaç ve sonuçlarını sırala."
+        },
+        {
+          "title": "1 açılış bölümü",
+          "text": "Çocuk bakışı ve ana problemi başlat."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "Uzun çocuk anlatısında bölüm ritmi, karakterin özerkliği ve duygusal ciddiyeti birlikte taşıyan eserleri incele.",
+      "items": [
+        {
+          "title": "Michael Ende",
+          "text": "Çocuk okura açık fantastik dünyada büyük temaları küçümsemeden işleme biçimini incele."
+        },
+        {
+          "title": "Gülten Dayıoğlu",
+          "text": "Çocuk ve genç karakterleri toplumsal çevre, macera ve gelişim içinde kurma biçimine bak."
+        },
+        {
+          "title": "Katherine Paterson",
+          "text": "Dostluk, kayıp ve büyüme gibi ağır temaları çocuk bakışıyla işleme yöntemini incele."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Çocuk Romanı yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "Çocuk romanında bölüm ne kadar uzun olmalı?",
+          "answer": "Tek doğru uzunluk yoktur. Hedef okurun okuma akışı, sahne yoğunluğu ve bölümün dramatik işlevi birlikte belirler."
+        },
+        {
+          "question": "Yan hikâye kullanabilir miyim?",
+          "answer": "Evet; ana karakter yayı veya temayı desteklemeli ve okurun takip yükünü gereksiz artırmamalıdır."
+        },
+        {
+          "question": "Seri için açık final bırakabilir miyim?",
+          "answer": "Bırakabilirsin; ama ilk kitabın ana dramatik ve duygusal vaadi karşılık bulmalıdır."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Çocuk romanının bölüm motorunu kur",
+      "text": "Ana arzun ve ilk bölüm haritan hazırsa İlkOku Yazar Alanı'nda roman taslağını oluşturmaya başla.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "related": [
+    "cocuk-hikayesi",
+    "genc-yetiskin",
+    "masal"
+  ],
+  "bridge": {
+    "href": "/yazarlar-icin/kurgu/roman",
+    "label": "Roman yazarlığı temelleri"
+  }
+}

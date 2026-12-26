@@ -1,0 +1,608 @@
+[
+  {
+    "slug": "roman",
+    "label": "Roman",
+    "hub": "kurgu",
+    "title": "Roman Nasıl Yazılır?",
+    "summary": "Hayal et. Planla. Yaz. Tamamla. İlk roman fikrinden karaktere, olay örgüsünden ilk taslağa kadar adım adım ilerle.",
+    "indexed": true
+  },
+  {
+    "slug": "oyku",
+    "label": "Öykü",
+    "hub": "kurgu",
+    "title": "Öykü Nasıl Yazılır?",
+    "summary": "Tek bir anı, çatışmayı veya değişimi yoğunlaştır. Fikirden karaktere, sahne ekonomisinden finale ve revizyona kadar kısa öykünü adım adım kur.",
+    "indexed": true
+  },
+  {
+    "slug": "novella",
+    "label": "Novella",
+    "hub": "kurgu",
+    "title": "Novella Nasıl Yazılır?",
+    "summary": "Öykünün yoğunluğunu, romanın gelişim alanıyla birleştir. Tek ana dönüşümü sahne sahne büyüt, dağıtmadan tamamla.",
+    "indexed": true
+  },
+  {
+    "slug": "fantastik",
+    "label": "Fantastik",
+    "hub": "kurgu",
+    "title": "Fantastik Nasıl Yazılır?",
+    "summary": "Dünyayı kur, büyünün sınırlarını belirle, bedeli karakterin seçimine bağla. Fantastik evreni ansiklopedi değil hikâye olarak yaz.",
+    "indexed": true
+  },
+  {
+    "slug": "bilim-kurgu",
+    "label": "Bilim Kurgu",
+    "hub": "kurgu",
+    "title": "Bilim Kurgu Nasıl Yazılır?",
+    "summary": "Bir 'ya şöyle olsaydı?' sorusunu kurala dönüştür, sonuç zincirini kur, bilimi insan bedeline bağla. Bilim kurguyu teknoloji dekoru değil nedensellik olarak yaz.",
+    "indexed": true
+  },
+  {
+    "slug": "distopya",
+    "label": "Distopya",
+    "hub": "kurgu",
+    "title": "Distopya Nasıl Yazılır?",
+    "summary": "Bir korkudan düzen kur, düzeni vaat ve kurumla inandırıcı hâle getir, karakteri sistemin faydasına ve bedeline bağla. Distopyayı karanlık dekor değil yaşayan güç ilişkisi olarak yaz.",
+    "indexed": true
+  },
+  {
+    "slug": "utopya",
+    "label": "Ütopya",
+    "hub": "kurgu",
+    "title": "Ütopya Nasıl Yazılır?",
+    "summary": "Mükemmel görünen düzeni yalnız övmek yerine nasıl işlediğini, kimi dönüştürdüğünü ve hangi değeri hangi bedelle koruduğunu yaz."
+  },
+  {
+    "slug": "polisiye",
+    "label": "Polisiye",
+    "hub": "kurgu",
+    "title": "Polisiye Nasıl Yazılır?",
+    "summary": "Suçu saklama; gerçeği parçalar hâlinde dağıt. Okur çözümü son anda öğrenebilir ama çözüm için gereken kanıtlar önceden sahnede olmalı."
+  },
+  {
+    "slug": "dedektif",
+    "label": "Dedektif",
+    "hub": "kurgu",
+    "title": "Dedektif Hikâyesi Nasıl Yazılır?",
+    "summary": "Dedektif hikâyesini yalnız suç üzerinden değil, araştırmacının yöntem, kör nokta ve çıkarım zinciri üzerinden kur.",
+    "indexed": true
+  },
+  {
+    "slug": "gerilim",
+    "label": "Gerilim",
+    "hub": "kurgu",
+    "title": "Gerilim Nasıl Yazılır?",
+    "summary": "Gerilimi yüksek sesle değil bilgi farkıyla kur: okur bir şeyin yaklaşmakta olduğunu hissetsin, karakter ise karar vermek zorunda kalsın."
+  },
+  {
+    "slug": "korku",
+    "label": "Korku",
+    "hub": "kurgu",
+    "title": "Korku Nasıl Yazılır?",
+    "summary": "Korkuyu canavarın görüntüsünden önce kural ihlali ve bilinmeyenle kur. Okur neyin yanlış olduğunu karakterden bir an önce hissetsin."
+  },
+  {
+    "slug": "macera",
+    "label": "Macera",
+    "hub": "kurgu",
+    "title": "Macera Nasıl Yazılır?",
+    "summary": "Macera yalnız uzak yerlere gitmek değildir; her durak hedefi değiştirir, yeni bilgi verir ve kahramanı daha zor bir seçime iter."
+  },
+  {
+    "slug": "aksiyon",
+    "label": "Aksiyon",
+    "hub": "kurgu",
+    "title": "Aksiyon Nasıl Yazılır?",
+    "summary": "Aksiyonu hız sözcükleriyle değil net hedef, mekân, neden-sonuç ve değişen avantajlarla yaz."
+  },
+  {
+    "slug": "casusluk",
+    "label": "Casusluk",
+    "hub": "kurgu",
+    "title": "Casusluk Romanı Nasıl Yazılır?",
+    "summary": "Casuslukta asıl silah bilgidir. Kimin ne bildiğini, kime inandığını ve hangi kimliğin ne zaman çökeceğini planla."
+  },
+  {
+    "slug": "tarihi-roman",
+    "label": "Tarihî Roman",
+    "hub": "kurgu",
+    "title": "Tarihî Roman Nasıl Yazılır?",
+    "summary": "Tarihi dekor olarak değil insanların seçeneklerini belirleyen yaşayan koşul olarak yaz. Araştırma, sahnede karar üretmediği sürece ansiklopedi kalır."
+  },
+  {
+    "slug": "psikolojik-roman",
+    "label": "Psikolojik Roman",
+    "hub": "kurgu",
+    "title": "Psikolojik Roman Nasıl Yazılır?",
+    "summary": "İç dünyayı uzun düşünce paragraflarıyla değil seçim, algı, tekrar ve ilişkilerdeki çatlaklarla görünür yap."
+  },
+  {
+    "slug": "romantik",
+    "label": "Romantik",
+    "hub": "kurgu",
+    "title": "Romantik Kurgu Nasıl Yazılır?",
+    "summary": "Romantizmi yalnız kavuşma hedefiyle değil iki insanın birbirini seçebilmesi için neyi öğrenmesi ve değiştirmesi gerektiğiyle kur."
+  },
+  {
+    "slug": "dram",
+    "label": "Dram",
+    "hub": "kurgu",
+    "title": "Dram Nasıl Yazılır?",
+    "summary": "Dramı acı olay sayısıyla değil, haklı gerekçeleri olan insanların aynı anda kazanamayacağı seçimlerle kur."
+  },
+  {
+    "slug": "mizah",
+    "label": "Mizah",
+    "hub": "kurgu",
+    "title": "Mizah Nasıl Yazılır?",
+    "summary": "Mizahı şaka ekleyerek değil karakterin ciddi hedefi ile dünyanın verdiği beklenmedik sonuç arasındaki farktan üret."
+  },
+  {
+    "slug": "hiciv",
+    "label": "Hiciv (Satir)",
+    "hub": "kurgu",
+    "title": "Hiciv Nasıl Yazılır?",
+    "summary": "Hicivde önce neye güldüğünü değil neyi eleştirdiğini bil. Abartı, hedefin gerçek mantığını daha görünür yapmalı."
+  },
+  {
+    "slug": "alternatif-tarih",
+    "label": "Alternatif Tarih",
+    "hub": "kurgu",
+    "title": "Alternatif Tarih Nasıl Yazılır?",
+    "summary": "Tek bir tarihsel sapmayı değiştir; sonra dünyayı keyfine göre değil o değişikliğin ekonomik, politik ve kişisel sonuçlarıyla yeniden kur."
+  },
+  {
+    "slug": "gotik",
+    "label": "Gotik",
+    "hub": "kurgu",
+    "title": "Gotik Kurgu Nasıl Yazılır?",
+    "summary": "Gotik anlatıda mekân yalnız arka plan değildir; geçmişi saklayan, karakteri sıkıştıran ve bugünün kararlarını şekillendiren aktif bir güçtür."
+  },
+  {
+    "slug": "mitoloji",
+    "label": "Mitoloji",
+    "hub": "kurgu",
+    "title": "Mitolojik Kurgu Nasıl Yazılır?",
+    "summary": "Miti isim ve yaratık deposu gibi değil, belirli bir kültürün anlam sistemi olarak oku; sonra motifleri yeni karakter kararlarıyla yeniden çalıştır."
+  },
+  {
+    "slug": "paranormal",
+    "label": "Paranormal",
+    "hub": "kurgu",
+    "title": "Paranormal Kurgu Nasıl Yazılır?",
+    "summary": "Paranormal olguyu yalnız gizem olarak değil, karakterin gerçeklik anlayışını ve ilişkilerini değiştiren tutarlı bir fenomen olarak kur."
+  },
+  {
+    "slug": "post-apokaliptik",
+    "label": "Post-Apokaliptik",
+    "hub": "kurgu",
+    "title": "Post-Apokaliptik Kurgu Nasıl Yazılır?",
+    "summary": "Felaketin görüntüsünden çok sonrasında insanların suyu, güveni, bilgiyi ve kuralları nasıl yeniden örgütlediğini yaz."
+  },
+  {
+    "slug": "siir",
+    "label": "Şiir",
+    "hub": "edebiyat",
+    "title": "Şiir Nasıl Yazılır?",
+    "summary": "Bir duyguyu açıklamak yerine yoğunlaştır; imge, ses, ritim ve dize kırılmasıyla şiirin kendi dilini kur.",
+    "indexed": true
+  },
+  {
+    "slug": "deneme",
+    "label": "Deneme",
+    "hub": "edebiyat",
+    "title": "Deneme Nasıl Yazılır?",
+    "summary": "Bir fikri kanıtlamak için değil, düşüncenin izini okurla birlikte sürmek için yaz; denemenin sesini ve hareketini kur."
+  },
+  {
+    "slug": "ani",
+    "label": "Anı",
+    "hub": "edebiyat",
+    "title": "Anı Nasıl Yazılır?",
+    "summary": "Geçmişi olduğu gibi dökmek yerine anlam taşıyan anları seç; hatırlayan kişi ile yaşanmış sahne arasındaki mesafeyi kur."
+  },
+  {
+    "slug": "gunluk",
+    "label": "Günlük",
+    "hub": "edebiyat",
+    "title": "Günlük Nasıl Yazılır?",
+    "summary": "Günü raporlamak yerine o günkü zihnin izini tut; zaman, ayrıntı ve dürüst gözlemle yaşayan bir günlük sesi kur."
+  },
+  {
+    "slug": "mektup",
+    "label": "Mektup",
+    "hub": "edebiyat",
+    "title": "Mektup Nasıl Yazılır?",
+    "summary": "Mektubu yalnız bilgi iletimi olarak değil, belirli bir kişiye belirli bir anda kurulmuş ilişki metni olarak yaz."
+  },
+  {
+    "slug": "biyografi",
+    "label": "Biyografi",
+    "hub": "edebiyat",
+    "title": "Biyografi Nasıl Yazılır?",
+    "summary": "Bir hayatı olay listesine çevirmeden araştır; kaynak, bağlam, çelişki ve dönüm noktalarıyla güvenilir bir yaşam anlatısı kur."
+  },
+  {
+    "slug": "otobiyografi",
+    "label": "Otobiyografi",
+    "hub": "edebiyat",
+    "title": "Otobiyografi Nasıl Yazılır?",
+    "summary": "Kendi hayatını olay listesi gibi değil, bugünkü bakışınla sorguladığın ve kanıtlayabildiğin bir yaşam anlatısı olarak kur."
+  },
+  {
+    "slug": "gezi-yazisi",
+    "label": "Gezi Yazısı",
+    "hub": "edebiyat",
+    "title": "Gezi Yazısı Nasıl Yazılır?",
+    "summary": "Bir yeri yalnız tarif etme; orada nasıl hareket ettiğini, neyi fark ettiğini ve mekânın hikâyesini okur için canlı bir rotaya dönüştür."
+  },
+  {
+    "slug": "elestiri",
+    "label": "Eleştiri",
+    "hub": "edebiyat",
+    "title": "Eleştiri Nasıl Yazılır?",
+    "summary": "Beğendim-beğenmedim düzeyini aş; açık ölçüt, somut kanıt ve karşı görüşle gerekçeli bir değerlendirme kur."
+  },
+  {
+    "slug": "inceleme",
+    "label": "İnceleme",
+    "hub": "edebiyat",
+    "title": "İnceleme Nasıl Yazılır?",
+    "summary": "Bir eseri, dönemi veya malzemeyi sistemli biçimde çözümle; gözlem ile yorumu ayır ve okura tekrar izlenebilir bir analiz yolu sun."
+  },
+  {
+    "slug": "edebi-kurmaca",
+    "label": "Edebî Kurmaca",
+    "hub": "edebiyat",
+    "title": "Edebî Kurmaca Nasıl Yazılır?",
+    "summary": "Olayın ne olduğundan çok nasıl yaşandığını ve ne anlama geldiğini araştır; ses, karakter ve biçimi tek bir anlatı deneyiminde birleştir."
+  },
+  {
+    "slug": "soylesi",
+    "label": "Söyleşi",
+    "hub": "edebiyat",
+    "title": "Söyleşi Nasıl Yazılır?",
+    "summary": "Soruları göstermek için değil cevapları açmak için hazırla; araştır, dinle, takip sorusu sor ve konuşanın sesini doğru biçimde metne taşı."
+  },
+  {
+    "slug": "portre",
+    "label": "Portre",
+    "hub": "edebiyat",
+    "title": "Portre Nasıl Yazılır?",
+    "summary": "Bir insanın bütün hayatını anlatmaya çalışma; onu görünür kılan birkaç davranış, çelişki ve sahneyle canlı bir portre kur."
+  },
+  {
+    "slug": "film-senaryosu",
+    "label": "Film Senaryosu",
+    "hub": "senaryo-ve-sahne",
+    "title": "Film Senaryosu Nasıl Yazılır?",
+    "summary": "Hikâyeyi açıklamak yerine görünür ve oynanabilir hale getir; karakter hedefini sahne eylemine, sahneleri de filmin ritmine dönüştür."
+  },
+  {
+    "slug": "dizi-senaryosu",
+    "label": "Dizi Senaryosu",
+    "hub": "senaryo-ve-sahne",
+    "title": "Dizi Senaryosu Nasıl Yazılır?",
+    "summary": "Tek bir iyi hikâye değil, tekrar tekrar yeni bölüm üretebilen bir dünya ve karakter motoru kur."
+  },
+  {
+    "slug": "kisa-film-senaryosu",
+    "label": "Kısa Film Senaryosu",
+    "hub": "senaryo-ve-sahne",
+    "title": "Kısa Film Senaryosu Nasıl Yazılır?",
+    "summary": "Az sürede çok şey anlatmaya çalışma; tek bir değişimi en güçlü görsel ve dramatik anlarına sıkıştır."
+  },
+  {
+    "slug": "tiyatro",
+    "label": "Tiyatro",
+    "hub": "senaryo-ve-sahne",
+    "title": "Tiyatro Oyunu Nasıl Yazılır?",
+    "summary": "Hikâyeyi canlı sahnenin sınırları ve gücüyle kur; karakterlerin söylediklerinden çok sahnede birbirlerine ne yaptığını yaz."
+  },
+  {
+    "slug": "radyo-tiyatrosu",
+    "label": "Radyo Tiyatrosu",
+    "hub": "senaryo-ve-sahne",
+    "title": "Radyo Tiyatrosu Nasıl Yazılır?",
+    "summary": "Görüntü olmadan sahne kur; ses, konuşma, efekt ve sessizliği birlikte kullanarak dinleyicinin zihninde mekân yarat."
+  },
+  {
+    "slug": "podcast-senaryosu",
+    "label": "Podcast Senaryosu",
+    "hub": "senaryo-ve-sahne",
+    "title": "Podcast Senaryosu Nasıl Yazılır?",
+    "summary": "Dinleyicinin dikkatini yalnız bilgiyle değil; güçlü bir anlatıcı sesi, bölüm vaadi ve iyi kurulmuş işitsel ritimle taşı."
+  },
+  {
+    "slug": "belgesel-senaryosu",
+    "label": "Belgesel Senaryosu",
+    "hub": "senaryo-ve-sahne",
+    "title": "Belgesel Senaryosu Nasıl Yazılır?",
+    "summary": "Gerçeği dramatikleştirirken uydurma; araştırma sorusunu kanıt, tanık, arşiv ve sahne gözlemiyle görünür bir anlatıya dönüştür."
+  },
+  {
+    "slug": "makale",
+    "label": "Makale",
+    "hub": "akademik",
+    "title": "Akademik Makale Nasıl Yazılır?",
+    "summary": "Bir konuyu anlatmakla yetinme; araştırılabilir soruyu, izlenebilir yöntemi, güvenilir kanıtı ve sınırları açık bir akademik argümana dönüştür.",
+    "indexed": true
+  },
+  {
+    "slug": "arastirma",
+    "label": "Araştırma",
+    "hub": "akademik",
+    "title": "Akademik Araştırma Nasıl Yapılır ve Yazılır?",
+    "summary": "Merakı sistemli araştırmaya dönüştür: doğru soruyu kur, uygun yöntemi seç, veriyi izlenebilir biçimde üret ve sonucu sınırlarıyla raporla."
+  },
+  {
+    "slug": "tez",
+    "label": "Tez",
+    "hub": "akademik",
+    "title": "Tez Nasıl Yazılır?",
+    "summary": "Uzun akademik çalışmayı bölüm yığınına dönüştürme; tek araştırma probleminden doğan, kaynak ve yöntemle desteklenen bütünlüklü bir tez mimarisi kur.",
+    "indexed": true
+  },
+  {
+    "slug": "bildiri",
+    "label": "Bildiri",
+    "hub": "akademik",
+    "title": "Akademik Bildiri Nasıl Hazırlanır?",
+    "summary": "Araştırmanın tamamını sahneye taşımaya çalışma; tek güçlü katkıyı, sınırlı sürede anlaşılır kanıt ve iyi kurulmuş sunum akışıyla aktar."
+  },
+  {
+    "slug": "vaka-analizi",
+    "label": "Vaka Analizi",
+    "hub": "akademik",
+    "title": "Akademik Vaka Analizi Nasıl Yazılır?",
+    "summary": "Tek bir örneği hikâye gibi anlatma; vakayı neden seçtiğini, sınırlarını, kanıt kaynaklarını ve hangi analitik soruya cevap verdiğini görünür kıl."
+  },
+  {
+    "slug": "akademik-inceleme",
+    "label": "Akademik İnceleme",
+    "hub": "akademik",
+    "title": "Akademik İnceleme Nasıl Yazılır?",
+    "summary": "Kaynakları peş peşe özetleme; açık bir inceleme sorusuyla literatürü sistemli biçimde ara, değerlendir, karşılaştır ve yeni bir senteze dönüştür."
+  },
+  {
+    "slug": "tarih",
+    "label": "Tarih",
+    "hub": "bilgilendirici",
+    "title": "Tarih Yazısı Nasıl Yazılır?",
+    "summary": "Geçmişi olay listesine çevirmeden; kaynakların kim tarafından, ne zaman ve neden üretildiğini sorgulayarak izlenebilir bir tarih anlatısı kur."
+  },
+  {
+    "slug": "felsefe",
+    "label": "Felsefe",
+    "hub": "bilgilendirici",
+    "title": "Felsefe Yazısı Nasıl Yazılır?",
+    "summary": "Büyük soruyu sloganla değil kavram, öncül, sonuç ve güçlü itirazlarla çalış; okurun argümanı adım adım sınayabilmesini sağla."
+  },
+  {
+    "slug": "psikoloji",
+    "label": "Psikoloji",
+    "hub": "bilgilendirici",
+    "title": "Psikoloji Yazısı Nasıl Yazılır?",
+    "summary": "İnsan davranışını tek nedene indirgemeden; araştırma tasarımını, etki büyüklüğünü, klinik sınırı ve etik dili koruyarak psikoloji yazısı kur."
+  },
+  {
+    "slug": "sosyoloji",
+    "label": "Sosyoloji",
+    "hub": "bilgilendirici",
+    "title": "Sosyoloji Yazısı Nasıl Yazılır?",
+    "summary": "Bireysel hikâyeyi yapısal iddia yerine koymadan; kurum, sınıf, ağ, kültür ve veri arasındaki ilişkiyi ölçekleri ayırarak anlat."
+  },
+  {
+    "slug": "kisisel-gelisim",
+    "label": "Kişisel Gelişim",
+    "hub": "bilgilendirici",
+    "title": "Kişisel Gelişim Kitabı Nasıl Yazılır?",
+    "summary": "Okura mucize vaat etmeden; davranışları küçük adımlara bölen, kanıt düzeyini açıklayan ve uzmanlık sınırını koruyan uygulanabilir bir rehber yaz."
+  },
+  {
+    "slug": "is-dunyasi",
+    "label": "İş Dünyası",
+    "hub": "bilgilendirici",
+    "title": "İş Dünyası Kitabı Nasıl Yazılır?",
+    "summary": "Başarı hikâyelerini reçeteye çevirmeden; metrik, bağlam, çalışan etkisi ve uygulanabilirlik üzerinden güvenilir bir iş kitabı kur."
+  },
+  {
+    "slug": "girisimcilik",
+    "label": "Girişimcilik",
+    "hub": "bilgilendirici",
+    "title": "Girişimcilik Kitabı Nasıl Yazılır?",
+    "summary": "Fikri romantikleştirmeden; kullanıcı problemi, pazar kanıtı, birim ekonomi, nakit ve başarısızlık ihtimaliyle birlikte gerçekçi girişimcilik rehberi yaz."
+  },
+  {
+    "slug": "finans",
+    "label": "Finans",
+    "hub": "bilgilendirici",
+    "title": "Finans Kitabı Nasıl Yazılır?",
+    "summary": "Rakamı bağlamından koparmadan; tarih, para birimi, risk, maliyet, belirsizlik ve kişiye özel tavsiye sınırını görünür tutan finans metni yaz."
+  },
+  {
+    "slug": "ekonomi",
+    "label": "Ekonomi",
+    "hub": "bilgilendirici",
+    "title": "Ekonomi Yazısı Nasıl Yazılır?",
+    "summary": "Tek göstergeyle bütün ekonomiyi açıklamadan; tanım, metodoloji, dağılım, neden-sonuç mekanizması ve veri tarihini açık tutan ekonomi yazısı kur."
+  },
+  {
+    "slug": "teknoloji",
+    "label": "Teknoloji",
+    "hub": "bilgilendirici",
+    "title": "Teknoloji Yazısı Nasıl Yazılır?",
+    "summary": "Ürün broşürünü tekrarlamadan; sürüm, test ortamı, teknik kaynak, güvenlik ve gerçek kullanım sınırlarıyla teknoloji yazısı hazırla."
+  },
+  {
+    "slug": "yapay-zeka",
+    "label": "Yapay Zekâ",
+    "hub": "bilgilendirici",
+    "title": "Yapay Zekâ Hakkında Nasıl Yazılır?",
+    "summary": "AI ürünlerini büyülü kutu gibi anlatmadan; model, sürüm, test, doğrulama, veri mahremiyeti ve otomasyon riskini görünür tutan güncel içerik yaz."
+  },
+  {
+    "slug": "programlama",
+    "label": "Programlama",
+    "hub": "bilgilendirici",
+    "title": "Programlama Eğitimi Nasıl Yazılır?",
+    "summary": "Okura yalnız kod kopyalatmadan; neden çalıştığını, hangi sürümde çalıştığını, nasıl test edileceğini ve nerede hata vereceğini öğreten programlama rehberi yaz."
+  },
+  {
+    "slug": "hukuk",
+    "label": "Hukuk",
+    "hub": "bilgilendirici",
+    "title": "Hukuk Yazısı Nasıl Yazılır?",
+    "summary": "Kanun maddesini bağlamından koparmadan; ülke, yürürlük tarihi, içtihat, somut olay ve profesyonel tavsiye sınırını açık tutan hukuk metni yaz."
+  },
+  {
+    "slug": "egitim",
+    "label": "Eğitim",
+    "hub": "bilgilendirici",
+    "title": "Eğitim İçeriği Nasıl Yazılır?",
+    "summary": "Bilgi anlatmakla yetinmeden; okurun ne öğreneceğini, nasıl uygulayacağını ve doğru yapıp yapmadığını nasıl anlayacağını tasarlayan eğitim metni yaz."
+  },
+  {
+    "slug": "siyaset",
+    "label": "Siyaset",
+    "hub": "bilgilendirici",
+    "title": "Siyaset Yazısı Nasıl Yazılır?",
+    "summary": "Parti söylemini olgu gibi aktarmadan; kaynak, veri, karşı görüş, zaman damgası ve kanıt gücünü görünür tutan dengeli siyaset metni yaz."
+  },
+  {
+    "slug": "iletisim",
+    "label": "İletişim",
+    "hub": "bilgilendirici",
+    "title": "İletişim Kitabı Nasıl Yazılır?",
+    "summary": "Mesajı yalnız güzel cümleye indirgemeden; amaç, hedef kitle, kanal, kanıt ve davranış sonucuyla birlikte iletişim rehberi yaz."
+  },
+  {
+    "slug": "sanat",
+    "label": "Sanat",
+    "hub": "bilgilendirici",
+    "title": "Sanat Yazısı Nasıl Yazılır?",
+    "summary": "Eseri sıfatlarla övmek yerine; gerçekten gördüğün biçim, malzeme, tarihsel bağlam ve yorum arasındaki yolu açıkça kur."
+  },
+  {
+    "slug": "mimarlik",
+    "label": "Mimarlık",
+    "hub": "bilgilendirici",
+    "title": "Mimarlık Yazısı Nasıl Yazılır?",
+    "summary": "Yapıyı yalnız fotoğraf ve estetik sıfatlarla anlatmadan; plan, kesit, iklim, kullanım, teknik kaynak ve kent ilişkisi üzerinden mimarlık metni kur."
+  },
+  {
+    "slug": "saglik",
+    "label": "Sağlık",
+    "hub": "bilgilendirici",
+    "title": "Sağlık Yazısı Nasıl Yazılır?",
+    "summary": "Okuru teşhis etmeyen ve tedavi vaat etmeyen; kanıt düzeyi, mutlak risk, zarar-fayda dengesi, kaynak tarihi ve acil yardım sınırını açık tutan sağlık metni yaz."
+  },
+  {
+    "slug": "spor",
+    "label": "Spor",
+    "hub": "bilgilendirici",
+    "title": "Spor Yazısı Nasıl Yazılır?",
+    "summary": "İstatistiği bağlamdan koparmadan; rol, rakip, örneklem, antrenman yükü, sağlık sınırı ve etik konularla birlikte güvenilir spor içeriği yaz."
+  },
+  {
+    "slug": "yemek-ve-gastronomi",
+    "label": "Yemek ve Gastronomi",
+    "hub": "bilgilendirici",
+    "title": "Yemek ve Gastronomi Yazısı Nasıl Yazılır?",
+    "summary": "Tarifi yalnız lezzet diliyle değil; ölçü, pişme işareti, gıda güvenliği, kültürel bağlam ve test mutfağı disipliniyle yaz."
+  },
+  {
+    "slug": "seyahat",
+    "label": "Seyahat",
+    "hub": "bilgilendirici",
+    "title": "Seyahat Yazısı ve Rehberi Nasıl Yazılır?",
+    "summary": "Destinasyonu klişeye çevirmeden; tarih damgalı ulaşım, giriş, bütçe, yerel yaşam ve güvenlik bilgisini doğrulayan yararlı seyahat rehberi yaz."
+  },
+  {
+    "slug": "din-ve-inanc",
+    "label": "Din ve İnanç",
+    "hub": "bilgilendirici",
+    "title": "Din ve İnanç Hakkında Nasıl Yazılır?",
+    "summary": "İnancı, tarihi ve yorumu birbirine karıştırmadan; gelenek içi çeşitliliği, kaynak türünü, metafizik iddia sınırını ve saygılı dili koruyan metin yaz."
+  },
+  {
+    "slug": "masal",
+    "label": "Masal",
+    "hub": "cocuk-ve-genclik",
+    "title": "Masal Nasıl Yazılır?",
+    "summary": "Çocuğa ders vermek için değil, merak ve dönüşüm yaşatmak için yaz; büyülü dünyayı kendi kuralı, ritmi ve duygusal güvenliğiyle kur."
+  },
+  {
+    "slug": "fabl",
+    "label": "Fabl",
+    "hub": "cocuk-ve-genclik",
+    "title": "Fabl Nasıl Yazılır?",
+    "summary": "Bir davranışı vaazla değil sonuçla sına; hayvan veya nesne karakterlerin doğasını tutarlı kullanarak kısa, keskin ve hatırlanabilir fabl yaz."
+  },
+  {
+    "slug": "cocuk-hikayesi",
+    "label": "Çocuk Hikâyesi",
+    "hub": "cocuk-ve-genclik",
+    "title": "Çocuk Hikâyesi Nasıl Yazılır?",
+    "summary": "Çocuk karakteri yetişkinlerin taşıdığı bir nesne değil, karar veren özne yap; yaşa uygun ama küçümsemeyen bir dille somut, duygusal ve tamamlanabilir hikâye kur."
+  },
+  {
+    "slug": "cocuk-romani",
+    "label": "Çocuk Romanı",
+    "hub": "cocuk-ve-genclik",
+    "title": "Çocuk Romanı Nasıl Yazılır?",
+    "summary": "Uzun anlatıyı yetişkin romanının küçültülmüş hali gibi değil; çocuk okurun hafızası, merakı ve özerkliğiyle çalışan bölüm bölüm ilerleyen bir dünya olarak kur."
+  },
+  {
+    "slug": "genc-yetiskin",
+    "label": "Genç Yetişkin",
+    "hub": "cocuk-ve-genclik",
+    "title": "Genç Yetişkin Romanı Nasıl Yazılır?",
+    "summary": "Genç karakteri yetişkinliğe geçişin nesnesi değil kendi kararlarının öznesi yap; kimlik, aidiyet, ilişki ve gelecek baskısını sahici bir genç bakışla anlat."
+  },
+  {
+    "slug": "egitici-cocuk-kitabi",
+    "label": "Eğitici Çocuk Kitabı",
+    "hub": "cocuk-ve-genclik",
+    "title": "Eğitici Çocuk Kitabı Nasıl Yazılır?",
+    "summary": "Dersi kitaba gizlemek yerine öğrenme yolunu tasarla; tek bir hedefi doğru bilgi, somut örnek, görsel açıklama ve güvenli uygulamayla çocuğun kendi keşfine dönüştür."
+  },
+  {
+    "slug": "cizgi-roman",
+    "label": "Çizgi Roman",
+    "hub": "cizgi-anlati",
+    "title": "Çizgi Roman Nasıl Yazılır?",
+    "summary": "Hikâyeyi yalnız cümlelerle değil panel seçimi, kadraj, geçiş, boşluk ve sayfa çevrimiyle anlat; metin ile çizimin aynı işi iki kez yapmasına izin verme."
+  },
+  {
+    "slug": "grafik-roman",
+    "label": "Grafik Roman",
+    "hub": "cizgi-anlati",
+    "title": "Grafik Roman Nasıl Yazılır?",
+    "summary": "Uzun soluklu hikâyeyi yalnız bölüm bölüm değil, tek kitaplık duygusal ve görsel bütünlük olarak tasarla; tema, motif ve karakter dönüşümünü sayfa mimarisiyle birlikte yönet.",
+    "indexed": true
+  },
+  {
+    "slug": "manga",
+    "label": "Manga",
+    "hub": "cizgi-anlati",
+    "title": "Manga Nasıl Yazılır?",
+    "summary": "Manga estetik bir filtre değildir; okuma yönü, tempo, panel ekonomisi, karakter ifadesi ve bölüm ritmiyle çalışan özgül bir görsel anlatı geleneğidir."
+  },
+  {
+    "slug": "webtoon",
+    "label": "Webtoon",
+    "hub": "cizgi-anlati",
+    "title": "Webtoon Nasıl Yazılır?",
+    "summary": "Sayfayı değil ekran akışını tasarla; boşluğu zaman, kaydırmayı gerilim, mobil kadrajı vurgu ve bölüm sonunu sürdürülebilir seri motoru olarak kullan."
+  },
+  {
+    "slug": "karikatur",
+    "label": "Karikatür",
+    "hub": "cizgi-anlati",
+    "title": "Karikatür Nasıl Yazılır?",
+    "summary": "Az çizgi ve az sözle güçlü fikir kur; şakayı açıklama, görüntü ile metin arasındaki gerilimden doğur ve hedefi aşağılamaya değil davranışın çelişkisine yönelt."
+  }
+]

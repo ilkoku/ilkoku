@@ -1,0 +1,310 @@
+/* Kişisel işaret araçları. "side": kitabın solundaki boşlukta; "strip": alt çubuğun yerinde. */
+.box {
+  position: fixed;
+  z-index: 65;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.box[hidden] {
+  display: none;
+}
+
+.box button {
+  cursor: pointer;
+}
+
+.box button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.box > header {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+}
+
+/* Adın altındaki not, kapatma düğmesinin altına kadar uzanır. */
+.box > header p {
+  display: contents;
+}
+
+.box > header small {
+  grid-area: 2 / 2 / auto / 4;
+}
+
+.box > header strong {
+  color: var(--text);
+  font-weight: 650;
+}
+
+.box > header small {
+  font-size: 0.875rem;
+}
+
+.box > header button {
+  width: 2.75rem;
+  height: 2.25rem;
+  flex: none;
+  border-radius: 10px;
+  font-size: 1.2rem;
+}
+
+.box > header .grip {
+  width: 1.9rem;
+  height: 2.25rem;
+  letter-spacing: -0.15em;
+  font-size: 0.95rem;
+  cursor: grab;
+  touch-action: none;
+}
+
+.tools[hidden] {
+  display: none;
+}
+
+.tools button:hover:not(:disabled),
+.tools button[aria-pressed="true"],
+.tools button[aria-expanded="true"] {
+  color: var(--gold);
+  background: var(--outline-surface);
+}
+
+.box > [role="status"] {
+  font-size: 0.9375rem;
+  line-height: 1.45;
+}
+
+.apply {
+  min-height: 2.75rem;
+  padding-inline: 1.1rem;
+  border-radius: 999px;
+  color: var(--on-gold);
+  background: var(--button);
+  font-weight: 600;
+}
+
+.apply:hover:not(:disabled) {
+  background: var(--button-hover);
+}
+
+/* Kitabın yanında */
+.box[data-place="side"] {
+  top: calc(var(--reading-bar) + 1.25rem);
+  left: 0.6rem;
+  width: 10.6rem;
+  max-height: calc(100dvh - 2 * var(--reading-bar) - 2.5rem);
+  overflow-y: auto;
+}
+
+.box[data-place="side"]:is([data-wide="true"], [data-moved="true"]) {
+  padding: 0.6rem;
+  border: 1px solid var(--edge);
+  border-radius: 18px;
+  background: var(--card);
+  box-shadow: var(--lift);
+}
+
+.box[data-place="side"][data-wide="true"] {
+  width: 15rem;
+}
+
+.box[data-place="side"][data-moved="true"] {
+  top: clamp(0.5rem, var(--y), calc(100vh - 6rem));
+  left: clamp(0.5rem, var(--x), calc(100vw - 13rem));
+}
+
+.box[data-place="side"] .tools {
+  display: grid;
+  gap: 0.1rem;
+  margin-block: 0.4rem 0.7rem;
+}
+
+.box[data-place="side"] .tools[hidden] {
+  display: none;
+}
+
+.box[data-place="side"] .tools button {
+  min-height: 2.6rem;
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding-inline: 0.7rem;
+  border-radius: 12px;
+  font-weight: 600;
+  text-align: left;
+}
+
+.box[data-place="side"] :is([role="status"], .apply) {
+  margin-inline: 0.7rem;
+}
+
+.box[data-place="side"] .apply {
+  margin-bottom: 0.7rem;
+}
+
+.box[data-place="side"] .short {
+  display: none;
+}
+
+/* Alt çubuğun yerinde */
+.box[data-place="strip"] {
+  inset: auto 0 var(--consent-space, 0px);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.1rem 0.75rem;
+  max-height: calc(100dvh - 2 * var(--reading-bar));
+  overflow-y: auto;
+  padding: 0.35rem max(0.3rem, calc(50vw - 24rem));
+  border-top: 1px solid var(--line);
+  background: var(--night);
+}
+
+.box[data-place="strip"] > header {
+  display: block;
+  order: 2;
+}
+
+.box[data-place="strip"] > header :is(p, .grip) {
+  display: none;
+}
+
+.box[data-place="strip"] .tools {
+  min-width: 80%;
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  order: 1;
+}
+
+.box[data-place="strip"] .tools[hidden] {
+  display: none;
+}
+
+.box[data-place="strip"] .tools button {
+  min-height: 3rem;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 0.15rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.box[data-place="strip"] .full {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.box[data-place="strip"] :is(.composer, .list, .empty) {
+  flex-basis: 100%;
+}
+
+.box[data-place="strip"] > [role="status"] {
+  order: -1;
+  flex: 1 1 60%;
+  padding: 0.15rem 0.6rem;
+  text-align: center;
+}
+
+.box[data-place="strip"] > .apply {
+  order: -1;
+  min-height: 2.5rem;
+}
+
+.composer,
+.list,
+.empty {
+  display: grid;
+  gap: 0.6rem;
+  padding: 0.6rem 0.7rem;
+}
+
+.composer > strong,
+.list > strong {
+  color: var(--text);
+  font-weight: 650;
+}
+
+.composer blockquote,
+.list li span {
+  display: -webkit-box;
+  overflow: hidden;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+.composer textarea {
+  width: 100%;
+  min-height: 6rem;
+  padding: 0.7rem 0.85rem;
+  border: 1px solid var(--field-line);
+  border-radius: 12px;
+  color: var(--text);
+  background: var(--field);
+  font-size: 1rem;
+  line-height: 1.5;
+  resize: vertical;
+}
+
+.composer > div,
+.list > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.composer > div button,
+.list > button,
+.list > div button {
+  min-height: 2.6rem;
+  padding-inline: 1rem;
+  border-radius: 999px;
+  color: var(--gold);
+  background: var(--outline-surface);
+  font-weight: 600;
+}
+
+.composer > div button:first-child {
+  color: var(--on-gold);
+  background: var(--button);
+}
+
+.list ul {
+  max-height: 14rem;
+  overflow: auto;
+}
+
+.list li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 2.75rem;
+  border-top: 1px solid var(--line);
+}
+
+.list li button {
+  min-height: 2.75rem;
+  padding: 0.55rem 0;
+  text-align: left;
+}
+
+.list li button:last-child {
+  padding: 0;
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+.list li strong {
+  color: var(--gold);
+  font-size: 0.875rem;
+}

@@ -1,0 +1,179 @@
+{
+  "seoTitle": "Karakter ve Hikâye Analizi | İlkOku Okurluk Okulu",
+  "seoDescription": "Karakter motivasyonu, çatışma, dönüşüm, olay örgüsü, dönüm noktaları ve finali çözümlemek için okur eğitimi.",
+  "lead": "Bir hikâyeyi anlamak için yalnız olay sırasını bilmek yetmez; karakterin ne istediğini, neyle karşılaştığını ve kararlarının hikâyeyi nasıl değiştirdiğini görmek gerekir.",
+  "summary": "Karakterleri, çatışmayı, olay örgüsünü ve dönüşümün nedenlerini çözümle.",
+  "highlights": [
+    "Öğren",
+    "Örneği incele",
+    "Metni çöz",
+    "Kendin dene",
+    "İlkOku’da uygula"
+  ],
+  "sections": [
+    {
+      "tone": "white",
+      "eyebrow": "Bu eğitim sana ne kazandıracak?",
+      "title": "Okuma davranışını görünür ve geliştirilebilir hâle getir.",
+      "text": [
+        "Bu eğitim, karakter davranışlarını gerekçeleriyle okumayı ve olay örgüsünün neden çalışıp çalışmadığını analiz etmeyi öğretir."
+      ],
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Motivasyonu görmek",
+              "text": "Karakterin söylediği hedef ile asıl ihtiyacını birbirinden ayır."
+            },
+            {
+              "title": "Çatışmayı çözmek",
+              "text": "Engelin yalnız dışarıdan mı geldiğini, yoksa karakterin içinde de bir karşılığı olup olmadığını incele."
+            },
+            {
+              "title": "Dönüşümü izlemek",
+              "text": "Kararların karakteri ve hikâyenin yönünü nasıl değiştirdiğini takip et."
+            },
+            {
+              "title": "Finali değerlendirmek",
+              "text": "Sonucun önceki seçimlerden doğup doğmadığını ve hikâyenin vaatlerini karşılayıp karşılamadığını sorgula."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "night",
+      "eyebrow": "Öğrenme yolu",
+      "title": "Bilgiyi okumaktan bilinçli okuma pratiğine geç.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 3,
+          "numbering": "stage",
+          "items": [
+            {
+              "title": "İsteği bul",
+              "text": "Karakter ne istiyor?"
+            },
+            {
+              "title": "Engeli bul",
+              "text": "Bunu elde etmesini kim veya ne zorlaştırıyor?"
+            },
+            {
+              "title": "Bedeli izle",
+              "text": "Kararların kaybettirdiği ve kazandırdığı şeyleri not et."
+            },
+            {
+              "title": "Dönüm noktalarını seç",
+              "text": "Hikâyenin geri dönülmez biçimde yön değiştirdiği anları belirle."
+            },
+            {
+              "title": "Dönüşümü ölç",
+              "text": "Başlangıçtaki karakter ile sondaki karakter arasındaki farkı karşılaştır."
+            },
+            {
+              "title": "Finali sınala",
+              "text": "Sonucun kurulan neden-sonuç zincirinden çıkıp çıkmadığını değerlendir."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "cream",
+      "eyebrow": "Temel analiz araçları",
+      "title": "Okurken hangi işaretlere bakacağını bil.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "İstek",
+              "text": "Karakterin görünür hedefidir; hikâyeyi ileri iter."
+            },
+            {
+              "title": "İhtiyaç",
+              "text": "Karakterin çoğu zaman başta fark etmediği içsel değişim alanıdır."
+            },
+            {
+              "title": "Çatışma",
+              "text": "Yalnız kavga değil; iki istek, değer veya zorunluluğun aynı anda gerçekleşememesidir."
+            },
+            {
+              "title": "Neden-sonuç",
+              "text": "Güçlü olay örgüsünde sahneler yalnız sırayla gelmez; bir karar sonraki sonucu doğurur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pair": [
+        {
+          "tone": "violet",
+          "eyebrow": "Örneği incele",
+          "title": "Karakter kararı hikâyeyi nasıl değiştirir?",
+          "text": [
+            "Bir karakterin gerçeği saklaması yalnız karakter özelliği değildir. Bu karar başka bir karakterin yanlış seçim yapmasına, ilişkinin bozulmasına ve sonraki çatışmanın doğmasına neden oluyorsa olay örgüsünün motoruna dönüşür."
+          ]
+        },
+        {
+          "tone": "white",
+          "eyebrow": "Kendine sor",
+          "blocks": [
+            {
+              "type": "questions",
+              "items": [
+                "Karakter başka karar verse ne değişirdi?",
+                "Bu karar hangi korku veya arzudan doğuyor?",
+                "Sonraki olay bu kararın doğal sonucu mu?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "eyebrow": "Kendin dene",
+      "title": "Bir karakter için neden-sonuç haritası çıkar",
+      "text": [
+        "Okuduğun eserde ana karakterin üç kritik kararını seç ve sonuçlarını birbirine bağla."
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "columns": 2,
+          "items": [
+            "Karakterin başlangıç hedefini yaz.",
+            "Üç kritik karar seç.",
+            "Her kararın doğurduğu sonucu yaz.",
+            "Finalde hedefin veya karakterin nasıl değiştiğini tek cümlede özetle."
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "indigo",
+      "eyebrow": "İlkOku’da uygula",
+      "title": "Bir karakterin yolculuğunu takip et.",
+      "text": [
+        "İlkOku’daki bir eserde ana karakterin hedefini, en büyük engelini ve ilk önemli kararını belirleyerek analize başla."
+      ],
+      "blocks": [
+        {
+          "type": "actions",
+          "items": [
+            {
+              "label": "Karakter keşfet",
+              "href": "/eserler"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

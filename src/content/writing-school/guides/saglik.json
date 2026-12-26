@@ -1,0 +1,255 @@
+{
+  "seoTitle": "Sağlık Yazısı Nasıl Yazılır? | İlkOku",
+  "seoDescription": "Kanıt hiyerarşisinden risk iletişimine, tanı ve tedavi sınırından güncel kılavuzlara kadar güvenli sağlık yazarlığı eğitimi.",
+  "summary": "Okuru teşhis etmeyen ve tedavi vaat etmeyen; kanıt düzeyi, mutlak risk, zarar-fayda dengesi, kaynak tarihi ve acil yardım sınırını açık tutan sağlık metni yaz.",
+  "expertTopic": true,
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Sağlık yazısı, bilgi yığmak değil güvenilir bir açıklama yolu kurmaktır",
+      "body": "Sağlık yazısı yüksek riskli bilgi taşır. Tek çalışmayı kesin gerçek yapmaz, belirtiden tanı koymaz, ilaç dozu veya tedavi değişikliği önermeyi genel bilgilendirmeyle karıştırmaz. Kılavuzların tarihini, kanıt düzeyini ve risk iletişimini özellikle dikkatli yönetir."
+    },
+    {
+      "type": "cards",
+      "heading": "Sağlık yazısı için güçlü konu nereden gelir?",
+      "intro": "Başlangıç noktası geniş alan değil, açıklanabilir ve kaynaklanabilir bir okur sorusudur.",
+      "items": [
+        {
+          "title": "Sık sağlık yanılgısı",
+          "text": "Popüler bir beslenme, uyku veya tarama iddiasını güncel kanıtla sınamayı seç."
+        },
+        {
+          "title": "Risk açıklaması",
+          "text": "Göreli riskin neden tek başına yanıltıcı olabileceğini örnekle anlat."
+        },
+        {
+          "title": "Kılavuz değişimi",
+          "text": "Bir sağlık önerisinin zaman içinde neden değiştiğini kanıt süreciyle açıkla."
+        },
+        {
+          "title": "Hasta sorusu",
+          "text": "Tanı koymadan, bir süreci veya testin ne anlama geldiğini açıklayan dar soru seç."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Konuyu sağlık yazısı çekirdeğine dönüştür",
+      "body": "Ham konu başlığıyla başlama. Önce okurun sorusunu, kapsamı, kullanılacak ana kaynak türlerini ve metnin sonunda verilecek cevabı tek sayfada yaz. Yaş, gebelik, eşlik eden hastalık, ilaç kullanımı ve ülke sağlık sistemi gibi bağlamların sonucu değiştirebileceğini belirt. Ardından iddia–kanıt eşleşmesini kur; kaynak bulamadığın güçlü cümleyi taslağın merkezine yerleştirme."
+    },
+    {
+      "type": "cards",
+      "heading": "Sağlık yazısını komşu metinlerden ayır",
+      "intro": "Biçim benzer görünse bile kanıt, kapsam ve okur vaadi farklı olabilir.",
+      "items": [
+        {
+          "title": "Sağlık yazısı ≠ muayene",
+          "text": "Genel bilgi kişisel tanı ve tedavi yerine geçmez."
+        },
+        {
+          "title": "Sağlık yazısı ≠ mucize hikâye",
+          "text": "Tek kişinin iyileşmesi etkinlik kanıtı değildir."
+        },
+        {
+          "title": "Sağlık yazısı ≠ tek çalışma haberi",
+          "text": "Yeni bulguyu toplam kanıt ve sınırlılıkla birlikte verir."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Ortak araştırma ve doğrulama sistemi",
+      "body": "Kaynak planı, iddia–kanıt eşleştirme, taslak düzeni ve yayın öncesi doğrulamanın bütün Bilgilendirici eserlerde ortak olan adımları **[Bilgilendirici Yazarlık Eğitimleri](/yazarlar-icin/bilgilendirici)** sayfasında tek çatı altında anlatılır. Bu sayfa ise **Sağlık** alanına özgü kaynak sorunlarına, yöntemlere, risklere, örnek projeye ve uygulama kararlarına odaklanır."
+    },
+    {
+      "type": "text",
+      "heading": "Sağlık yazısının zanaatı: doğru cümleyi doğru büyüklükte kurmak",
+      "body": "Belirti listesiyle okuru teşhise yönlendirme, kişiye özel ilaç/tedavi değişikliği yaptırma ve acil durumda gecikmeye yol açacak güven verici dil kullanma. Bir kaynak yalnız olasılık gösteriyorsa cümleni kesin hükme büyütme; bir örnek yalnızca örnekse onu genelleme yapacak kanıt gibi kullanma. İyi bilgilendirici yazı, okuru etkileyen değil okurun tekrar kontrol edebileceği kadar açık metindir."
+    },
+    {
+      "type": "cards",
+      "heading": "Sağlık iddiasında kanıt düzeyini açıkça ayır",
+      "items": [
+        {
+          "title": "Kılavuz / derleme",
+          "text": "Geniş kanıtı ve uzman uzlaşısını gösterir; güncelliğini kontrol et."
+        },
+        {
+          "title": "Tek çalışma",
+          "text": "İlginç bulguyu yerleşik tedavi gerçeği gibi sunma."
+        },
+        {
+          "title": "Anekdot",
+          "text": "Kişisel iyileşme hikâyesi etkinlik kanıtı değildir."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Bilgilendirici sağlık yazısını kişisel tanı veya tedaviye dönüştürme",
+      "items": [
+        {
+          "title": "Belirti",
+          "text": "Benzer belirti birçok nedenden kaynaklanabilir; kesin tanı dili kullanma."
+        },
+        {
+          "title": "İlaç",
+          "text": "Doz, kesme veya değiştirme kararını kişiye özel tıbbi değerlendirme olmadan verme."
+        },
+        {
+          "title": "Acil durum",
+          "text": "Acil belirti veya ciddi riskte profesyonel/acil yardıma yönlendirme sınırını görünür tut."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Göreli risk ile mutlak riski birlikte düşün",
+      "items": [
+        {
+          "title": "Başlangıç riski",
+          "text": "Yüzde artışın hangi temel risk üzerinden hesaplandığını göster."
+        },
+        {
+          "title": "Mutlak fark",
+          "text": "Okurun gerçek büyüklüğü anlayabilmesi için mümkünse mutlak farkı ver."
+        },
+        {
+          "title": "Belirsizlik",
+          "text": "Güven aralığı ve çalışma sınırlılığını saklama."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Yalnız faydayı değil zarar ve yan etkiyi de anlat",
+      "items": [
+        {
+          "title": "Yan etki",
+          "text": "Müdahalenin olası zararlarını kanıt düzeyiyle birlikte ver."
+        },
+        {
+          "title": "Kimde farklı",
+          "text": "Yaş, gebelik, eşlik eden hastalık ve ilaç etkileşimi gibi bağlamların sonucu değiştirebileceğini belirt."
+        },
+        {
+          "title": "Alternatif",
+          "text": "Tek seçeneği kaçınılmaz çözüm gibi sunma."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Sağlık içeriğini güncel kılavuzla yeniden kontrol et",
+      "items": [
+        {
+          "title": "Kılavuz tarihi",
+          "text": "Önerinin hangi kurum ve hangi sürüme dayandığını kaydet."
+        },
+        {
+          "title": "Yayın tarihi",
+          "text": "Hızla değişen alanda eski derlemeyi güncel gerçek gibi bırakma."
+        },
+        {
+          "title": "Revizyon tarihi",
+          "text": "Metne düzenli yeniden kontrol takvimi koy."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Hastalık ve beden hakkında suçlayıcı dilden kaçın",
+      "items": [
+        {
+          "title": "Neden karmaşıklığı",
+          "text": "Sağlık sonucunu yalnız irade veya karakter kusuruna bağlama."
+        },
+        {
+          "title": "Beden dili",
+          "text": "Kilo, engellilik ve kronik hastalıkta aşağılayıcı veya utandırıcı çerçeve kurma."
+        },
+        {
+          "title": "Mahremiyet",
+          "text": "Hasta hikâyesinde onam ve tanınabilirlik riskini değerlendir."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — Tansiyon Ölçümü Neden Değişiyor?",
+      "body": "**Soru:** Evde ölçülen tansiyon neden aynı gün içinde farklı çıkabilir?\n\n**Kaynak:** Güncel hipertansiyon kılavuzları ve ölçüm tekniği önerileri.\n\n**Yapı:** Ölçüm koşulu → cihaz/manşet → dinlenme → tekrar ölçüm → kayıt → ne zaman profesyonel değerlendirme gerekir.\n\n**Sınır:** Metin bireysel tanı veya ilaç dozu değişikliği önermeyecek."
+    },
+    {
+      "type": "text",
+      "heading": "Örnek sağlık paragrafı: riskli sonucu büyütmeden yaz",
+      "body": "Tek bir yüksek tansiyon ölçümü tek başına hipertansiyon tanısı koydurmaz. Ölçüm öncesi dinlenme, manşet boyutu, konuşma, kafein ve tekrar ölçümlerin ortalaması sonucu etkileyebilir. Bununla birlikte çok yüksek değerler veya ciddi belirtiler varsa internet yazısına güvenmek yerine zamanında tıbbi değerlendirme gerekir."
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "Sağlık alanında güçlü açıklamanın, kaynak disiplininin ve okurla güven ilişkisinin nasıl kurulduğunu incele.",
+      "items": [
+        {
+          "title": "Atul Gawande",
+          "text": "Tıp, sistem ve insan deneyimini kanıt ve anlatıyla birleştirme biçimini incele."
+        },
+        {
+          "title": "Siddhartha Mukherjee",
+          "text": "Karmaşık tıp tarihini mekanizma, insan hikâyesi ve bilimsel belirsizlikle anlatma biçimine bak."
+        },
+        {
+          "title": "Ben Goldacre",
+          "text": "Sağlık iddialarında çalışma tasarımı, istatistik ve kötü kanıt kullanımını açıklama yaklaşımını incele."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Sağlık yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "Belirti listesi verebilir miyim?",
+          "answer": "Evet; bunun tanı koymadığını, belirtilerin birçok nedeni olabileceğini ve gerektiğinde profesyonel değerlendirme gerektiğini açık tut."
+        },
+        {
+          "question": "İlaç hakkında yazabilir miyim?",
+          "answer": "Genel bilgi verilebilir; kişiye özel doz, başlama, kesme veya değiştirme talimatı tıbbi değerlendirme sınırına girer."
+        },
+        {
+          "question": "Tek çalışma çok çarpıcıysa kullanabilir miyim?",
+          "answer": "Kullanabilirsin; tek çalışma olduğunu, tasarımını ve mevcut toplam kanıtla ilişkisini belirt."
+        },
+        {
+          "question": "Sağlık metni ne sıklıkla güncellenmeli?",
+          "answer": "Kılavuz ve kanıt değişebileceği için kritik içerikler düzenli ve kaynak güncellemelerinde yeniden kontrol edilmelidir."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Sorunun ve kaynak planın hazırsa sağlık taslağına başlayabilirsin.",
+      "text": "Araştırma dosyanı kur, ilk doğrulanmış bölümünü yaz ve sağlık eserini İlkOku Yazar Alanı'nda geliştirmeye başla.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rehber ve Kitapçıklar",
+      "publisher": "T.C. Sağlık Bakanlığı Sağlığın Geliştirilmesi Genel Müdürlüğü",
+      "url": "https://sggm.saglik.gov.tr/TR-55547/rehber-ve-kitapciklar.html",
+      "purpose": "Sağlık iletişimi ve sağlık okuryazarlığı içerikleri için güncel resmî rehberler."
+    },
+    {
+      "title": "Türkiye’nin Sağlık Okuryazarlığı Düzeyi",
+      "publisher": "T.C. Sağlık Bakanlığı Sağlığın Geliştirilmesi Genel Müdürlüğü",
+      "url": "https://sggm.saglik.gov.tr/TR-57003/turkiyenin-saglik-okuryazarligi-duzeyi-olculdu.html",
+      "purpose": "Türkiye bağlamındaki sağlık okuryazarlığı tanımı ve araştırma çerçevesi."
+    }
+  ],
+  "related": [
+    "psikoloji",
+    "spor",
+    "yemek-ve-gastronomi"
+  ]
+}

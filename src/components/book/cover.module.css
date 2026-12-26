@@ -1,0 +1,60 @@
+/* Kapak yüklenmemiş eserde başlıktan üretilen sade kapak; yüklenmişse yalnız çerçeve */
+.cover {
+  overflow: hidden;
+  aspect-ratio: 2 / 3;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.7rem;
+  border-radius: 12px;
+  color: #41318c;
+  background: linear-gradient(160deg, #e9e3fa, #cfc2f3);
+  font-family: var(--ilk-font-display);
+  text-align: left;
+}
+
+.cover:has(img) {
+  aspect-ratio: auto;
+  padding: 0;
+}
+
+.cover img {
+  width: 100%;
+  height: auto;
+}
+
+.cover small,
+.cover span {
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.cover strong {
+  overflow-wrap: anywhere;
+  font-size: clamp(1.9rem, 3vw, 2.7rem);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+}
+
+.cover[data-compact] {
+  justify-content: flex-end;
+  padding: 0.9rem;
+  border-radius: 8px;
+}
+
+.cover[data-compact]:has(img) {
+  padding: 0;
+}
+
+.cover[data-compact] strong {
+  font-size: 1.1rem;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.cover[data-compact] :is(small, span) {
+  display: none;
+}

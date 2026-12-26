@@ -1,0 +1,204 @@
+{
+  "seoTitle": "İş Dünyası Kitabı Nasıl Yazılır? | İlkOku",
+  "seoDescription": "Şirket vakalarından metriklere, insan yönetiminden uygulanabilir iş modellerine kadar adım adım iş dünyası yazarlığı eğitimi.",
+  "summary": "Başarı hikâyelerini reçeteye çevirmeden; metrik, bağlam, çalışan etkisi ve uygulanabilirlik üzerinden güvenilir bir iş kitabı kur.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "İş Dünyası yazısı, bilgi yığmak değil güvenilir bir açıklama yolu kurmaktır",
+      "body": "İş dünyası yazısı tek bir şirket başarısından evrensel yönetim kuralı çıkarmaz. Stratejiyi sektör, ölçek, dönem ve kaynak koşullarıyla birlikte inceler; finansal metrikleri tanımıyla verir ve çalışanları yalnız verimlilik girdisi olarak görmez."
+    },
+    {
+      "type": "cards",
+      "heading": "İş Dünyası yazısı için güçlü konu nereden gelir?",
+      "intro": "Başlangıç noktası geniş alan değil, açıklanabilir ve kaynaklanabilir bir okur sorusudur.",
+      "items": [
+        {
+          "title": "Karar problemi",
+          "text": "Büyüme, fiyatlama, ekip yapısı veya süreç tasarımı gibi tekrar eden yönetim kararını seç."
+        },
+        {
+          "title": "Karşıt vakalar",
+          "text": "Aynı stratejiyi uygulayıp farklı sonuç alan şirketleri karşılaştır."
+        },
+        {
+          "title": "Metrik yanılgısı",
+          "text": "Popüler bir iş metriğinin neyi sakladığını araştır."
+        },
+        {
+          "title": "Çalışan deneyimi",
+          "text": "Yönetim kararının çalışan, müşteri ve operasyon üzerindeki farklı etkilerini incele."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Konuyu iş dünyası yazısı çekirdeğine dönüştür",
+      "body": "Ham konu başlığıyla başlama. Önce okurun sorusunu, kapsamı, kullanılacak ana kaynak türlerini ve metnin sonunda verilecek cevabı tek sayfada yaz. Şirket ölçeği, sektör, ülke ve dönem farkını açık yaz; tek vakayı her işletmeye taşıma. Ardından iddia–kanıt eşleşmesini kur; kaynak bulamadığın güçlü cümleyi taslağın merkezine yerleştirme."
+    },
+    {
+      "type": "cards",
+      "heading": "İş Dünyası yazısını komşu metinlerden ayır",
+      "intro": "Biçim benzer görünse bile kanıt, kapsam ve okur vaadi farklı olabilir.",
+      "items": [
+        {
+          "title": "İş kitabı ≠ şirket reklamı",
+          "text": "Markanın kendi iddiasını bağımsız sonuç gibi sunmaz."
+        },
+        {
+          "title": "İş kitabı ≠ motivasyon konuşması",
+          "text": "Karar ve süreç için ölçülebilir mekanizma gerekir."
+        },
+        {
+          "title": "İş kitabı ≠ finans raporu",
+          "text": "Rakamı verir ama organizasyon ve insan davranışıyla birlikte açıklar."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Ortak araştırma ve doğrulama sistemi",
+      "body": "Kaynak planı, iddia–kanıt eşleştirme, taslak düzeni ve yayın öncesi doğrulamanın bütün Bilgilendirici eserlerde ortak olan adımları **[Bilgilendirici Yazarlık Eğitimleri](/yazarlar-icin/bilgilendirici)** sayfasında tek çatı altında anlatılır. Bu sayfa ise **İş Dünyası** alanına özgü kaynak sorunlarına, yöntemlere, risklere, örnek projeye ve uygulama kararlarına odaklanır."
+    },
+    {
+      "type": "text",
+      "heading": "İş Dünyası yazısının zanaatı: doğru cümleyi doğru büyüklükte kurmak",
+      "body": "Başarıyı tek lidere veya tek uygulamaya bağlayan kahraman anlatısını kanıt olmadan kurma. Bir kaynak yalnız olasılık gösteriyorsa cümleni kesin hükme büyütme; bir örnek yalnızca örnekse onu genelleme yapacak kanıt gibi kullanma. İyi bilgilendirici yazı, okuru etkileyen değil okurun tekrar kontrol edebileceği kadar açık metindir."
+    },
+    {
+      "type": "cards",
+      "heading": "Şirket hikâyesini iş kanıtı gibi kullanırken sınır koy",
+      "items": [
+        {
+          "title": "Seçilim yanlılığı",
+          "text": "Başarılı örnekleri görüp başarısız benzerleri unutma."
+        },
+        {
+          "title": "Bağlam",
+          "text": "Sektör, dönem, ölçek ve sermaye koşullarını belirt."
+        },
+        {
+          "title": "Nedensellik",
+          "text": "Sonucu tek bir yönetim uygulamasına bağlamadan alternatif nedenleri tartış."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "İş metriğini tanımıyla birlikte kullan",
+      "items": [
+        {
+          "title": "Tanım",
+          "text": "Büyüme, verimlilik veya kârlılık hangi formülle ölçülüyor?"
+        },
+        {
+          "title": "Dönem",
+          "text": "Aylık, yıllık ve kümülatif değerleri karıştırma."
+        },
+        {
+          "title": "Karşılaştırma",
+          "text": "Farklı şirket metriklerinin aynı muhasebe ve kapsam mantığına sahip olup olmadığını kontrol et."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "İnsan yönetimi yazısında çalışanı yalnız kaynak olarak görme",
+      "items": [
+        {
+          "title": "Mahremiyet",
+          "text": "Çalışan vakalarını anonimleştir ve gereksiz kişisel bilgiyi çıkar."
+        },
+        {
+          "title": "Güç ilişkisi",
+          "text": "Yönetici önerisinin çalışan üzerinde baskı yaratabileceğini hesaba kat."
+        },
+        {
+          "title": "Haklar",
+          "text": "Yönetim pratiğini hukuk ve temel çalışma haklarından bağımsız sunma."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "İş önerisini bağlama göre uygulanabilir hale getir",
+      "items": [
+        {
+          "title": "Ölçek",
+          "text": "Küçük işletme ile çok uluslu yapı için aynı reçeteyi verme."
+        },
+        {
+          "title": "Kaynak",
+          "text": "Önerinin zaman, bütçe ve insan kaynağı maliyetini belirt."
+        },
+        {
+          "title": "Başarı ölçütü",
+          "text": "Uygulamanın işe yarayıp yaramadığını hangi göstergeyle anlayacağını yaz."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — Toplantısız Çarşamba Gerçekten İşe Yarıyor mu?",
+      "body": "**Soru:** Orta ölçekli bir teknoloji şirketinde haftada bir toplantısız gün odak süresini artırıyor mu?\n\n**Veri:** Takvim kayıtları, teslim süresi, çalışan anketi ve ekip görüşmeleri.\n\n**Karşılaştırma:** Uygulama öncesi ve sonrası; ekip türlerine göre fark.\n\n**Sınır:** Üretkenlik yalnız toplantı sayısıyla ölçülmeyecek."
+    },
+    {
+      "type": "text",
+      "heading": "Örnek iş analizi paragrafı",
+      "body": "Toplantı sayısının yüzde 18 azalması tek başına üretkenlik artışı değildir. Yazılım ekibinde kesintisiz çalışma blokları uzarken satış ekibinde müşteri koordinasyonu başka günlere yığılmıştır. Uygulamanın etkisi, ‘daha az toplantı’ sloganından çok ekip görevine ve ölçülen sonuca bağlıdır."
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "İş Dünyası alanında güçlü açıklamanın, kaynak disiplininin ve okurla güven ilişkisinin nasıl kurulduğunu incele.",
+      "items": [
+        {
+          "title": "Peter Drucker",
+          "text": "Yönetim sorularını kurum amacı, sorumluluk ve ölçüm üzerinden kurma biçimini incele."
+        },
+        {
+          "title": "Clayton Christensen",
+          "text": "Şirket vakalarını mekanizma ve koşullarla açıklama yaklaşımını incele."
+        },
+        {
+          "title": "Amy Edmondson",
+          "text": "Ekip öğrenmesi ve psikolojik güvenlik araştırmalarını yönetim diline dönüştürme biçimine bak."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "İş Dünyası yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "Şirket isimlerini kullanabilir miyim?",
+          "answer": "Kamuya açık ve doğrulanabilir bilgilerle evet; içeriden özel bilgi kullanıyorsan izin, gizlilik ve doğruluk sınırını düşün."
+        },
+        {
+          "question": "Tek vaka kitap için yeterli mi?",
+          "answer": "Vaka derin olabilir; evrensel kural kuracaksan karşılaştırma ve daha geniş kanıt gerekir."
+        },
+        {
+          "question": "Metrikleri nasıl karşılaştırmalıyım?",
+          "answer": "Tanım, dönem ve hesaplama yöntemi aynı değilse doğrudan karşılaştırma yapma."
+        },
+        {
+          "question": "Yönetim önerisi vermek için araştırma şart mı?",
+          "answer": "Güçlü etki iddiasında araştırma veya sağlam vaka kanıtı gerekir; deneyimi deneyim olarak etiketleyebilirsin."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Sorunun ve kaynak planın hazırsa iş dünyası taslağına başlayabilirsin.",
+      "text": "Araştırma dosyanı kur, ilk doğrulanmış bölümünü yaz ve iş dünyası eserini İlkOku Yazar Alanı'nda geliştirmeye başla.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "related": [
+    "girisimcilik",
+    "finans",
+    "ekonomi"
+  ]
+}

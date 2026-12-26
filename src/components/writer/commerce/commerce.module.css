@@ -1,0 +1,573 @@
+/* Satış & Erişim, Gelirler ve Ödemelerim sayfalarının ortak parçaları */
+.hero {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 1.25rem 2rem;
+}
+
+.hero > div:first-child {
+  max-width: 44rem;
+}
+
+.hero h1 {
+  margin-block: 0.4rem;
+  font-size: var(--hero-size, clamp(1.6rem, 3vw, 2.1rem));
+  font-weight: var(--title-weight, 500);
+  letter-spacing: var(--title-spacing, -0.02em);
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.hero p:last-child,
+.panel p:not([class]),
+.empty {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.5rem;
+  font-size: var(--size-note, 0.8125rem);
+  font-weight: 650;
+}
+
+.hero > .links {
+  max-width: 24rem;
+  flex-shrink: 0;
+  justify-content: flex-end;
+}
+
+.links a:not([class]) {
+  padding-block: 0.4rem;
+  color: var(--gold);
+}
+
+.links a:not([class]):hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.badge {
+  flex: none;
+  padding: 0.35rem 0.7rem;
+  border: 1px solid var(--edge-strong);
+  border-radius: 999px;
+  color: var(--mark, var(--gold));
+  background: var(--gold-soft);
+  font-size: var(--size-small, 0.75rem);
+  font-weight: 700;
+}
+
+/* Yazardan bir şey bekleyen not: sayfanın üstünde, solunda çizgi */
+.notice {
+  padding-left: 1rem;
+  border-left: 3px solid var(--gold);
+  line-height: 1.65;
+}
+
+/* Yalnız bilgi veren not: sayfanın altında, sessiz */
+.note {
+  max-width: 62rem;
+  color: var(--muted);
+  font-size: var(--size-tiny, 0.8125rem);
+  line-height: 1.65;
+}
+
+.notes {
+  display: grid;
+  gap: 0.75rem;
+}
+
+:is(.notice, .note) a {
+  color: var(--gold-bright);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.done {
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--success-line, rgba(74, 222, 128, 0.35));
+  border-radius: 12px;
+  background: var(--success-surface, color-mix(in srgb, #4ade80 11%, var(--card)));
+  line-height: 1.65;
+}
+
+.panel {
+  min-width: 0;
+  display: grid;
+  gap: 1.1rem;
+}
+
+.panel > header,
+.step > summary {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.panel > header > div {
+  max-width: 46rem;
+}
+
+.panel h2,
+.step h2 {
+  margin-block: 0.35rem 0.2rem;
+  font-size: var(--section-size, 1.25rem);
+  font-weight: var(--title-weight, 500);
+  overflow-wrap: anywhere;
+}
+
+/* Hesap alanı solda, sonuçlar sağda */
+.pair {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr));
+  align-items: start;
+  gap: 2.25rem 3.5rem;
+}
+
+.results {
+  display: grid;
+  gap: 2.25rem;
+}
+
+.empty {
+  padding-block: 1.25rem;
+  border-top: 1px solid var(--edge);
+}
+
+/* Satış adımları: sıradaki eksik adım açık, bitenler kapalı durur */
+.steps {
+  border-bottom: 1px solid var(--edge);
+}
+
+.step {
+  border-top: 1px solid var(--edge);
+}
+
+.step > summary {
+  align-items: center;
+  padding-block: 1.25rem;
+  list-style: none;
+  cursor: pointer;
+}
+
+.step > summary::-webkit-details-marker {
+  display: none;
+}
+
+.step h2 {
+  flex: 1;
+  min-width: 0;
+}
+
+.step h2 > span {
+  display: block;
+  letter-spacing: normal;
+}
+
+.step > summary::after {
+  width: 0.5rem;
+  height: 0.5rem;
+  flex: none;
+  margin-right: 0.35rem;
+  border: solid var(--muted);
+  border-width: 0 1.5px 1.5px 0;
+  content: "";
+  transform: translateY(-2px) rotate(45deg);
+}
+
+.step[open] > summary::after {
+  transform: translateY(2px) rotate(225deg);
+}
+
+.step > .panel {
+  padding-bottom: 2rem;
+}
+
+/* Ad ve değer satırları: geniş ekranda en çok altı, telefonda iki sütun */
+.facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(max(8.5rem, (100% - 7.5rem) / 6), 1fr));
+  gap: 1rem 1.5rem;
+}
+
+.facts > div {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.25rem;
+}
+
+.facts dt {
+  color: var(--muted);
+  font-size: var(--size-tiny, 0.75rem);
+  line-height: 1.45;
+}
+
+.facts dd {
+  font-size: var(--size-small, 0.875rem);
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+/* Hesap dökümü: adı solda, tutarı sağda */
+.sums > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding-block: 0.55rem;
+  border-top: 1px solid var(--edge-soft);
+}
+
+.sums dt {
+  color: var(--muted);
+  font-size: var(--size-small, 0.875rem);
+}
+
+.sums dd {
+  flex: none;
+  font-weight: 700;
+}
+
+/* Para durumu: solda büyük tutar, sağda paranın aşamaları */
+.money {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr);
+  align-items: center;
+  gap: 2.5rem;
+  padding-block: 1.75rem;
+  border-block: 1px solid var(--edge);
+}
+
+.money dl {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 2.25rem;
+}
+
+.money dl + dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
+  column-gap: 1.25rem;
+  padding-left: 2.5rem;
+  border-left: 1px solid var(--edge);
+}
+
+.money dt {
+  color: var(--muted);
+  font-size: var(--size-small, 0.875rem);
+}
+
+.money dd {
+  font-size: 1.4rem;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.money .major {
+  flex-basis: 100%;
+}
+
+.money .major dd {
+  font-size: clamp(2.2rem, 4vw, 3rem);
+  letter-spacing: var(--title-spacing, -0.02em);
+  line-height: 1.15;
+}
+
+.money .minor dd {
+  font-size: 1.1rem;
+}
+
+/* Satış & Erişim: her eser bir satır */
+.work {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.75rem 2rem;
+  padding-block: 1.35rem;
+  border-top: 1px solid var(--edge);
+}
+
+.work h2 {
+  font-size: var(--section-size, 1.1rem);
+  font-weight: var(--title-weight, 500);
+  overflow-wrap: anywhere;
+}
+
+.work h2 + p {
+  color: var(--muted);
+  font-size: var(--size-note, 0.8125rem);
+  line-height: 1.6;
+}
+
+/* Kayıt satırları: kupon, eser geliri, sipariş, ödeme */
+.record {
+  min-width: 0;
+  display: grid;
+  gap: 0.9rem;
+  padding-block: 1.25rem;
+  border-top: 1px solid var(--edge);
+}
+
+.record > header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+}
+
+.record > header > div {
+  flex: 1 1 12rem;
+}
+
+.record :is(h2, h3) {
+  font-size: var(--section-size, 1.1rem);
+  font-weight: var(--title-weight, 500);
+  overflow-wrap: anywhere;
+}
+
+.record small {
+  color: var(--muted);
+  font-size: var(--size-small, 0.75rem);
+}
+
+.record > header > strong {
+  font-size: 1.15rem;
+}
+
+/* Formlar */
+.panel form {
+  gap: 1rem;
+}
+
+.panel form > button {
+  min-height: 2.75rem;
+  padding-block: 0.5rem;
+  justify-self: start;
+  margin: 0;
+}
+
+.panel form > section {
+  display: grid;
+  gap: 1rem;
+}
+
+.fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  align-items: start;
+  gap: 1rem;
+}
+
+.fields label,
+.priceField {
+  display: grid;
+  gap: 0.45rem;
+  font-size: var(--size-note, 0.8125rem);
+  font-weight: 650;
+}
+
+.fields :is(input, select, textarea),
+.priceField input {
+  width: 100%;
+  min-height: 2.9rem;
+  padding: 0.6rem 0.85rem;
+  border: 1px solid var(--field-line, var(--line-strong));
+  border-radius: 10px;
+  color: var(--text);
+  background-color: var(--surface);
+  font-size: var(--size-text, 0.9375rem);
+  font-weight: 400;
+}
+
+.fields :is(input, select, textarea):focus-visible,
+.priceField input:focus-visible {
+  border-color: var(--gold);
+  outline: 2px solid var(--focus, rgba(212, 175, 55, 0.35));
+}
+
+.fields > button {
+  justify-self: start;
+  align-self: end;
+}
+
+.fields small {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.fields input:read-only {
+  color: var(--muted);
+}
+
+.wide {
+  grid-column: 1 / -1;
+}
+
+.chapters li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-block: 0.9rem;
+}
+
+.chapters li + li {
+  border-top: 1px solid var(--edge-soft);
+}
+
+.chapters li > div:first-child {
+  min-width: 0;
+  display: grid;
+  gap: 0.25rem;
+  overflow-wrap: anywhere;
+}
+
+.chapters small,
+.option small {
+  color: var(--muted);
+}
+
+.chapters li > div:last-child {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.chapters label,
+.option {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2.6rem;
+  padding-inline: 0.75rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 10px;
+  background: var(--surface);
+  cursor: pointer;
+}
+
+.chapters label:has(:checked),
+.option:has(:checked) {
+  border-color: var(--edge-strong);
+  background: color-mix(in srgb, var(--gold) 9%, var(--card));
+}
+
+.panel :is(input[type="radio"], input[type="checkbox"]) {
+  width: 1.1rem;
+  height: 1.1rem;
+  flex: none;
+  accent-color: var(--gold);
+}
+
+.options {
+  display: grid;
+  gap: 0.6rem;
+}
+
+.options legend {
+  margin-bottom: 0.75rem;
+  font-weight: 650;
+}
+
+.option {
+  align-items: start;
+  padding: 0.9rem;
+}
+
+.option > span {
+  display: grid;
+  gap: 0.35rem;
+}
+
+/* Belge seçimi yalnız ücretli satışta görünür. */
+form:not(:has([name="model"][value="paid"]:checked)) > .saleDocument {
+  display: none;
+}
+
+.saleDocument legend {
+  margin-bottom: 0;
+}
+
+.priceField {
+  max-width: 14rem;
+  margin-top: 0.4rem;
+}
+
+.confirm {
+  display: flex;
+  gap: 0.65rem;
+  line-height: 1.55;
+  cursor: pointer;
+}
+
+.stamps {
+  color: var(--muted);
+  font-size: var(--size-note, 0.8125rem);
+  line-height: 1.7;
+}
+
+.stamps strong {
+  color: var(--text);
+}
+
+.document {
+  max-height: 26rem;
+  overflow: auto;
+  padding: 1.1rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  background: var(--surface);
+  line-height: 1.75;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.details summary {
+  color: var(--gold);
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.details[open] summary {
+  margin-bottom: 0.75rem;
+}
+
+@media (max-width: 48rem) {
+  .hero {
+    flex-direction: column;
+  }
+
+  .hero > .links {
+    justify-content: flex-start;
+  }
+
+  .facts,
+  .money dl + dl {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .money {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+
+  .money dl + dl {
+    padding-top: 1.5rem;
+    padding-left: 0;
+    border-top: 1px solid var(--edge);
+    border-left: 0;
+  }
+
+  .work {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

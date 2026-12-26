@@ -1,0 +1,478 @@
+{
+  "seoTitle": "Eğitici Çocuk Kitabı Nasıl Yazılır? | İlkOku",
+  "seoDescription": "Öğrenme hedefinden kavram sıralamasına, yaşa uygun açıklamadan doğruluk, etkinlik güvenliği ve görsel öğretime kadar adım adım eğitici çocuk kitabı eğitimi.",
+  "summary": "Dersi kitaba gizlemek yerine öğrenme yolunu tasarla; tek bir hedefi doğru bilgi, somut örnek, görsel açıklama ve güvenli uygulamayla çocuğun kendi keşfine dönüştür.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Eğitici çocuk kitabı bilgi yığını değil öğrenme deneyimidir",
+      "body": "Amaç çocuğa mümkün olan en çok bilgiyi vermek değildir. Kitap tek bir öğrenme hedefini seçer, ön bilgiyi hesaba katar, kavramları doğru sırayla açar ve çocuğun öğrendiğini yeni örneğe taşımasına yardım eder. Anlaşılır olmak doğruluktan vazgeçmek değildir."
+    },
+    {
+      "type": "cards",
+      "heading": "Kitap fikrini öğrenme ihtiyacından çıkar",
+      "intro": "Önce konu başlığı değil, çocuğun kitap sonunda yapabileceği veya anlayabileceği şeyi yaz.",
+      "items": [
+        {
+          "title": "Neden sorusu",
+          "text": "Yağmur neden yağar, köprü nasıl ayakta durur, arılar neden önemlidir gibi gözlenebilir soru seç."
+        },
+        {
+          "title": "Gündelik sistem",
+          "text": "Su, elektrik, çöp, ulaşım veya para gibi çocuğun çevresindeki sistemi aç."
+        },
+        {
+          "title": "Beceri",
+          "text": "Harita okumak, duygu adlandırmak veya güvenli internet davranışı gibi uygulanabilir hedef seç."
+        },
+        {
+          "title": "Yanlış kavrayış",
+          "text": "Çocukların sık yaptığı bir yanlış anlamayı araştırıp kitap motoruna dönüştür."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Konuyu ölçülebilir öğrenme hedefine dönüştür",
+      "body": "‘Su döngüsü kitabı’ yalnız konudur. ‘Okur kitap sonunda yağmur suyunun şehirde izlediği üç ana yolu açıklayabilecek ve bir yüzeyin suyu emip emmediğini gözlemle ayırt edebilecek’ ifadesi öğretim hedefidir. Bölüm ve görsel kararları bu hedeften çıkar."
+    },
+    {
+      "type": "cards",
+      "heading": "Eğitici çocuk kitabını ders notundan ayır",
+      "intro": "Doğru bilgi tek başına iyi çocuk kitabı değildir.",
+      "items": [
+        {
+          "title": "Eğitici kitap ≠ ders kitabı özeti",
+          "text": "Tek hedefe odaklanıp keşif, örnek ve soru ile öğrenme yolu kurar."
+        },
+        {
+          "title": "Eğitici kitap ≠ çocuk hikâyesine bilgi eklemek",
+          "text": "Kurgu kullanılsa bile bilgi ile olay birbirini gerçekten desteklemelidir."
+        },
+        {
+          "title": "Eğitici kitap ≠ basitleştirilmiş yetişkin makalesi",
+          "text": "Kavram sırası ve örnekler çocuk okurun ön bilgisine göre yeniden tasarlanır."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Eğitici çocuk kitabını 9 aşamada kur",
+      "intro": "Önce öğrenme hedefi ve doğruluk sistemi, sonra sayfa akışı.",
+      "items": [
+        {
+          "title": "1 · Hedef okur",
+          "text": "Yaş, okuma bağlamı ve ön bilgiyi tanımla."
+        },
+        {
+          "title": "2 · Öğrenme hedefi",
+          "text": "Kitap sonunda okurun ne anlayacağını veya yapacağını yaz."
+        },
+        {
+          "title": "3 · Kaynak havuzu",
+          "text": "Güvenilir ve güncel temel kaynakları topla."
+        },
+        {
+          "title": "4 · Kavram haritası",
+          "text": "Önce bilinmesi gereken ile sonra gelecek bilgiyi sırala."
+        },
+        {
+          "title": "5 · Somut örnek",
+          "text": "Her soyut kavrama gözlenebilir karşılık bul."
+        },
+        {
+          "title": "6 · Görsel plan",
+          "text": "Hangi bilginin metin, hangi bilginin çizim veya diyagramla daha iyi anlatılacağını seç."
+        },
+        {
+          "title": "7 · Etkinlik",
+          "text": "Varsa güvenli ve gerçekten hedefi pekiştiren uygulama tasarla."
+        },
+        {
+          "title": "8 · Çocuk okur testi",
+          "text": "Nerede anlam kaybı ve yanlış kavrayış oluştuğunu gözle."
+        },
+        {
+          "title": "9 · Uzman / doğruluk turu",
+          "text": "Bilgi, güvenlik ve güncelliği son kez doğrula."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Öğrenmeyi bilinenden yeni kavrama doğru basamaklandır",
+      "intro": "Sayfa sırası yalnız estetik değil bilişsel karardır.",
+      "items": [
+        {
+          "title": "Merak sorusu",
+          "text": "Çocuğun günlük deneyiminden giriş yap."
+        },
+        {
+          "title": "Ön bilgi",
+          "text": "Zaten bildiği şeyi hatırlat."
+        },
+        {
+          "title": "Yeni kavram",
+          "text": "Tek ana fikri açıkla."
+        },
+        {
+          "title": "Somut örnek",
+          "text": "Kavramı günlük olayla göster."
+        },
+        {
+          "title": "Karşı örnek",
+          "text": "Sınırı ve yanlış anlamayı görünür kıl."
+        },
+        {
+          "title": "Uygulama",
+          "text": "Çocuk kavramı kendi gözleminde kullansın."
+        },
+        {
+          "title": "Transfer",
+          "text": "Aynı fikri yeni duruma taşımasını iste."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Eğitici çocuk kitabının anatomisi: hedef, doğruluk, somutlama ve transfer",
+      "body": "- **Hedef okur:** Yaş ve ön bilgi.\n- **Öğrenme hedefi:** Kitap sonunda beklenen anlayış/beceri.\n- **Kaynak:** Doğrulanmış bilgi tabanı.\n- **Kavram sırası:** Önkoşul ve yeni bilgi ilişkisi.\n- **Somut örnek:** Soyut fikrin gözlenebilir karşılığı.\n- **Görsel:** Dekor değil bilgi taşıyıcısı.\n- **Etkinlik:** Güvenli uygulama.\n- **Transfer:** Öğrenileni yeni örnekte kullanma."
+    },
+    {
+      "type": "cards",
+      "heading": "Eğitici kitap için beş üretim dosyası tut",
+      "intro": "Bilginin doğruluğu ile anlatım sadeliğini ayrı ayrı izlemek gerekir.",
+      "items": [
+        {
+          "title": "Kaynak defteri",
+          "text": "Her temel iddianın güvenilir kaynağını ve tarihini kaydet."
+        },
+        {
+          "title": "Kavram haritası",
+          "text": "Hangi kavramın hangisine bağlı olduğunu çiz."
+        },
+        {
+          "title": "Yanlış anlama listesi",
+          "text": "Çocukların sık karıştırdığı noktaları araştır."
+        },
+        {
+          "title": "Görsel brief",
+          "text": "Her çizimin ne öğreteceğini tek cümlede belirt."
+        },
+        {
+          "title": "Test notu",
+          "text": "Çocuk okurun sorularını ve yanlış çıkarımlarını kaydet."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Metni kaynak ve sayfa işleviyle birlikte yönet",
+      "intro": "Her sayfanın yalnız ne söylediğini değil ne öğrettiğini de yaz.",
+      "items": [
+        {
+          "title": "Sayfa amacı",
+          "text": "Her çift sayfanın tek öğrenme işlevini belirle."
+        },
+        {
+          "title": "Kaynak kodu",
+          "text": "İddiaları kaynak notuyla eşleştir."
+        },
+        {
+          "title": "Görsel görevi",
+          "text": "Çizimin dekor, örnek, karşılaştırma veya süreç açıklaması olduğunu işaretle."
+        },
+        {
+          "title": "Revizyon tarihi",
+          "text": "Hızla değişen bilim/teknoloji bilgisinde güncelleme ihtiyacını kaydet."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Eğitici çocuk kitabının asıl zanaatı: basitleştirirken yanlışlaştırmamak",
+      "body": "‘Çocuk anlamaz’ diye önemli koşulları silmek kavram yanılgısı yaratabilir. Önce bilimsel veya olgusal çekirdeği doğru anla; sonra ayrıntı düzeyini azalt, somut örnek ver ve gerekirse ‘şimdilik böyle düşünebilirsin’ gibi aşamalı açıklama kullan."
+    },
+    {
+      "type": "steps",
+      "heading": "Konuyu öğrenme hedefine dönüştür",
+      "items": [
+        {
+          "title": "Fiil",
+          "text": "‘Öğrensin’ yerine açıklayabilsin, ayırt edebilsin, sıralayabilsin gibi gözlenebilir fiil seç."
+        },
+        {
+          "title": "Koşul",
+          "text": "Hangi örnek veya araçla yapacağını belirt."
+        },
+        {
+          "title": "Sınır",
+          "text": "Tek kitapta kaç hedefin gerçekçi olduğunu sınırla."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Bilgiyi mantıksal önkoşullara göre sırala",
+      "items": [
+        {
+          "title": "Ön bilgi",
+          "text": "Yeni kavram için önce hangi fikir bilinmeli?"
+        },
+        {
+          "title": "Tek yeni yük",
+          "text": "Bir sayfada çok sayıda yeni terim açma."
+        },
+        {
+          "title": "Geri çağırma",
+          "text": "Önceki kavramı yeni örnekte tekrar kullandır."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Çocuk metninde kaynak disiplini yetişkin metninden daha az önemli değildir",
+      "items": [
+        {
+          "title": "Birincil / güvenilir kaynak",
+          "text": "Sağlık, bilim ve güvenlik bilgisini blog zincirinden değil güvenilir kurumlardan doğrula."
+        },
+        {
+          "title": "Tarih",
+          "text": "Değişebilen bilgide kaynak ve revizyon tarihini kaydet."
+        },
+        {
+          "title": "Belirsizlik",
+          "text": "Bilimsel tartışmayı kesin gerçek diye kapatma."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Okurun çalışma belleğini gereksiz yükleme",
+      "items": [
+        {
+          "title": "Terim sayısı",
+          "text": "Yeni kavramları parçalara böl."
+        },
+        {
+          "title": "Cümle",
+          "text": "Uzun tanımı örnek ve görselle paylaş."
+        },
+        {
+          "title": "Dekor",
+          "text": "Öğretici diyagramın yanına dikkat dağıtan gereksiz görsel kalabalık ekleme."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Etkinlik ve deneyde güvenlik tasarımın parçasıdır",
+      "items": [
+        {
+          "title": "Risk",
+          "text": "Isı, kesici araç, kimyasal, elektrik, alerjen veya dış mekân riski var mı kontrol et."
+        },
+        {
+          "title": "Yetişkin desteği",
+          "text": "Gerekli yerde açıkça yetişkin eşliği belirt."
+        },
+        {
+          "title": "Alternatif",
+          "text": "Ekipman veya erişim sorunu olan çocuk için daha güvenli eşdeğer yol düşün."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Görseli süs değil öğretim aracı olarak briefle",
+      "items": [
+        {
+          "title": "Süreç",
+          "text": "Zaman sırasını ok ve aşamalarla göstermek metinden daha iyi olabilir."
+        },
+        {
+          "title": "Ölçek",
+          "text": "Mikro/makro farkında ölçek ve oran yanılsamasını açıklığa kavuştur."
+        },
+        {
+          "title": "Etiket",
+          "text": "Görseldeki her etiket gerçekten gerekli ve okunabilir olsun."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Ezberi değil transferi kontrol et",
+      "items": [
+        {
+          "title": "Aynı örnek",
+          "text": "Çocuk anlatılan örneği tekrar edebiliyor mu?"
+        },
+        {
+          "title": "Yeni örnek",
+          "text": "Kavramı farklı durumda tanıyabiliyor mu?"
+        },
+        {
+          "title": "Kendi sorusu",
+          "text": "Öğrendiği fikirle yeni bir soru üretebiliyor mu?"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "İlk taslakta önce öğrenme yolunu tamamla",
+      "intro": "Bilgiyi süslemekten önce kavram sırasının çalıştığını gör.",
+      "items": [
+        {
+          "title": "Hedefi görünür tut",
+          "text": "Her bölümün öğrenme hedefine hizmet edip etmediğini işaretle."
+        },
+        {
+          "title": "Kaynağı erteleme",
+          "text": "Doğrulayamadığın bilgiyi ‘sonra bakarım’ diye kesin cümleyle bırakma."
+        },
+        {
+          "title": "Somut örnek ekle",
+          "text": "Her soyut açıklamadan sonra gözlenebilir örnek ara."
+        },
+        {
+          "title": "Etkinliği test et",
+          "text": "Gerçekte uygulanmamış etkinliği doğrudan yayıma bırakma."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Eğitici kitabı dört ayrı gözle revize et",
+      "intro": "Doğru, anlaşılır, güvenli ve ilgi çekici olma hedeflerini ayrı kontrol et.",
+      "items": [
+        {
+          "title": "Uzman testi",
+          "text": "Bilgi doğru ve güncel mi?"
+        },
+        {
+          "title": "Çocuk testi",
+          "text": "Okur nerede yanlış anlıyor veya kopuyor?"
+        },
+        {
+          "title": "Görsel testi",
+          "text": "Çizim gerçekten açıklıyor mu, yalnız dekor mu?"
+        },
+        {
+          "title": "Güvenlik testi",
+          "text": "Etkinlik ve öneriler yaşa uygun ve güvenli mi?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — Bir Damlanın Şehir Yolculuğu",
+      "body": "**Hedef okur:** 9–11 yaş, bağımsız okuma.\n\n**Öğrenme hedefi:** Okur, yağmur suyunun şehirde toprağa emilme, yüzey akışı ve drenaj yolunu ayırt edebilecek.\n\n**Merak sorusu:** Aynı yağmur neden parkta kayboluyor ama asfaltta birikiyor?\n\n**Görsel plan:** İki kesit çizimi — park zemini ve asfalt sokak.\n\n**Etkinlik:** Yetişkin eşliğinde iki farklı yüzeye az miktarda su damlatıp emilimi gözleme.\n\n**Transfer:** Okur kendi sokağında suyun nereye gittiğini haritada işaretleyecek."
+    },
+    {
+      "type": "text",
+      "heading": "Örnek eğitici paragraf: basitleştir ama yanlışlaştırma",
+      "body": "Yağmur suyu her yüzeyde aynı davranmaz. Toprakta küçük boşluklardan aşağı süzülebilir; asfalt gibi geçirimsiz yüzeylerde ise çoğunlukla yüzeyde ilerler. Bu yüzden aynı yağmur parkta hızla kaybolurken sokakta su birikintisi oluşturabilir."
+    },
+    {
+      "type": "steps",
+      "heading": "Yayın öncesi doğruluk ve öğrenme kontrolü yap",
+      "intro": "Çocuk kitabında yanlış bilgi yalnız editoryal değil öğrenme sorunudur.",
+      "items": [
+        {
+          "title": "Hedef",
+          "text": "Kitap sonunda beklenen öğrenme açık mı?"
+        },
+        {
+          "title": "Kaynak",
+          "text": "Temel iddialar güncel ve güvenilir kaynağa bağlı mı?"
+        },
+        {
+          "title": "Çocuk testi",
+          "text": "Gerçek okurda yanlış anlama noktaları gözlendi mi?"
+        },
+        {
+          "title": "Güvenlik",
+          "text": "Etkinlik ve öneriler risk açısından kontrol edildi mi?"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Bu eğitimden beş somut çıktı ile çık",
+      "intro": "Konuyu doğrudan üretilebilir öğrenme tasarımına dönüştür.",
+      "items": [
+        {
+          "title": "1 öğrenme hedefi",
+          "text": "Ölçülebilir fiille yaz."
+        },
+        {
+          "title": "1 kavram haritası",
+          "text": "Ön bilgi ve yeni kavram sırasını göster."
+        },
+        {
+          "title": "1 kaynak listesi",
+          "text": "Temel iddiaları güvenilir kaynaklarla eşleştir."
+        },
+        {
+          "title": "1 görsel brief",
+          "text": "En az üç görselin ne öğreteceğini yaz."
+        },
+        {
+          "title": "1 örnek çift sayfa",
+          "text": "Merak sorusu, açıklama ve uygulamayı tek akışta kur."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "Bilgiyi çocuk için erişilebilir hale getirirken doğruluk ve görsel düşünmeyi koruyan eserleri incele.",
+      "items": [
+        {
+          "title": "David Macaulay",
+          "text": "Karmaşık sistemleri kesit, süreç ve görsel açıklamayla anlaşılır kılma biçimini incele."
+        },
+        {
+          "title": "Gail Gibbons",
+          "text": "Çocuk kurgu dışı kitaplarında kavram sıralaması, açıklık ve görsel destek kullanımını incele."
+        },
+        {
+          "title": "DK editoryal yaklaşımı",
+          "text": "Bilgiyi görsel hiyerarşi, kısa açıklama ve referans yapısıyla katmanlama biçimini eleştirel incele."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Eğitici Çocuk Kitabı yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "Eğitici kitapta hikâye kullanmalı mıyım?",
+          "answer": "Şart değil. Hikâye kullanıyorsan öğrenme hedefini gerçekten desteklemeli; bilgiyi yalnız dekor olarak taşımamalıdır."
+        },
+        {
+          "question": "Bilgiyi ne kadar basitleştirebilirim?",
+          "answer": "Ayrıntı düzeyini azaltabilirsin ama nedensellik veya temel doğruluğu bozacak kadar değil. Gerekirse aşamalı açıklama kullan."
+        },
+        {
+          "question": "Kaynakça çocuk kitabında gerekli mi?",
+          "answer": "Okura nasıl sunulacağı değişebilir; fakat yazar/editör üretim dosyasında temel iddiaların kaynak izi mutlaka tutulmalıdır."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "İlk eğitici kitabının öğrenme hedefini kur",
+      "text": "Hedef okurun, öğrenme hedefin ve kavram haritan hazırsa İlkOku Yazar Alanı'nda kitabının taslağını oluşturmaya başla.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "related": [
+    "fabl",
+    "cocuk-hikayesi",
+    "masal"
+  ]
+}

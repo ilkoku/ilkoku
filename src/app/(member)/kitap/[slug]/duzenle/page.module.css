@@ -1,0 +1,165 @@
+.hero {
+  display: grid;
+  grid-template-columns: 13rem minmax(0, 1fr);
+  gap: 2.5rem;
+}
+
+.hero > div:first-child {
+  display: grid;
+  align-content: start;
+  gap: 1rem;
+}
+
+.hero h1 {
+  margin-block: 0.5rem;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: var(--title-weight, 500);
+  letter-spacing: var(--title-spacing, -0.035em);
+  line-height: 1.1;
+  overflow-wrap: anywhere;
+}
+
+.hero h1 + p {
+  color: var(--muted);
+}
+
+.hero dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr));
+  gap: 1.1rem;
+  margin-block: 1.75rem;
+}
+
+.hero dt {
+  color: var(--muted);
+  font-size: var(--size-tiny, 0.75rem);
+}
+
+.hero dd {
+  margin-top: 0.25rem;
+  font-weight: 600;
+}
+
+/* Solda form, sağda kitap yapısı */
+.columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 2.25rem 3.5rem;
+  padding-top: 2.25rem;
+  border-top: 1px solid var(--edge);
+}
+
+.details {
+  --field: var(--surface);
+  --accent: var(--gold);
+  --accent-soft: var(--focus, rgba(212, 175, 55, 0.25));
+  --danger: var(--error, #fca5a5);
+}
+
+.columns h2 {
+  margin-block: 0.35rem 1.25rem;
+  font-size: 1.6rem;
+  font-weight: var(--title-weight, 500);
+}
+
+.columns h2 + p {
+  margin-top: -0.6rem;
+  color: var(--muted);
+  font-size: var(--size-text, 0.875rem);
+  line-height: 1.6;
+}
+
+.outline {
+  margin-top: 1.25rem;
+}
+
+.outline a {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.9rem;
+  padding-block: 0.8rem;
+  border-top: 1px solid var(--edge);
+}
+
+.outline a:hover {
+  background: var(--hover, rgba(255, 255, 255, 0.06));
+}
+
+.outline a > span:first-child {
+  min-width: 1.5rem;
+  color: var(--muted);
+  font-size: var(--size-note, 0.8125rem);
+}
+
+.outline strong {
+  display: block;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.outline small {
+  color: var(--muted);
+  font-size: var(--size-tiny, 0.72rem);
+}
+
+/* Pasife alma ve arşivleme, sayfanın en sonunda */
+.closing {
+  display: grid;
+  gap: 0.5rem;
+  padding-top: 1.75rem;
+  border-top: 1px solid var(--edge);
+}
+
+.closing h2 {
+  font-size: 1.15rem;
+  font-weight: var(--title-weight, 500);
+}
+
+.closing > p {
+  max-width: 46rem;
+  color: var(--muted);
+  font-size: var(--size-text, 0.875rem);
+  line-height: 1.6;
+}
+
+.closing > div {
+  align-items: center;
+  margin-top: 0.75rem;
+}
+
+@media (max-width: 75rem) {
+  .columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 48rem) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+
+  .hero > div:first-child > span {
+    max-width: 11rem;
+  }
+
+  /* Form hemen altta görünsün diye bilgiler alt alta değil, akan satırlarda durur. */
+  .hero dl {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem 1.5rem;
+    margin-block: 1.25rem;
+  }
+
+  .hero dl > div {
+    display: flex;
+    align-items: baseline;
+    gap: 0.4rem;
+  }
+
+  .hero dd {
+    margin-top: 0;
+  }
+}

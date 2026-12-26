@@ -1,0 +1,445 @@
+{
+  "seoTitle": "Öykü Nasıl Yazılır? | İlkOku",
+  "seoDescription": "Öykü fikrinden karaktere, kısa form yapısından sahne ekonomisine, finalden revizyona kadar örneklerle adım adım öykü yazarlık rehberi.",
+  "summary": "Tek bir anı, çatışmayı veya değişimi yoğunlaştır. Fikirden karaktere, sahne ekonomisinden finale ve revizyona kadar kısa öykünü adım adım kur.",
+  "publishedAt": "2026-09-11",
+  "updatedAt": "2026-11-11",
+  "image": {
+    "id": "a56b7890-701a-47f4-8b71-b4bc7d68f735",
+    "width": 1920,
+    "height": 1080,
+    "alt": "Öykü yazma sürecini anlatan İlkOku çalışma ortamı"
+  },
+  "intent": {
+    "eyebrow": "Öykü yazarlığı",
+    "question": "Kısa öykü nasıl yazılır ve az sayfada güçlü etki nasıl kurulur?",
+    "answer": "Öyküyü küçültülmüş roman gibi değil; tek bir değişim, sınırlı zaman/mekân, seçilmiş ayrıntı ve final yankısı üzerinden yoğunlaştırılmış bir anlatı olarak kur.",
+    "difference": "Roman genişleme hakkına sahipken öykü seçme ve çıkarma disiplinine dayanır. Her karakter, geçmiş bilgisi ve nesne merkezdeki değişime hizmet etmiyorsa metinden yük çalar.",
+    "caseLabel": "Bu sayfadaki özgün çalışma problemi",
+    "caseText": "Bir karakterin bütün hayatını anlatmadan, tek bir zarf, karar ve zaman baskısıyla geçmişle ilişkisinin değiştiği anı görünür kılmak.",
+    "outputs": [
+      "Tek kırılma anı",
+      "Sınırlı zaman ve mekân planı",
+      "Seçilmiş ayrıntı listesi",
+      "Açıklamadan çalışan final yankısı"
+    ]
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Öykü nedir?",
+      "body": "Öykü, kısa olduğu için eksik bir roman değildir. Gücünü **seçmekten ve yoğunlaştırmaktan** alır. Bir karakterin bütün hayatını anlatmak yerine, o hayatı görünür kılan bir anı, çatışmayı, karşılaşmayı veya kararı büyütür.\n\n## Öykünün temel sorusu\n\nKendine önce şunu sor: **Bu öyküde tam olarak ne değişecek?** Değişim büyük olmak zorunda değildir. Bir karar, bir fark ediş, bir vazgeçiş veya geri dönülmez küçük bir hareket bile öykünün merkezi olabilir. Kısa formda her ayrıntının bu merkeze hizmet etmesi gerekir."
+    },
+    {
+      "type": "cards",
+      "heading": "Bir öykü fikri nereden gelir?",
+      "intro": "Öykü çoğu zaman büyük bir konudan değil, küçük ama gerilim taşıyan bir ayrıntıdan doğar.",
+      "items": [
+        {
+          "title": "Tek bir görüntü",
+          "text": "Gece yarısı hâlâ yanan tek bir apartman penceresi. Önce görüntüyü seç, sonra nedenini sor."
+        },
+        {
+          "title": "Yarım kalmış bir cümle",
+          "text": "Birinin telefonda 'Bunu ona söyleme' deyip kapattığını duyuyorsun. Cümlenin öncesini değil, sonrasını kur."
+        },
+        {
+          "title": "Küçük bir karar",
+          "text": "Bir karakter kapıyı açacak mı, mektubu okuyacak mı, trenden inecek mi? Kararın bedelini büyüt."
+        },
+        {
+          "title": "Bir nesne",
+          "text": "Anahtar, zarf, eski fotoğraf, kırık saat. Nesne dekor değil; geçmişle bugün arasında baskı yaratan bir araç olsun."
+        },
+        {
+          "title": "Bir çelişki",
+          "text": "Birinin söylediğiyle yaptığı şey birbirini tutmuyorsa öykü için hareket alanı doğar."
+        },
+        {
+          "title": "Bir sonrasını merak etmek",
+          "text": "Herkes olayın kendisini anlatıyorsa sen bir saat sonrasına bak. Sonuçların başladığı yer yeni bir öykü olabilir."
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "heading": "Fikri öykü çekirdeğine sıkıştır",
+      "body": "**Ham fikir:** Bir kadın eski bir posta kutusunda bir zarf buluyor.\n\n**Karakter:** Annesinin evini boşaltıp şehirden ayrılmak üzere olan Derya.\n\n**Baskı:** Taşınma kamyonu bir saat içinde gelecek.\n\n**Nesne:** On yıldır görüşmediği ablasının el yazısıyla bırakılmış bir zarf.\n\n**Seçim:** Derya geçmişi kapatıp gitmek mi, zarfı açıp bildiği hikâyeyi yeniden sorgulamak mı zorunda?\n\n**Öykü cümlesi:** Annesinin evini boşalttığı son sabah Derya, yıllardır görüşmediği ablasının on yıl önce bıraktığı bir zarf bulur ve taşınma kamyonu gelmeden önce onu açıp açmamaya karar vermek zorunda kalır.\n\nBu cümle bütün hayatı anlatmaz; **tek zaman, tek baskı ve tek karar** yaratır.",
+      "image": {
+        "id": "47e9ad77-6b1e-4e67-a700-039308f9603a",
+        "width": 1448,
+        "height": 1086,
+        "alt": "Tek bir gözlemden öykü çekirdeğine giden fikir akışını gösteren diyagram"
+      },
+      "imageSide": "right"
+    },
+    {
+      "type": "steps",
+      "heading": "Öyküyü kur — 7 adımda",
+      "intro": "Kısa formda amaç daha az şey yazmak değil; yalnız gerekli olanı bırakmaktır.",
+      "items": [
+        {
+          "title": "Kırılma anını seç",
+          "text": "Karakterin hayatından hangi anı büyüteceğini belirle. Öykü başlamadan önceki yılları yalnız gerektiği kadar taşı."
+        },
+        {
+          "title": "Bakış açısını sabitle",
+          "text": "Okur bu olayı kimin bilinci, sesi veya görüş alanı içinden yaşayacak? Bilgiyi bu sınıra göre dağıt."
+        },
+        {
+          "title": "Karakterin isteğini belirle",
+          "text": "Karakter sahne içinde ne istiyor? Gitmek, saklamak, öğrenmek, kabul edilmek veya kaçmak gibi somut bir yön ver."
+        },
+        {
+          "title": "Baskıyı artır",
+          "text": "Zaman, mekân, başka bir insan veya karakterin kendi korkusu seçimi zorlaştırmalı. Baskı yoksa sahne yalnızca bilgi verir."
+        },
+        {
+          "title": "Ayrıntıları seç",
+          "text": "Her eşya, hareket ve geçmiş bilgisi öykünün duygusuna veya çatışmasına hizmet etsin. Güzel olduğu için kalan ayrıntıyı sorgula."
+        },
+        {
+          "title": "Kararı veya fark edişi kur",
+          "text": "Finalden önce karakterin yaptığı ya da yapamadığı şey öykünün anlamını görünür kılsın."
+        },
+        {
+          "title": "Yankıyla bitir",
+          "text": "Her şeyi açıklamak zorunda değilsin. Son cümle, okurun zihninde öykünün anlamını genişleten bir görüntü, hareket veya sessizlik bırakabilir."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Bir öykünün anatomisi",
+      "intro": "Kısa öyküde parçalar az olabilir; fakat aralarındaki bağ çok sıkıdır.",
+      "items": [
+        {
+          "title": "Odak",
+          "text": "Öykünün merkezindeki tek değişim, soru veya duygusal hareket. Yan malzeme bu odağı bulanıklaştırmamalı."
+        },
+        {
+          "title": "Karakter",
+          "text": "Bütün biyografisi değil, bu anda ne istediği ve neyi sakladığı önemlidir."
+        },
+        {
+          "title": "Baskı",
+          "text": "Karakterin rahat kalmasına izin vermeyen zaman, insan, bilgi veya iç çatışma."
+        },
+        {
+          "title": "Seçilmiş ayrıntı",
+          "text": "Bir nesne veya davranış, uzun açıklamanın yerine karakter ve atmosfer taşıyabilir."
+        },
+        {
+          "title": "Dönüş",
+          "text": "Karakterin kararı, algısı veya ilişkisinde öyküyü başladığı yerden başka bir noktaya taşıyan hareket."
+        },
+        {
+          "title": "Son yankı",
+          "text": "Finalin ardından okurda kalan anlam. Açıklama değil, tamamlanmış bir duygusal veya düşünsel etki."
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "heading": "Karakteri tek bir an içinde canlı hâle getir",
+      "body": "Öykü karakteri için onlarca sayfalık biyografi yazmak zorunda değilsin. Sahne üreten bilgiyi seç.\n\n**Derya için:**\n\n- **Şimdi istediği:** Evi kapatıp şehirden ayrılmak.\n- **Kaçındığı şey:** Ablasıyla ilgili eski tartışmayı yeniden düşünmek.\n- **Baskı:** Kamyon gelmeden önce evi teslim etmesi gerekiyor.\n- **Davranışı:** Zarfı açmak yerine önce diğer çöpleri toplamaya devam ediyor.\n- **Çatlağı:** Zarfı çöpe atıyor ama kapıdan çıkmadan geri dönüp alıyor.\n\nSon madde karakteri açıklamaz; **karakteri hareket içinde gösterir**.",
+      "image": {
+        "id": "ceb3f5ab-0526-479c-8797-189be394558d",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Karakter, baskı, seçim, ayrıntı ve final yankısından oluşan öykü anatomisi görseli"
+      },
+      "imageSide": "left"
+    },
+    {
+      "type": "table",
+      "heading": "Öykü, novella ve roman arasındaki odak farkı",
+      "columns": [
+        "Tür",
+        "Temel odak",
+        "Alan",
+        "Yazara pratik soru"
+      ],
+      "rows": [
+        [
+          "Öykü",
+          "Tek kırılma, an veya sınırlı çatışma",
+          "Yoğun ve seçici",
+          "Bu ayrıntı merkezdeki değişime hizmet ediyor mu?"
+        ],
+        [
+          "Novella",
+          "Tek ana hat üzerinde daha uzun dönüşüm",
+          "Orta genişlikte",
+          "Ana çatışmayı büyütmeden hangi katman gerçekten gerekli?"
+        ],
+        [
+          "Roman",
+          "Geniş karakter ve olay gelişimi",
+          "Çok katmanlı",
+          "Bu bölüm ana dönüşümü veya dünyayı nasıl ilerletiyor?"
+        ]
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Öykü yapısını 5 durağa sıkıştır",
+      "intro": "Bu bir zorunlu formül değil; ilk taslakta odağı kaybetmemek için kullanılabilecek basit bir kontrol haritasıdır.",
+      "items": [
+        {
+          "title": "Giriş sinyali",
+          "text": "Normalin içinde küçük bir bozulma göster. Derya boş evde son kutuyu taşırken posta kutusundaki zarfı fark eder."
+        },
+        {
+          "title": "Kıvılcım",
+          "text": "Zarfın ablasının el yazısı olduğunu anlar. Geçmiş artık fiziksel olarak elindedir."
+        },
+        {
+          "title": "Sıkışma",
+          "text": "Gitmesi gerekir ama zarfı görmezden gelemez. Küçük eylemler kararı geciktirirken baskıyı artırır."
+        },
+        {
+          "title": "Seçim",
+          "text": "Derya zarfı açar, açmaz, yok eder veya yanında götürür. Önemli olan seçimin karakterin iç durumunu görünür kılmasıdır."
+        },
+        {
+          "title": "Son yankı",
+          "text": "Final, seçimin açıklamasını yapmak yerine onun etkisini taşıyan son bir görüntü veya hareket bırakır."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "image": {
+        "id": "5d0b4bf7-29b8-421d-bca8-0993c8cc9f78",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Kısa öykünün başlangıçtan son yankıya kadar sıkıştırılmış yapısını gösteren diyagram"
+      },
+      "caption": "Öykü yapısı bir şablon değil; gereksiz sapmaları görmeye yarayan yoğunluk haritasıdır."
+    },
+    {
+      "type": "table",
+      "heading": "Öykü için sayfa ve çalışma düzeni",
+      "columns": [
+        "Alan",
+        "Taslak yaklaşımı",
+        "İlkOku / yayın yaklaşımı",
+        "Neden?"
+      ],
+      "rows": [
+        [
+          "Başlık",
+          "Taslakta geçici olabilir",
+          "Finalde öykünün tonuyla birlikte değerlendirilir",
+          "Başlık metni açıklamak yerine yeni bir anlam katmanı açabilir"
+        ],
+        [
+          "Yazı tipi",
+          "Okunaklı serif veya sans-serif",
+          "Yazarın seçimi ve eserin ruhu korunur",
+          "Taslak rahatlığı ile final görünümü aynı olmak zorunda değildir"
+        ],
+        [
+          "Punto",
+          "Rahat okunacak çalışma ölçüsü",
+          "Yayın görünümünde yazarın belirlediği ölçü",
+          "Tek bir zorunlu punto bütün eserler için doğru değildir"
+        ],
+        [
+          "Paragraf",
+          "Tutarlı girinti veya paragraf aralığı",
+          "Yazarın fiziksel düzeni korunur",
+          "Kısa formda paragraf ritmi okuma hızını doğrudan etkiler"
+        ],
+        [
+          "Sahne geçişi",
+          "Boşluk veya ayraçla işaretlenebilir",
+          "Eserde seçilen sistem tutarlı kalır",
+          "Okur zaman veya mekân değişimini karıştırmaz"
+        ],
+        [
+          "Uzunluk",
+          "Öykünün ihtiyacına göre",
+          "Yarışma/yayın kuralları ayrıca kontrol edilir",
+          "Öyküyü kelime hedefi değil tamamlanan etki belirlemeli"
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "image": {
+        "id": "b5e2aa47-4780-4986-8194-6a9948ee6929",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Öykü taslağı için örnek sayfa ve yazım çalışma düzenini gösteren İlkOku görseli"
+      },
+      "caption": "Taslak ayarları çalışma rahatlığı içindir; yayın görünümünde yazarın ve eserin tercihi korunur."
+    },
+    {
+      "type": "steps",
+      "heading": "Örnek proje: “Son Zarf” nasıl kuruluyor?",
+      "intro": "Aynı çekirdeği baştan sona izleyerek kısa formda hangi kararların alındığını görelim.",
+      "items": [
+        {
+          "title": "Çekirdek",
+          "text": "Derya taşınırken yıllardır görüşmediği ablasından kalma eski bir zarf bulur."
+        },
+        {
+          "title": "Sınır",
+          "text": "Olay tek bir sabah, büyük ölçüde boşaltılmış apartman dairesi ve bina girişi içinde kalır."
+        },
+        {
+          "title": "Baskı",
+          "text": "Kamyonun gelişi yaklaşırken zarfla ne yapacağına karar vermesi gerekir."
+        },
+        {
+          "title": "Seçilmiş geçmiş",
+          "text": "Ablayla yaşanan bütün tarih anlatılmaz; yalnız Derya'nın zarfı açmasını zorlaştıran iki-üç ayrıntı kullanılır."
+        },
+        {
+          "title": "Karar",
+          "text": "Derya zarfı hemen okumak yerine cebine koyup evin anahtarını teslim eder. Geçmişi çözmez; artık ondan kaçmamayı seçer."
+        },
+        {
+          "title": "Revizyon",
+          "text": "Kararı tekrar açıklayan cümleler çıkarılır. Son görüntü, cebindeki zarfın yürürken çıkardığı kâğıt sesiyle bırakılır."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "image": {
+        "id": "3d16b5ae-adf7-424a-bbd8-7db1766a7821",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Bir kısa öykünün fikirden taslağa ve revizyona dönüşümünü gösteren örnek proje panosu"
+      },
+      "caption": "Örnek proje, kısa öyküde sınır koymanın anlatıyı küçültmek değil yoğunlaştırmak olduğunu gösterir."
+    },
+    {
+      "type": "text",
+      "heading": "Örnek: ilk paragrafı nasıl sıkılaştırırsın?",
+      "body": "## Açıklamayla başlayan sürüm\n\nDerya on yıldır ablasıyla konuşmuyordu. Anneleri öldükten sonra eski evi boşaltmak için gelmişti. O sabah çok üzgündü ve geçmişi düşünüyordu.\n\n## Sahneyle başlayan sürüm\n\nDerya son koli bandını dişiyle kopardı. Kamyoncu kırk dakika sonra gelecekti. Anahtarı cebine atarken, girişte yıllardır kapağı kapanmayan posta kutusunda kendi soyadını gördü. Zarfın üzerindeki yazıyı tanıması daha uzun sürmedi.\n\nİkinci sürüm geçmişi henüz açıklamaz. **Zaman baskısını, mekânı ve soruyu aynı anda başlatır.** Okur bilgiyi almak için değil, zarfın ne olduğunu öğrenmek için ilerler."
+    },
+    {
+      "type": "quote",
+      "quote": "Kısa öyküde her cümle önemli olmak zorunda değildir; ama hiçbir cümle gereksiz kalmamalıdır.",
+      "attribution": "İlkOku · Yazarlık rehberi"
+    },
+    {
+      "type": "steps",
+      "heading": "Öykü revizyonu — eklemekten önce çıkar",
+      "intro": "İlk taslağı bitirdikten sonra öykünün merkezini daha görünür hâle getirmek için büyükten küçüğe ilerle.",
+      "items": [
+        {
+          "title": "Merkezi kontrol et",
+          "text": "Öykü gerçekten tek ana değişimin etrafında mı? Başka bir öyküye ait gibi duran sahneyi ayırmayı düşün."
+        },
+        {
+          "title": "Geçmişi azalt",
+          "text": "Okurun sahneyi anlaması için gerekli olmayan biyografiyi çıkar. Geçmiş, bugünkü davranışı değiştirdiği yerde kalsın."
+        },
+        {
+          "title": "Karakterleri birleştir",
+          "text": "Aynı işlevi gören iki yan karakter varsa tek kişide birleşip birleşemeyeceğini sorgula."
+        },
+        {
+          "title": "Tekrarı temizle",
+          "text": "Bir duygu önce davranışla gösterilip sonra açıklanıyorsa açıklama cümlesine gerçekten ihtiyaç var mı bak."
+        },
+        {
+          "title": "Finali sustur",
+          "text": "Sonucun anlamını okura bir kez daha anlatan cümleyi silmeyi dene. Görüntü veya eylem tek başına yetiyorsa orada bitir."
+        },
+        {
+          "title": "Sesli oku",
+          "text": "Kısa formda ritim çok görünürdür. Uzayan cümleleri, yapay diyaloğu ve istemeden tekrarlanan kelimeleri kulak daha hızlı yakalar."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — farklı öykü teknikleri",
+      "intro": "Amaç taklit etmek değil; kısa formun birbirinden ne kadar farklı biçimlerde kurulabildiğini görmek.",
+      "items": [
+        {
+          "title": "Sait Faik Abasıyanık",
+          "text": "Gündelik insanı, şehir hayatını ve küçük karşılaşmaları güçlü gözlem ve doğal anlatıcı sesiyle öykünün merkezine taşıma biçimi incelenebilir."
+        },
+        {
+          "title": "Anton Çehov",
+          "text": "Büyük olay yerine insanın içindeki küçük değişimi, açık bırakılan anlamı ve gündelik hayatın gerilimini nasıl kurduğuna bakılabilir."
+        },
+        {
+          "title": "Alice Munro",
+          "text": "Kısa form içinde zaman sıçramaları, hafıza ve karakter geçmişini yoğun ama geniş hissettiren bir yapıya dönüştürmesi incelenebilir."
+        },
+        {
+          "title": "Raymond Carver",
+          "text": "Sade görünen gündelik konuşmaların altında gerilim ve söylenmeyeni taşıyan ayrıntıları nasıl kullandığına bakılabilir."
+        },
+        {
+          "title": "Jorge Luis Borges",
+          "text": "Fikir, kurmaca gerçeklik, zaman ve paradoksu kısa hacimde büyük düşünsel alanlara açma biçimi incelenebilir."
+        },
+        {
+          "title": "Katherine Mansfield",
+          "text": "Atmosfer, algı ve küçük duygusal dönüşleri tek bir gün veya karşılaşma içinde nasıl yoğunlaştırdığı incelenebilir."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Öykü yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "Öykü kaç kelime olmalı?",
+          "answer": "Evrensel tek bir sınır yok. Yayın, yarışma veya platform kendi teknik sınırını belirleyebilir. Yazarken önce öykünün etkisini tamamla; gönderim aşamasında ilgili kuralı ayrıca kontrol et."
+        },
+        {
+          "question": "Öykünün sonunda şaşırtıcı bir ters köşe olmak zorunda mı?",
+          "answer": "Hayır. Ters köşe yalnız öykünün iç mantığından doğuyorsa işe yarar. Bir karar, fark ediş, görüntü veya duygusal yön değişimi de güçlü bir final kurabilir."
+        },
+        {
+          "question": "Açık final yarım kalmışlık mıdır?",
+          "answer": "Değil. Olayın her ayrıntısı kapanmasa bile öykünün temel duygusal veya düşünsel hareketi tamamlanmış olmalıdır. Açık bırakmak ile çözülmemiş bırakmak aynı şey değildir."
+        },
+        {
+          "question": "Birden fazla ana karakter kullanabilir miyim?",
+          "answer": "Kullanabilirsin; fakat kısa formda her yeni bakış açısı alan ister. Birden fazla karakter kullanıyorsan hepsinin aynı merkezi gerilimi güçlendirdiğinden emin ol."
+        },
+        {
+          "question": "Öyküye geçmiş bilgisi nasıl eklenir?",
+          "answer": "Uzun açıklama blokları yerine bugünkü hareketi anlamlandıran küçük parçalar kullan. Bir nesne, kısa anı, davranış veya diyalog geçmişi taşıyabilir."
+        },
+        {
+          "question": "Başlığı en başta mı bulmalıyım?",
+          "answer": "Hayır. Geçici başlıkla yazabilirsin. Taslak bittikten sonra metinde tekrar eden nesne, görüntü, soru veya karşıtlıklara bakmak daha güçlü bir başlık bulmana yardım edebilir."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "image": {
+        "id": "c595cbe3-b5fe-46eb-b625-ff866fb539c9",
+        "width": 1536,
+        "height": 1024,
+        "alt": "İlkOku yazarlık ortamında yeni bir öykünün başlangıcını anlatan kapanış görseli"
+      },
+      "caption": "Bir öykü bazen tek bir görüntüyle başlar; önemli olan o görüntünün neden şimdi değiştiğini bulmaktır."
+    },
+    {
+      "type": "cta",
+      "heading": "Öykünün çekirdeğini buldun. Şimdi onu yazıya dönüştür.",
+      "text": "İlk taslağı mükemmel yapmak zorunda değilsin. Odağını koru, sahneyi bitir ve sonra metni sıkılaştır.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "related": [
+    "novella",
+    "roman",
+    "edebi-kurmaca"
+  ]
+}

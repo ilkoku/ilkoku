@@ -1,0 +1,358 @@
+.editor {
+  min-width: 0;
+  display: grid;
+}
+
+/* Bölümler çizgiyle ayrılır; boşluk yalnız aralarındaki alanlarda. */
+.editor > :is(.filter, .fields, p) {
+  margin-bottom: 1.1rem;
+}
+
+.filter {
+  display: grid;
+  gap: 0.35rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.editor :is(input:not([type="checkbox"]), textarea, select) {
+  width: 100%;
+  min-width: 0;
+  min-height: 3rem;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--field-line);
+  border-radius: 0.75rem;
+  color: var(--text);
+  background-color: var(--surface);
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.55;
+}
+
+.editor textarea {
+  field-sizing: content;
+  min-height: 4rem;
+  resize: vertical;
+}
+
+.fields {
+  min-width: 0;
+  display: grid;
+  gap: 0.9rem;
+}
+
+/* Tek yazı */
+.words {
+  min-width: 0;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.words > span {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.6rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.words em {
+  padding: 0.1rem 0.5rem;
+  border-radius: 999px;
+  color: var(--accent);
+  background: var(--accent-soft);
+  font-size: 0.8125rem;
+  font-style: normal;
+}
+
+.words span button {
+  color: var(--link);
+  font-size: 0.875rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.words[data-changed="true"] :is(input, textarea) {
+  border-color: var(--accent);
+}
+
+.choice {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+/* Açılıp kapanan bölüm */
+.box {
+  min-width: 0;
+  border-top: 1px solid var(--line);
+}
+
+.box > header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.box > header > button {
+  min-width: 0;
+  min-height: 3.6rem;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding-block: 0.9rem;
+  text-align: left;
+  cursor: pointer;
+}
+
+.box > header > button::before {
+  content: "›";
+  flex: none;
+  color: var(--accent);
+  font-size: 1.1rem;
+  line-height: 1;
+  transition: rotate 140ms ease;
+}
+
+.box > header > button[aria-expanded="true"]::before {
+  rotate: 90deg;
+}
+
+.box > header strong {
+  flex: none;
+  font-size: 1.05rem;
+  font-weight: 650;
+}
+
+.box > header small {
+  min-width: 0;
+  overflow: hidden;
+  color: var(--muted);
+  font-size: 0.9rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.box > div {
+  padding: 0.2rem 0 1.5rem 1.2rem;
+}
+
+/* Liste */
+.items {
+  min-width: 0;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.items > legend {
+  margin-bottom: 0.45rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.line {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.5rem;
+}
+
+.line > label {
+  flex: 1;
+}
+
+/* Satırın adı listenin adıyla aynıdır; yalnız değişiklik işareti görünür. */
+.line > label > span:not(:has(em)) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.tools {
+  flex: none;
+  display: flex;
+  gap: 0.25rem;
+}
+
+.tools button {
+  width: 2rem;
+  height: 2.2rem;
+  border-radius: 0.5rem;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.tools button:hover:not(:disabled) {
+  color: var(--accent);
+  background: var(--button);
+}
+
+.tools button:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+.add {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.add select {
+  width: auto;
+}
+
+.add button,
+.image > button {
+  min-height: 2.5rem;
+  justify-self: start;
+  padding-inline: 1rem;
+  border-radius: 999px;
+  color: var(--accent);
+  background: var(--button);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.add button:hover,
+.image > button:hover {
+  background: var(--button-hover);
+}
+
+/* Görsel */
+.image {
+  min-width: 0;
+  display: grid;
+  gap: 0.6rem;
+  padding: 1rem 1.1rem;
+  border-radius: 0.75rem;
+  background: var(--quiet);
+}
+
+.image > strong {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.image > img {
+  max-width: min(100%, 18rem);
+  max-height: 12rem;
+  border-radius: 0.6rem;
+  object-fit: contain;
+}
+
+.image > p {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.gallery {
+  max-height: 24rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr));
+  gap: 0.6rem;
+  overflow-y: auto;
+}
+
+.gallery button {
+  width: 100%;
+  display: grid;
+  gap: 0.35rem;
+  padding: 0.4rem;
+  border: 1px solid var(--line);
+  border-radius: 0.6rem;
+  font-size: 0.8125rem;
+  line-height: 1.35;
+  text-align: left;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+
+.gallery button:hover {
+  border-color: var(--accent);
+}
+
+.gallery img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 0.4rem;
+  background: var(--quiet);
+  object-fit: contain;
+}
+
+/* Alttaki kaydetme çubuğu */
+.bar {
+  position: sticky;
+  z-index: 5;
+  bottom: 0.75rem;
+  margin-top: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.8rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: var(--surface);
+  box-shadow: 0 0.6rem 2rem rgb(47 45 54 / 0.12);
+}
+
+.bar > p {
+  min-width: 12rem;
+  flex: 1;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.bar > p[data-status="error"] {
+  color: var(--bad);
+  font-weight: 600;
+}
+
+.bar details {
+  position: relative;
+  font-size: 0.9rem;
+}
+
+.bar summary {
+  padding: 0.6rem 0.4rem;
+  color: var(--link);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.bar details[open] > label {
+  display: grid;
+  gap: 0.35rem;
+  margin-block: 0.4rem 0.6rem;
+}
+
+@media (max-width: 640px) {
+  .bar {
+    gap: 0.4rem;
+    padding: 0.6rem;
+  }
+
+  .bar > p {
+    flex-basis: 100%;
+  }
+
+  .bar > button {
+    min-height: 2.3rem;
+    padding-inline: 0.75rem;
+    font-size: 0.8125rem;
+  }
+
+  .bar summary {
+    padding-block: 0.1rem;
+  }
+}

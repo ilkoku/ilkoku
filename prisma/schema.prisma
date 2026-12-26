@@ -8,96 +8,110 @@ datasource db {
 }
 
 model User {
-  id                           String                       @id @default(uuid()) @db.Char(36)
-  publicId                     String                       @unique @db.VarChar(24)
-  email                        String                       @unique
-  passwordHash                 String                       @db.VarChar(255)
-  fullName                     String                       @db.VarChar(160)
-  displayName                  String?                      @db.VarChar(160)
-  username                     String?                      @unique @db.VarChar(64)
-  avatarUrl                    String?                      @db.VarChar(500)
-  bio                          String?                      @db.Text
-  role                         UserRole                     @default(reader)
-  status                       UserStatus                   @default(active)
-  emailVerified                DateTime?
-  termsAcceptedAt              DateTime?
-  lastLoginAt                  DateTime?
-  isPremium                    Boolean                      @default(false)
-  isBanned                     Boolean                      @default(false)
-  deletedAt                    DateTime?
-  createdAt                    DateTime                     @default(now())
-  updatedAt                    DateTime                     @updatedAt
-  auditLogs                    AuditLog[]                   @relation("AuditLogActor")
-  feedbackReceived             EditorFeedback[]             @relation("FeedbackAuthor")
-  feedbackWritten              EditorFeedback[]             @relation("FeedbackEditor")
-  assignedEditorWorks          Work[]                       @relation("AssignedEditor")
-  editorReviewAssignments      EditorReviewAssignment[]     @relation("EditorReviewAssignmentEditor")
-  bookmarks                    Bookmark[]
-  comments                     Comment[]
-  editorFavorites              EditorFavorite[]
-  editorInvitesAccepted        EditorInvite[]               @relation("EditorInviteAcceptedBy")
-  editorInvitesSent            EditorInvite[]               @relation("EditorInviteSender")
-  favorites                    Favorite[]
-  readerAuthorFavoritesCreated ReaderAuthorFavorite[]       @relation("ReaderAuthorFavoriteReader")
-  readerAuthorFavoritesReceived ReaderAuthorFavorite[]      @relation("ReaderAuthorFavoriteAuthor")
-  recommendationsReceived      EditorRecommendation[]       @relation("EditorRecommendationRecipient")
-  recommendationsSent          EditorRecommendation[]       @relation("EditorRecommendationSender")
-  notifications                Notification[]
-  emailVerificationTokens      EmailVerificationToken[]
-  ownershipStamps              OwnershipStamp[]
-  passwordResetTokens          PasswordResetToken[]
-  profile                      Profile?
-  publisherApplications        PublisherApplication[]
-  publisherSubmissions         PublisherSubmission[]        @relation("SubmissionAuthor")
-  publisherMemberships         PublisherMembership[]
-  publisherPermissionRequests  PublisherPermissionRequest[] @relation("PublisherPermissionRequester")
-  publisherPermissionReviews   PublisherPermissionRequest[] @relation("PublisherPermissionReviewer")
-  publisherInvitationsSent     PublisherInvitation[]        @relation("PublisherInvitationSender")
-  publisherInvitationsAccepted PublisherInvitation[]        @relation("PublisherInvitationAcceptedBy")
-  publisherSubmissionEvents    PublisherSubmissionEvent[]   @relation("PublisherSubmissionEventActor")
-  publishingContractsCreated   PublishingContract[]         @relation("PublishingContractCreator")
-  publisherFilesUploaded       PublisherFile[]              @relation("PublisherFileUploader")
-  reviewedRoleRequests         RoleRequest[]                @relation("RoleRequestReviewer")
-  roleRequests                 RoleRequest[]                @relation("RoleRequestOwner")
-  readingAccesses              ReadingAccess[]
-  readingProgress              ReadingProgress[]
-  sessions                     Session[]
-  works                        Work[]
-  authorAgreements             AuthorAgreement[]            @relation("AuthorAgreementAuthor")
-  publicationConsents          WorkPublicationConsent[]     @relation("WorkPublicationConsentAuthor")
-  saleConfigurations           WorkSaleConfiguration[]      @relation("WorkSaleConfigurationAuthor")
-  authoredCoupons              Coupon[]                     @relation("CouponAuthor")
-  couponsCreated               Coupon[]                     @relation("CouponCreator")
-  couponRedemptions            CouponRedemption[]           @relation("CouponRedemptionReader")
-  couponAuthorScopes           CouponAuthorScope[]          @relation("CouponAuthorScopeAuthor")
-  commerceOrdersAsReader       Order[]                      @relation("OrderReader")
-  commerceOrdersAsAuthor       Order[]                      @relation("OrderAuthor")
-  workEntitlements             WorkEntitlement[]            @relation("WorkEntitlementReader")
-  financialLedgerEntries       FinancialLedger[]            @relation("FinancialLedgerAuthor")
-  authorBalances               AuthorBalance[]              @relation("AuthorBalanceAuthor")
+  id                            String                       @id @default(uuid()) @db.Char(36)
+  publicId                      String                       @unique @db.VarChar(24)
+  email                         String                       @unique
+  passwordHash                  String                       @db.VarChar(255)
+  fullName                      String                       @db.VarChar(160)
+  displayName                   String?                      @db.VarChar(160)
+  username                      String?                      @unique @db.VarChar(64)
+  avatarUrl                     String?                      @db.VarChar(500)
+  bio                           String?                      @db.Text
+  role                          UserRole                     @default(reader)
+  status                        UserStatus                   @default(active)
+  emailVerified                 DateTime?
+  termsAcceptedAt               DateTime?
+  lastLoginAt                   DateTime?
+  isPremium                     Boolean                      @default(false)
+  isBanned                      Boolean                      @default(false)
+  deletedAt                     DateTime?
+  createdAt                     DateTime                     @default(now())
+  updatedAt                     DateTime                     @updatedAt
+  auditLogs                     AuditLog[]                   @relation("AuditLogActor")
+  feedbackReceived              EditorFeedback[]             @relation("FeedbackAuthor")
+  feedbackWritten               EditorFeedback[]             @relation("FeedbackEditor")
+  assignedEditorWorks           Work[]                       @relation("AssignedEditor")
+  editorReviewAssignments       EditorReviewAssignment[]     @relation("EditorReviewAssignmentEditor")
+  bookmarks                     Bookmark[]
+  comments                      Comment[]
+  editorFavorites               EditorFavorite[]
+  editorInvitesAccepted         EditorInvite[]               @relation("EditorInviteAcceptedBy")
+  editorInvitesSent             EditorInvite[]               @relation("EditorInviteSender")
+  favorites                     Favorite[]
+  readerAuthorFavoritesCreated  ReaderAuthorFavorite[]       @relation("ReaderAuthorFavoriteReader")
+  readerAuthorFavoritesReceived ReaderAuthorFavorite[]       @relation("ReaderAuthorFavoriteAuthor")
+  recommendationsReceived       EditorRecommendation[]       @relation("EditorRecommendationRecipient")
+  recommendationsSent           EditorRecommendation[]       @relation("EditorRecommendationSender")
+  notifications                 Notification[]
+  emailVerificationTokens       EmailVerificationToken[]
+  ownershipStamps               OwnershipStamp[]
+  passwordResetTokens           PasswordResetToken[]
+  profile                       Profile?
+  publisherApplications         PublisherApplication[]
+  publisherSubmissions          PublisherSubmission[]        @relation("SubmissionAuthor")
+  publisherMemberships          PublisherMembership[]
+  publisherPermissionRequests   PublisherPermissionRequest[] @relation("PublisherPermissionRequester")
+  publisherPermissionReviews    PublisherPermissionRequest[] @relation("PublisherPermissionReviewer")
+  publisherInvitationsSent      PublisherInvitation[]        @relation("PublisherInvitationSender")
+  publisherInvitationsAccepted  PublisherInvitation[]        @relation("PublisherInvitationAcceptedBy")
+  publisherSubmissionEvents     PublisherSubmissionEvent[]   @relation("PublisherSubmissionEventActor")
+  publishingContractsCreated    PublishingContract[]         @relation("PublishingContractCreator")
+  publisherFilesUploaded        PublisherFile[]              @relation("PublisherFileUploader")
+  reviewedRoleRequests          RoleRequest[]                @relation("RoleRequestReviewer")
+  roleRequests                  RoleRequest[]                @relation("RoleRequestOwner")
+  readingAccesses               ReadingAccess[]
+  readingProgress               ReadingProgress[]
+  sessions                      Session[]
+  works                         Work[]
+  authorAgreements              AuthorAgreement[]            @relation("AuthorAgreementAuthor")
+  publicationConsents           WorkPublicationConsent[]     @relation("WorkPublicationConsentAuthor")
+  saleConfigurations            WorkSaleConfiguration[]      @relation("WorkSaleConfigurationAuthor")
+  authoredCoupons               Coupon[]                     @relation("CouponAuthor")
+  couponsCreated                Coupon[]                     @relation("CouponCreator")
+  couponRedemptions             CouponRedemption[]           @relation("CouponRedemptionReader")
+  couponAuthorScopes            CouponAuthorScope[]          @relation("CouponAuthorScopeAuthor")
+  commerceOrdersAsReader        Order[]                      @relation("OrderReader")
+  commerceOrdersAsAuthor        Order[]                      @relation("OrderAuthor")
+  workEntitlements              WorkEntitlement[]            @relation("WorkEntitlementReader")
+  financialLedgerEntries        FinancialLedger[]            @relation("FinancialLedgerAuthor")
+  authorBalances                AuthorBalance[]              @relation("AuthorBalanceAuthor")
   taxReviewsAsWriter            AuthorTaxReviewEvent[]       @relation("AuthorTaxReviewWriter")
-  commissionRulesAsWriter       AuthorCommissionRateEvent[]   @relation("CommissionRuleWriter")
-  commissionRulesAsAdmin        AuthorCommissionRateEvent[]   @relation("CommissionRuleAdmin")
+  commissionRulesAsWriter       AuthorCommissionRateEvent[]  @relation("CommissionRuleWriter")
+  commissionRulesAsAdmin        AuthorCommissionRateEvent[]  @relation("CommissionRuleAdmin")
   taxReviewsAsReviewer          AuthorTaxReviewEvent[]       @relation("AuthorTaxReviewReviewer")
-  payouts                      Payout[]                     @relation("PayoutAuthor")
-  workPriceHistory             WorkPriceHistory[]           @relation("WorkPriceHistoryAuthor")
-  orderConsents                OrderConsent[]               @relation("OrderConsentReader")
-  authorBillingProfile         AuthorBillingProfile?        @relation("AuthorBillingProfileAuthor")
-  ownedLegalParties            LegalParty[]                  @relation("LegalPartyOwner")
-  verifiedLegalParties         LegalParty[]                  @relation("LegalPartyVerifier")
-  approvedSellerAssignments    WorkSellerAssignment[]        @relation("WorkSellerAssignmentApprover")
-  verifiedSalesAuthorizations  WorkSalesAuthorization[]      @relation("WorkSalesAuthorizationVerifier")
+  payouts                       Payout[]                     @relation("PayoutAuthor")
+  workPriceHistory              WorkPriceHistory[]           @relation("WorkPriceHistoryAuthor")
+  orderConsents                 OrderConsent[]               @relation("OrderConsentReader")
+  authorBillingProfile          AuthorBillingProfile?        @relation("AuthorBillingProfileAuthor")
+  ownedLegalParties             LegalParty[]                 @relation("LegalPartyOwner")
+  verifiedLegalParties          LegalParty[]                 @relation("LegalPartyVerifier")
+  approvedSellerAssignments     WorkSellerAssignment[]       @relation("WorkSellerAssignmentApprover")
+  verifiedSalesAuthorizations   WorkSalesAuthorization[]     @relation("WorkSalesAuthorizationVerifier")
 
-  publisherWorkLikesCreated        PublisherWorkLike[]       @relation("PublisherWorkLikeCreator")
-  publisherWorkFavoritesCreated    PublisherWorkFavorite[]   @relation("PublisherWorkFavoriteCreator")
-  publisherAuthorLikesCreated      PublisherAuthorLike[]     @relation("PublisherAuthorLikeCreator")
-  publisherAuthorLikesReceived     PublisherAuthorLike[]     @relation("PublisherAuthorLikeAuthor")
-  publisherAuthorFavoritesCreated  PublisherAuthorFavorite[] @relation("PublisherAuthorFavoriteCreator")
-  publisherAuthorFavoritesReceived PublisherAuthorFavorite[] @relation("PublisherAuthorFavoriteAuthor")
-  publisherAuthorFollowsCreated    PublisherAuthorFollow[]   @relation("PublisherAuthorFollowCreator")
-  publisherAuthorFollowsReceived   PublisherAuthorFollow[]   @relation("PublisherAuthorFollowAuthor")
-  publisherDiscoverySharesCreated  PublisherDiscoveryShare[] @relation("PublisherDiscoveryShareCreator")
-  publisherDiscoverySharesReceived PublisherDiscoveryShare[] @relation("PublisherDiscoveryShareAuthor")
+  publisherWorkLikesCreated        PublisherWorkLike[]              @relation("PublisherWorkLikeCreator")
+  publisherWorkFavoritesCreated    PublisherWorkFavorite[]          @relation("PublisherWorkFavoriteCreator")
+  publisherAuthorLikesCreated      PublisherAuthorLike[]            @relation("PublisherAuthorLikeCreator")
+  publisherAuthorLikesReceived     PublisherAuthorLike[]            @relation("PublisherAuthorLikeAuthor")
+  publisherAuthorFavoritesCreated  PublisherAuthorFavorite[]        @relation("PublisherAuthorFavoriteCreator")
+  publisherAuthorFavoritesReceived PublisherAuthorFavorite[]        @relation("PublisherAuthorFavoriteAuthor")
+  publisherAuthorFollowsCreated    PublisherAuthorFollow[]          @relation("PublisherAuthorFollowCreator")
+  publisherAuthorFollowsReceived   PublisherAuthorFollow[]          @relation("PublisherAuthorFollowAuthor")
+  publisherDiscoverySharesCreated  PublisherDiscoveryShare[]        @relation("PublisherDiscoveryShareCreator")
+  publisherDiscoverySharesReceived PublisherDiscoveryShare[]        @relation("PublisherDiscoveryShareAuthor")
+  structureItems                   BookStructureItem[]
+  trashItems                       BookTrashItem[]
+  writerActiveDays                 WriterActiveDay[]
+  dailyWordBaselines               WriterDailyWordBaseline[]
+  siteContents                     SiteContent[]
+  createdPages                     ContentPage[]                    @relation("PageCreator")
+  updatedPages                     ContentPage[]                    @relation("PageEditor")
+  contentRevisions                 ContentRevision[]
+  contentAccess                    ContentManagerAccess?            @relation("ContentManager")
+  grantedContentAccess             ContentManagerAccess[]           @relation("ContentAccessGranter")
+  notificationPreference           NotificationPreference?
+  dailySummaries                   WriterDailySummaryDelivery[]
+  weeklySummaries                  WeeklyDiscoverySummaryDelivery[]
+  personalBookAnnotations          PersonalBookAnnotation[]
 
   @@index([role])
   @@index([status])
@@ -165,24 +179,26 @@ model PasswordResetToken {
 }
 
 model EmailDelivery {
-  id                String              @id @default(uuid()) @db.Char(36)
-  channel           String              @db.VarChar(32)
+  id                String                           @id @default(uuid()) @db.Char(36)
+  channel           String                           @db.VarChar(32)
   deliveryMode      EmailDeliveryMode
-  status            EmailDeliveryStatus @default(pending)
-  fromAddress       String              @db.VarChar(320)
-  fromName          String              @db.VarChar(120)
-  replyTo           String              @db.VarChar(320)
-  toAddress         String              @db.VarChar(320)
-  subject           String              @db.VarChar(500)
-  template          String              @db.VarChar(120)
-  providerMessageId String?             @db.VarChar(500)
-  failureCode       String?             @db.VarChar(120)
-  failureMessage    String?             @db.VarChar(1000)
-  attemptCount      Int                 @default(1)
-  attemptedAt       DateTime            @default(now())
+  status            EmailDeliveryStatus              @default(pending)
+  fromAddress       String                           @db.VarChar(320)
+  fromName          String                           @db.VarChar(120)
+  replyTo           String                           @db.VarChar(320)
+  toAddress         String                           @db.VarChar(320)
+  subject           String                           @db.VarChar(500)
+  template          String                           @db.VarChar(120)
+  providerMessageId String?                          @db.VarChar(500)
+  failureCode       String?                          @db.VarChar(120)
+  failureMessage    String?                          @db.VarChar(1000)
+  attemptCount      Int                              @default(1)
+  attemptedAt       DateTime                         @default(now())
   sentAt            DateTime?
-  createdAt         DateTime            @default(now())
-  updatedAt         DateTime            @updatedAt
+  createdAt         DateTime                         @default(now())
+  updatedAt         DateTime                         @updatedAt
+  writerSummaries   WriterDailySummaryDelivery[]
+  weeklySummaries   WeeklyDiscoverySummaryDelivery[]
 
   @@index([status, createdAt])
   @@index([deliveryMode, createdAt])
@@ -245,62 +261,65 @@ model AuditLog {
 }
 
 model Work {
-  id                      String                   @id @default(uuid()) @db.Char(36)
-  publicId                String                   @unique @db.VarChar(24)
-  authorId                String                   @db.Char(36)
-  title                   String                   @db.VarChar(220)
-  subtitle                String?                  @db.VarChar(280)
-  slug                    String                   @unique @db.VarChar(260)
-  description             String?                  @db.Text
-  genre                   String?                  @db.VarChar(120)
-  language                String                   @default("tr") @db.VarChar(10)
-  coverUrl                String?                  @db.VarChar(500)
-  contentRating           WorkContentRating        @default(unrated)
-  contentWarnings         String?                  @db.LongText
+  id                       String                      @id @default(uuid()) @db.Char(36)
+  publicId                 String                      @unique @db.VarChar(24)
+  authorId                 String                      @db.Char(36)
+  title                    String                      @db.VarChar(220)
+  subtitle                 String?                     @db.VarChar(280)
+  slug                     String                      @unique @db.VarChar(260)
+  description              String?                     @db.Text
+  genre                    String?                     @db.VarChar(120)
+  language                 String                      @default("tr") @db.VarChar(10)
+  coverUrl                 String?                     @db.VarChar(500)
+  contentRating            WorkContentRating           @default(unrated)
+  contentWarnings          String?                     @db.LongText
   contentRatingConfirmedAt DateTime?
-  status                  WorkStatus               @default(draft)
-  visibility              WorkVisibility           @default(private)
-  isActive                Boolean                  @default(true)
-  publishedAt             DateTime?
-  archivedAt              DateTime?
-  createdAt               DateTime                 @default(now())
-  updatedAt               DateTime                 @updatedAt
-  editorReviewStatus      EditorReviewStatus       @default(not_requested)
-  editorReviewRequestedAt DateTime?
-  editorReviewCompletedAt DateTime?
-  assignedEditorId        String?                  @db.Char(36)
-  assignedAt              DateTime?
-  chapters                Chapter[]
-  assignedEditor          User?                    @relation("AssignedEditor", fields: [assignedEditorId], references: [id], onDelete: SetNull)
-  bookmarks               Bookmark[]
-  comments                Comment[]
-  editorFeedback          EditorFeedback[]
-  editorFavorites         EditorFavorite[]
-  editorInvites           EditorInvite[]
-  editorRecommendations   EditorRecommendation[]
-  editorReviewAssignments EditorReviewAssignment[]
-  favorites               Favorite[]
-  ownershipStamps         OwnershipStamp[]
-  publisherSubmissions    PublisherSubmission[]
-  readingAccesses         ReadingAccess[]
-  readingProgress         ReadingProgress[]
-  author                  User                     @relation(fields: [authorId], references: [id], onDelete: Cascade)
-  versions                WorkVersion[]
-  saleConfiguration       WorkSaleConfiguration?
-  publicationConsents     WorkPublicationConsent[]
-  commerceChapterAccesses ChapterAccess[]
-  couponScopes            CouponWorkScope[]
-  commerceOrders          Order[]
-  commissionRateEvents    AuthorCommissionRateEvent[]
-  entitlements            WorkEntitlement[]
-  financialLedgerEntries  FinancialLedger[]
-  priceHistory            WorkPriceHistory[]
-  sellerAssignments       WorkSellerAssignment[]
-  salesAuthorizations     WorkSalesAuthorization[]
+  status                   WorkStatus                  @default(draft)
+  visibility               WorkVisibility              @default(private)
+  isActive                 Boolean                     @default(true)
+  publishedAt              DateTime?
+  archivedAt               DateTime?
+  createdAt                DateTime                    @default(now())
+  updatedAt                DateTime                    @updatedAt
+  editorReviewStatus       EditorReviewStatus          @default(not_requested)
+  editorReviewRequestedAt  DateTime?
+  editorReviewCompletedAt  DateTime?
+  assignedEditorId         String?                     @db.Char(36)
+  assignedAt               DateTime?
+  chapters                 Chapter[]
+  assignedEditor           User?                       @relation("AssignedEditor", fields: [assignedEditorId], references: [id], onDelete: SetNull)
+  bookmarks                Bookmark[]
+  comments                 Comment[]
+  editorFeedback           EditorFeedback[]
+  editorFavorites          EditorFavorite[]
+  editorInvites            EditorInvite[]
+  editorRecommendations    EditorRecommendation[]
+  editorReviewAssignments  EditorReviewAssignment[]
+  favorites                Favorite[]
+  ownershipStamps          OwnershipStamp[]
+  publisherSubmissions     PublisherSubmission[]
+  readingAccesses          ReadingAccess[]
+  readingProgress          ReadingProgress[]
+  author                   User                        @relation(fields: [authorId], references: [id], onDelete: Cascade)
+  versions                 WorkVersion[]
+  saleConfiguration        WorkSaleConfiguration?
+  publicationConsents      WorkPublicationConsent[]
+  commerceChapterAccesses  ChapterAccess[]
+  couponScopes             CouponWorkScope[]
+  commerceOrders           Order[]
+  commissionRateEvents     AuthorCommissionRateEvent[]
+  entitlements             WorkEntitlement[]
+  financialLedgerEntries   FinancialLedger[]
+  priceHistory             WorkPriceHistory[]
+  sellerAssignments        WorkSellerAssignment[]
+  salesAuthorizations      WorkSalesAuthorization[]
 
   publisherWorkLikes       PublisherWorkLike[]
   publisherWorkFavorites   PublisherWorkFavorite[]
   publisherDiscoveryShares PublisherDiscoveryShare[]
+  structureItems           BookStructureItem[]
+  trashItems               BookTrashItem[]
+  personalBookAnnotations  PersonalBookAnnotation[]
 
   @@index([authorId])
   @@index([status])
@@ -314,18 +333,18 @@ model Work {
 }
 
 model Chapter {
-  id              String            @id @default(uuid()) @db.Char(36)
-  workId          String            @db.Char(36)
-  authorId        String            @db.Char(36)
-  title           String            @db.VarChar(220)
-  content         String            @db.LongText
+  id              String             @id @default(uuid()) @db.Char(36)
+  workId          String             @db.Char(36)
+  authorId        String             @db.Char(36)
+  title           String             @db.VarChar(220)
+  content         String             @db.LongText
   position        Int
-  status          ChapterStatus     @default(draft)
+  status          ChapterStatus      @default(draft)
   publishedAt     DateTime?
   archivedAt      DateTime?
-  createdAt       DateTime          @default(now())
-  updatedAt       DateTime          @updatedAt
-  work            Work              @relation(fields: [workId], references: [id], onDelete: Cascade)
+  createdAt       DateTime           @default(now())
+  updatedAt       DateTime           @updatedAt
+  work            Work               @relation(fields: [workId], references: [id], onDelete: Cascade)
   bookmarks       Bookmark[]
   comments        Comment[]
   editorFeedback  EditorFeedback[]
@@ -333,6 +352,9 @@ model Chapter {
   readingProgress ReadingProgress[]
   versions        WorkVersion[]
   commerceAccess  ChapterAccess?
+  structureItem   BookStructureItem?
+  trashItem       BookTrashItem?
+  formatting      ChapterFormatting?
 
   @@unique([workId, position])
   @@index([workId])
@@ -664,7 +686,7 @@ model Publisher {
   invitations           PublisherInvitation[]
   applications          PublisherApplication[]
   permissionRequests    PublisherPermissionRequest[]
-  legalParties           LegalParty[]
+  legalParties          LegalParty[]
 
   workLikes       PublisherWorkLike[]
   workFavorites   PublisherWorkFavorite[]
@@ -874,7 +896,6 @@ model PublisherFile {
   @@index([archivedAt])
 }
 
-
 // -----------------------------------------------------------------------------
 // Commerce foundation (v1)
 // Model is intentionally provider-agnostic. Real card/carrier integrations are
@@ -920,22 +941,22 @@ model WorkPublicationConsent {
 }
 
 model WorkSaleConfiguration {
-  id               String           @id @default(uuid()) @db.Char(36)
-  workId           String           @unique @db.Char(36)
-  authorId         String           @db.Char(36)
-  saleModel        PublicationModel @default(free)
-  priceAmount      BigInt?          @db.UnsignedBigInt
-  priceTaxTreatment String          @default("legacy_inclusive") @db.VarChar(24)
-  currency         String           @default("TRY") @db.Char(3)
-  status           WorkSaleStatus   @default(draft)
-  agreementVersion String?          @db.VarChar(40)
-  confirmedAt      DateTime?
-  activatedAt      DateTime?
-  pausedAt         DateTime?
-  createdAt        DateTime         @default(now())
-  updatedAt        DateTime         @updatedAt
-  work             Work             @relation(fields: [workId], references: [id], onDelete: Cascade)
-  author           User             @relation("WorkSaleConfigurationAuthor", fields: [authorId], references: [id], onDelete: Cascade)
+  id                String           @id @default(uuid()) @db.Char(36)
+  workId            String           @unique @db.Char(36)
+  authorId          String           @db.Char(36)
+  saleModel         PublicationModel @default(free)
+  priceAmount       BigInt?          @db.UnsignedBigInt
+  priceTaxTreatment String           @default("legacy_inclusive") @db.VarChar(24)
+  currency          String           @default("TRY") @db.Char(3)
+  status            WorkSaleStatus   @default(draft)
+  agreementVersion  String?          @db.VarChar(40)
+  confirmedAt       DateTime?
+  activatedAt       DateTime?
+  pausedAt          DateTime?
+  createdAt         DateTime         @default(now())
+  updatedAt         DateTime         @updatedAt
+  work              Work             @relation(fields: [workId], references: [id], onDelete: Cascade)
+  author            User             @relation("WorkSaleConfigurationAuthor", fields: [authorId], references: [id], onDelete: Cascade)
 
   @@index([authorId, status])
   @@index([saleModel, status])
@@ -955,43 +976,43 @@ model ChapterAccess {
 }
 
 model WorkPriceHistory {
-  id         String   @id @default(uuid()) @db.Char(36)
-  workId     String   @db.Char(36)
-  authorId   String   @db.Char(36)
-  oldPrice   BigInt?  @db.UnsignedBigInt
-  newPrice   BigInt?  @db.UnsignedBigInt
-  currency   String   @default("TRY") @db.Char(3)
-  changedAt  DateTime @default(now())
-  work       Work     @relation(fields: [workId], references: [id], onDelete: Cascade)
-  author     User     @relation("WorkPriceHistoryAuthor", fields: [authorId], references: [id], onDelete: Cascade)
+  id        String   @id @default(uuid()) @db.Char(36)
+  workId    String   @db.Char(36)
+  authorId  String   @db.Char(36)
+  oldPrice  BigInt?  @db.UnsignedBigInt
+  newPrice  BigInt?  @db.UnsignedBigInt
+  currency  String   @default("TRY") @db.Char(3)
+  changedAt DateTime @default(now())
+  work      Work     @relation(fields: [workId], references: [id], onDelete: Cascade)
+  author    User     @relation("WorkPriceHistoryAuthor", fields: [authorId], references: [id], onDelete: Cascade)
 
   @@index([workId, changedAt])
   @@index([authorId, changedAt])
 }
 
 model Coupon {
-  id                    String             @id @default(uuid()) @db.Char(36)
-  code                  String             @unique @db.VarChar(64)
-  owner                 CouponOwner
-  authorId              String?            @db.Char(36)
-  creatorId             String?            @db.Char(36)
-  discountType          CouponDiscountType
-  discountValue         BigInt             @db.UnsignedBigInt
-  scope                 CouponScope
-  status                CouponStatus       @default(draft)
-  startsAt              DateTime?
-  endsAt                DateTime?
-  totalUsageLimit       Int?               @db.UnsignedInt
-  perUserUsageLimit     Int                @default(1) @db.UnsignedSmallInt
-  usageCount            Int                @default(0) @db.UnsignedInt
-  createdAt             DateTime           @default(now())
-  updatedAt             DateTime           @updatedAt
-  author                User?              @relation("CouponAuthor", fields: [authorId], references: [id], onDelete: Cascade)
-  creator               User?              @relation("CouponCreator", fields: [creatorId], references: [id], onDelete: SetNull)
-  workScopes            CouponWorkScope[]
-  authorScopes          CouponAuthorScope[]
-  redemptions           CouponRedemption[]
-  orders                Order[]
+  id                     String              @id @default(uuid()) @db.Char(36)
+  code                   String              @unique @db.VarChar(64)
+  owner                  CouponOwner
+  authorId               String?             @db.Char(36)
+  creatorId              String?             @db.Char(36)
+  discountType           CouponDiscountType
+  discountValue          BigInt              @db.UnsignedBigInt
+  scope                  CouponScope
+  status                 CouponStatus        @default(draft)
+  startsAt               DateTime?
+  endsAt                 DateTime?
+  totalUsageLimit        Int?                @db.UnsignedInt
+  perUserUsageLimit      Int                 @default(1) @db.UnsignedSmallInt
+  usageCount             Int                 @default(0) @db.UnsignedInt
+  createdAt              DateTime            @default(now())
+  updatedAt              DateTime            @updatedAt
+  author                 User?               @relation("CouponAuthor", fields: [authorId], references: [id], onDelete: Cascade)
+  creator                User?               @relation("CouponCreator", fields: [creatorId], references: [id], onDelete: SetNull)
+  workScopes             CouponWorkScope[]
+  authorScopes           CouponAuthorScope[]
+  redemptions            CouponRedemption[]
+  orders                 Order[]
   financialLedgerEntries FinancialLedger[]
 
   @@index([owner, status])
@@ -1042,38 +1063,38 @@ model CouponRedemption {
 }
 
 model Order {
-  id                      String              @id @default(uuid()) @db.Char(36)
-  orderNo                 String              @unique @db.VarChar(40)
-  readerId                String              @db.Char(36)
-  workId                  String              @db.Char(36)
-  authorId                String              @db.Char(36)
-  couponId                String?             @db.Char(36)
-  originalAmount          BigInt              @db.UnsignedBigInt
-  discountAmount          BigInt              @default(0) @db.UnsignedBigInt
-  finalAmount             BigInt              @db.UnsignedBigInt
-  authorEarningBaseAmount BigInt              @db.UnsignedBigInt
-  currency                String              @default("TRY") @db.Char(3)
-  couponCodeSnapshot      String?             @db.VarChar(64)
+  id                      String                       @id @default(uuid()) @db.Char(36)
+  orderNo                 String                       @unique @db.VarChar(40)
+  readerId                String                       @db.Char(36)
+  workId                  String                       @db.Char(36)
+  authorId                String                       @db.Char(36)
+  couponId                String?                      @db.Char(36)
+  originalAmount          BigInt                       @db.UnsignedBigInt
+  discountAmount          BigInt                       @default(0) @db.UnsignedBigInt
+  finalAmount             BigInt                       @db.UnsignedBigInt
+  authorEarningBaseAmount BigInt                       @db.UnsignedBigInt
+  currency                String                       @default("TRY") @db.Char(3)
+  couponCodeSnapshot      String?                      @db.VarChar(64)
   couponOwnerSnapshot     CouponOwner?
   discountTypeSnapshot    CouponDiscountType?
-  discountValueSnapshot   BigInt?             @db.UnsignedBigInt
-  status                  OrderStatus         @default(draft)
-  createdAt               DateTime            @default(now())
-  updatedAt               DateTime            @updatedAt
+  discountValueSnapshot   BigInt?                      @db.UnsignedBigInt
+  status                  OrderStatus                  @default(draft)
+  createdAt               DateTime                     @default(now())
+  updatedAt               DateTime                     @updatedAt
   paidAt                  DateTime?
   cancelledAt             DateTime?
   refundedAt              DateTime?
-  reader                   User                @relation("OrderReader", fields: [readerId], references: [id], onDelete: Restrict)
-  author                   User                @relation("OrderAuthor", fields: [authorId], references: [id], onDelete: Restrict)
-  work                     Work                @relation(fields: [workId], references: [id], onDelete: Restrict)
-  coupon                   Coupon?             @relation(fields: [couponId], references: [id], onDelete: SetNull)
-  payments                 Payment[]
-  entitlement              WorkEntitlement?
-  couponRedemption         CouponRedemption?
-  refunds                  Refund[]
-  financialLedgerEntries   FinancialLedger[]
-  consent                  OrderConsent?
-  legalSnapshot            OrderLegalSnapshot?
+  reader                  User                         @relation("OrderReader", fields: [readerId], references: [id], onDelete: Restrict)
+  author                  User                         @relation("OrderAuthor", fields: [authorId], references: [id], onDelete: Restrict)
+  work                    Work                         @relation(fields: [workId], references: [id], onDelete: Restrict)
+  coupon                  Coupon?                      @relation(fields: [couponId], references: [id], onDelete: SetNull)
+  payments                Payment[]
+  entitlement             WorkEntitlement?
+  couponRedemption        CouponRedemption?
+  refunds                 Refund[]
+  financialLedgerEntries  FinancialLedger[]
+  consent                 OrderConsent?
+  legalSnapshot           OrderLegalSnapshot?
   priceQuoteSnapshot      OrderPriceQuoteSnapshot?
   commissionRateSnapshot  OrderCommissionRateSnapshot?
 
@@ -1092,31 +1113,31 @@ model Order {
 // workId == NULL means author-wide; workId set means work-specific.
 // Active=false reverts to the next less-specific level.
 model AuthorCommissionRateEvent {
-  id           String   @id @default(uuid()) @db.Char(36)
-  authorId     String   @db.Char(36)
-  workId       String?  @db.Char(36)
-  actorId      String   @db.Char(36)
-  rateBps      Int      @db.UnsignedSmallInt
-  active       Boolean
-  createdAt    DateTime @default(now())
-  author       User     @relation("CommissionRuleWriter", fields: [authorId], references: [id], onDelete: Restrict)
-  work         Work?    @relation(fields: [workId], references: [id], onDelete: Restrict)
-  actor        User     @relation("CommissionRuleAdmin", fields: [actorId], references: [id], onDelete: Restrict)
+  id        String   @id @default(uuid()) @db.Char(36)
+  authorId  String   @db.Char(36)
+  workId    String?  @db.Char(36)
+  actorId   String   @db.Char(36)
+  rateBps   Int      @db.UnsignedSmallInt
+  active    Boolean
+  createdAt DateTime @default(now())
+  author    User     @relation("CommissionRuleWriter", fields: [authorId], references: [id], onDelete: Restrict)
+  work      Work?    @relation(fields: [workId], references: [id], onDelete: Restrict)
+  actor     User     @relation("CommissionRuleAdmin", fields: [actorId], references: [id], onDelete: Restrict)
 
   @@index([authorId, createdAt])
   @@index([workId, createdAt])
 }
 
 model OrderCommissionRateSnapshot {
-  id                       String   @id @default(uuid()) @db.Char(36)
-  orderId                  String   @unique @db.Char(36)
-  commissionRateBps        Int      @db.UnsignedSmallInt
-  serviceFeeRateBps        Int      @default(500) @db.UnsignedSmallInt
-  source                   String   @db.VarChar(16)
-  sourceEventId            String?  @db.Char(36)
-  calculationVersion       String   @default("rate-v1") @db.VarChar(32)
-  createdAt                DateTime @default(now())
-  order                    Order    @relation(fields: [orderId], references: [id], onDelete: Restrict)
+  id                 String   @id @default(uuid()) @db.Char(36)
+  orderId            String   @unique @db.Char(36)
+  commissionRateBps  Int      @db.UnsignedSmallInt
+  serviceFeeRateBps  Int      @default(500) @db.UnsignedSmallInt
+  source             String   @db.VarChar(16)
+  sourceEventId      String?  @db.Char(36)
+  calculationVersion String   @default("rate-v1") @db.VarChar(32)
+  createdAt          DateTime @default(now())
+  order              Order    @relation(fields: [orderId], references: [id], onDelete: Restrict)
 }
 
 model OrderPriceQuoteSnapshot {
@@ -1189,8 +1210,8 @@ model Payment {
   order                 Order         @relation(fields: [orderId], references: [id], onDelete: Cascade)
   refunds               Refund[]
 
-  @@index([orderId, createdAt])
   @@unique([provider, providerTransactionId])
+  @@index([orderId, createdAt])
   @@index([status, createdAt])
 }
 
@@ -1219,16 +1240,16 @@ model WorkEntitlement {
 // Author-provided invoicing self-declaration. This record is NOT evidence
 // that tax status has been independently verified by accounting.
 model AuthorBillingProfile {
-  id              String              @id @default(uuid()) @db.Char(36)
-  authorId        String              @unique @db.Char(36)
-  invoiceStatus   AuthorInvoiceStatus @default(non_invoicing)
-  billingName     String?             @db.VarChar(240)
-  taxIdentifier   String?             @db.VarChar(32)
-  taxOffice       String?             @db.VarChar(160)
-  billingAddress  String?             @db.Text
-  createdAt       DateTime            @default(now())
-  updatedAt       DateTime            @updatedAt
-  author          User                @relation("AuthorBillingProfileAuthor", fields: [authorId], references: [id], onDelete: Cascade)
+  id             String              @id @default(uuid()) @db.Char(36)
+  authorId       String              @unique @db.Char(36)
+  invoiceStatus  AuthorInvoiceStatus @default(non_invoicing)
+  billingName    String?             @db.VarChar(240)
+  taxIdentifier  String?             @db.VarChar(32)
+  taxOffice      String?             @db.VarChar(160)
+  billingAddress String?             @db.Text
+  createdAt      DateTime            @default(now())
+  updatedAt      DateTime            @updatedAt
+  author         User                @relation("AuthorBillingProfileAuthor", fields: [authorId], references: [id], onDelete: Cascade)
 
   @@index([invoiceStatus])
 }
@@ -1239,16 +1260,16 @@ enum AuthorInvoiceStatus {
 }
 
 model AuthorTaxReviewEvent {
-  id                String                   @id @default(uuid()) @db.Char(36)
-  authorId          String                   @db.Char(36)
-  reviewerId        String                   @db.Char(36)
+  id                String                  @id @default(uuid()) @db.Char(36)
+  authorId          String                  @db.Char(36)
+  reviewerId        String                  @db.Char(36)
   documentKind      AuthorTaxDocumentKind
   decision          AuthorTaxReviewDecision
-  evidenceReference String?                  @db.VarChar(64)
+  evidenceReference String?                 @db.VarChar(64)
   validUntil        DateTime?
-  reviewedAt        DateTime                 @default(now())
-  author            User                     @relation("AuthorTaxReviewWriter", fields: [authorId], references: [id], onDelete: Restrict)
-  reviewer          User                     @relation("AuthorTaxReviewReviewer", fields: [reviewerId], references: [id], onDelete: Restrict)
+  reviewedAt        DateTime                @default(now())
+  author            User                    @relation("AuthorTaxReviewWriter", fields: [authorId], references: [id], onDelete: Restrict)
+  reviewer          User                    @relation("AuthorTaxReviewReviewer", fields: [reviewerId], references: [id], onDelete: Restrict)
 
   @@index([authorId, reviewedAt])
   @@index([reviewerId, reviewedAt])
@@ -1309,19 +1330,19 @@ model AuthorBalance {
 }
 
 model Payout {
-  id          String       @id @default(uuid()) @db.Char(36)
-  authorId    String       @db.Char(36)
-  amount      BigInt       @db.UnsignedBigInt
-  currency    String       @default("TRY") @db.Char(3)
-  status      PayoutStatus @default(pending)
-  periodStart DateTime?
-  periodEnd   DateTime?
-  method      String?      @db.VarChar(80)
-  reference   String?      @db.VarChar(160)
-  createdAt   DateTime     @default(now())
-  updatedAt   DateTime     @updatedAt
-  paidAt      DateTime?
-  author      User         @relation("PayoutAuthor", fields: [authorId], references: [id], onDelete: Restrict)
+  id            String            @id @default(uuid()) @db.Char(36)
+  authorId      String            @db.Char(36)
+  amount        BigInt            @db.UnsignedBigInt
+  currency      String            @default("TRY") @db.Char(3)
+  status        PayoutStatus      @default(pending)
+  periodStart   DateTime?
+  periodEnd     DateTime?
+  method        String?           @db.VarChar(80)
+  reference     String?           @db.VarChar(160)
+  createdAt     DateTime          @default(now())
+  updatedAt     DateTime          @updatedAt
+  paidAt        DateTime?
+  author        User              @relation("PayoutAuthor", fields: [authorId], references: [id], onDelete: Restrict)
   ledgerEntries FinancialLedger[]
 
   @@index([authorId, status, createdAt])
@@ -1975,16 +1996,16 @@ enum BookIndexFetchStatus {
 }
 
 model BookIndexSource {
-  id                   String                @id @default(uuid()) @db.Char(36)
-  code                 String                @unique @db.VarChar(40)
-  name                 String                @db.VarChar(120)
-  marketCode           String                @db.VarChar(16)
-  countryCode          String                @db.Char(2)
-  baseUrl              String                @db.VarChar(500)
-  includeInTurkeyIndex Boolean               @default(false)
-  status               BookIndexSourceStatus @default(active)
-  createdAt            DateTime              @default(now())
-  updatedAt            DateTime              @updatedAt
+  id                   String                  @id @default(uuid()) @db.Char(36)
+  code                 String                  @unique @db.VarChar(40)
+  name                 String                  @db.VarChar(120)
+  marketCode           String                  @db.VarChar(16)
+  countryCode          String                  @db.Char(2)
+  baseUrl              String                  @db.VarChar(500)
+  includeInTurkeyIndex Boolean                 @default(false)
+  status               BookIndexSourceStatus   @default(active)
+  createdAt            DateTime                @default(now())
+  updatedAt            DateTime                @updatedAt
   lists                BookIndexList[]
   externalBooks        BookIndexExternalBook[]
 
@@ -1993,20 +2014,20 @@ model BookIndexSource {
 }
 
 model BookIndexList {
-  id                     String                 @id @default(uuid()) @db.Char(36)
-  sourceId               String                 @db.Char(36)
-  code                   String                 @db.VarChar(80)
-  title                  String                 @db.VarChar(180)
-  categoryKey            String                 @default("general") @db.VarChar(120)
+  id                     String              @id @default(uuid()) @db.Char(36)
+  sourceId               String              @db.Char(36)
+  code                   String              @db.VarChar(80)
+  title                  String              @db.VarChar(180)
+  categoryKey            String              @default("general") @db.VarChar(120)
   period                 BookIndexPeriod
-  sourceUrl              String                 @db.VarChar(1000)
-  maxRank                Int?                   @db.UnsignedSmallInt
-  includeInComposite     Boolean                @default(false)
-  collectionEveryMinutes Int?                   @db.UnsignedSmallInt
-  active                 Boolean                @default(true)
-  createdAt              DateTime               @default(now())
-  updatedAt              DateTime               @updatedAt
-  source                 BookIndexSource        @relation(fields: [sourceId], references: [id], onDelete: Cascade)
+  sourceUrl              String              @db.VarChar(1000)
+  maxRank                Int?                @db.UnsignedSmallInt
+  includeInComposite     Boolean             @default(false)
+  collectionEveryMinutes Int?                @db.UnsignedSmallInt
+  active                 Boolean             @default(true)
+  createdAt              DateTime            @default(now())
+  updatedAt              DateTime            @updatedAt
+  source                 BookIndexSource     @relation(fields: [sourceId], references: [id], onDelete: Cascade)
   fetchRuns              BookIndexFetchRun[]
 
   @@unique([sourceId, code])
@@ -2038,28 +2059,28 @@ model BookIndexBook {
 }
 
 model BookIndexExternalBook {
-  id               String               @id @default(uuid()) @db.Char(36)
-  sourceId         String               @db.Char(36)
-  sourceKey        String               @db.VarChar(255)
-  sourceExternalId String?              @db.VarChar(180)
-  title            String               @db.VarChar(300)
-  normalizedTitle  String               @db.VarChar(300)
-  authorName       String?              @db.VarChar(220)
-  normalizedAuthor String?              @db.VarChar(220)
-  publisherName    String?              @db.VarChar(220)
-  isbn13           String?              @db.Char(13)
-  isbn10           String?              @db.Char(10)
-  productUrl       String               @db.VarChar(1200)
-  imageUrl         String?              @db.VarChar(1200)
-  masterBookId     String?              @db.Char(36)
-  matchStatus      BookIndexMatchStatus @default(unmatched)
+  id               String                 @id @default(uuid()) @db.Char(36)
+  sourceId         String                 @db.Char(36)
+  sourceKey        String                 @db.VarChar(255)
+  sourceExternalId String?                @db.VarChar(180)
+  title            String                 @db.VarChar(300)
+  normalizedTitle  String                 @db.VarChar(300)
+  authorName       String?                @db.VarChar(220)
+  normalizedAuthor String?                @db.VarChar(220)
+  publisherName    String?                @db.VarChar(220)
+  isbn13           String?                @db.Char(13)
+  isbn10           String?                @db.Char(10)
+  productUrl       String                 @db.VarChar(1200)
+  imageUrl         String?                @db.VarChar(1200)
+  masterBookId     String?                @db.Char(36)
+  matchStatus      BookIndexMatchStatus   @default(unmatched)
   matchConfidence  Float?
-  firstSeenAt      DateTime             @default(now())
-  lastSeenAt       DateTime             @default(now())
-  createdAt        DateTime             @default(now())
-  updatedAt        DateTime             @updatedAt
-  source           BookIndexSource      @relation(fields: [sourceId], references: [id], onDelete: Cascade)
-  masterBook       BookIndexBook?       @relation(fields: [masterBookId], references: [id], onDelete: SetNull)
+  firstSeenAt      DateTime               @default(now())
+  lastSeenAt       DateTime               @default(now())
+  createdAt        DateTime               @default(now())
+  updatedAt        DateTime               @updatedAt
+  source           BookIndexSource        @relation(fields: [sourceId], references: [id], onDelete: Cascade)
+  masterBook       BookIndexBook?         @relation(fields: [masterBookId], references: [id], onDelete: SetNull)
   observations     BookIndexObservation[]
 
   @@unique([sourceId, sourceKey])
@@ -2070,18 +2091,18 @@ model BookIndexExternalBook {
 }
 
 model BookIndexFetchRun {
-  id          String               @id @default(uuid()) @db.Char(36)
-  listId      String               @db.Char(36)
-  status      BookIndexFetchStatus @default(running)
-  startedAt   DateTime             @default(now())
-  completedAt DateTime?
-  itemsFound  Int                  @default(0) @db.UnsignedSmallInt
-  itemsStored Int                  @default(0) @db.UnsignedSmallInt
-  fingerprint String?              @db.Char(64)
-  errorCode   String?              @db.VarChar(80)
-  errorMessage String?             @db.VarChar(1000)
-  createdAt   DateTime             @default(now())
-  list        BookIndexList        @relation(fields: [listId], references: [id], onDelete: Cascade)
+  id           String                 @id @default(uuid()) @db.Char(36)
+  listId       String                 @db.Char(36)
+  status       BookIndexFetchStatus   @default(running)
+  startedAt    DateTime               @default(now())
+  completedAt  DateTime?
+  itemsFound   Int                    @default(0) @db.UnsignedSmallInt
+  itemsStored  Int                    @default(0) @db.UnsignedSmallInt
+  fingerprint  String?                @db.Char(64)
+  errorCode    String?                @db.VarChar(80)
+  errorMessage String?                @db.VarChar(1000)
+  createdAt    DateTime               @default(now())
+  list         BookIndexList          @relation(fields: [listId], references: [id], onDelete: Cascade)
   observations BookIndexObservation[]
 
   @@index([listId, startedAt])
@@ -2105,6 +2126,7 @@ model BookIndexObservation {
   @@index([externalBookId, observedAt])
   @@index([observedAt])
 }
+
 model BookIndexSchedulerLease {
   leaseKey    String   @id @db.VarChar(80)
   token       String   @db.Char(36)
@@ -2115,7 +2137,6 @@ model BookIndexSchedulerLease {
   @@index([lockedUntil])
 }
 
- 
 // Persistent proof and cross-provider lease for scheduled email operations.
 model EmailOperationsSchedulerState {
   id                String    @id @db.VarChar(32)
@@ -2133,33 +2154,32 @@ model EmailOperationsSchedulerState {
   @@index([lastSuccessAt])
 }
 
- 
 // P0-01/02/03: additive commerce legal-identity foundation.
 // Deliberately does not infer parties from authors or backfill historic orders.
 // New purchases must remain behind separate server-side authorization gates.
 model LegalParty {
-  id                 String                         @id @default(uuid()) @db.Char(36)
-  kind               LegalPartyKind
-  ownerUserId        String?                        @db.Char(36)
-  publisherId        String?                        @db.Char(36)
-  legalName          String?                        @db.VarChar(240)
-  tradeName          String?                        @db.VarChar(240)
-  taxIdentifier      String?                        @db.VarChar(32)
-  taxOffice          String?                        @db.VarChar(160)
-  registryNumber     String?                        @db.VarChar(64)
-  legalAddress       String?                        @db.Text
-  contactEmail       String?                        @db.VarChar(320)
-  contactPhone       String?                        @db.VarChar(32)
-  countryCode        String                         @default("TR") @db.Char(2)
-  verificationStatus LegalPartyVerificationStatus   @default(pending)
-  verifiedById       String?                        @db.Char(36)
-  verifiedAt         DateTime?
-  createdAt          DateTime                       @default(now())
-  updatedAt          DateTime                       @updatedAt
-  ownerUser          User?                          @relation("LegalPartyOwner", fields: [ownerUserId], references: [id], onDelete: Restrict)
-  publisher          Publisher?                     @relation(fields: [publisherId], references: [id], onDelete: Restrict)
-  verifiedBy         User?                          @relation("LegalPartyVerifier", fields: [verifiedById], references: [id], onDelete: Restrict)
-  sellerAssignments  WorkSellerAssignment[]
+  id                  String                       @id @default(uuid()) @db.Char(36)
+  kind                LegalPartyKind
+  ownerUserId         String?                      @db.Char(36)
+  publisherId         String?                      @db.Char(36)
+  legalName           String?                      @db.VarChar(240)
+  tradeName           String?                      @db.VarChar(240)
+  taxIdentifier       String?                      @db.VarChar(32)
+  taxOffice           String?                      @db.VarChar(160)
+  registryNumber      String?                      @db.VarChar(64)
+  legalAddress        String?                      @db.Text
+  contactEmail        String?                      @db.VarChar(320)
+  contactPhone        String?                      @db.VarChar(32)
+  countryCode         String                       @default("TR") @db.Char(2)
+  verificationStatus  LegalPartyVerificationStatus @default(pending)
+  verifiedById        String?                      @db.Char(36)
+  verifiedAt          DateTime?
+  createdAt           DateTime                     @default(now())
+  updatedAt           DateTime                     @updatedAt
+  ownerUser           User?                        @relation("LegalPartyOwner", fields: [ownerUserId], references: [id], onDelete: Restrict)
+  publisher           Publisher?                   @relation(fields: [publisherId], references: [id], onDelete: Restrict)
+  verifiedBy          User?                        @relation("LegalPartyVerifier", fields: [verifiedById], references: [id], onDelete: Restrict)
+  sellerAssignments   WorkSellerAssignment[]
   salesAuthorizations WorkSalesAuthorization[]
 
   @@index([kind, verificationStatus])
@@ -2168,23 +2188,23 @@ model LegalParty {
 }
 
 model WorkSalesAuthorization {
-  id             String                       @id @default(uuid()) @db.Char(36)
-  workId         String                       @db.Char(36)
-  legalPartyId   String                       @db.Char(36)
-  version        Int                          @default(1) @db.UnsignedInt
-  status         WorkSalesAuthorizationStatus @default(pending)
-  rightsScope    Json?
-  documentHash   String?                      @db.Char(64)
-  validFrom      DateTime?
-  validUntil     DateTime?
-  verifiedById   String?                      @db.Char(36)
-  verifiedAt     DateTime?
-  revokedAt      DateTime?
-  createdAt      DateTime                     @default(now())
-  updatedAt      DateTime                     @updatedAt
-  work           Work                         @relation(fields: [workId], references: [id], onDelete: Restrict)
-  legalParty     LegalParty                   @relation(fields: [legalPartyId], references: [id], onDelete: Restrict)
-  verifiedBy     User?                        @relation("WorkSalesAuthorizationVerifier", fields: [verifiedById], references: [id], onDelete: Restrict)
+  id                String                       @id @default(uuid()) @db.Char(36)
+  workId            String                       @db.Char(36)
+  legalPartyId      String                       @db.Char(36)
+  version           Int                          @default(1) @db.UnsignedInt
+  status            WorkSalesAuthorizationStatus @default(pending)
+  rightsScope       Json?
+  documentHash      String?                      @db.Char(64)
+  validFrom         DateTime?
+  validUntil        DateTime?
+  verifiedById      String?                      @db.Char(36)
+  verifiedAt        DateTime?
+  revokedAt         DateTime?
+  createdAt         DateTime                     @default(now())
+  updatedAt         DateTime                     @updatedAt
+  work              Work                         @relation(fields: [workId], references: [id], onDelete: Restrict)
+  legalParty        LegalParty                   @relation(fields: [legalPartyId], references: [id], onDelete: Restrict)
+  verifiedBy        User?                        @relation("WorkSalesAuthorizationVerifier", fields: [verifiedById], references: [id], onDelete: Restrict)
   sellerAssignments WorkSellerAssignment[]
 
   @@unique([workId, legalPartyId, version])
@@ -2248,4 +2268,372 @@ enum WorkSellerAssignmentStatus {
   approved
   rejected
   revoked
+}
+
+/// Giriş ve şifre yenileme denemelerinin sayacı; e-posta ve IP yalnız özet olarak durur.
+model LoginFailure {
+  id        String   @id @db.Char(36)
+  emailHash String   @db.Char(64)
+  ipHash    String?  @db.Char(64)
+  createdAt DateTime @default(now())
+
+  @@index([createdAt])
+  @@index([emailHash, createdAt])
+  @@index([ipHash, createdAt])
+}
+
+/// Sözleşme metinleri. Üyelik taahhüdünün geçerli metni de buradadır.
+model ContractTemplate {
+  id               String    @id @db.Char(36)
+  code             String    @unique @db.VarChar(120)
+  title            String    @db.VarChar(220)
+  description      String?   @db.VarChar(500)
+  targetRole       String    @default("any") @db.VarChar(32)
+  body             String    @db.LongText
+  version          Int       @default(1) @db.UnsignedInt
+  active           Boolean   @default(true)
+  lifecycleStatus  String    @default("draft") @db.VarChar(24)
+  sourceTemplateId String?   @unique @db.Char(36)
+  approvedById     String?   @db.Char(36)
+  approvedAt       DateTime?
+  activatedAt      DateTime?
+  createdById      String?   @db.Char(36)
+  updatedById      String?   @db.Char(36)
+  createdAt        DateTime  @default(now())
+  updatedAt        DateTime  @default(now())
+
+  @@index([active, targetRole])
+  @@index([approvedById, approvedAt], map: "ContractTemplate_approvedBy_idx")
+  @@index([createdById], map: "ContractTemplate_createdById_fkey")
+  @@index([lifecycleStatus, targetRole], map: "ContractTemplate_lifecycle_targetRole_idx")
+  @@index([updatedAt])
+  @@index([updatedById], map: "ContractTemplate_updatedById_fkey")
+}
+
+/// Bir kişiye gönderilen ya da onun kabul ettiği sözleşme.
+enum ContractReviewEvidenceType {
+  legal_review
+  product_owner_decision
+  admin_approval
+}
+
+model ContractTemplateReviewEvidence {
+  id              String                     @id @default(uuid()) @db.Char(36)
+  templateId      String                     @db.Char(36)
+  templateVersion Int                        @db.UnsignedInt
+  evidenceType    ContractReviewEvidenceType
+  reviewerLabel   String                     @db.VarChar(220)
+  note            String                     @db.Text
+  recordedById    String?                    @db.Char(36)
+  createdAt       DateTime                   @default(now())
+
+  @@unique([templateId, templateVersion, evidenceType], map: "ContractTemplateReviewEvidence_version_type_key")
+  @@index([templateId, createdAt], map: "ContractTemplateReviewEvidence_template_created_idx")
+  @@index([recordedById, createdAt], map: "ContractTemplateReviewEvidence_recordedBy_created_idx")
+}
+
+model UserContract {
+  id              String             @id @db.Char(36)
+  templateId      String             @db.Char(36)
+  templateVersion Int                @db.UnsignedInt
+  recipientUserId String             @db.Char(36)
+  recipientRole   String             @db.VarChar(32)
+  status          UserContractStatus @default(sent)
+  titleSnapshot   String             @db.VarChar(220)
+  bodySnapshot    String             @db.LongText
+  adminNote       String?            @db.Text
+  responseNote    String?            @db.Text
+  relatedWorkId   String?            @db.Char(36)
+  sentById        String?            @db.Char(36)
+  activeKey       String?            @unique @db.VarChar(190)
+  sentAt          DateTime?
+  viewedAt        DateTime?
+  respondedAt     DateTime?
+  acceptedAt      DateTime?
+  rejectedAt      DateTime?
+  cancelledAt     DateTime?
+  createdAt       DateTime           @default(now())
+  updatedAt       DateTime           @default(now())
+
+  @@index([recipientUserId, status, updatedAt], map: "UserContract_recipient_status_updated_idx")
+  @@index([relatedWorkId, createdAt], map: "UserContract_relatedWork_idx")
+  @@index([sentById, createdAt], map: "UserContract_sentBy_idx")
+  @@index([status, sentAt], map: "UserContractStatus_sent_idx")
+  @@index([templateId, createdAt], map: "UserContract_template_idx")
+}
+
+/// Sözleşmenin geçmişi.
+model UserContractEvent {
+  id         String   @id @db.Char(36)
+  contractId String   @db.Char(36)
+  actorId    String?  @db.Char(36)
+  eventType  String   @db.VarChar(40)
+  metadata   String?  @db.LongText
+  createdAt  DateTime @default(now())
+
+  @@index([actorId, createdAt], map: "UserContractEvent_actor_created_idx")
+  @@index([contractId, createdAt], map: "UserContractEvent_contract_created_idx")
+  @@index([eventType, createdAt], map: "UserContractEvent_type_created_idx")
+}
+
+enum UserContractStatus {
+  draft
+  sent
+  viewed
+  accepted
+  rejected
+  cancelled
+}
+
+/// Kitabın sırası: her bölüm ve önsöz gibi her özel sayfa bir satırdır.
+model BookStructureItem {
+  id          String   @id @default(uuid()) @db.Char(36)
+  workId      String   @db.Char(36)
+  authorId    String   @db.Char(36)
+  chapterId   String?  @unique @db.Char(36)
+  kind        String   @db.VarChar(32)
+  title       String?  @db.VarChar(220)
+  content     String?  @db.LongText
+  position    Int
+  isAutomatic Boolean  @default(false)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @default(now())
+  work        Work     @relation(fields: [workId], references: [id], onDelete: Cascade)
+  author      User     @relation(fields: [authorId], references: [id], onDelete: Cascade)
+  chapter     Chapter? @relation(fields: [chapterId], references: [id], onDelete: Cascade)
+
+  @@unique([workId, position])
+  @@index([workId])
+  @@index([authorId])
+  @@index([kind])
+}
+
+model BookTrashItem {
+  id               String   @id @default(uuid()) @db.Char(36)
+  workId           String   @db.Char(36)
+  authorId         String   @db.Char(36)
+  structureItemId  String   @unique @db.Char(36)
+  chapterId        String?  @unique @db.Char(36)
+  kind             String   @db.VarChar(32)
+  title            String   @db.VarChar(220)
+  content          String   @db.LongText
+  originalPosition Int
+  isAutomatic      Boolean  @default(false)
+  trashedAt        DateTime @default(now())
+  createdAt        DateTime @default(now())
+  work             Work     @relation(fields: [workId], references: [id], onDelete: Cascade)
+  author           User     @relation(fields: [authorId], references: [id], onDelete: Cascade)
+  chapter          Chapter? @relation(fields: [chapterId], references: [id], onDelete: Cascade)
+
+  @@index([workId, trashedAt])
+  @@index([authorId])
+  @@index([kind])
+}
+
+/// Bölümün kalın, italik, hizalama gibi biçimi; metin düz yazı olarak Chapter.content içindedir.
+model ChapterFormatting {
+  chapterId  String   @id @db.Char(36)
+  formatting String   @db.LongText
+  updatedAt  DateTime @default(now()) @updatedAt
+  chapter    Chapter  @relation(fields: [chapterId], references: [id], onDelete: Cascade)
+}
+
+model WriterActiveDay {
+  id        String   @id @default(uuid()) @db.Char(36)
+  userId    String   @db.Char(36)
+  dayKey    String   @db.Char(10)
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, dayKey])
+  @@index([userId, createdAt])
+  @@index([dayKey])
+}
+
+/// Yazarın o günkü ilk kaydından önceki toplam kelimesi; günlük hedef buna göre hesaplanır.
+model WriterDailyWordBaseline {
+  id         String   @id @default(uuid()) @db.Char(36)
+  userId     String   @db.Char(36)
+  dayKey     String   @db.Char(10)
+  startWords Int      @db.UnsignedInt
+  createdAt  DateTime @default(now())
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, dayKey])
+  @@index([dayKey])
+}
+
+enum SiteContentStatus {
+  draft
+  published
+  archived
+}
+
+/// Yönetim panelinden girilen içerikler ve medya kitaplığı.
+model SiteContent {
+  id          String            @id @default(uuid()) @db.Char(36)
+  namespace   String            @db.VarChar(80)
+  contentKey  String            @db.VarChar(160)
+  valueJson   String            @db.LongText
+  valueType   String            @default("json") @db.VarChar(40)
+  status      SiteContentStatus @default(draft)
+  publishedAt DateTime?
+  updatedById String?           @db.Char(36)
+  createdAt   DateTime          @default(now())
+  updatedAt   DateTime          @default(now()) @updatedAt
+  updatedBy   User?             @relation(fields: [updatedById], references: [id], onDelete: SetNull)
+
+  @@unique([namespace, contentKey])
+  @@index([namespace, status])
+  @@index([updatedById])
+}
+
+model NotificationPreference {
+  id                     String   @id @default(uuid()) @db.Char(36)
+  userId                 String   @unique @db.Char(36)
+  socialEmail            Boolean  @default(true)
+  followedContentEmail   Boolean  @default(true)
+  editorWorkflowEmail    Boolean  @default(true)
+  publisherWorkflowEmail Boolean  @default(true)
+  dailySummaryEmail      Boolean  @default(false)
+  weeklySummaryEmail     Boolean  @default(false)
+  productUpdatesEmail    Boolean  @default(false)
+  createdAt              DateTime @default(now())
+  updatedAt              DateTime @default(now()) @updatedAt
+  user                   User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([updatedAt])
+}
+
+/// Okurun kitabın bir parçasına (bölüm ya da özel sayfa) koyduğu kişisel işaret.
+model PersonalBookAnnotation {
+  id                String                     @id @default(uuid()) @db.Char(36)
+  userId            String                     @db.Char(36)
+  workId            String                     @db.Char(36)
+  publicationItemId String                     @db.Char(36)
+  type              PersonalBookAnnotationType
+  startOffset       Int?                       @db.UnsignedInt
+  endOffset         Int?                       @db.UnsignedInt
+  selectedText      String?                    @db.Text
+  note              String?                    @db.Text
+  pathData          String?                    @db.LongText
+  anchorVersion     Int                        @default(1) @db.UnsignedTinyInt
+  createdAt         DateTime                   @default(now())
+  updatedAt         DateTime                   @default(now()) @updatedAt
+  user              User                       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  work              Work                       @relation(fields: [workId], references: [id], onDelete: Cascade)
+
+  @@index([userId, publicationItemId, createdAt], map: "PersonalBookAnnotation_userId_item_createdAt_idx")
+  @@index([userId, workId, type])
+  @@index([workId, publicationItemId], map: "PersonalBookAnnotation_workId_item_idx")
+}
+
+enum PersonalBookAnnotationType {
+  highlight
+  underline
+  pin
+  reading_position
+  note
+}
+
+model WriterDailySummaryDelivery {
+  id              String         @id @default(uuid()) @db.Char(36)
+  authorId        String         @db.Char(36)
+  summaryDate     DateTime       @db.Date
+  periodStart     DateTime
+  periodEnd       DateTime
+  status          String         @default("pending") @db.VarChar(16)
+  attemptCount    Int            @default(1)
+  emailDeliveryId String?        @db.Char(36)
+  metrics         String?        @db.LongText
+  failureMessage  String?        @db.VarChar(1000)
+  sentAt          DateTime?
+  createdAt       DateTime       @default(now())
+  updatedAt       DateTime       @default(now()) @updatedAt
+  emailDelivery   EmailDelivery? @relation(fields: [emailDeliveryId], references: [id], onDelete: SetNull)
+  author          User           @relation(fields: [authorId], references: [id], onDelete: Cascade)
+
+  @@unique([authorId, summaryDate])
+  @@index([status, summaryDate])
+  @@index([emailDeliveryId])
+  @@index([createdAt])
+}
+
+model WeeklyDiscoverySummaryDelivery {
+  id              String         @id @default(uuid()) @db.Char(36)
+  userId          String         @db.Char(36)
+  weekStart       DateTime       @db.Date
+  periodStart     DateTime
+  periodEnd       DateTime
+  status          String         @default("pending") @db.VarChar(16)
+  attemptCount    Int            @default(1)
+  emailDeliveryId String?        @db.Char(36)
+  metrics         String?        @db.LongText
+  failureMessage  String?        @db.VarChar(1000)
+  sentAt          DateTime?
+  createdAt       DateTime       @default(now())
+  updatedAt       DateTime       @default(now()) @updatedAt
+  emailDelivery   EmailDelivery? @relation(fields: [emailDeliveryId], references: [id], onDelete: SetNull)
+  user            User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, weekStart])
+  @@index([status, weekStart])
+  @@index([emailDeliveryId])
+  @@index([createdAt])
+}
+
+model ContentPage {
+  id             String            @id @default(uuid()) @db.Char(36)
+  contentKey     String            @unique @db.VarChar(120)
+  slug           String            @unique @db.VarChar(260)
+  title          String            @db.VarChar(220)
+  status         SiteContentStatus @default(draft)
+  bodyJson       String            @db.LongText
+  seoTitle       String?           @db.VarChar(220)
+  seoDescription String?           @db.VarChar(500)
+  canonicalUrl   String?           @db.VarChar(500)
+  noIndex        Boolean           @default(false)
+  publishedAt    DateTime?
+  createdById    String?           @db.Char(36)
+  updatedById    String?           @db.Char(36)
+  createdAt      DateTime          @default(now())
+  updatedAt      DateTime          @default(now()) @updatedAt
+  createdBy      User?             @relation("PageCreator", fields: [createdById], references: [id], onDelete: SetNull)
+  updatedBy      User?             @relation("PageEditor", fields: [updatedById], references: [id], onDelete: SetNull)
+  revisions      ContentRevision[]
+
+  @@index([status, updatedAt])
+  @@index([updatedById])
+}
+
+model ContentRevision {
+  id           String      @id @default(uuid()) @db.Char(36)
+  pageId       String      @db.Char(36)
+  version      Int         @db.UnsignedInt
+  snapshotJson String      @db.LongText
+  createdById  String?     @db.Char(36)
+  createdAt    DateTime    @default(now())
+  page         ContentPage @relation(fields: [pageId], references: [id], onDelete: Cascade)
+  createdBy    User?       @relation(fields: [createdById], references: [id], onDelete: SetNull)
+
+  @@unique([pageId, version])
+  @@index([pageId, createdAt])
+  @@index([createdById])
+}
+
+model ContentManagerAccess {
+  id          String    @id @default(uuid()) @db.Char(36)
+  userId      String    @unique @db.Char(36)
+  active      Boolean   @default(true)
+  canPublish  Boolean   @default(false)
+  grantedById String?   @db.Char(36)
+  grantedAt   DateTime  @default(now())
+  revokedAt   DateTime?
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @default(now()) @updatedAt
+  user        User      @relation("ContentManager", fields: [userId], references: [id], onDelete: Cascade)
+  grantedBy   User?     @relation("ContentAccessGranter", fields: [grantedById], references: [id], onDelete: SetNull)
+
+  @@index([active])
+  @@index([grantedById])
 }

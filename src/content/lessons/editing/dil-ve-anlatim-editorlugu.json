@@ -1,0 +1,272 @@
+{
+  "seoTitle": "Dil ve Anlatım Editörlüğü | İlkOku Editörlük Okulu",
+  "seoDescription": "Cümle yapısı, akıcılık, tekrar, gereksiz açıklama, ton, kelime seçimi, paragraf ritmi, üslup ve diyalog üzerinde çalışırken yazarın sesini korumayı öğren.",
+  "updatedAt": "2026-10-12",
+  "lead": "Cümleyi parlatmak için yazarın sesini silme; anlamı, akışı ve ritmi o sesin içinden berraklaştır.",
+  "summary": "Dil editörlüğü metni editörün zevkine göre yeniden yazmak değildir. Amaç; okurun önündeki gereksiz sürtünmeyi azaltırken anlatıcının tonu, karakterlerin konuşma biçimi ve eserin üslup kararlarını korumaktır.",
+  "principle": "Ana ilke: Editör metni kendi diline çevirmeyecek; yazarın sesini daha temiz duyulur hale getirecek.",
+  "intent": {
+    "eyebrow": "Editörlük Okulu · dil ve anlatım niyeti",
+    "question": "Dil ve anlatım editörlüğü nasıl yapılır ve yazarın sesi nasıl korunur?",
+    "answer": "Cümleleri yalnız doğru-yanlış diye değil; açıklık, vurgu, ritim, ton, paragraf akışı ve anlatıcı sesi içindeki işlevleriyle değerlendir.",
+    "caseLabel": "Bu eğitimi diğerlerinden ayıran şey",
+    "caseText": "Bu eğitim, line editing ile yeniden yazma arasındaki çizgiye odaklanır: editör metni standartlaştırmak yerine sorunlu örüntüyü görünür kılar, seçenek sunar ve bilinçli üslup tercihine gerektiğinde dokunmaz.",
+    "outputsLabel": "Eğitim sonunda elinde olacaklar",
+    "outputs": [
+      "Cümle ve paragraf akış kontrolü",
+      "Tekrar / açıklama / vurgu teşhisi",
+      "Ton ve anlatıcı sesi koruma ölçütü",
+      "Düzelt / öner / geri çekil müdahale sınırı"
+    ]
+  },
+  "sections": [
+    {
+      "tone": "white",
+      "eyebrow": "Bu eğitim sana ne kazandıracak?",
+      "title": "Dili düzleştirmeden metni daha okunur hale getir.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Cümleyi işleviyle oku",
+              "text": "Bir cümleyi yalnız doğru ya da yanlış diye değil; açıklık, vurgu, ritim, bağlam ve anlatıcı sesi içindeki göreviyle değerlendir."
+            },
+            {
+              "title": "Akışı bozan örüntüyü bul",
+              "text": "Tek bir kelimeye takılmadan tekrar eden uzunluk, dolgu, açıklama, geçiş veya paragraf ritmi sorunlarını görünür hale getir."
+            },
+            {
+              "title": "Ton ve üslubu koru",
+              "text": "Metni nötrleştirmek yerine eserin bilinçli dil tercihlerini tanı; düzeltmeyi yazarın sesini daha temiz duyuracak kadar yap."
+            },
+            {
+              "title": "Müdahale sınırını bil",
+              "text": "Line editing ile yeniden yazma arasındaki çizgiyi koru. Editör berraklaştırır, gerekçelendirir ve seçenek sunar; yazarı kendi diline çevirmez."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "lavender",
+      "eyebrow": "Cümle düzeyi",
+      "title": "Önce “nasıl yazardım?” değil, “okur burada ne yaşıyor?” diye sor.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 3,
+          "items": [
+            {
+              "title": "Cümle yapısı",
+              "text": "Özne, eylem ve vurgu ilişkisi okurun cümleyi ilk okumada takip etmesine izin veriyor mu; yoksa anlam gereksiz dolambaçlarla mı gecikiyor?"
+            },
+            {
+              "title": "Anlatım bozukluğu",
+              "text": "Sözcüklerin ve eklerin ilişkisi kastedilen anlamı gerçekten taşıyor mu? Belirsizlik bilinçli değilse okur yanlış bir ilişki kuruyor olabilir."
+            },
+            {
+              "title": "Gereksiz açıklama",
+              "text": "Sahne, eylem ya da diyalog zaten bilgiyi gösterdiği halde anlatıcı aynı sonucu yeniden açıklıyor mu? Açıklama metne yeni bir işlev katıyor mu?"
+            },
+            {
+              "title": "Tekrar",
+              "text": "Aynı kelime, duygu, bilgi veya cümle kalıbı bilinçli bir ritim kurmadan art arda dönüyor mu? Sorun yalnız kelime tekrarından ibaret olmayabilir."
+            },
+            {
+              "title": "Kelime seçimi",
+              "text": "Seçilen sözcük anlatıcının dönemine, karakterine, tonuna ve sahnenin yoğunluğuna uyuyor mu; daha süslü bir kelime gerçekten daha doğru mu?"
+            },
+            {
+              "title": "Vurgu",
+              "text": "Cümlenin en önemli bilgisi gereksiz ayrıntılar arasında kayboluyor mu? Düzen değiştiğinde anlam değil ama okurun dikkati değişebilir."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "eyebrow": "Akıcılık ve paragraf ritmi",
+      "title": "Akıcılık her cümleyi kısaltmak değildir.",
+      "text": [
+        "Bazı metinler uzun, dolanan cümlelerle; bazıları kısa ve kesik ritimlerle çalışır. Editörün görevi tek tip hız üretmek değil, metnin istediği ritmin nerede istemeden kırıldığını bulmaktır."
+      ],
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "surface": "sand",
+          "items": [
+            {
+              "title": "Cümle uzunluğu",
+              "text": "Peş peşe aynı uzunluk ve yapıda cümleler metni tekdüze mi kılıyor; uzun cümlelerin nefes noktaları anlaşılır mı?"
+            },
+            {
+              "title": "Paragraf odağı",
+              "text": "Paragraf tek bir düşünce, hareket veya algı ekseninde ilerliyor mu; yoksa birbirinden uzak işlevler aynı blokta sıkışıyor mu?"
+            },
+            {
+              "title": "Geçiş",
+              "text": "Bir cümleden diğerine düşünce, zaman, mekân veya duygu geçişi izlenebiliyor mu; okur bağlantıyı editör kadar kolay kurabiliyor mu?"
+            },
+            {
+              "title": "Paragraf ritmi",
+              "text": "Hızlanması gereken yerde metin açıklamayla ağırlaşıyor mu; durması gereken yerde çok kısa geçerek duygusal ağırlığı kaçırıyor mu?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pair": [
+        {
+          "tone": "indigo",
+          "eyebrow": "Örnek vaka",
+          "title": "“Bu cümle kötü” editoryal teşhis değildir.",
+          "text": [
+            "Örneğin bir paragrafta aynı duygu önce karakterin hareketiyle, sonra anlatıcının açıklamasıyla, ardından iç sesle üçüncü kez söyleniyorsa sorun yalnız “fazla kelime” değildir. Okur aynı sonucu tekrar tekrar almaktadır ve sahnenin ilerleme hissi zayıflar.",
+            "Daha güçlü not: **tekrar eden işlev → okur etkisi → en küçük gerekli müdahale**. Önce hangi tekrarın gerçekten gereksiz olduğunu göster, sonra azaltma seçeneğini öner."
+          ]
+        },
+        {
+          "tone": "amber",
+          "eyebrow": "Kontrol sorusu",
+          "title": "Bu düzeltme kimin sesini güçlendiriyor?",
+          "text": [
+            "Önerin metni daha anlaşılır hale getirirken anlatıcının karakteristik sesini azaltıyorsa yeniden düşün. “Daha düzgün” görünen cümle her zaman o eser için daha doğru cümle değildir."
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "eyebrow": "Ton, kelime seçimi ve üslup",
+      "title": "Standart Türkçe ile tek tip edebî ses aynı şey değildir.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "surface": "sand",
+          "items": [
+            {
+              "title": "Ton",
+              "text": "Metnin duygusal mesafesi ve tavrı sahneden sahneye bilinçli biçimde değişiyor mu? Resmî, ironik, sert, sıcak ya da mesafeli ton rastlantısal kaymalara uğruyor mu?"
+            },
+            {
+              "title": "Anlatıcı sesi",
+              "text": "Anlatıcının sözcük dağarcığı, cümle alışkanlığı ve dünyaya bakışı ayırt edilebilir mi? Editörün kişisel beğenisi bu sesi standartlaştırmamalı."
+            },
+            {
+              "title": "Üslup",
+              "text": "Kısa cümle, devrik yapı, tekrar, sessizlik veya yoğun betimleme eserin bilinçli estetik tercihi olabilir. Önce işlevi anla, sonra müdahale et."
+            },
+            {
+              "title": "Tutarlılık",
+              "text": "Metin kendi dil sözleşmesini koruyor mu? Bilinçli kırılmalar ile istemeden oluşan ton ve kelime düzeyi değişikliklerini birbirinden ayır."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "lavender",
+      "eyebrow": "Diyalog",
+      "title": "Diyaloğu yalnız noktalama değil, karakter ve gerilim düzeyinde de oku.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Karaktere özgü ses",
+              "text": "Farklı karakterler aynı kelimeleri, aynı cümle uzunluğunu ve aynı açıklama biçimini mi kullanıyor; yoksa konuşma biçimleri kişilik ve ilişkiyi taşıyor mu?"
+            },
+            {
+              "title": "Alt metin",
+              "text": "Karakterler her düşündüğünü doğrudan söylüyor mu? Gerilimli sahnelerde söylenmeyen şey, seçilen kelime kadar önemli olabilir."
+            },
+            {
+              "title": "Açıklama yükü",
+              "text": "Diyalog karakterlerin zaten bildiği bilgileri yalnız okura aktarmak için yapay biçimde tekrar ediyor mu? Bilgi konuşmanın doğal amacıyla örtüşmeli."
+            },
+            {
+              "title": "Ritim ve tepki",
+              "text": "Konuşma yalnız replik sırası mı, yoksa duraksama, eylem, bakış ve sessizlik de sahnenin ritmini ve ilişkisini taşıyor mu?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "eyebrow": "Line editing / rewriting sınırı",
+      "title": "Editörün kalemi görünür olabilir; sesi metnin üstüne çıkmamalı.",
+      "text": [
+        "Cümle düzeyinde düzenleme, yazar adına yeni bir anlatıcı kurmak değildir. Müdahale büyüdükçe gerekçe ve yazar onayı ihtiyacı da büyür. Özellikle yaratıcı dil tercihlerini “düzeltme” adı altında silmekten kaçın."
+      ],
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 3,
+          "items": [
+            {
+              "title": "Düzelt",
+              "text": "Anlamı bozan, akışı gereksiz zorlaştıran veya metnin kendi kurallarıyla çelişen yerlerde ölçülü müdahale et."
+            },
+            {
+              "title": "Öner",
+              "text": "Birden fazla iyi çözüm mümkünse tek bir cümleyi zorunlu doğru gibi dayatma; sorunu açıkla ve yazarın seçebileceği yönler sun."
+            },
+            {
+              "title": "Geri çekil",
+              "text": "Tercih alışılmadık olsa bile bilinçli, tutarlı ve eserin sesine hizmet ediyorsa sırf sen başka türlü yazardın diye değiştirme."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "night",
+      "eyebrow": "Kendin dene",
+      "title": "Aynı metni daha “senin gibi” değil, daha net biçimde kendi sesiyle okut.",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Kullanma iznin olan 500–800 kelimelik bir metin seç ve ilk turda hiçbir cümleyi yeniden yazmadan yalnız akışın bozulduğu yerleri işaretle.",
+            "İkinci turda sorunları cümle yapısı, tekrar, gereksiz açıklama, kelime seçimi, ton, paragraf ritmi veya diyalog başlıklarından birine yerleştir.",
+            "Her işaret için önce sorunun okur üzerindeki etkisini tek cümleyle yaz; çözümü ancak bundan sonra düşün.",
+            "Üç yerde en küçük mümkün müdahaleyi dene. Cümleyi tamamen değiştirmeden açıklığın veya ritmin iyileşip iyileşmediğini karşılaştır.",
+            "Bir üslup tercihini özellikle değiştirmeden bırak ve neden yazarın sesine ait olduğunu not et.",
+            "Son olarak bir önerini yeniden yazma sınırı açısından kontrol et: Bu hâlâ yazarın cümlesi mi, yoksa artık senin cümlen mi?"
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "eyebrow": "İlkOku’da uygula",
+      "title": "Dil notunu gerekçeli, ölçülü ve yazarın sesine sadık hale getir.",
+      "text": [
+        "İlkOku editör alanında cümle veya paragraf düzeyinde bir sorun işaretlediğinde yalnız alternatif cümle bırakma. Önce neyin okuma deneyimini zorlaştırdığını açıkla, mümkün olan en küçük müdahaleyi öner ve yaratıcı kararın yazara ait olduğunu koru."
+      ],
+      "blocks": [
+        {
+          "type": "actions",
+          "items": [
+            {
+              "label": "Editör olarak başvur",
+              "href": "/kayit?rol=editor"
+            },
+            {
+              "label": "Editoryal standartları aç",
+              "href": "/editoryal-standartlar"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

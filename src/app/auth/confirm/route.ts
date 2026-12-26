@@ -1,79 +1,17 @@
-import {
-  createHash,
-} from "node:crypto";
-import {
-  NextResponse,
-  type NextRequest,
-} from "next/server";
-import {
-  redeemEmailVerification,
-} from "@/features/auth/email-verification-state";
+import { redirect } from "next/navigation";
+import type { NextRequest } from "next/server";
 
-function redirectResult(
-  request: NextRequest,
-  status:
-    | "baglanti-gecersiz"
-    | "email-dogrulandi",
-) {
-  const destination =
-    request.nextUrl.clone();
+import { accountPath } from "@/lib/account";
+import { getSession } from "@/server/account/session";
+import { verifyEmail } from "@/server/account/verification";
 
-  destination.pathname =
-    "/giris";
+const notices = { verified: "email-dogrulandi", already: "email-zaten-dogru", invalid: "baglanti-gecersiz" } as const;
 
-  destination.search = "";
+/** Doğrulama e-postasındaki bağlantı. Adresi canlıdakiyle aynıdır; eski e-postalar da çalışır. */
+export async function GET(request: NextRequest) {
+  const token = request.nextUrl.searchParams.get("token");
+  const result = token === null ? "invalid" : await verifyEmail(token);
+  const page = (await getSession()) ? accountPath : "/giris";
 
-  destination.searchParams.set(
-    "durum",
-    status,
-  );
-
-  return NextResponse.redirect(
-    destination,
-  );
-}
-
-export async function GET(
-  request: NextRequest,
-) {
-  const token =
-    request.nextUrl.searchParams
-      .get("token")
-      ?.trim();
-
-  if (!token) {
-    return redirectResult(
-      request,
-      "baglanti-gecersiz",
-    );
-  }
-
-  const tokenHash =
-    createHash("sha256")
-      .update(token)
-      .digest("hex");
-
-  try {
-    const result =
-      await redeemEmailVerification({
-        tokenHash,
-      });
-
-    if (result.status !== "verified") {
-      return redirectResult(
-        request,
-        "baglanti-gecersiz",
-      );
-    }
-  } catch {
-    return redirectResult(
-      request,
-      "baglanti-gecersiz",
-    );
-  }
-
-  return redirectResult(
-    request,
-    "email-dogrulandi",
-  );
+  redirect(`${page}?durum=${notices[result]}`);
 }

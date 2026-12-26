@@ -1,0 +1,48 @@
+.page {
+  composes: day from "@/components/account/day.module.css";
+  padding: clamp(1rem, 4vw, 3rem) 1rem;
+}
+
+.card {
+  max-width: 46rem;
+  margin-inline: auto;
+  padding: clamp(1.25rem, 5vw, 3rem);
+  border: 1px solid var(--edge);
+  border-radius: 28px;
+  background: var(--card);
+}
+
+.card > img {
+  width: 5rem;
+  height: auto;
+}
+
+.card header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-block: 1.25rem 2rem;
+}
+
+.card h1 {
+  font-size: clamp(2.2rem, 6vw, 3.2rem);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1.08;
+}
+
+.card header a {
+  width: 2.75rem;
+  height: 2.75rem;
+  display: grid;
+  place-items: center;
+  flex: none;
+  border-radius: 50%;
+  background: var(--outline-surface);
+  font-size: 1.4rem;
+}
+
+.card header a:hover {
+  background: var(--outline-hover);
+}

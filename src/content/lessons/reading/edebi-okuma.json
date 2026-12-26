@@ -1,0 +1,179 @@
+{
+  "seoTitle": "Edebi Okuma Eğitimi | İlkOku Okurluk Okulu",
+  "seoDescription": "Anlatıcı, bakış açısı, tema, motif, sembol, metafor, alt metin ve üslubu çözümlemek için edebi okuma eğitimi.",
+  "lead": "Edebi okuma, yalnız ‘ne oldu?’ sorusunu değil; metnin bunu kimin sesiyle, hangi seçimlerle ve hangi anlam katmanlarıyla anlattığını da izler.",
+  "summary": "Anlatıcıyı, temayı, sembolleri, motifleri ve alt metni görmeyi öğren.",
+  "highlights": [
+    "Öğren",
+    "Örneği incele",
+    "Metni çöz",
+    "Kendin dene",
+    "İlkOku’da uygula"
+  ],
+  "sections": [
+    {
+      "tone": "white",
+      "eyebrow": "Bu eğitim sana ne kazandıracak?",
+      "title": "Okuma davranışını görünür ve geliştirilebilir hâle getir.",
+      "text": [
+        "Bu eğitim, anlatı tekniğini fark etmeyi ve yorumunu metindeki somut işaretlerle desteklemeyi öğretir."
+      ],
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Anlatıcıyı ayırmak",
+              "text": "Yazar, anlatıcı ve karakter sesinin aynı şey olmadığını gör."
+            },
+            {
+              "title": "Temayı izlemek",
+              "text": "Temayı tek kelimelik konu yerine metnin tekrar tekrar sınadığı bir düşünce olarak oku."
+            },
+            {
+              "title": "Sembol ve motifi ayırmak",
+              "text": "Tekrarlanan öğelerin metinde nasıl yeni anlam kazandığını takip et."
+            },
+            {
+              "title": "Alt metni görmek",
+              "text": "Karakterlerin söylemediği ama davranış, suskunluk ve seçimlerle kurduğu anlamı fark et."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "night",
+      "eyebrow": "Öğrenme yolu",
+      "title": "Bilgiyi okumaktan bilinçli okuma pratiğine geç.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 3,
+          "numbering": "stage",
+          "items": [
+            {
+              "title": "Sesi belirle",
+              "text": "Kim anlatıyor ve neyi bilebiliyor?"
+            },
+            {
+              "title": "Bakış açısını izle",
+              "text": "Okura hangi bilgiler açılıyor, hangileri saklanıyor?"
+            },
+            {
+              "title": "Tekrarları yakala",
+              "text": "Sözcük, nesne, renk, mekân veya davranış tekrarlarını not et."
+            },
+            {
+              "title": "Karşıtlıkları bul",
+              "text": "Özgürlük–kontrol, aidiyet–yalnızlık gibi gerilimleri belirle."
+            },
+            {
+              "title": "Alt metni kur",
+              "text": "Söylenenle yapılan arasındaki boşluğu incele."
+            },
+            {
+              "title": "Yorumunu kanıtla",
+              "text": "Çıkarımını en az iki metinsel işaretle destekle."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "cream",
+      "eyebrow": "Temel analiz araçları",
+      "title": "Okurken hangi işaretlere bakacağını bil.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Anlatıcı",
+              "text": "Hikâyeyi aktaran sesin bilgisi, güvenilirliği ve mesafesi okurun gördüğü dünyayı belirler."
+            },
+            {
+              "title": "Tema",
+              "text": "Tema ‘aşk’ gibi tek sözcük değil; metnin aşk hakkında sorduğu veya sınadığı düşüncedir."
+            },
+            {
+              "title": "Motif",
+              "text": "Tekrar eden öğe, farklı bağlamlarda geri gelerek anlam ağı kurabilir."
+            },
+            {
+              "title": "Alt metin",
+              "text": "Karakterin söylediğiyle istediği şey farklı olduğunda anlam sözlerin altında oluşur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pair": [
+        {
+          "tone": "violet",
+          "eyebrow": "Örneği incele",
+          "title": "Aynı cümle neden iki farklı anlam taşıyabilir?",
+          "text": [
+            "‘Geç kaldın’ cümlesi tek başına basittir. Ancak kapıda bekleyen bir karakter, masada soğumuş iki tabak ve cevap vermeyen anlatı kişisiyle birlikte okunduğunda kırgınlık, korku veya terk edilme duygusu alt metinde kurulabilir."
+          ]
+        },
+        {
+          "tone": "white",
+          "eyebrow": "Kendine sor",
+          "blocks": [
+            {
+              "type": "questions",
+              "items": [
+                "Söylenen ile hissedilen aynı mı?",
+                "Mekândaki hangi ayrıntı yorumu destekliyor?",
+                "Anlatıcı bize neyi göstermiyor?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "eyebrow": "Kendin dene",
+      "title": "Bir sahneyi dört katmanda çöz",
+      "text": [
+        "Kısa bir sahne seç ve olayın ötesindeki anlamı dört ayrı gözle incele."
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "columns": 2,
+          "items": [
+            "Anlatıcı ve bakış açısını yaz.",
+            "Tekrar eden bir ayrıntı seç.",
+            "Karşıtlık veya gerilimi belirle.",
+            "Yorumunu iki somut işaretle destekle."
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "indigo",
+      "eyebrow": "İlkOku’da uygula",
+      "title": "Bir eserin görünmeyen katmanlarını ara.",
+      "text": [
+        "İlkOku’da bir bölüm seç; anlatıcı, tekrar ve alt metin için üç ayrı işaret bulup kendi yorumunu oluştur."
+      ],
+      "blocks": [
+        {
+          "type": "actions",
+          "items": [
+            {
+              "label": "Bir eser seç",
+              "href": "/eserler"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,70 +1,59 @@
 import type { Metadata } from "next";
-import Script from "next/script";
-import { PublicAnnouncementBanner } from "@/components/content/PublicAnnouncementBanner";
-import { PublicCmsHydrator } from "@/components/content/PublicCmsHydrator";
-import { PublicNavigationHistory } from "@/components/layout/PublicNavigationHistory";
-import { SiteAnalyticsLoader } from "@/components/privacy/SiteAnalyticsLoader";
-import { SiteInteractionAnalytics } from "@/components/privacy/SiteInteractionAnalytics";
-import { SiteConsentBanner } from "@/components/privacy/SiteConsentBanner";
-import {
-  publicBrandDescription,
-  publicBrandName,
-  publicBrandPositioning,
-  publicBrandSocialImage,
-  publicBrandTitle,
-} from "@/lib/public-brand";
-import { siteContact, siteSocialUrls } from "@/lib/site-contact";
+import { Figtree, Gelasio } from "next/font/google";
+import { draftMode } from "next/headers";
+
+import { Flash } from "@/components/layout/Flash";
+import { NoticeBanner } from "@/components/layout/NoticeBanner";
+import { PreviewBar } from "@/components/layout/PreviewBar";
+import { VisitorPrivacy } from "@/components/privacy/VisitorPrivacy";
+import { brand, siteUrl } from "@/lib/brand";
+import { siteText } from "@/server/content/texts";
 import "./globals.css";
-import "./site-contact-links.css";
 
-const baseUrl = "https://ilkoku.com";
-const officialEntityUrls = [
-  ...siteSocialUrls,
-  "https://github.com/ilkoku",
-];
+// Georgia bulunmayan cihazlarda (Android, Linux) aynı ölçülerdeki karşılığı.
+const gelasio = Gelasio({
+  subsets: ["latin", "latin-ext"],
+  style: ["normal", "italic"],
+  variable: "--font-gelasio",
+  display: "swap",
+  preload: false,
+});
 
-const analyticsHeadBootstrap = `
-(() => {
-  window.dataLayer = window.dataLayer || [];
-  window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
-  window.gtag("consent", "default", {
-    analytics_storage: "denied",
-    ad_storage: "denied",
-    ad_user_data: "denied",
-    ad_personalization: "denied",
-    wait_for_update: 500
-  });
-})();
-`
+/** Ana sayfa, üst çubuk ve alt bilgi. */
+const figtree = Figtree({ subsets: ["latin", "latin-ext"], variable: "--font-figtree", display: "swap" });
+
+const isNoIndex = process.env.NEXT_PUBLIC_NOINDEX === "1";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(baseUrl),
-  title: publicBrandTitle,
-  description: publicBrandDescription,
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      "max-video-preview": -1,
-      "max-image-preview": "large",
-      "max-snippet": -1,
-    },
-  },
+  metadataBase: new URL(siteUrl),
+  title: brand.title,
+  description: brand.description,
+  robots: isNoIndex
+    ? { index: false, follow: false, noarchive: true }
+    : {
+        index: true,
+        follow: true,
+        googleBot: {
+          index: true,
+          follow: true,
+          "max-video-preview": -1,
+          "max-image-preview": "large",
+          "max-snippet": -1,
+        },
+      },
   openGraph: {
     type: "website",
     locale: "tr_TR",
-    siteName: publicBrandName,
-    title: publicBrandTitle,
-    description: publicBrandDescription,
-    images: [{ url: publicBrandSocialImage, width: 1200, height: 630, type: "image/webp", alt: publicBrandTitle }],
+    siteName: brand.name,
+    title: brand.title,
+    description: brand.description,
+    images: [{ url: brand.socialImage, width: 1200, height: 630, type: "image/webp", alt: brand.title }],
   },
   twitter: {
     card: "summary_large_image",
-    title: publicBrandTitle,
-    description: publicBrandDescription,
-    images: [publicBrandSocialImage],
+    title: brand.title,
+    description: brand.description,
+    images: [brand.socialImage],
   },
   icons: {
     icon: [
@@ -76,93 +65,18 @@ export const metadata: Metadata = {
   },
 };
 
-const organizationSchema = {
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "@id": `${baseUrl}/#organization`,
-  name: publicBrandName,
-  alternateName: "ilkoku.com",
-  description: "İlkOku.com, dijital yazar platformudur.",
-  url: baseUrl,
-  email: siteContact.generalEmail,
-  telephone: "+90 216 111 11 11",
-  address: {
-    "@type": "PostalAddress",
-    addressLocality: "Kadıköy",
-    addressRegion: "İstanbul",
-    addressCountry: "TR",
-  },
-  sameAs: officialEntityUrls,
-  logo: {
-    "@type": "ImageObject",
-    url: `${baseUrl}/icons/ilkoku-512.png`,
-    width: 512,
-    height: 512,
-  },
-  contactPoint: [
-    {
-      "@type": "ContactPoint",
-      contactType: "general inquiries",
-      email: siteContact.generalEmail,
-      availableLanguage: ["Turkish"],
-    },
-    {
-      "@type": "ContactPoint",
-      contactType: "customer support",
-      email: siteContact.supportEmail,
-      availableLanguage: ["Turkish"],
-    },
-  ],
-};
-
-const websiteSchema = {
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "@id": `${baseUrl}/#website`,
-  name: publicBrandName,
-  alternateName: "ilkoku.com",
-  url: baseUrl,
-  inLanguage: "tr-TR",
-  description: publicBrandDescription,
-  publisher: {
-    "@id": `${baseUrl}/#organization`,
-  },
-};
-
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+export default async function RootLayout({
+  children,
+}: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="tr" data-scroll-behavior="smooth">
-      <head>
-        <meta
-          name="impact-site-verification"
-          content="7861fc39-02be-4052-92cd-f2e8a06e7ea2"
-        />
-        <meta
-          name="mitgo-verification"
-          content="d6543479-6d21-4296-adab-845a368efdd2"
-        />
-      </head>
+    <html lang="tr" data-scroll-behavior="smooth" className={`${figtree.variable} ${gelasio.variable}`}>
       <body>
-        <Script
-          id="ilkoku-gtm-early-bootstrap"
-          strategy="beforeInteractive"
-          dangerouslySetInnerHTML={{ __html: analyticsHeadBootstrap }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema).replace(/</g, "\\u003c") }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema).replace(/</g, "\\u003c") }}
-        />
-        <PublicNavigationHistory />
-        <PublicAnnouncementBanner />
+        {/* Ekranın altında durur ama klavyeyle ilk ona varılır. */}
+        <VisitorPrivacy texts={await siteText("consent")} />
+        {(await draftMode()).isEnabled ? <PreviewBar /> : null}
+        <NoticeBanner />
         {children}
-        <PublicCmsHydrator />
-        <SiteAnalyticsLoader />
-        <SiteInteractionAnalytics />
-        <SiteConsentBanner />
+        <Flash />
       </body>
     </html>
   );

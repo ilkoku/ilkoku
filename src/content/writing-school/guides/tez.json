@@ -1,0 +1,457 @@
+{
+  "seoTitle": "Tez Nasıl Yazılır? | İlkOku",
+  "seoDescription": "Konu sınırından tez önerisine, literatür, yöntem, bölüm mimarisi, veri, revizyon ve savunmaya kadar adım adım tez yazma eğitimi.",
+  "summary": "Uzun akademik çalışmayı bölüm yığınına dönüştürme; tek araştırma probleminden doğan, kaynak ve yöntemle desteklenen bütünlüklü bir tez mimarisi kur.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Tez, uzun makale değil uzun soluklu araştırma sistemidir",
+      "body": "Tezde yalnız nihai metni değil aylar süren kaynak, veri, danışman geri bildirimi ve bölüm ilişkisini yönetirsin. Başarı, çok sayfa yazmak değil; ana araştırma sorusunu her bölümde ilerleten tutarlı bir kanıt zinciri kurmaktır."
+    },
+    {
+      "type": "cards",
+      "heading": "Tez konusunu yönetilebilir araştırma alanına indir",
+      "intro": "Konu heyecan verici olduğu kadar zaman, veri ve erişim açısından yapılabilir olmalıdır.",
+      "items": [
+        {
+          "title": "Sürdürülebilir merak",
+          "text": "Aylarca çalışabileceğin ve alt sorular üretebilen bir problem seç."
+        },
+        {
+          "title": "Kaynak erişimi",
+          "text": "Gerekli arşiv, veri, saha veya katılımcıya gerçekçi erişimi değerlendir."
+        },
+        {
+          "title": "Literatür boşluğu",
+          "text": "Tezin mevcut bilgiye hangi sınırlı ama açık katkıyı yapacağını belirle."
+        },
+        {
+          "title": "Kapsam sınırı",
+          "text": "Dönem, coğrafya, örneklem, kavram veya yöntem sınırı koy."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Geniş tez konusunu ana soru ve alt sorulara böl",
+      "body": "‘Turizm ve kent yaşamı’ tez konusu değildir. ‘Mevsimsel nüfus artışı, kıyı kentlerinde kamusal alan kullanım zamanlarını nasıl değiştiriyor?’ ana sorusu; zaman, kullanıcı grubu, mekân ve veri türü bakımından alt sorulara ayrılabilir."
+    },
+    {
+      "type": "cards",
+      "heading": "Tezi makale ve rapordan ayır",
+      "intro": "Uzunluk değil araştırma kapsamı ve bütünlük fark yaratır.",
+      "items": [
+        {
+          "title": "Tez ≠ uzun makale",
+          "text": "Daha geniş literatür, yöntem gerekçesi ve bölüm mimarisi taşır."
+        },
+        {
+          "title": "Tez ≠ proje raporu",
+          "text": "Yalnız yapılan işi anlatmaz; akademik problem ve katkıyı savunur."
+        },
+        {
+          "title": "Tez ≠ kaynak derlemesi",
+          "text": "Literatürü araştırma sorusuna hizmet eden kavramsal çerçeveye dönüştürür."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Tezi 12 aşamada yönet",
+      "intro": "Yazım takvimi ile araştırma takvimini birlikte kur.",
+      "items": [
+        {
+          "title": "1 · Alan ve problem",
+          "text": "Araştırma alanını ve bilgi açığını tanımla."
+        },
+        {
+          "title": "2 · Kapsam",
+          "text": "Yapılabilir sınırları koy."
+        },
+        {
+          "title": "3 · Ana soru / alt sorular",
+          "text": "Tezin cevap mimarisini kur."
+        },
+        {
+          "title": "4 · Öneri",
+          "text": "Amaç, önem, literatür, yöntem ve planı danışmana sunulabilir hale getir."
+        },
+        {
+          "title": "5 · Literatür sistemi",
+          "text": "Kaynakları tema ve kavramlara göre haritala."
+        },
+        {
+          "title": "6 · Kavramsal / kuramsal çerçeve",
+          "text": "Analizde kullanacağın kavram ilişkilerini tanımla."
+        },
+        {
+          "title": "7 · Yöntem",
+          "text": "Veri, örneklem, etik ve analiz kararlarını netleştir."
+        },
+        {
+          "title": "8 · Veri / saha",
+          "text": "Protokole uygun biçimde araştırmayı uygula."
+        },
+        {
+          "title": "9 · Bölüm taslakları",
+          "text": "Her bölümün tez ana sorusuna katkısını yaz."
+        },
+        {
+          "title": "10 · Bütünleştirme",
+          "text": "Bölümler arasındaki tekrar, kopukluk ve çelişkiyi temizle."
+        },
+        {
+          "title": "11 · Danışman revizyonu",
+          "text": "Geri bildirimi görev listesine çevir ve sürümle uygula."
+        },
+        {
+          "title": "12 · Savunma",
+          "text": "Ana katkı, yöntem, bulgu, sınır ve eleştirilere cevap hazırlığını tamamla."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Tezi bölüm başlıklarıyla değil ana sorunun alt görevleriyle kur",
+      "intro": "Her bölüm tezin ana iddiasında bir işi tamamlamalı.",
+      "items": [
+        {
+          "title": "Giriş",
+          "text": "Problem, soru, önem, kapsam ve tez haritası."
+        },
+        {
+          "title": "Literatür",
+          "text": "Alanı ve boşluğu tematik sentezle kur."
+        },
+        {
+          "title": "Çerçeve",
+          "text": "Kavram ve kuramları analiz aracına dönüştür."
+        },
+        {
+          "title": "Yöntem",
+          "text": "Araştırma tasarımını ve etik sınırları açıkla."
+        },
+        {
+          "title": "Analiz / bulgular",
+          "text": "Alt sorulara göre kanıtı düzenle."
+        },
+        {
+          "title": "Tartışma ve sonuç",
+          "text": "Bulguları birleştir, katkı ve sınırları göster."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Tezin anatomisi: tek çalışma içinde araştırma sistemi",
+      "body": "- **Ana soru:** Tezin yönünü sabitler.\n- **Alt sorular:** Bölümlerin ve analizlerin görevini tanımlar.\n- **Literatür haritası:** Tezin hangi bilgi alanına girdiğini gösterir.\n- **Çerçeve:** Kavramları analiz aracına dönüştürür.\n- **Yöntem:** Kanıt üretim sistemidir.\n- **Bölüm mimarisi:** Uzun metinde yön kaybını önler.\n- **Katkı ve sınır:** Savunulabilir son iddiayı belirler."
+    },
+    {
+      "type": "cards",
+      "heading": "Tez sürecinde altı yaşayan dosya tut",
+      "intro": "Uzun projede bellek yerine sistem kullan.",
+      "items": [
+        {
+          "title": "Tez pusulası",
+          "text": "Ana soru, katkı, kapsam ve yöntem özetini tek sayfada tut."
+        },
+        {
+          "title": "Literatür matrisi",
+          "text": "Kaynakları bölüm, tema ve kavramlarla eşleştir."
+        },
+        {
+          "title": "Bölüm sözleşmesi",
+          "text": "Her bölüm için amaç, girdi, çıktı ve ana iddiayı yaz."
+        },
+        {
+          "title": "Danışman geri bildirim listesi",
+          "text": "Yorumları kaybetmeden durum ve sürümle takip et."
+        },
+        {
+          "title": "Karar günlüğü",
+          "text": "Kapsam, yöntem ve analiz değişikliklerinin nedenini yaz."
+        },
+        {
+          "title": "Savunma soruları",
+          "text": "Zayıf noktaları süreç boyunca soru listesine ekle."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Tez klasörünü bölüm değil araştırma iş akışına göre düzenle",
+      "intro": "Metin, kaynak, veri ve danışman revizyonu birbirine karışmasın.",
+      "items": [
+        {
+          "title": "00-pusula-ve-plan",
+          "text": "Soru, katkı, takvim ve bölüm haritası."
+        },
+        {
+          "title": "01-literatur",
+          "text": "Kaynak PDF'leri, notlar ve matris."
+        },
+        {
+          "title": "02-yontem-veri",
+          "text": "Etik, saha, veri ve analiz dosyaları."
+        },
+        {
+          "title": "03-bolumler",
+          "text": "Her bölümü ayrı sürüm ve net adla yönet."
+        },
+        {
+          "title": "04-danisman",
+          "text": "Geri bildirim ve yanıt listesini sakla."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Tezin asıl zanaatı: uzun metinde tek araştırma omurgasını kaybetmemek",
+      "body": "Tez ilerledikçe yeni kaynak ve bulgular kapsamı büyütmek ister. Her yeni parçaya ‘ana soruyu cevaplıyor mu?’ diye sor. Cevap hayırsa değerli olsa bile tez dışında bırakmak çoğu zaman güç kazandırır."
+    },
+    {
+      "type": "steps",
+      "heading": "Tez önerisini çalışmanın erken prototipi olarak kullan",
+      "intro": "Öneri yalnız resmi belge değil, projenin yapılabilirlik testidir.",
+      "items": [
+        {
+          "title": "Problem ve önem",
+          "text": "Neyi bilmiyoruz ve bilmek neden önemli?"
+        },
+        {
+          "title": "Soru ve katkı",
+          "text": "Ne soruyorsun ve çalışmanın ekleyeceği şey ne?"
+        },
+        {
+          "title": "Kaynak durumu",
+          "text": "Yeterli literatür ve veri erişimi var mı?"
+        },
+        {
+          "title": "Yöntem",
+          "text": "Soru ile seçilen araştırma yolu gerçekten uyumlu mu?"
+        },
+        {
+          "title": "Takvim ve risk",
+          "text": "Etik izin, saha, veri ve yazım için gerçekçi süre var mı?"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Her bölüm için bir görev tanımı yaz",
+      "intro": "Bölüm uzunluğu değil araştırma işlevi önemlidir.",
+      "items": [
+        {
+          "title": "Bölüm sorusu",
+          "text": "Bu bölüm ana sorunun hangi parçasını cevaplıyor?"
+        },
+        {
+          "title": "Girdi",
+          "text": "Hangi kaynak, veri veya kavram bu bölüme giriyor?"
+        },
+        {
+          "title": "Çıktı",
+          "text": "Okur bölüm sonunda ne öğrenmiş olmalı?"
+        },
+        {
+          "title": "Köprü",
+          "text": "Sonraki bölüm neden bu sonuçtan sonra gelmeli?"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Savunmaya metin bittikten sonra değil süreç boyunca hazırlan",
+      "intro": "Savunma, tezin mantığını kısa ve açık biçimde sahiplenme sınavıdır.",
+      "items": [
+        {
+          "title": "3 dakikalık tez özeti",
+          "text": "Problem, soru, yöntem, ana bulgu ve katkıyı kısa anlat."
+        },
+        {
+          "title": "Yöntem gerekçesi",
+          "text": "Neden bu yöntemi seçtiğini ve alternatiflerin neden daha zayıf kaldığını açıkla."
+        },
+        {
+          "title": "En güçlü eleştiri",
+          "text": "Çalışmana gelebilecek en ciddi itirazı kendin yaz."
+        },
+        {
+          "title": "Sınırlılık cevabı",
+          "text": "Savunmak yerine sınırı kabul edip etkisini açıklamayı öğren."
+        },
+        {
+          "title": "Sonraki çalışma",
+          "text": "Tezin cevaplayamadığı ama açtığı yeni soruyu belirt."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Tez taslağını baştan sona tek seferde yazmaya çalışma",
+      "intro": "Bölümleri ayrı üret ama düzenli olarak ana omurgaya geri bağla.",
+      "items": [
+        {
+          "title": "Bölüm iskeleti",
+          "text": "Yazmadan önce alt başlık ve ana iddia akışını çıkar."
+        },
+        {
+          "title": "Kaynaklı ham taslak",
+          "text": "Mükemmel dil beklemeden iddia ve kanıtı yerleştir."
+        },
+        {
+          "title": "Bölüm özeti",
+          "text": "Her bölüm sonunda ana sonucun iki cümlelik özetini yaz."
+        },
+        {
+          "title": "Bütünlük kontrolü",
+          "text": "Her iki–üç bölümde ana soru ve kavram kullanımını yeniden karşılaştır."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Tez revizyonunu mikro değil makrodan başlat",
+      "intro": "Önce yapı ve araştırma mantığını düzelt; cümle cilasını en sona bırak.",
+      "items": [
+        {
+          "title": "Kapsam testi",
+          "text": "Tezin birden fazla tez olmaya çalıştığı yerler var mı?"
+        },
+        {
+          "title": "Bölüm testi",
+          "text": "Her bölüm ana soruya gerçek bir katkı yapıyor mu?"
+        },
+        {
+          "title": "Tekrar testi",
+          "text": "Aynı literatür veya bulgu farklı bölümlerde gereksiz tekrar ediyor mu?"
+        },
+        {
+          "title": "Katkı testi",
+          "text": "Sonuç bölümündeki iddia gerçekten çalışmanın kanıtından çıkıyor mu?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — Kıyı Kentlerinde Mevsimsel Nüfus ve Kamusal Alan Kullanımı",
+      "body": "**Ana soru:** Mevsimsel nüfus artışı, küçük kıyı kentlerinde kamusal alan kullanım zamanlarını ve kullanıcı gruplarını nasıl değiştiriyor?\n\n**Alt sorular:** Sabah/akşam farkı nedir? Yerel ve ziyaretçi kullanımı nasıl ayrışır? Hangi mekânlar baskı altında kalır?\n\n**Yöntem:** Üç kamusal alanda dönemsel gözlem + kısa kullanıcı görüşmeleri + belediye nüfus/hareket verisi.\n\n**Bölüm mantığı:** Literatür → kent bağlamı → yöntem → mekân bazlı analiz → karşılaştırma → tartışma.\n\n**Katkı sınırı:** Tek kent üzerinden evrensel genelleme yapılmaz; mevsimsellik ve mekânsal kullanım ilişkisi ayrıntılandırılır."
+    },
+    {
+      "type": "text",
+      "heading": "Örnek tez bölüm sözleşmesi",
+      "body": "**Bölüm 4 — Sahil Meydanı Analizi**\nAmaç: Mevsimsel nüfus artışının gün içi kullanıcı profiline etkisini göstermek.\nGirdi: Gözlem çizelgeleri, görüşme kodları, belediye yaya sayımı.\nÇıktı: Sabah ve akşam kullanımının kullanıcı grupları bazında nasıl ayrıştığını açıklayan üç temel bulgu."
+    },
+    {
+      "type": "steps",
+      "heading": "Teslim ve savunma öncesi tez bütünlüğünü denetle",
+      "intro": "Son kontrol yalnız biçim değil araştırma mimarisidir.",
+      "items": [
+        {
+          "title": "Ana soru",
+          "text": "Girişteki soru sonuçta açıkça cevaplanıyor mu?"
+        },
+        {
+          "title": "Bölüm zinciri",
+          "text": "Her bölüm bir sonrakini hazırlıyor ve tekrarları azaltıyor mu?"
+        },
+        {
+          "title": "Kaynak / etik",
+          "text": "Atıf, izin, ekler ve veri beyanları tamam mı?"
+        },
+        {
+          "title": "Savunma özeti",
+          "text": "Çalışmanın katkısını ve sınırını kısa ve açık anlatabiliyor musun?"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Bu eğitimden sekiz somut çıktı ile çık",
+      "intro": "Tez fikrini yönetilebilir araştırma sistemine dönüştür.",
+      "items": [
+        {
+          "title": "1 tez pusulası",
+          "text": "Ana soru, katkı, kapsam ve yöntemi tek sayfada topla."
+        },
+        {
+          "title": "1 alt soru seti",
+          "text": "Ana soruyu yönetilebilir araştırma görevlerine böl."
+        },
+        {
+          "title": "1 literatür matrisi",
+          "text": "Temaları ve boşluğu görünür kıl."
+        },
+        {
+          "title": "1 tez önerisi iskeleti",
+          "text": "Problem, soru, yöntem ve takvimi yaz."
+        },
+        {
+          "title": "1 bölüm haritası",
+          "text": "Her bölümün görevini tanımla."
+        },
+        {
+          "title": "1 yöntem planı",
+          "text": "Veri, örneklem, etik ve analizi sabitle."
+        },
+        {
+          "title": "1 danışman revizyon listesi",
+          "text": "Geri bildirimi uygulanabilir görevlere çevir."
+        },
+        {
+          "title": "1 savunma özeti",
+          "text": "Tezi kısa ve savunulabilir biçimde anlat."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "Uzun araştırma projesi yönetimi, kaynak disiplini ve akademik argüman kurmayı birlikte incele.",
+      "items": [
+        {
+          "title": "Umberto Eco",
+          "text": "Tez konusu seçimi, kaynak kullanımı ve araştırma disiplinini incele."
+        },
+        {
+          "title": "Wayne C. Booth ve çalışma arkadaşları",
+          "text": "Araştırma probleminden savunulabilir iddiaya geçişi incele."
+        },
+        {
+          "title": "Howard S. Becker",
+          "text": "Akademik yazıda üretim, revizyon ve yazma alışkanlıklarına yaklaşımını incele."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Tez yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "Tez konusu ne kadar dar olmalı?",
+          "answer": "Konu; süren, veri erişimin ve yöntemin içinde gerçekten cevaplanabilecek kadar dar; akademik katkı üretmeye yetecek kadar anlamlı olmalıdır."
+        },
+        {
+          "question": "Bölümleri sırayla mı yazmalıyım?",
+          "answer": "Zorunlu değil. Yöntem ve analiz bölümleri erken yazılabilir; ancak düzenli bütünlük kontrolü yaparak ana sorudan kopmamak gerekir."
+        },
+        {
+          "question": "Danışman her şeyi düzeltmeli mi?",
+          "answer": "Hayır. Danışman yön, eleştiri ve akademik denetim sağlar; araştırma kararlarını anlamak ve metnin sorumluluğunu taşımak araştırmacının görevidir."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Tez çalışma sistemini kur",
+      "text": "Ana sorun ve kapsamın netleştiyse İlkOku Yazar Alanı'nda tez dosyanı bölüm bölüm oluşturmaya başla.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "related": [
+    "arastirma",
+    "makale",
+    "akademik-inceleme"
+  ]
+}

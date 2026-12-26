@@ -1,0 +1,147 @@
+.page {
+  composes: day from "../account/day.module.css";
+  display: grid;
+  align-content: start;
+  justify-items: center;
+  gap: 3.2rem;
+  padding: 4.5rem 1rem 3rem;
+}
+
+.page > a img {
+  width: 7rem;
+  height: auto;
+}
+
+.card {
+  width: min(100%, 46rem);
+  display: grid;
+  gap: 1rem;
+  padding: 2rem;
+  border: 1px solid var(--edge);
+  border-radius: 28px;
+  background: var(--card);
+}
+
+.card header {
+  padding-bottom: 1.2rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.card h1 {
+  margin-top: 0.35rem;
+  font-size: clamp(1.9rem, 4vw, 2.6rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+}
+
+.card > p {
+  color: var(--muted);
+  font-size: var(--size-text);
+  line-height: 1.65;
+}
+
+.details {
+  display: grid;
+  gap: 0.5rem;
+  padding: 1.1rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  background: var(--surface);
+  font-size: var(--size-note);
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.details h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.consent {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0.2rem 0.9rem;
+  padding: 1rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  background: var(--surface);
+  font-size: var(--size-note);
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.consent input {
+  width: 1.1rem;
+  height: 1.1rem;
+  grid-row: span 2;
+  margin-top: 0.15rem;
+  accent-color: var(--gold);
+}
+
+.consent small,
+.birth small {
+  color: var(--muted);
+  font-size: var(--size-tiny);
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.birth {
+  display: grid;
+  gap: 0.6rem;
+  font-size: var(--size-note);
+  font-weight: 650;
+}
+
+.birth input {
+  min-height: 3rem;
+  padding-inline: 0.95rem;
+  border: 1px solid var(--field-line);
+  border-radius: 12px;
+  color: var(--text);
+  background: var(--field);
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+.birth input:focus-visible {
+  border-color: var(--gold);
+  outline: 3px solid var(--focus);
+}
+
+.link {
+  justify-self: center;
+  min-height: 2.5rem;
+  display: inline-flex;
+  align-items: center;
+  color: var(--gold);
+  font-size: var(--size-note);
+  font-weight: 600;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1.5rem;
+}
+
+@media (max-width: 40rem) {
+  .page {
+    gap: 2rem;
+    padding-top: 2.5rem;
+  }
+
+  .page > a img {
+    width: 5.5rem;
+  }
+
+  .card {
+    padding: 1.25rem;
+  }
+}

@@ -1,0 +1,447 @@
+{
+  "seoTitle": "Dizi Senaryosu Nasıl Yazılır? | İlkOku",
+  "seoDescription": "Dizi motorundan pilot bölüme, A/B hikâyelerinden sezon yayı ve bölüm revizyonuna kadar adım adım dizi senaryosu eğitimi.",
+  "summary": "Tek bir iyi hikâye değil, tekrar tekrar yeni bölüm üretebilen bir dünya ve karakter motoru kur.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Dizi, uzun film değil; tekrar üreten dramatik sistemdir",
+      "body": "Bir dizinin temel sorusu yalnız ‘pilot bölümde ne oluyor?’ değildir. Asıl soru şudur: Bu karakterler ve bu dünya neden ikinci, üçüncü ve onuncu bölümde hâlâ yeni çatışma üretebilir? Dizi motoru bunu cevaplar."
+    },
+    {
+      "type": "cards",
+      "heading": "Dizi fikrini dört motor üzerinden kur",
+      "intro": "İyi dizi fikri, tek olaydan daha geniş bir tekrar potansiyeli taşır.",
+      "items": [
+        {
+          "title": "Meslek motoru",
+          "text": "Her bölüm yeni vaka veya sorun üreten iş alanı seç."
+        },
+        {
+          "title": "Aile / ilişki motoru",
+          "text": "Aynı karakterleri sürekli yeni güç ve sadakat çatışmalarına sokan ilişki ağı kur."
+        },
+        {
+          "title": "Mekân motoru",
+          "text": "Hastane, otel, okul veya mahalle gibi yeni hikâye girişlerine açık merkez seç."
+        },
+        {
+          "title": "Sır motoru",
+          "text": "Sezon boyunca açılabilecek ama tek başına diziyi tüketmeyen uzun soru kur."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Fikri dizi önermesine dönüştür",
+      "body": "Dizi önermesi; ana dünya, sürekli çatışma kaynağı, baş karakter ve bölüm üretme mekanizmasını birlikte anlatır. Tek olay yerine ‘her bölüm ne üretecek?’ sorusunu cevapla."
+    },
+    {
+      "type": "cards",
+      "heading": "Dizi senaryosunu filmden ayır",
+      "intro": "Pilot yalnız başlangıçtır; asıl başarı sürdürülebilirliktir.",
+      "items": [
+        {
+          "title": "Dizi ≠ uzun film",
+          "text": "Tek bir kapanış yerine devam eden karakter ve bölüm motoru ister."
+        },
+        {
+          "title": "Pilot ≠ tanıtım broşürü",
+          "text": "Dünyayı anlatmakla kalmaz; çalışan bir bölüm örneği sunar."
+        },
+        {
+          "title": "Sezon yayı ≠ bölüm özeti",
+          "text": "Bölümlerin toplamından daha büyük karakter ve güç değişimini kurar."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Dizi projesini 8 aşamada kur",
+      "intro": "Önce motoru, sonra pilotu yaz.",
+      "items": [
+        {
+          "title": "1 · Dizi önermesi",
+          "text": "Dünya, ana karakter ve tekrar üreten çatışmayı tanımla."
+        },
+        {
+          "title": "2 · Format",
+          "text": "Bölüm süresi, tür, ton ve hedef izleyici kararını ver."
+        },
+        {
+          "title": "3 · Karakter ağı",
+          "text": "İlişkilerin nasıl sürekli sorun ürettiğini haritala."
+        },
+        {
+          "title": "4 · Bölüm motoru",
+          "text": "Her bölümün hangi tip olayla çalışacağını tanımla."
+        },
+        {
+          "title": "5 · Sezon yayı",
+          "text": "Ana değişim ve uzun soruyu bölüm noktalarına dağıt."
+        },
+        {
+          "title": "6 · Pilot beat sheet",
+          "text": "A, B ve gerekiyorsa C hikâyeyi sahne düzeyine indir."
+        },
+        {
+          "title": "7 · Pilot taslak",
+          "text": "Dizinin vaat ettiği deneyimi gerçekten gösteren bölümü yaz."
+        },
+        {
+          "title": "8 · Dizi bible",
+          "text": "Dünya, karakter, ton ve gelecek bölüm örneklerini derle."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Dizi yapısını bölüm içi ve sezon üstü iki katmanda kur",
+      "intro": "Her bölüm tatmin edici olmalı; sezon ise karakterleri daha büyük bir değişime götürmeli.",
+      "items": [
+        {
+          "title": "Cold open / açılış",
+          "text": "Bölümün tonunu ve merakını hızlı kur."
+        },
+        {
+          "title": "A hikâyesi",
+          "text": "Bölümün baskın dramatik sorusu."
+        },
+        {
+          "title": "B hikâyesi",
+          "text": "Karakter veya ilişki üzerinden ana temayı başka açıdan işler."
+        },
+        {
+          "title": "Kesişim",
+          "text": "Hikâyeler birbirini etkiler veya aynı karara bağlanır."
+        },
+        {
+          "title": "Bölüm sonucu",
+          "text": "Bir şey kapanır, yeni bir şey açılır."
+        },
+        {
+          "title": "Sezon ilerlemesi",
+          "text": "Her bölüm uzun yayı az da olsa değiştirir."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Dizi anatomisi: motor, karakter ağı, bölüm ve sezon yayı",
+      "body": "- **Dizi motoru:** Her hafta ne yeni hikâye üretiyor?\n- **Format:** Süre, tür ve ton.\n- **Karakter ağı:** Kim kimin hedefini bozuyor?\n- **A/B hikâyeleri:** Bölüm içi paralel dramatik çizgiler.\n- **Sezon yayı:** Uzun değişim.\n- **Cliffhanger:** Devam merakı; yapay şok değil.\n- **Bible:** Dizinin üretim hafızası."
+    },
+    {
+      "type": "cards",
+      "heading": "Dizi yazarken dört üretim dosyası tut",
+      "intro": "Dizi, tek metinden çok yaşayan bir sistemdir.",
+      "items": [
+        {
+          "title": "Karakter matrisi",
+          "text": "Her karakterin diğerleriyle çıkar ve sır ilişkisini kaydet."
+        },
+        {
+          "title": "Bölüm fikir havuzu",
+          "text": "Motorun gerçekten kaç ayrı bölüm üretebildiğini test et."
+        },
+        {
+          "title": "Sezon çizelgesi",
+          "text": "Uzun yay bilgisini bölüm bazında dağıt."
+        },
+        {
+          "title": "Continuity dosyası",
+          "text": "Yaşanan olay, bilgi ve zaman tutarlılığını takip et."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Dizi dosyanı bölüm ve sezon katmanlarıyla düzenle",
+      "intro": "Pilot üzerinde çalışırken gelecek bölümlerin motorunu kaybetme.",
+      "items": [
+        {
+          "title": "Bölüm kartı",
+          "text": "Her bölüm için A hikâyesi, B hikâyesi ve sezon ilerlemesini yaz."
+        },
+        {
+          "title": "Karakter durum satırı",
+          "text": "Bölüm sonunda her karakterin ne bildiğini ve ne istediğini güncelle."
+        },
+        {
+          "title": "Açık sorular listesi",
+          "text": "Sezonda kapanması gereken sır ve vaatleri takip et."
+        },
+        {
+          "title": "Bible sürümü",
+          "text": "Dünya kurallarını değiştikçe güncelle."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Dizinin asıl zanaatı: tekrar etmeden tekrar üretebilmek",
+      "body": "Dizi motoru aynı sahneyi çoğaltmak değildir. Aynı dünya ve karakter ilişkileri, her bölümde farklı hedef ve bedeller üretmelidir. Pilot, bu motorun yalnız açıklamasını değil çalışan ilk örneğini göstermelidir."
+    },
+    {
+      "type": "cards",
+      "heading": "Dizinin tekrar üretilebilir motorunu ve seyirci vaadini tanımla",
+      "intro": "Pilot bölümü iyi olmak yetmez; aynı dünyanın neden yeni bölümler doğuracağını göstermen gerekir.",
+      "items": [
+        {
+          "title": "Merkez çatışma",
+          "text": "Her bölümde farklı biçimde yeniden üretilebilecek temel gerilimi yaz."
+        },
+        {
+          "title": "Dünya motoru",
+          "text": "Hastane, aile şirketi, mahalle, ekip veya kurumun yeni hikâye üretme kapasitesini tanımla."
+        },
+        {
+          "title": "Karakter motoru",
+          "text": "Ana karakterlerin uzun süre çözülemeyecek ihtiyaç ve çelişkilerini belirle."
+        },
+        {
+          "title": "Bölüm vaadi",
+          "text": "Seyirci her bölümde hangi tür deneyimi, soruyu veya duyguyu bekleyebilir?"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Pilot bölümde hem bugünkü hikâyeyi hem gelecek diziyi kur",
+      "intro": "Pilot; karakterleri tanıtırken dizinin sonraki bölümlerini de vaat eder.",
+      "items": [
+        {
+          "title": "Dünyayı aç",
+          "text": "Seyirciyi açıklama bombardımanına tutmadan temel düzeni ve gerilimi göster."
+        },
+        {
+          "title": "Ana problemi başlat",
+          "text": "Pilotun kendi dramatik sorusunu mümkün olduğunca erken kur."
+        },
+        {
+          "title": "Karakter bağlarını görünür kıl",
+          "text": "İttifak, rekabet, sır ve bağımlılık ilişkilerini eylem içinde göster."
+        },
+        {
+          "title": "Seri vaadini bırak",
+          "text": "Pilot sonunda yalnız bugünkü olay değil, ileride büyüyecek yeni sorular da açık kalsın."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "A, B ve C hikâyelerini birbirinin temposunu taşıyacak şekilde örgüle",
+      "intro": "Yan hikâye, ana hikâyeye ara vermek için değil bölümün temasını ve ritmini büyütmek için kullanılır.",
+      "items": [
+        {
+          "title": "A hikâyesi",
+          "text": "Bölümün en güçlü dramatik sorusunu ve ana ilerlemeyi taşır."
+        },
+        {
+          "title": "B hikâyesi",
+          "text": "Başka bir karakter, ilişki veya tematik karşılık üzerinden bölümün dünyasını genişletir."
+        },
+        {
+          "title": "C hikâyesi",
+          "text": "Kısa ama işlevli bir ritim, mizah veya geleceğe tohum sağlayabilir."
+        },
+        {
+          "title": "Kesişim",
+          "text": "Hikâyelerin yalnız sırayla gelmesini değil birbirinin kararlarını veya temasını etkilemesini sağla."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Sezon yayını bölüm olaylarından ayrı planla",
+      "intro": "Sezon boyunca değişen şey yalnız dış olay değil, karakterlerin ilişkisi ve bilgi dengesi de olmalıdır.",
+      "items": [
+        {
+          "title": "Başlangıç durumu",
+          "text": "Sezonun ilk bölümünde karakter, ilişki ve güç dengesini kaydet."
+        },
+        {
+          "title": "Dönüm noktaları",
+          "text": "Sezon ortası ve final gibi büyük kırılmaların hangi bilgi veya seçimle oluşacağını planla."
+        },
+        {
+          "title": "Yavaş değişim",
+          "text": "Karakter dönüşümünü tek bölümde çözüp sonra sıfırlama; küçük kararları üst üste bindir."
+        },
+        {
+          "title": "Final sonrası potansiyel",
+          "text": "Sezonu bitirirken ana vaadi tüketmeden yeni durumun hikâye kapasitesini kontrol et."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Show bible ve süreklilik dosyasını yaratıcı hafıza olarak kullan",
+      "intro": "Uzun soluklu yapıda küçük çelişkiler hızla birikir; ekip aynı gerçeklikte çalışmalıdır.",
+      "items": [
+        {
+          "title": "Karakter geçmişi",
+          "text": "Yaş, aile, travma, meslek ve daha önce söylenmiş önemli bilgileri kayıtlı tut."
+        },
+        {
+          "title": "Dünya kuralları",
+          "text": "Kurum, mekân, zaman çizgisi ve tekrar eden prosedürleri belgeleyerek çelişkiyi azalt."
+        },
+        {
+          "title": "Açık iplikler",
+          "text": "Henüz kapanmamış sır, vaat ve yan hikâyeleri bölüm bölüm izle."
+        },
+        {
+          "title": "Yazar odası notu",
+          "text": "Bir karar değiştiğinde eski belgeleri güncelle; farklı sürümlerin dolaşmasına izin verme."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Pilot taslakta dünyayı anlatmaya çalışma, çalıştır",
+      "intro": "İzleyici dizinin ne olduğunu karakterlerin eyleminden anlamalı.",
+      "items": [
+        {
+          "title": "Motoru ilk bölümde göster",
+          "text": "Dizinin tekrar üreten temel problemini pilotta gerçekten işlet."
+        },
+        {
+          "title": "Karakterleri işlevle tanıt",
+          "text": "Biyografi yerine çatışma içindeki davranışla tanıt."
+        },
+        {
+          "title": "A/B dengesini kur",
+          "text": "Yan hikâye ana temayı veya karakteri beslesin."
+        },
+        {
+          "title": "Bölüm sonunda kapı bırak",
+          "text": "Devam merakı üret ama pilotun kendi dramatik sonucunu da ver."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Dizi revizyonunu motor ve süreklilik üzerinden yap",
+      "intro": "İyi pilot, tek bölüm olarak da dizi vaadi olarak da çalışır.",
+      "items": [
+        {
+          "title": "Motor testi",
+          "text": "Bu pilot sonrası en az 10 farklı bölüm fikri doğal çıkıyor mu?"
+        },
+        {
+          "title": "Karakter testi",
+          "text": "Ana karakterlerin hedefleri birbirini kesiyor mu?"
+        },
+        {
+          "title": "Pilot testi",
+          "text": "Dünyayı açıklamaktan çok yaşatıyor mu?"
+        },
+        {
+          "title": "Sezon testi",
+          "text": "Pilot finali uzun yayı doğal biçimde açıyor mu?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — Gece Servisi",
+      "body": "**Dünya:** Şehirlerarası otobüs terminalinde yalnız gece çalışan küçük bir sağlık birimi.\n\n**Dizi motoru:** Her gece farklı yolcu vakası gelir; ekip bu vakalar üzerinden kendi sırları ve ilişkileriyle yüzleşir.\n\n**Pilot A hikâyesi:** Kimliğini söylemeyen yaralı bir genç.\n\n**B hikâyesi:** Yeni doktor Defne'nin yıllar sonra babasının işlettiği terminale dönmesi.\n\n**Sezon yayı:** Terminalde yıllar önce kaybolan bir yolcu dosyasının Defne'nin ailesiyle bağlantısı."
+    },
+    {
+      "type": "text",
+      "heading": "Pilot açılışı: dünyayı açıklamadan tanıt",
+      "body": "Saat 02.13. Sağlık biriminin floresanı yanıp söner. Defne ilk vardiyasında çay makinesinin fişini ararken kapı açılır; iki şoför, konuşmayan bir genci içeri taşır. Masadaki telefon aynı anda çalar. Nöbetçi hemşire telefonu açmadan Defne'ye bakar: ‘Hangisini önce alırsın?’"
+    },
+    {
+      "type": "steps",
+      "heading": "Pilot ve bible paylaşmadan önce son kontrol",
+      "intro": "Dizinin hem ilk bölümünü hem devam potansiyelini görünür kıl.",
+      "items": [
+        {
+          "title": "Format",
+          "text": "Bölüm süresi ve tür tutarlı mı?"
+        },
+        {
+          "title": "Pilot",
+          "text": "Dizi motoru gerçekten çalışıyor mu?"
+        },
+        {
+          "title": "Sezon",
+          "text": "Uzun yay bölüm hikâyelerini boğuyor mu?"
+        },
+        {
+          "title": "Bible",
+          "text": "Dünya, karakter ve gelecek bölüm örnekleri net mi?"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Bu eğitimden dört somut çıktı ile çık",
+      "intro": "Dizi fikrini üretilebilir bir pakete dönüştür.",
+      "items": [
+        {
+          "title": "1 dizi önermesi",
+          "text": "Motoru ve dünyayı tek paragrafta anlat."
+        },
+        {
+          "title": "1 sezon çizelgesi",
+          "text": "Ana yayı bölüm noktalarına böl."
+        },
+        {
+          "title": "10 bölüm fikri",
+          "text": "Motorun sürdürülebilirliğini test et."
+        },
+        {
+          "title": "1 pilot açılışı",
+          "text": "Dünyayı çalışırken göster."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "Dizi motoru, ensemble karakter ve bölüm/sezon dengesi için farklı yapımları çözümleyerek incele.",
+      "items": [
+        {
+          "title": "David Simon",
+          "text": "Sistem, karakter ağı ve uzun sezon yapısını incele."
+        },
+        {
+          "title": "Shonda Rhimes",
+          "text": "Bölüm motoru, karakter ilişkisi ve cliffhanger kullanımını incele."
+        },
+        {
+          "title": "Jesse Armstrong",
+          "text": "Güç ilişkileri, alt metin ve ensemble çatışmasını incele."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Dizi Senaryosu yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "Önce pilotu mu, bible'ı mı yazmalıyım?",
+          "answer": "Önce temel motor ve karakter ağını netleştir; ardından pilotu yaz. Bible, çalışan pilotla birlikte daha sağlıklı gelişir."
+        },
+        {
+          "question": "Her bölüm cliffhanger ile mi bitmeli?",
+          "answer": "Hayır. Devam merakı önemlidir ama yapay şok yerine karakter, bilgi veya amaç değişimi yeterli olabilir."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Dizinin pilotunu kurmaya başla",
+      "text": "Dizi motorun ve karakter ağın hazırsa, İlkOku Yazar Alanı'nda pilot bölüm taslağını oluştur.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "related": [
+    "film-senaryosu",
+    "tiyatro",
+    "podcast-senaryosu"
+  ]
+}

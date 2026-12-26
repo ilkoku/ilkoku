@@ -1,0 +1,222 @@
+{
+  "seoTitle": "Eğitim İçeriği Nasıl Yazılır? | İlkOku",
+  "seoDescription": "Öğrenme hedefinden bilişsel yüke, örnek ve alıştırmadan değerlendirme ve erişilebilirliğe kadar adım adım eğitim içerik yazarlığı.",
+  "summary": "Bilgi anlatmakla yetinmeden; okurun ne öğreneceğini, nasıl uygulayacağını ve doğru yapıp yapmadığını nasıl anlayacağını tasarlayan eğitim metni yaz.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Eğitim yazısı, bilgi yığmak değil güvenilir bir açıklama yolu kurmaktır",
+      "body": "Eğitim içeriği konu hakkında çok şey söylemek değildir. Öğrenme hedefini gözlenebilir davranışla tanımlar; ön bilgiyi kontrol eder, yeni bilgiyi parçalara böler, örnek ve alıştırmayı hedefle eşleştirir ve geri bildirim tasarlar."
+    },
+    {
+      "type": "cards",
+      "heading": "Eğitim yazısı için güçlü konu nereden gelir?",
+      "intro": "Başlangıç noktası geniş alan değil, açıklanabilir ve kaynaklanabilir bir okur sorusudur.",
+      "items": [
+        {
+          "title": "Sık yapılan hata",
+          "text": "Öğrenenlerin aynı noktada neden takıldığını incele."
+        },
+        {
+          "title": "Tek beceri",
+          "text": "Büyük konuyu bir oturumda uygulanabilir tek beceriye böl."
+        },
+        {
+          "title": "Yanlış sezgi",
+          "text": "Öğrenenin doğal ama yanlış varsayımını görünür kıl."
+        },
+        {
+          "title": "Transfer",
+          "text": "Bilginin yeni bir durumda nasıl kullanılacağını öğreten örnek seç."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Konuyu eğitim yazısı çekirdeğine dönüştür",
+      "body": "Ham konu başlığıyla başlama. Önce okurun sorusunu, kapsamı, kullanılacak ana kaynak türlerini ve metnin sonunda verilecek cevabı tek sayfada yaz. Yaş, ön bilgi, eğitim ortamı ve öğrenme hedefini açık yaz; aynı yöntemi bütün öğrenenlere otomatik genelleme. Ardından iddia–kanıt eşleşmesini kur; kaynak bulamadığın güçlü cümleyi taslağın merkezine yerleştirme."
+    },
+    {
+      "type": "cards",
+      "heading": "Eğitim yazısını komşu metinlerden ayır",
+      "intro": "Biçim benzer görünse bile kanıt, kapsam ve okur vaadi farklı olabilir.",
+      "items": [
+        {
+          "title": "Eğitim içeriği ≠ ders notu dökümü",
+          "text": "Bilginin sırası öğrenme hedefine göre tasarlanır."
+        },
+        {
+          "title": "Eğitim içeriği ≠ test bankası",
+          "text": "Değerlendirme, öğretim ve geri bildirimle bağlıdır."
+        },
+        {
+          "title": "Eğitim içeriği ≠ motivasyon konuşması",
+          "text": "Öğrenme davranışını ölçülebilir uygulamayla destekler."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Ortak araştırma ve doğrulama sistemi",
+      "body": "Kaynak planı, iddia–kanıt eşleştirme, taslak düzeni ve yayın öncesi doğrulamanın bütün Bilgilendirici eserlerde ortak olan adımları **[Bilgilendirici Yazarlık Eğitimleri](/yazarlar-icin/bilgilendirici)** sayfasında tek çatı altında anlatılır. Bu sayfa ise **Eğitim** alanına özgü kaynak sorunlarına, yöntemlere, risklere, örnek projeye ve uygulama kararlarına odaklanır."
+    },
+    {
+      "type": "text",
+      "heading": "Eğitim yazısının zanaatı: doğru cümleyi doğru büyüklükte kurmak",
+      "body": "Okur bir paragrafı anladı diye beceriyi öğrendiğini varsayma; mutlaka uygulama ve geri bildirim fırsatı kur. Bir kaynak yalnız olasılık gösteriyorsa cümleni kesin hükme büyütme; bir örnek yalnızca örnekse onu genelleme yapacak kanıt gibi kullanma. İyi bilgilendirici yazı, okuru etkileyen değil okurun tekrar kontrol edebileceği kadar açık metindir."
+    },
+    {
+      "type": "steps",
+      "heading": "Eğitim metnini ölçülebilir öğrenme hedefiyle başlat",
+      "items": [
+        {
+          "title": "Davranış",
+          "text": "Okur bölüm sonunda ne yapabilecek?"
+        },
+        {
+          "title": "Koşul",
+          "text": "Bu beceriyi hangi araç veya bağlamda gösterecek?"
+        },
+        {
+          "title": "Başarı ölçütü",
+          "text": "Doğru yaptığını nasıl anlayacak?"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Bilgiyi çalışma belleğine göre parçalara ayır",
+      "items": [
+        {
+          "title": "Ön bilgi",
+          "text": "Yeni kavramın dayandığı bilgiyi varsayıp geçme."
+        },
+        {
+          "title": "Parçalama",
+          "text": "Tek bölümde çok sayıda yeni kavramı üst üste bindirme."
+        },
+        {
+          "title": "Örnek",
+          "text": "Soyut açıklamadan hemen sonra somut uygulama ver."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Alıştırma ile öğrenme hedefini aynı çizgide tut",
+      "items": [
+        {
+          "title": "Hatırlama",
+          "text": "Sadece tanım sorusu, uygulama becerisini ölçmez."
+        },
+        {
+          "title": "Uygulama",
+          "text": "Okurun bilgiyi yeni durumda kullanmasını iste."
+        },
+        {
+          "title": "Geri bildirim",
+          "text": "Yanlış cevabın neden yanlış olduğunu açıklayan geri bildirim tasarla."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Eğitim içeriğini farklı okurlar için erişilebilir kur",
+      "items": [
+        {
+          "title": "Dil",
+          "text": "Gereksiz jargon ve uzun cümleyi azalt."
+        },
+        {
+          "title": "Görsel alternatifi",
+          "text": "Görsel bilgiye metinsel açıklama sağlayacak şekilde planla."
+        },
+        {
+          "title": "Örnek çeşitliliği",
+          "text": "Tek kültür veya tek öğrenen profilini varsayma."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Öğretim yöntemi iddiasını eğitim araştırmasıyla sınırla",
+      "items": [
+        {
+          "title": "Moda yöntem",
+          "text": "Popüler pedagojik etiketi kanıt düzeyi olmadan mucize yöntem gibi sunma."
+        },
+        {
+          "title": "Bağlam",
+          "text": "Yaş, konu ve ortam değişince yöntemin etkisinin değişebileceğini belirt."
+        },
+        {
+          "title": "Kaynak",
+          "text": "Öğrenme etkisi iddiasında güvenilir derleme ve araştırmaları öncele."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — Excel'de Pivot Tabloyu İlk Kez Öğrenmek",
+      "body": "**Hedef:** Okur 15 satırlık satış verisinden bölge bazlı toplam üretecek.\n\n**Ön bilgi:** Temel hücre ve tablo kullanımı.\n\n**Akış:** Amaç → örnek veri → birlikte yap → tek başına alıştırma → kontrol ölçütü.\n\n**Başarı:** Okur yeni veri setinde aynı işlemi yardım almadan uygulayabilecek."
+    },
+    {
+      "type": "text",
+      "heading": "Örnek eğitim paragrafı: açıklamadan hemen sonra uygulama",
+      "body": "Pivot tabloyu ‘veriyi özetleyen araç’ olarak tanımladıktan sonra menü adımlarına geçmeden önce okura hedefi göster: ‘Bu tablodan her bölgenin toplam satışını çıkaracağız.’ Böylece tıklamalar amaçsız komut dizisi olmaktan çıkar; her adım tek bir görünür sonuca bağlanır."
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "Eğitim alanında güçlü açıklamanın, kaynak disiplininin ve okurla güven ilişkisinin nasıl kurulduğunu incele.",
+      "items": [
+        {
+          "title": "Benjamin Bloom",
+          "text": "Öğrenme hedefi ve bilişsel düzey ayrımlarının eğitim tasarımına etkisini incele."
+        },
+        {
+          "title": "John Sweller",
+          "text": "Bilişsel yük ve öğretim materyali tasarımındaki sınırları incele."
+        },
+        {
+          "title": "Barbara Oakley",
+          "text": "Zor öğrenme kavramlarını geniş okura örnek ve uygulamayla açıklama biçimine bak."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Eğitim yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "Her bölüm sonunda test şart mı?",
+          "answer": "Test şart değil; fakat öğrenme hedefini sınayan bir uygulama veya geri bildirim gerekir."
+        },
+        {
+          "question": "Video yerine yazı yeterli olur mu?",
+          "answer": "Konuya göre evet. Yazı, görsel, video ve uygulamanın güçlü yanları farklıdır; hedefe uygun biçimi seç."
+        },
+        {
+          "question": "Öğrencinin seviyesini nasıl belirlerim?",
+          "answer": "Ön koşul becerilerini açıkça yaz ve gerekiyorsa kısa tanılayıcı görev kullan."
+        },
+        {
+          "question": "Basitleştirmek bilgiyi bozmak mıdır?",
+          "answer": "Hayır; fakat gerekli koşul ve istisnaları silersen yanlış öğretime dönüşebilir."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Sorunun ve kaynak planın hazırsa eğitim taslağına başlayabilirsin.",
+      "text": "Araştırma dosyanı kur, ilk doğrulanmış bölümünü yaz ve eğitim eserini İlkOku Yazar Alanı'nda geliştirmeye başla.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "related": [
+    "psikoloji",
+    "kisisel-gelisim",
+    "yapay-zeka"
+  ]
+}

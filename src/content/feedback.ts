@@ -1,17 +1,25 @@
-export const feedbackContent = {
-  metadataTitle: "Geri Bildirimler | İlkOku",
-  metadataDescription: "Editör geri bildirimlerini tek merkezden görüntüle ve yönet.",
+/** Editör raporundaki alan adları; veritabanında bu anahtarlarla durur. */
+export const feedbackCategories: Record<string, string> = {
+  genel: "Genel",
+  kurgu: "Kurgu",
+  karakter: "Karakter",
+  anlatım: "Anlatım",
+  dil: "Dil ve anlatım",
+  tempo: "Tempo",
+  ozgunluk: "Özgünlük",
+  yapı: "Yapı",
+  yayın_hazırlığı: "Yayın hazırlığı",
+};
+
+export const feedbackPage = {
+  seoTitle: "Geri Bildirimler | İlkOku",
   eyebrow: "Yazar Çalışma Alanı",
   title: "Geri Bildirimler",
-  description: "Eserlerin için gerçek editörlerden gelen değerlendirmeleri takip et.",
-  stats: {
-    unread: "Okunmamış",
-    total: "Toplam geri bildirim",
-    important: "Önemli",
-    archived: "Arşivlenmiş",
-  },
-  tabs: { unread: "Okunmamış", all: "Tümü", archived: "Arşiv" },
+  text: "Eserlerin için gerçek editörlerden gelen değerlendirmeleri takip et.",
+  stats: { unread: "Okunmamış", total: "Toplam geri bildirim", important: "Önemli", archived: "Arşivlenmiş" },
+  tabs: { all: "Tümü", unread: "Okunmamış", archived: "Arşiv" },
   filters: {
+    label: "Geri bildirim filtreleri",
     work: "Eser",
     allWorks: "Tüm eserler",
     category: "Kategori",
@@ -19,61 +27,71 @@ export const feedbackContent = {
     order: "Tarih sıralaması",
     newest: "En yeni",
     oldest: "En eski",
-    importantOnly: "Yalnızca önemli olanları göster",
-    area: "Geri bildirim filtreleri",
+    important: "Yalnızca önemli olanları göster",
   },
-  categories: {
-    genel: "Genel",
-    kurgu: "Kurgu",
-    karakter: "Karakter",
-    anlatım: "Anlatım",
-    dil: "Dil",
-    yapı: "Yapı",
-    yayın_hazırlığı: "Yayın hazırlığı",
-  },
-  priority: { important: "Önemli", normal: "Normal" },
   status: { unread: "Okunmamış", read: "Okundu", archived: "Arşivlendi" },
+  priority: { important: "Önemli", normal: "Normal" },
   actions: {
     detail: "Detayı Gör",
     openWork: "Eseri Aç",
     openChapter: "Bölüme Git",
     markRead: "Okundu Olarak İşaretle",
     archive: "Arşivle",
+    unarchive: "Arşivden Çıkar",
     close: "Kapat",
-    viewAll: "Tümünü Gör",
   },
-  labels: {
-    editorNote: "Editör Notu",
-    generalReview: "Genel Değerlendirme",
-    workGeneral: "Eser geneli",
+  note: { label: "Editör Notu", wholeWork: "Eser geneli", heading: "Genel Değerlendirme" },
+  facts: {
     editor: "Editör",
     work: "Eser",
     chapter: "Bölüm",
     category: "Kategori",
-    date: "Tarih",
+    area: "Değerlendirme alanı",
     priority: "Öncelik",
-    list: "Editör geri bildirimleri",
-    loading: "Geri bildirimler yükleniyor…",
+    date: "Tarih",
   },
   empty: {
     title: "Geri Bildirim Bulunamadı",
-    description: "Henüz bir editör geri bildirimi almadın.",
+    none: "Henüz bir editör geri bildirimi almadın. Yayımladığın eseri Eserlerim sayfasından editör incelemesine gönderebilirsin.",
+    link: "Eserlerim'e Git",
     filtered: "Seçtiğin filtrelerle eşleşen bir geri bildirim bulunmuyor.",
-    dashboard: "Henüz editör geri bildirimi yok.",
   },
-  errors: {
-    load: "Geri bildirimler yüklenemedi. Lütfen daha sonra tekrar dene.",
-    auth: "Bu işlem için yeniden giriş yapmalısın.",
-    permission: "Bu geri bildirimi değiştirme yetkin yok.",
-    update: "Geri bildirim durumu güncellenemedi.",
-    create: "Geri bildirim oluşturulamadı.",
-    invalid: "Geri bildirim bilgileri geçersiz.",
-    retry: "Tekrar Dene",
+};
+
+/** Raporu henüz açılmamış incelemeler; e-postadaki bağlantı da bu satırlara getirir. */
+export const runningReviews = {
+  title: "Süren editör incelemeleri",
+  states: {
+    requested: "Editör havuzunda sırasını bekliyor. Bir editör alınca sana haber veririz.",
+    in_progress: "Birinci editör eserini inceliyor.",
+    awaiting_second_editor:
+      "Birinci editörün raporu hazır, ikinci editör bekleniyor. Raporlar inceleme bütünüyle bitince burada birlikte açılır.",
+    second_in_progress:
+      "Birinci rapor hazır, ikinci editör eserini inceliyor. Bitirince iki rapor burada birlikte açılır.",
   },
-  success: {
-    read: "Geri bildirim okundu olarak işaretlendi.",
-    archived: "Geri bildirim arşivlendi.",
-    created: "Geri bildirim yazara iletildi.",
+};
+
+/** Profesyonel inceleme dosyası: eserin bir ya da iki bağımsız editör raporu. */
+export const professionalReview = {
+  sender: "İlkOku Profesyonel İnceleme",
+  place: "Profesyonel inceleme sonucu",
+  stages: { first: "1. Editör Raporu", second: "2. Editör Raporu" },
+  single: {
+    sender: "Profesyonel editör değerlendirmesi",
+    badge: "1. Editör Raporu",
+    title: "Profesyonel Editör İnceleme Raporu",
+    summary: "1. editör raporu tamamlandı",
+    open: "Raporu Görüntüle",
+    heading: "Profesyonel editör raporu",
+    text: "Eserin bir platform editörü tarafından değerlendirilmiştir.",
   },
-  dashboard: { eyebrow: "Editörlerinden", title: "Son Geri Bildirimler", unreadSuffix: "okunmamış" },
-} as const;
+  double: {
+    sender: "Bağımsız iki editör değerlendirmesi",
+    badge: "İki Aşamalı Rapor",
+    title: "İki Bağımsız Editör Raporu",
+    summary: "1. ve 2. editör raporu tamamlandı",
+    open: "İki Raporu Görüntüle",
+    heading: "İki bağımsız editör raporu",
+    text: "Eserin birbirinden bağımsız iki platform editörü tarafından değerlendirilmiştir.",
+  },
+};

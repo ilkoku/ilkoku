@@ -1,0 +1,141 @@
+.card {
+  min-width: 0;
+  display: grid;
+  gap: 0.9rem;
+  padding-block: 1.4rem;
+  border-top: 1px solid var(--line);
+}
+
+.body {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.card h3 {
+  font-size: 1rem;
+  font-weight: 650;
+}
+
+.decisions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 1.5rem 4rem;
+  align-items: start;
+}
+
+.decisions > section {
+  min-width: 0;
+  display: grid;
+  gap: 0.7rem;
+}
+
+.decisions label {
+  flex-basis: 100%;
+  min-width: 0;
+  display: grid;
+  gap: 0.35rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.decisions small {
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 400;
+}
+
+.decisions :is(textarea, select) {
+  width: 100%;
+  min-width: 0;
+  min-height: 3rem;
+  padding: 0.7rem 0.8rem;
+  border: 1px solid var(--field-line);
+  border-radius: 0.75rem;
+  color: var(--text);
+  background-color: var(--surface);
+  font: inherit;
+  font-size: 0.95rem;
+  font-weight: 400;
+}
+
+.decisions textarea {
+  resize: vertical;
+}
+
+.decisions .confirm {
+  grid-template-columns: auto 1fr;
+  align-items: start;
+  gap: 0.6rem;
+  font-weight: 400;
+}
+
+.confirm input {
+  width: 1.05rem;
+  min-height: 1.05rem;
+  height: 1.05rem;
+  margin: 0.1rem 0 0;
+  accent-color: var(--accent);
+}
+
+/* Sütunlu kayıt formu */
+.fields form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  align-items: start;
+  gap: 1.1rem 1.25rem;
+}
+
+.fields label {
+  min-width: 0;
+  display: grid;
+  gap: 0.35rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.fields small {
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 400;
+}
+
+.fields label :is(input, select, textarea) {
+  width: 100%;
+  min-width: 0;
+  min-height: 3rem;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--field-line);
+  border-radius: 0.75rem;
+  color: var(--text);
+  background-color: var(--surface);
+  font: inherit;
+  font-size: 0.95rem;
+  font-weight: 400;
+}
+
+.fields textarea {
+  resize: vertical;
+}
+
+.fields :is(label.confirm, .wide),
+.fields :is(button, p) {
+  grid-column: 1 / -1;
+}
+
+.fields button {
+  justify-self: start;
+}
+
+.fields .confirm {
+  grid-template-columns: auto 1fr;
+  gap: 0.6rem;
+  font-weight: 400;
+}
+
+.fields .confirm input {
+  width: 1.05rem;
+  min-height: 1.05rem;
+  padding: 0;
+}

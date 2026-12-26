@@ -1,0 +1,97 @@
+.page {
+  composes: page from "../ui/site.module.css";
+}
+
+.layout {
+  composes: shell from "../ui/site.module.css";
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+  padding-block: 3.4rem clamp(3rem, 6vw, 5rem);
+}
+
+.content {
+  min-width: 0;
+}
+
+.menu {
+  min-width: 0;
+}
+
+.menu p {
+  padding-bottom: 0.7rem;
+  font-size: 1.2rem;
+  font-weight: 650;
+  letter-spacing: -0.015em;
+}
+
+.menu ul {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  margin-inline: -16px;
+  padding: 4px 16px;
+  scrollbar-width: none;
+}
+
+.menu a {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  padding: 0.5rem 1rem;
+  border-radius: 12px;
+  color: var(--ilk-soft-muted);
+  background: var(--ilk-mist);
+  line-height: 1.25;
+  white-space: nowrap;
+  transition: background-color 180ms ease;
+}
+
+.menu a:hover {
+  background: var(--ilk-lilac);
+}
+
+.menu a[aria-current] {
+  color: var(--ilk-accent-deep);
+  background: var(--ilk-lilac);
+  font-weight: 600;
+}
+
+@media (min-width: 1024px) {
+  .layout {
+    grid-template-columns: 15rem minmax(0, 1fr);
+    gap: clamp(2rem, 4vw, 4rem);
+  }
+
+  .menu {
+    position: sticky;
+    top: calc(var(--ilk-header-height) + 28px);
+    max-height: calc(100vh - var(--ilk-header-height) - 44px);
+    align-self: start;
+    overflow-y: auto;
+    scrollbar-width: thin;
+  }
+
+  .menu p {
+    padding-left: 1rem;
+  }
+
+  .menu ul {
+    display: grid;
+    gap: 2px;
+    margin: 0;
+    padding: 0 4px 4px 0;
+    overflow: visible;
+  }
+
+  .menu a {
+    background: none;
+    white-space: normal;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .menu a {
+    transition: none;
+  }
+}

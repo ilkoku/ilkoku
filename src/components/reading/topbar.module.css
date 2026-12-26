@@ -1,0 +1,271 @@
+/* Okuma ekranının üst çubuğu: tek satır, kutusuz */
+.topbar {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 60;
+  height: var(--reading-bar);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 1rem;
+  padding-inline: 1rem;
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+  background: var(--night);
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: opacity 260ms ease;
+}
+
+/* Okurken çekilir; klavyeyle gelince yerindedir. */
+.topbar[data-quiet="true"] {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.exits,
+.end {
+  display: flex;
+  align-items: center;
+}
+
+.end {
+  justify-content: flex-end;
+}
+
+.exits a,
+.toggle,
+.selector > summary,
+.menu > summary {
+  min-height: 2.75rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding-inline: 0.8rem;
+  border-radius: 999px;
+  list-style: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.exits a:hover,
+.toggle:hover,
+.toggle[aria-expanded="true"],
+:is(.selector, .menu) > summary:hover,
+:is(.selector, .menu)[open] > summary {
+  color: var(--gold);
+  background: var(--outline-surface);
+}
+
+.selector,
+.menu {
+  position: relative;
+  min-width: 0;
+}
+
+.selector > summary::-webkit-details-marker,
+.menu > summary::-webkit-details-marker {
+  display: none;
+}
+
+.selector > summary strong {
+  max-width: min(22rem, 26vw);
+  overflow: hidden;
+  color: var(--text);
+  font-size: 1.05rem;
+  font-weight: 650;
+  text-overflow: ellipsis;
+}
+
+.selector > summary > span {
+  font-weight: 500;
+}
+
+:is(.selector, .menu) > summary::after {
+  width: 0.4rem;
+  height: 0.4rem;
+  flex: none;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  content: "";
+  transform: translateY(-2px) rotate(45deg);
+}
+
+:is(.selector, .menu)[open] > summary::after {
+  transform: translateY(2px) rotate(225deg);
+}
+
+.panel {
+  position: absolute;
+  top: calc(100% + 0.6rem);
+  right: 0;
+  width: min(20rem, calc(100vw - 1.5rem));
+  overflow: hidden;
+  border: 1px solid var(--edge);
+  border-radius: 18px;
+  background: var(--card);
+  box-shadow: var(--lift);
+}
+
+.selector .panel {
+  right: auto;
+  left: 50%;
+  width: min(31rem, calc(100vw - 1.5rem));
+  transform: translateX(-50%);
+}
+
+.panel > header {
+  display: grid;
+  gap: 0.25rem;
+  padding: 1.1rem 1.25rem 0.9rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.panel > header strong {
+  color: var(--text);
+  font-size: 1.1rem;
+  font-weight: 650;
+}
+
+.panel > header small {
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.45;
+}
+
+.menu nav {
+  display: grid;
+  padding: 0.5rem;
+}
+
+.menu nav a {
+  min-height: 2.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-inline: 0.75rem;
+  border-radius: 12px;
+}
+
+:is(.menu nav, .contents) a:hover {
+  color: var(--text);
+  background: var(--hover);
+}
+
+.contents {
+  max-height: min(27rem, 60vh);
+  display: grid;
+  overflow-y: auto;
+  padding: 0.5rem;
+}
+
+.contents a {
+  min-height: 3rem;
+  display: grid;
+  grid-template-columns: minmax(4.5rem, auto) minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0 0.75rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 12px;
+}
+
+.contents a[aria-current] {
+  background: var(--outline-surface);
+}
+
+.contents small,
+.contents em {
+  font-size: 0.875rem;
+  font-style: normal;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.contents strong {
+  overflow: hidden;
+  color: var(--text);
+  font-size: 1rem;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.contents em {
+  grid-column: 2 / -1;
+  color: var(--gold);
+}
+
+/* Dar ekranda kapak ve içindekiler kitap adının menüsünden açılır. */
+@media (max-width: 72rem) {
+  .exits a:not(:first-child) {
+    display: none;
+  }
+
+  /* Ad ortada kalan yere sığar, sığmazsa kısalır. */
+  .topbar {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    gap: 0.5rem;
+  }
+
+  .selector {
+    justify-self: center;
+    max-width: 100%;
+  }
+
+  .selector > summary {
+    max-width: 100%;
+  }
+
+  .selector > summary strong {
+    min-width: 0;
+  }
+}
+
+@media (max-width: 48rem) {
+  .topbar {
+    gap: 0;
+    padding-inline: 0.35rem;
+  }
+
+  .exits a span:last-child,
+  .menu > summary > span {
+    display: none;
+  }
+
+  .exits a,
+  .menu > summary {
+    min-width: 2.75rem;
+    justify-content: center;
+    padding: 0;
+  }
+
+  .selector {
+    position: static;
+  }
+
+  .selector > summary {
+    padding-inline: 0.5rem;
+  }
+
+  .selector > summary strong {
+    max-width: none;
+    font-size: 1rem;
+  }
+
+  .selector .panel {
+    top: calc(100% + 0.4rem);
+  }
+}
+
+/* Telefonda ayarlar ve araçlar başparmağın yetiştiği alt çubuktadır. */
+@media (max-width: 36rem) {
+  .end > :not(.menu) {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .topbar {
+    transition: none;
+  }
+}

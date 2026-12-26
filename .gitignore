@@ -1,68 +1,11 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
-
-# dependencies
-/node_modules
-/.pnp
-.pnp.*
-.yarn/*
-!.yarn/patches
-!.yarn/plugins
-!.yarn/releases
-!.yarn/versions
-
-# testing
-/coverage
-
-# next.js
-/.next/
-/out/
-
-# production
-/build
-
-# misc
-.DS_Store
-*.pem
-
-# debug
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-.pnpm-debug.log*
-
-# env files (can opt-in for committing if needed)
-.env*
-!.env.example
-
-# vercel
-.vercel
-
-# typescript
+node_modules
+/.next
+/out
+.env
+.env.local
+.env*.local
 *.tsbuildinfo
 next-env.d.ts
-
-/src/generated/prisma
-/src/features/system-map/runtime-manifest.generated.ts
-/src/features/system-map/supply-chain.generated.ts
-
-# Local environment
-hostinger.env
-hostinger2.env
-
-# Supabase local temp files
-supabase/.temp/
-
-# Local Supabase config
-src/lib/supabase/config.ts
-# Local backup artifacts
-*.sql
-# Prisma migration SQL dosyaları kaynak kodudur ve Git'te tutulmalıdır.
-!prisma/migrations/**/migration.sql
-*.zip
-*.backup.prisma
-tmp/
-tmp/
-
-.local-backups/
-/node_modules/
-/src/generated/prisma/
+.DS_Store
+/src/generated
+/.posta

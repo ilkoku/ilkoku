@@ -1,0 +1,513 @@
+/* Kitap Endeksi */
+.page {
+  composes: page from "../ui/site.module.css";
+  padding-block: 1.5rem clamp(4.5rem, 8vw, 7rem);
+}
+
+.page > * {
+  width: min(80rem, 100% - 3rem);
+  margin-inline: auto;
+}
+
+.eyebrow {
+  display: block;
+  color: var(--ilk-accent-deep);
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+/* Bölüm gezinmesi */
+.nav {
+  display: grid;
+  gap: 8px;
+}
+
+.nav div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.nav + form {
+  margin-top: 1.2rem;
+}
+
+.nav a {
+  min-height: 46px;
+  display: flex;
+  align-items: center;
+  padding-inline: 22px;
+  border-radius: 999px;
+  color: var(--ilk-accent-deep);
+  background: var(--ilk-mist);
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background-color 180ms ease;
+}
+
+.nav a:hover {
+  background: var(--ilk-lilac);
+}
+
+.nav a[aria-current] {
+  color: #fff;
+  background: var(--ilk-button);
+}
+
+/* Açılış */
+.hero {
+  padding-block: clamp(3rem, 6vw, 5.5rem) clamp(2.5rem, 5vw, 4rem);
+}
+
+.title {
+  composes: display from "../ui/site.module.css";
+  max-width: 18ch;
+  margin-top: 0.6rem;
+}
+
+.lead {
+  composes: lead from "../ui/site.module.css";
+  max-width: 48rem;
+  margin-top: 1.4rem;
+}
+
+.freshness {
+  margin-top: 1.2rem;
+  color: var(--ilk-soft-muted);
+}
+
+.freshness time {
+  color: var(--ilk-soft-ink);
+  font-weight: 600;
+}
+
+/* Genel bakış kartları ve analiz özeti */
+.cards,
+.summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: clamp(2.5rem, 5vw, 4rem);
+}
+
+.cards a,
+.summary div {
+  border-radius: 12px;
+  background: var(--ilk-mist);
+}
+
+.cards a:nth-child(2),
+.summary div:nth-child(2) {
+  background: var(--ilk-blush);
+}
+
+.cards a {
+  min-height: 15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding: clamp(1.5rem, 2.6vw, 2.2rem);
+  transition: background-color 180ms ease;
+}
+
+.cards a:hover,
+.cards a:nth-child(2):hover {
+  background: var(--ilk-lilac);
+}
+
+.cards span {
+  color: var(--ilk-accent-deep);
+  font-weight: 600;
+}
+
+.cards strong {
+  font-size: clamp(1.5rem, 2.2vw, 1.95rem);
+  font-weight: 650;
+  line-height: 1.16;
+  letter-spacing: -0.024em;
+}
+
+.cards small {
+  margin-top: auto;
+  color: var(--ilk-soft-muted);
+  font-size: 1.0625rem;
+}
+
+.summary div {
+  display: grid;
+  gap: 0.3rem;
+  padding: 1.5rem;
+}
+
+.summary span {
+  color: var(--ilk-soft-muted);
+}
+
+.summary strong {
+  overflow-wrap: anywhere;
+  font-size: 1.7rem;
+  font-weight: 650;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+}
+
+/* Bölümler */
+.section {
+  margin-top: clamp(3.5rem, 6vw, 5rem);
+}
+
+.nav + .section {
+  margin-top: clamp(2.5rem, 5vw, 4rem);
+}
+
+.heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: 1.2rem 2rem;
+  margin-bottom: clamp(1.6rem, 3vw, 2.4rem);
+}
+
+.heading > div {
+  max-width: 48rem;
+}
+
+.heading h2,
+.explainer h2 {
+  margin-top: 0.4rem;
+  font-size: clamp(1.9rem, 3.6vw, 3rem);
+  font-weight: 650;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+
+.heading p {
+  margin-top: 0.9rem;
+  color: var(--ilk-soft-muted);
+  font-size: 1.15rem;
+  text-wrap: pretty;
+}
+
+.explainer {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr);
+  gap: 1.4rem clamp(2rem, 5vw, 5rem);
+  margin-top: clamp(3.5rem, 6vw, 5rem);
+  padding: clamp(1.8rem, 4vw, 3.2rem);
+  border-radius: 12px;
+  background: var(--ilk-blush);
+}
+
+.explainer + .explainer {
+  margin-top: 12px;
+  background: var(--ilk-mist);
+}
+
+.explainer h2 {
+  font-size: clamp(1.7rem, 2.6vw, 2.2rem);
+}
+
+.explainer p {
+  color: var(--ilk-soft-muted);
+}
+
+.explainer p + p {
+  margin-top: 0.9rem;
+}
+
+/* Süzgeçler */
+.checkbox {
+  min-height: 52px;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.checkbox input {
+  width: 22px;
+  height: 22px;
+  flex: none;
+  accent-color: var(--ilk-accent);
+}
+
+.count {
+  margin-block: 1.4rem 0.8rem;
+  color: var(--ilk-soft-muted);
+  font-weight: 600;
+}
+
+/* Tablolar */
+.scroll {
+  /* Ekran okuyucu için gizlenen sıra numaraları kaydırma alanının dışına taşmasın. */
+  position: relative;
+  overflow-x: auto;
+  border-radius: 12px;
+  background: var(--ilk-mist);
+}
+
+.table {
+  width: 100%;
+  min-width: 60rem;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.table :is(th, td) {
+  padding: 1rem 1.3rem;
+  vertical-align: top;
+}
+
+.table th {
+  color: var(--ilk-accent-deep);
+  background: var(--ilk-lilac);
+  font-weight: 600;
+}
+
+.table tr:not(:last-child) td {
+  border-bottom: 1px solid #e3dcf3;
+}
+
+.table tr[data-group] td {
+  border-top: 2px solid #c3b6ea;
+}
+
+.rank {
+  width: 6.5rem;
+  color: var(--ilk-accent-deep);
+  font-size: 1.4rem;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+/* Aynı sıradaki sonraki satırlarda sıra yalnız ekran okuyucuya söylenir. */
+.repeated {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.more {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.8rem 1.2rem;
+  margin-top: 1.2rem;
+  color: var(--ilk-soft-muted);
+}
+
+.book {
+  min-width: 16rem;
+  font-weight: 650;
+}
+
+.book a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.source {
+  min-width: 14rem;
+}
+
+.movement {
+  min-width: 11rem;
+  font-weight: 600;
+}
+
+.tags {
+  min-width: 17rem;
+}
+
+.tags span {
+  display: inline-flex;
+  margin: 0 6px 6px 0;
+  padding: 0.3rem 0.85rem;
+  border-radius: 999px;
+  color: var(--ilk-accent-deep);
+  background: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.empty {
+  padding: 2rem 1.3rem;
+  border-radius: 12px;
+  color: var(--ilk-soft-muted);
+  background: var(--ilk-mist);
+  text-align: center;
+}
+
+/* Analizler */
+.insights {
+  display: grid;
+  gap: 12px;
+}
+
+.insights > li {
+  display: grid;
+  grid-template-columns: 3.5rem minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1rem 1.3rem;
+  padding: 1.4rem clamp(1.3rem, 2.4vw, 2rem);
+  border-radius: 12px;
+  background: var(--ilk-mist);
+}
+
+.position {
+  color: var(--ilk-accent-deep);
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+
+.entry,
+.result {
+  display: grid;
+  gap: 0.2rem;
+}
+
+.entry > span,
+.result span {
+  color: var(--ilk-soft-muted);
+}
+
+.entry strong,
+.result strong {
+  font-size: 1.3rem;
+  font-weight: 650;
+  line-height: 1.22;
+  letter-spacing: -0.018em;
+}
+
+.result {
+  min-width: 10rem;
+  text-align: right;
+}
+
+.entry ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 0.6rem;
+}
+
+.entry li {
+  padding: 0.3rem 0.85rem;
+  border-radius: 999px;
+  color: var(--ilk-accent-deep);
+  background: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+@media (max-width: 56rem) {
+  .cards,
+  .summary,
+  .explainer {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .cards a {
+    min-height: 0;
+  }
+
+  .insights > li {
+    grid-template-columns: 2.6rem minmax(0, 1fr);
+    align-items: start;
+  }
+
+  .result {
+    grid-column: 2;
+    min-width: 0;
+    text-align: left;
+  }
+}
+
+@media (max-width: 42rem) {
+  .page > * {
+    width: calc(100% - 32px);
+  }
+
+  .nav div {
+    flex-wrap: nowrap;
+    margin-inline: -16px;
+    padding: 4px 16px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .nav a {
+    flex: none;
+  }
+
+  /* Satırlar karta döner; yana kaydırmadan okunur. */
+  .table {
+    min-width: 0;
+  }
+
+  .table :is(tbody, td) {
+    display: block;
+  }
+
+  .table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .table tbody tr {
+    position: relative;
+    display: block;
+    padding: 1rem 1.1rem 1rem 4rem;
+    border-bottom: 1px solid #e3dcf3;
+  }
+
+  .table tr:nth-child(n) td,
+  .table tr[data-group] td {
+    min-width: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  .table td:not(:first-child) {
+    margin-top: 0.25rem;
+  }
+
+  .table td[data-label]::before {
+    content: attr(data-label) ": ";
+    color: var(--ilk-soft-muted);
+    font-weight: 400;
+  }
+
+  .table .rank {
+    position: absolute;
+    left: 1.1rem;
+    top: 1rem;
+    width: auto;
+  }
+
+  .table .repeated {
+    position: static;
+    width: auto;
+    height: auto;
+    clip-path: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav a,
+  .cards a {
+    transition: none;
+  }
+}

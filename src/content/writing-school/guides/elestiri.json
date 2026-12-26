@@ -1,0 +1,424 @@
+{
+  "seoTitle": "Eleştiri Nasıl Yazılır? | İlkOku",
+  "seoDescription": "Değerlendirme ölçütünden kanıta, karşı argümandan dengeli sonuca kadar adım adım eleştiri yazarlık eğitimi.",
+  "summary": "Beğendim-beğenmedim düzeyini aş; açık ölçüt, somut kanıt ve karşı görüşle gerekçeli bir değerlendirme kur.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Eleştiri, hüküm vermek değil hükmün gerekçesini kurmaktır",
+      "body": "Eleştiride değer yargısı vardır ama keyfî olmak zorunda değildir. Ne değerlendirdiğini, hangi ölçüte göre değerlendirdiğini ve metinden hangi kanıtların bu yargıyı desteklediğini okur görebilmelidir."
+    },
+    {
+      "type": "cards",
+      "heading": "Eleştiri konusunu dört gerilimden bul",
+      "intro": "Yalnız sevdiğin veya sevmediğin eser değil, neden tartışmaya değer olduğu önemlidir.",
+      "items": [
+        {
+          "title": "Beklenti / sonuç",
+          "text": "Eser türünün verdiği söz ile yaptığı şey arasındaki farkı incele."
+        },
+        {
+          "title": "Biçim / içerik",
+          "text": "Konu ile kullanılan anlatım yönteminin uyumunu sorgula."
+        },
+        {
+          "title": "Güç / zayıflık",
+          "text": "Aynı tercihin hem ne kazandırdığını hem ne kaybettirdiğini araştır."
+        },
+        {
+          "title": "Bağlam",
+          "text": "Eseri dönem, tür veya üreticinin önceki işleriyle karşılaştır."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Tepkiden eleştiri tezine geç",
+      "body": "‘Roman çok yavaş’ bir tepkidir. ‘Romanın yavaşlığı, karakterin bekleyiş duygusunu güçlendirirken orta bölümde dramatik ilerlemeyi nasıl zayıflatıyor?’ eleştiri sorusudur. Ölçütü ve iki yönlü etkiyi görünür kılar."
+    },
+    {
+      "type": "cards",
+      "heading": "Eleştiriyi inceleme ve yorumdan ayır",
+      "intro": "Değerlendirme, türün ayırt edici sorumluluğudur.",
+      "items": [
+        {
+          "title": "Eleştiri ≠ özet",
+          "text": "Eserin ne olduğunu anlatmak yeterli değildir; nasıl ve ne kadar iyi çalıştığını değerlendirir."
+        },
+        {
+          "title": "Eleştiri ≠ saldırı",
+          "text": "Kişiyi değil eseri, tercihleri ve sonuçlarını tartışır."
+        },
+        {
+          "title": "Eleştiri ≠ inceleme",
+          "text": "İnceleme daha betimleyici/analitik olabilir; eleştiri açık değerlendirme ölçütü ve yargı taşır."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Eleştiriyi 7 aşamada kur",
+      "intro": "Önce ölçütü, sonra yargıyı kur.",
+      "items": [
+        {
+          "title": "1 · Nesne",
+          "text": "Tam olarak hangi eser, bölüm veya tercihi değerlendiriyorsun?"
+        },
+        {
+          "title": "2 · Ölçüt",
+          "text": "Başarıyı neye göre ölçeceğini açıkla."
+        },
+        {
+          "title": "3 · Kanıt",
+          "text": "Eserden somut örnekleri çıkar."
+        },
+        {
+          "title": "4 · Bağlam",
+          "text": "Tür, dönem veya benzer eserlerle gerekli karşılaştırmayı yap."
+        },
+        {
+          "title": "5 · Karşı görüş",
+          "text": "Senin yargına itiraz edilebilecek güçlü noktayı kur."
+        },
+        {
+          "title": "6 · İlk taslak",
+          "text": "Yargı-kanıt ilişkisini paragraf paragraf tamamla."
+        },
+        {
+          "title": "7 · Adalet revizyonu",
+          "text": "Eserin güçlü yanlarını sırf tezine uymuyor diye silmediğinden emin ol."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Eleştiriyi iddia ve kanıt zinciriyle yapılandır",
+      "intro": "Her bölüm tek bir değerlendirme sorusunu taşısın.",
+      "items": [
+        {
+          "title": "Bağlam",
+          "text": "Eseri ve değerlendirme alanını kısa tanıt."
+        },
+        {
+          "title": "Ana tez",
+          "text": "Temel yargını ve ölçütünü açıkla."
+        },
+        {
+          "title": "Kanıt bölümleri",
+          "text": "Her alt iddiayı eser örneğiyle destekle."
+        },
+        {
+          "title": "Karşı okuma",
+          "text": "Güçlü alternatif yorumu ele al."
+        },
+        {
+          "title": "Dengeli sonuç",
+          "text": "Yargının sınırını ve eserin değerini birlikte belirt."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Eleştirinin anatomisi: ölçüt, iddia, kanıt ve karşı okuma",
+      "body": "- **Nesne:** Ne değerlendiriliyor?\n- **Ölçüt:** Başarı ne demek?\n- **Ana iddia:** Temel yargın ne?\n- **Kanıt:** Eserden hangi örnekler?\n- **Bağlam:** Tür ve dönem ne söylüyor?\n- **Karşı görüş:** Başka güçlü okuma ne?\n- **Sınır:** Yargın nerede geçerli?\n- **Dil:** Kişiye değil esere mi odaklanıyor?"
+    },
+    {
+      "type": "cards",
+      "heading": "Eleştiri için dört analiz dosyası tut",
+      "intro": "Okurken ilk tepkiyi kanıtla sınamayı öğren.",
+      "items": [
+        {
+          "title": "İlk tepki",
+          "text": "Eseri bitirdiğin anda hissettiğini ayrı yaz."
+        },
+        {
+          "title": "Kanıt tablosu",
+          "text": "Olumlu ve olumsuz örnekleri iki sütunda topla."
+        },
+        {
+          "title": "Ölçüt notu",
+          "text": "Her yargının hangi başarı ölçütüne dayandığını yaz."
+        },
+        {
+          "title": "Karşı okuma",
+          "text": "Sana katılmayan akıllı okurun ne söyleyeceğini not et."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Eleştiri dosyasında her yargıya kanıt bağla",
+      "intro": "‘Bence’ cümlesi kanıtın yerini tutmaz.",
+      "items": [
+        {
+          "title": "Yargı",
+          "text": "Ne düşünüyorsun?"
+        },
+        {
+          "title": "Ölçüt",
+          "text": "Neye göre?"
+        },
+        {
+          "title": "Kanıt",
+          "text": "Eserde nerede görünüyor?"
+        },
+        {
+          "title": "İtiraz",
+          "text": "Aynı örnek başka nasıl okunabilir?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Eleştirinin zanaatı: sertlik değil kesinlik",
+      "body": "Keskin eleştiri, yüksek ses veya küçümseme değildir. ‘Kötü yazılmış’ yerine hangi anlatı tercihi hangi sonucu doğuruyor, bunu göster. Yargının gücü sıfatlardan değil ölçüt ile kanıt arasındaki açıklıktan gelir."
+    },
+    {
+      "type": "steps",
+      "heading": "Eleştirel yargıyı zevk cümlesinden açık ölçüte dönüştür",
+      "intro": "‘Beğendim’ veya ‘başarısız’ tek başına eleştiri değildir; okur hangi ölçüte göre ve hangi kanıtla karar verdiğini görmelidir.",
+      "items": [
+        {
+          "title": "Nesneyi tanımla",
+          "text": "Eseri kendi türü, amacı, dönemi ve üretim koşulu içinde konumlandır."
+        },
+        {
+          "title": "Ölçütü açıkla",
+          "text": "Dil, yapı, özgünlük, temsil, teknik, tarihsel bağlam gibi hangi eksenlerde değerlendirdiğini belirle."
+        },
+        {
+          "title": "Kanıt göster",
+          "text": "Yargını eserden somut ayrıntı, sahne, biçim veya kısa alıntıyla destekle."
+        },
+        {
+          "title": "Sonucu sınırla",
+          "text": "Bir zayıflıktan tüm eseri, tek eserden tüm sanatçıyı kapsayan aşırı hüküm üretme."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Yakın okumayla eserin gerçekten yaptığı şeyi metin üzerinden göster",
+      "intro": "Eleştirinin ikna gücü büyük kavramlardan önce ayrıntıyı doğru okuyabilmesinden gelir.",
+      "items": [
+        {
+          "title": "Dil",
+          "text": "Sözcük seçimi, tekrar, anlatıcı ve ritmin etkisini örnek üzerinden çözümle."
+        },
+        {
+          "title": "Yapı",
+          "text": "Bölüm, sahne, kurgu veya kompozisyon kararlarının sonucu nasıl değiştirdiğini incele."
+        },
+        {
+          "title": "Motif",
+          "text": "Tekrarlanan görüntü, tema veya biçim unsurunun eser boyunca nasıl dönüştüğünü izle."
+        },
+        {
+          "title": "Karşı örnek",
+          "text": "Kendi yargını zorlayan güçlü bir bölüm varsa onu görmezden gelme; argümanını daha hassas kur."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Eseri bağlama yerleştir ama bağlamı mazerete veya saldırıya dönüştürme",
+      "intro": "Karşılaştırma ancak benzer ölçekte ve gerekçeli olduğunda eleştiriyi güçlendirir.",
+      "items": [
+        {
+          "title": "Tür beklentisi",
+          "text": "Eseri olmadığı bir türün kurallarıyla cezalandırma."
+        },
+        {
+          "title": "Dönem",
+          "text": "Tarihsel eserlerde dönemin dilini ve üretim koşullarını araştır; bugünkü ölçütü otomatik uygulama."
+        },
+        {
+          "title": "Benzer eser",
+          "text": "Karşılaştırdığın örneklerin neden ilgili olduğunu açıkla."
+        },
+        {
+          "title": "Kişi / eser ayrımı",
+          "text": "Eser değerlendirmesini yaratıcıya yönelik kişisel küçümseme veya niyet okumasına dönüştürme."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Sert olabilirsin; fakat doğruluk, alıntı ve adalet standardını düşürme",
+      "intro": "Eleştiri fikir ve eserle hesaplaşır; çarpıtma ile değil.",
+      "items": [
+        {
+          "title": "Alıntı bağlamı",
+          "text": "Bir cümleyi ters anlam yaratacak şekilde bağlamından koparma."
+        },
+        {
+          "title": "Olgu kontrolü",
+          "text": "Yazar, yayın tarihi, eser bilgisi ve tarihsel iddiaları doğrula."
+        },
+        {
+          "title": "Çıkar ilişkisi",
+          "text": "Eser veya yaratıcıyla maddi/kişisel ilişkin varsa gerekli durumlarda açıkla."
+        },
+        {
+          "title": "Son hüküm",
+          "text": "Finalde güçlü ve zayıf yanları yeniden tartarak yargının kapsamını açık tut."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "İlk taslakta tezini kanıta göre değiştirmeye açık ol",
+      "intro": "Kanıt ilk fikrini desteklemiyorsa fikri zorlamamalısın.",
+      "items": [
+        {
+          "title": "Tezini yaz",
+          "text": "Tek cümlede ana değerlendirmeyi kur."
+        },
+        {
+          "title": "Kanıtları sırala",
+          "text": "En güçlü örnekleri önce seç."
+        },
+        {
+          "title": "Karşı örneği saklama",
+          "text": "Tezine uymayan güçlü örneği metne al."
+        },
+        {
+          "title": "Sonucu ölçülü tut",
+          "text": "Bir özelliği bütün esere genellemeden önce kanıtı kontrol et."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Revizyonda eleştiriyi adalet ve mantık testine sok",
+      "intro": "Okurun seninle aynı fikirde olması değil, nasıl düşündüğünü takip edebilmesi gerekir.",
+      "items": [
+        {
+          "title": "Ölçüt testi",
+          "text": "Yargılarını aynı ölçütle mi veriyorsun?"
+        },
+        {
+          "title": "Kanıt testi",
+          "text": "Her güçlü iddiayı somut örnek destekliyor mu?"
+        },
+        {
+          "title": "Kişiselleştirme",
+          "text": "Yaratıcının kişiliğine saldıran cümle var mı?"
+        },
+        {
+          "title": "Karşı görüş",
+          "text": "İtirazı karikatürleştirmeden ele aldın mı?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — Bir Roman Neden Yavaşlatır?",
+      "body": "**Eser sorusu:** 420 sayfalık bir romanda olay azlığı gerçekten tempo sorunu mu?\n\n**Ölçüt:** Her bölümün karakter ve tema üzerinde yeni bir basınç üretip üretmediği.\n\n**Kanıt:** Üç bekleme sahnesi; ikisi karakter ilişkisini değiştiriyor, biri yalnız aynı duyguyu tekrar ediyor.\n\n**Tez:** Yavaşlık başlı başına kusur değil; değişim üretmeyen tekrar tempo sorununa dönüşüyor."
+    },
+    {
+      "type": "text",
+      "heading": "Örnek değerlendirme paragrafı",
+      "body": "Romanın üçüncü bekleme sahnesi, ilk ikisinin aksine karakter hakkında yeni bir bilgi üretmiyor. Aynı iç konuşma ve aynı mekân tekrarlandığı için yavaşlık burada atmosfer değil tekrar etkisi yaratıyor. Sorun sahnenin uzunluğu değil, önceki sahneden farklı bir baskı kurmaması."
+    },
+    {
+      "type": "steps",
+      "heading": "Eleştiriyi yayımlamadan önce dört kontrol yap",
+      "intro": "Yargı, alıntı ve ton son kez gözden geçirilmeli.",
+      "items": [
+        {
+          "title": "Alıntı doğruluğu",
+          "text": "Eserden aktardığın sözleri kontrol et."
+        },
+        {
+          "title": "Spoiler kararı",
+          "text": "Gerekli uyarıyı ve ayrıntı düzeyini belirle."
+        },
+        {
+          "title": "Kişi/eser ayrımı",
+          "text": "Metin üreticinin kişiliğine kayıyor mu?"
+        },
+        {
+          "title": "Ana tez",
+          "text": "Sonuç ilk ölçütünle uyumlu mu?"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Bu eğitimden dört somut çıktı ile çık",
+      "intro": "Eleştiri projenin mantık iskeletini kur.",
+      "items": [
+        {
+          "title": "1 ölçüt",
+          "text": "Eseri neye göre değerlendireceğini yaz."
+        },
+        {
+          "title": "1 ana tez",
+          "text": "Temel yargını tek cümlede kur."
+        },
+        {
+          "title": "4 kanıt",
+          "text": "İki destekleyen, iki zorlayan örnek seç."
+        },
+        {
+          "title": "1 tam paragraf",
+          "text": "Yargı-ölçüt-kanıt zinciriyle bir bölüm yaz."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "Eleştiride ölçüt, bağlam ve güçlü argümanın nasıl kurulduğunu incele.",
+      "items": [
+        {
+          "title": "Susan Sontag",
+          "text": "Sanat eserine hazır kalıplar dayatmadan biçim ve deneyim üzerinden düşünme yaklaşımına bak."
+        },
+        {
+          "title": "Fethi Naci",
+          "text": "Roman eleştirisinde metin örneği, tarihsel bağlam ve açık yargı kullanımını incele."
+        },
+        {
+          "title": "James Wood",
+          "text": "Anlatı tekniğini yakın okuma ve somut pasajlar üzerinden değerlendirme biçimine bak."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Eleştiri yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "Eleştiri olumsuz olmak zorunda mı?",
+          "answer": "Hayır. Eleştiri değerlendirmedir; güçlü ve zayıf yanları aynı ölçütlerle ele alabilir."
+        },
+        {
+          "question": "Eseri sevmemem yeterli gerekçe mi?",
+          "answer": "Hayır. Tepkin başlangıç noktası olabilir, fakat yayımlanan eleştiri gerekçe ve kanıt gerektirir."
+        },
+        {
+          "question": "Yazarın niyetini hesaba katmalı mıyım?",
+          "answer": "Kaynak varsa bağlam olarak kullanabilirsin; fakat eser üzerindeki değerlendirmenin tek ölçütü niyet olmak zorunda değildir."
+        },
+        {
+          "question": "Spoiler vermeden eleştiri yazılır mı?",
+          "answer": "Bazen evet; fakat yapısal değerlendirme ayrıntı gerektiriyorsa spoiler uyarısıyla gerekli kanıtı kullanabilirsin."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "İlk tepkin hazır; şimdi onu ölçüt ve kanıtla sınamaya başla.",
+      "text": "Eserini seç, değerlendirme ölçütünü kur ve ilk eleştiri taslağını İlkOku Yazar Alanı'nda geliştirmeye başla.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "related": [
+    "inceleme",
+    "deneme",
+    "edebi-kurmaca"
+  ]
+}

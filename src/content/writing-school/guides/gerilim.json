@@ -1,0 +1,340 @@
+{
+  "seoTitle": "Gerilim Nasıl Yazılır? | İlkOku",
+  "seoDescription": "Tehdit, belirsizlik, zaman baskısı ve bilgi kontrolü üzerinden gerilim kurmayı öğreten uygulamalı yazarlık rehberi.",
+  "summary": "Gerilimi yüksek sesle değil bilgi farkıyla kur: okur bir şeyin yaklaşmakta olduğunu hissetsin, karakter ise karar vermek zorunda kalsın.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Gerilim, tehlikenin kendisinden çok yaklaşma hissidir",
+      "body": "Gerilimde okurun bedeni, olay gerçekleşmeden önce tepki vermeye başlamalıdır. Bunun için **tehdit + belirsizlik + zaman baskısı + seçim bedeli** birlikte çalışır. Sürekli kovalamaca gerilim değildir; bekleyiş ve bilgi farkı çoğu zaman daha güçlüdür."
+    },
+    {
+      "type": "cards",
+      "heading": "Gerilim fikri nereden gelir?",
+      "intro": "İlhamı beklemek yerine türün kendi motorunu kullan. Aşağıdaki başlangıç yollarından biri tek cümlelik çekirdeğe dönüşebilir.",
+      "items": [
+        {
+          "title": "Gözlem / sorun",
+          "text": "Karakter için gerçekten kaybettirecek bir saat kur: süre dolduğunda ne geri alınamaz biçimde değişecek?"
+        },
+        {
+          "title": "Kural / karşıtlık",
+          "text": "Bir bilgi asimetrisi seç; okur, kahraman veya tehdit diğerlerinden neyi daha önce biliyor?"
+        },
+        {
+          "title": "Karakter / sonuç",
+          "text": "Güvenli görünen bir seçeneğe gizli bedel ekle; gerilim en iyi, bütün seçenekler bir şey kaybettirdiğinde çalışır."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Tehdidi üç katmanda tasarla",
+      "body": "**Görünen tehdit:** Dağ istasyonuna yaklaşan fırtına.\n\n**Gizli tehdit:** Acil durum frekansından gelen yardım çağrısının istasyon içinden gönderilmesi.\n\n**Kişisel tehdit:** Elif'in çağrının sesini yıllar önce kaybolan kardeşine benzetmesi.\n\nGerilim, dış tehlikeyi karakterin kararını bulanıklaştıran iç baskıyla birleştirdiğinde büyür."
+    },
+    {
+      "type": "cards",
+      "heading": "Gerilim hangi komşu türlerden ayrılır?",
+      "intro": "Türü doğru konumlandırmak, fikrin hangi anlatı sözünü vermesi gerektiğini netleştirir.",
+      "items": [
+        {
+          "title": "Gerilim ≠ aksiyon",
+          "text": "Aksiyon hareketin kendisini, gerilim ise hareketten önce ve sonra seçeneklerin daralmasını merkezler."
+        },
+        {
+          "title": "Gerilim ≠ korku",
+          "text": "Korku tekinsizlik ve güven kaybına yaslanabilir; gerilim çoğu zaman bilgi, zaman ve karar baskısıyla işler."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Gerilim eserini fikirden bitmiş taslağa götür",
+      "intro": "Bu rota türün kendi tekniğini, ilk taslak disiplinini ve final hazırlığını aynı üretim zincirinde tutar.",
+      "items": [
+        {
+          "title": "1 · Çekirdeği kur",
+          "text": "Tehdit + saat + bilgi farkı + kişisel zayıflığı tek cümlede yaz."
+        },
+        {
+          "title": "2 · Plan dosyasını aç",
+          "text": "Saat, bilgi farkı, kaçış seçenekleri ve karakterin kişisel zayıf noktasını aynı baskı şemasında kur."
+        },
+        {
+          "title": "3 · Sahne motorunu belirle",
+          "text": "Her sahnenin sonunda seçenekleri azalt, maliyeti yükselt veya karakterin bildiği şeyi değiştir."
+        },
+        {
+          "title": "4 · İlk taslağı tamamla",
+          "text": "İlk taslakta sürekli yüksek sesli olay yazma; sessiz bekleme sahneleri de yaklaşan sonucu hissettirmeli."
+        },
+        {
+          "title": "5 · Türe göre revize et",
+          "text": "Revizyonda kolay kaçışları, sahte zaman sınırlarını ve tesadüfi tehditleri temizle."
+        },
+        {
+          "title": "6 · Bitmiş eser ölçütünü karşıla",
+          "text": "Final, en büyük patlamadan çok karakterin artık erteleyemediği en pahalı seçime ulaşmalı."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Gerilimi sıkıştıran 6 aşama",
+      "intro": "Her aşamada seçenekler azalmalı, sonuçların maliyeti artmalı.",
+      "items": [
+        {
+          "title": "1 · Güvenli görünen düzen",
+          "text": "Karakter tehdidin henüz farkında değildir veya kontrol edilebilir sanır."
+        },
+        {
+          "title": "2 · İlk anormallik",
+          "text": "Küçük ama açıklanamayan işaret tehdit ihtimalini açar."
+        },
+        {
+          "title": "3 · Bilgi boşluğu",
+          "text": "Karakter neyin doğru olduğunu bilmeden karar vermek zorunda kalır."
+        },
+        {
+          "title": "4 · Saat daralır",
+          "text": "Bir kapanış, fırtına, teslim veya geri dönülmez olay zamanı sınırlar."
+        },
+        {
+          "title": "5 · Güven kırılır",
+          "text": "Yardımcı görünen kişi, kurum veya bilgi kaynağı şüpheli hâle gelir."
+        },
+        {
+          "title": "6 · Zor seçim",
+          "text": "Finalde karakter yalnız kaçmaz; iki riskli seçenekten birini seçer."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Gerilim anatomisi: tehdit kadar bilgi dağılımını da tasarla",
+      "body": "- **Somut tehdit**\n- **Bilinmeyen unsur**\n- **Zaman sınırı**\n- **Yanlış güven**\n- **Kaçış / çözüm yolu**\n- **Kişisel zayıflık**\n- **Artan bedel**\n- **Final seçimi**"
+    },
+    {
+      "type": "cards",
+      "heading": "Gerilim taslağında baskı haritası tut",
+      "intro": "Sahne sahne yalnız ne olduğunu değil, karakterin hangi seçeneği kaybettiğini izle.",
+      "items": [
+        {
+          "title": "Bilgi tablosu",
+          "text": "Okur, kahraman ve tehdit kaynağının her sahnede ne bildiğini ayrı yaz."
+        },
+        {
+          "title": "Saat çizgisi",
+          "text": "Zaman sınırının hangi olaylarla daraldığını işaretle."
+        },
+        {
+          "title": "Güven haritası",
+          "text": "Karakterin kimlere neden güvendiğini ve güvenin nerede kırıldığını izle."
+        },
+        {
+          "title": "Nefes ritmi",
+          "text": "Yoğun sahneler arasına sessiz ama tehditli bekleme alanları yerleştir."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Gerilim için yazım ve çalışma düzeni",
+      "intro": "Yazar hangi dosyaları, notları ve süreklilik kayıtlarını tutacağını bilmelidir.",
+      "items": [
+        {
+          "title": "Ana çalışma dosyası",
+          "text": "Saat çizgisi: kalan süreyi ve gerçekten neyin değiştiğini sahne sahne izle."
+        },
+        {
+          "title": "Süreklilik / sistem kaydı",
+          "text": "Bilgi matrisi: kim neyi ne zaman biliyor, hangi yanlış varsayımla hareket ediyor?"
+        },
+        {
+          "title": "Kontrol dosyası",
+          "text": "Güven haritası: ittifak ve şüphe değişimlerini karar anlarıyla eşleştir."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Karakterin korkusunu tehdidin karar mekanizmasına bağla",
+      "body": "Elif Karaca'nın problemi yalnız fırtına değildir. Kardeşinin kayboluşunda yanlış bir karar verdiğine inandığı için yardım çağrısını görmezden gelmeye dayanamaz. Tehdit, geçmişteki suçluluk duygusunu kullanarak onu riskli seçime iter."
+    },
+    {
+      "type": "text",
+      "heading": "Gerilime ölçülebilir bir baskı saati kur",
+      "body": "Gerilim yalnız tehlikenin varlığından değil, **zamanın daralmasından ve seçeneklerin azalmasından** doğar. Son tren, yaklaşan dava, kaybolan ilaç, açığa çıkacak sır veya fiziksel takip gibi baskının ne zaman geri dönülmez olacağını belirle."
+    },
+    {
+      "type": "text",
+      "heading": "Okur, karakter ve tehdit arasındaki bilgi farkını bilinçli yönet",
+      "body": "Bazen okur karakterden fazlasını bilmeli ve tehlikenin yaklaştığını görmeli; bazen karakterin bildiği şey okurdan saklanabilir. Her sahnede kimin ne bildiğini yaz. Rastgele bilgi saklamak yerine gerilimi belirli bir bakış açısı kuralıyla üret."
+    },
+    {
+      "type": "text",
+      "heading": "Tehdidi aynı seviyede tekrarlama; baskıyı nitelik değiştirerek yükselt",
+      "body": "İlk uyarıdan sonra yalnız daha yüksek sesli uyarılar verme. İtibar riski fiziksel riske, kişisel sır başkasının zarar görmesine, kaçış planı zaman kaybına dönüşebilir. Her basamak karakterin yeni ve daha pahalı bir karar vermesini gerektirsin."
+    },
+    {
+      "type": "text",
+      "heading": "Sürekli yüksek tempo yerine gerilim ve nefes ritmi kur",
+      "body": "Kesintisiz kovalamaca duyarsızlaştırır. Kısa güven anları, yanlış rahatlama, sessiz hazırlık veya normal görünen sahneler sonraki baskıyı büyütür. Revizyonda rahatlama anlarının hikâyeyi durdurmadığını, yeni bilgi veya ilişki yükü taşıdığını kontrol et."
+    },
+    {
+      "type": "steps",
+      "heading": "Gerilim ilk taslağını nasıl yazmalısın?",
+      "intro": "İlk taslağın işi kusursuz cümle üretmek değil, türün dramatik motorunu baştan sona çalışır hâle getirmektir.",
+      "items": [
+        {
+          "title": "Yazarken öncelik",
+          "text": "İlk taslakta sürekli yüksek sesli olay yazma; sessiz bekleme sahneleri de yaklaşan sonucu hissettirmeli."
+        },
+        {
+          "title": "Şimdilik yapma",
+          "text": "Karakterin kullanabileceği bariz güvenli çıkışları açıklamasız yok sayma."
+        },
+        {
+          "title": "Taslak ne zaman biter?",
+          "text": "Taslağı zaman baskısının sona erdiği değil, karakterin geri dönülmez seçimi yaptığı ana kadar götür."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Revizyonda gerilimin basıncını ölç",
+      "intro": "Her sahne gürültülü olmak zorunda değil; fakat baskı sabit kalmamalı.",
+      "items": [
+        {
+          "title": "Sahte saat",
+          "text": "Zaman sınırının gerçek sonucu var mı, yoksa yalnız söyleniyor mu?"
+        },
+        {
+          "title": "Kolay kaçış",
+          "text": "Karakterin kullanmadığı bariz güvenli seçenekler var mı?"
+        },
+        {
+          "title": "Tesadüfi tehdit",
+          "text": "Tehlike karakter kararlarından tamamen bağımsız mı ilerliyor?"
+        },
+        {
+          "title": "Tek ton",
+          "text": "Sürekli yüksek tempo nedeniyle gerilim hissi uyuşuyor mu?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — Son Sinyal",
+      "body": "**Mekân:** Kış kapanmadan önce boşaltılacak yüksek dağ haberleşme istasyonu.\n\n**Ana karakter:** Elif Karaca, son vardiyadaki teknisyen.\n\n**Kanca:** Fırtına yaklaşırken kapalı acil frekanstan yardım çağrısı gelir.\n\n**Şüphe:** Çağrının verici gücü, sinyalin istasyonun dışından değil içinden geldiğini gösterir.\n\n**Kişisel bağ:** Ses, Elif'in yıllar önce kaybolan kardeşine benzer.\n\n**Saat:** Ana enerji 47 dakika içinde otomatik kapanacaktır."
+    },
+    {
+      "type": "text",
+      "heading": "Örnek: gerilimi açıklama değil bekleme süresiyle kur",
+      "body": "Elif cevap düğmesine basmadı. Frekanstaki nefes üç kez kesildi. Sonra kendi adını duydu. Ekranda kaynak noktası yoktu; yalnız “yerel” yazıyordu. Koridorun ışıkları bir kez söndü, geri geldi. Jeneratör sayacı 00:46:12'ye düştü."
+    },
+    {
+      "type": "steps",
+      "heading": "Gerilim taslağını yayıma / paylaşmaya hazırlamadan önce",
+      "intro": "Önce yapıyı ve türe özgü tutarlılığı kapat; en son biçim ve son okuma turuna geç.",
+      "items": [
+        {
+          "title": "Türe özgü son kontrol",
+          "text": "Revizyonda kolay kaçışları, sahte zaman sınırlarını ve tesadüfi tehditleri temizle."
+        },
+        {
+          "title": "Biçim ve süreklilik",
+          "text": "Saat, konum, ulaşım süresi ve iletişim imkânlarının sahneler arasında gerçekçi kaldığını kontrol et."
+        },
+        {
+          "title": "İlk okur testi",
+          "text": "Okur neden bekleyemeyeceğini, neden kaçamayacağını ve yanlış kararın bedelini net hissetmeli."
+        },
+        {
+          "title": "Tamamlama kararı",
+          "text": "Final, en büyük patlamadan çok karakterin artık erteleyemediği en pahalı seçime ulaşmalı."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Şimdi sen yap — bu sayfadan çıkmadan 4 çıktı üret",
+      "intro": "Son Sinyal örneğini okumak yetmez. Aynı adımları kendi gerilim eserin için uygula.",
+      "items": [
+        {
+          "title": "1 · Tek cümlelik çekirdek",
+          "text": "Tehdit + saat + bilgi farkı + kişisel zayıflığı tek cümlede yaz."
+        },
+        {
+          "title": "2 · Plan çıktısı",
+          "text": "Her sahnede hangi seçeneğin kaybolacağını veya hangi bedelin artacağını sırala."
+        },
+        {
+          "title": "3 · İlk sahne",
+          "text": "Görünürde hiçbir şey olmadan baskının arttığı kısa bir bekleme sahnesi yaz."
+        },
+        {
+          "title": "4 · Revizyon notu",
+          "text": "Kolay kaçış sağlayan bir sahneyi seç ve neden mümkün olmadığını dramatik olarak kur."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "Bilgi saklama, zaman baskısı ve sıradan mekânı tehdit alanına çevirme yöntemlerini incele.",
+      "items": [
+        {
+          "title": "Patricia Highsmith",
+          "text": "Gerilimi dış aksiyondan çok suçluluk, takıntı ve psikolojik baskıyla kurma biçimine bak."
+        },
+        {
+          "title": "Gillian Flynn",
+          "text": "Güvenilmez bilgi ve karakterler arası güç değişimini gerilim motoru yapma yöntemini incele."
+        },
+        {
+          "title": "Dennis Lehane",
+          "text": "Mekân atmosferini, ahlaki kararları ve gizli geçmişi aynı basınçta birleştirme biçimine bak."
+        },
+        {
+          "title": "Stephen King",
+          "text": "Sıradan ayrıntıları tehdit beklentisine dönüştürme ve geciktirme ritmini incele."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Gerilim yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "Gerilim ile aksiyon aynı şey mi?",
+          "answer": "Hayır. Aksiyon gerçekleşen hareketi, gerilim ise gerçekleşme ihtimalinin yarattığı baskıyı merkezler."
+        },
+        {
+          "question": "Sürekli kısa cümle kullanmak gerekir mi?",
+          "answer": "Hayır. Ritim sözdiziminden çok bilgi, karar ve zaman baskısıyla kurulur."
+        },
+        {
+          "question": "Tehdidi erken gösterebilir miyim?",
+          "answer": "Evet. Okur tehdidi biliyorken karakterin bilmemesi dramatik gerilimi artırabilir."
+        },
+        {
+          "question": "Gerilimde final mutlaka büyük kovalamaca mı?",
+          "answer": "Hayır. En güçlü final, kararın bedelinin en yüksek olduğu andır."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Tehdidin var. Şimdi seçenekleri daralt.",
+      "text": "Bir bilgi boşluğu, gerçek bir saat ve karakterin kaçamayacağı kişisel nedeni kur; sonra Son Sinyal'in ilk sahnesi gibi yazmaya başla.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "related": [
+    "polisiye",
+    "korku",
+    "dedektif"
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "seoTitle": "Yorum ve Eleştiri Yazma Eğitimi | İlkOku Okurluk Okulu",
+  "seoDescription": "Yorum ve eleştiri yazma eğitiminde metne dayalı değerlendirme yapmayı, spoilerları yönetmeyi ve yazarlara gerekçeli, yapıcı geri bildirim sunmayı öğrenin.",
+  "lead": "İyi okur yorumu bir hüküm bırakıp gitmez. Neyi fark ettiğini, neden böyle düşündüğünü ve bunu metindeki hangi seçimlerin oluşturduğunu açıklar.",
+  "summary": "‘Beğendim’ demenin ötesine geç; görüşünü gerekçeli, yapıcı ve esere katkı sağlayacak biçimde ifade et.",
+  "highlights": [
+    "Öğren",
+    "Örneği incele",
+    "Metni çöz",
+    "Kendin dene",
+    "İlkOku’da uygula"
+  ],
+  "sections": [
+    {
+      "tone": "white",
+      "eyebrow": "Bu eğitim sana ne kazandıracak?",
+      "title": "Okuma davranışını görünür ve geliştirilebilir hâle getir.",
+      "text": [
+        "Bu eğitim, spoiler vermeden gerekçeli yorum yazmayı, eleştiriyi kişiselleştirmemeyi ve yazara gerçekten kullanılabilir geri bildirim sunmayı öğretir."
+      ],
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Görüşü gerekçelendirmek",
+              "text": "‘İyiydi’ veya ‘olmadı’ yerine neyin neden etkili olduğunu açıklayan yorum kur."
+            },
+            {
+              "title": "Eseri hedeflemek",
+              "text": "Yazarın kişiliğini değil; metindeki anlatı, karakter, dil veya yapı seçimlerini değerlendir."
+            },
+            {
+              "title": "Spoiler yönetmek",
+              "text": "Başka okurun deneyimini bozmadan yeterli bağlam ve örnek vermeyi öğren."
+            },
+            {
+              "title": "Kullanılabilir geri bildirim",
+              "text": "Sorunu tarif ederken mümkün olduğunca somut gözlem ve etkisini birlikte belirt."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "night",
+      "eyebrow": "Öğrenme yolu",
+      "title": "Bilgiyi okumaktan bilinçli okuma pratiğine geç.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 3,
+          "numbering": "stage",
+          "items": [
+            {
+              "title": "Gözlemi yaz",
+              "text": "Metinde gördüğün somut seçimi önce yorumsuz tarif et."
+            },
+            {
+              "title": "Etkisini söyle",
+              "text": "Bu seçimin okuma deneyiminde ne oluşturduğunu açıkla."
+            },
+            {
+              "title": "Gerekçe ekle",
+              "text": "Neden böyle düşündüğünü örnek veya karşılaştırmayla destekle."
+            },
+            {
+              "title": "Dili kontrol et",
+              "text": "Kişiye değil esere yönelen, açık ve saygılı bir dil kullan."
+            },
+            {
+              "title": "Spoileri ayır",
+              "text": "Gerekirse spoilerli ayrıntıyı işaretle veya genelleştir."
+            },
+            {
+              "title": "Yorumu tamamla",
+              "text": "Güçlü yön, geliştirme alanı ve genel izlenimi dengeli biçimde bağla."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "cream",
+      "eyebrow": "Temel analiz araçları",
+      "title": "Okurken hangi işaretlere bakacağını bil.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Gözlem",
+              "text": "‘Karakter kötü yazılmış’ yerine hangi davranışın veya geçişin inandırıcılığı bozduğunu belirtmek gözlemdir."
+            },
+            {
+              "title": "Etki",
+              "text": "Metinsel seçimin sende yarattığı sonuç, yorumun kişisel ama açıklanabilir bölümüdür."
+            },
+            {
+              "title": "Gerekçe",
+              "text": "Görüşü metindeki somut bir seçime bağlar ve yorumun başkası tarafından anlaşılmasını sağlar."
+            },
+            {
+              "title": "Sınır",
+              "text": "Eleştiri eser ve okuma deneyimiyle sınırlı kalır; yazara yönelik kişisel saldırıya dönüşmez."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pair": [
+        {
+          "tone": "violet",
+          "eyebrow": "Örneği incele",
+          "title": "‘Beğenmedim’ nasıl yararlı bir yoruma dönüşür?",
+          "text": [
+            "‘Ana karakterin ikinci bölümde verdiği karar bana inandırıcı gelmedi; çünkü ilk bölümde risk almaktan özellikle kaçınan biri olarak kurulmuştu ve bu değişimi hazırlayan yeni bir olay görmedim.’ Bu yorum hem gözlemi hem gerekçeyi taşır."
+          ]
+        },
+        {
+          "tone": "white",
+          "eyebrow": "Kendine sor",
+          "blocks": [
+            {
+              "type": "questions",
+              "items": [
+                "Hangi somut seçim bende bu etkiyi yarattı?",
+                "Görüşümü metinden hangi ayrıntıyla destekleyebilirim?",
+                "Aynı şeyi yazarı hedef almadan söyleyebilir miyim?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "eyebrow": "Kendin dene",
+      "title": "Dört cümlelik yapıcı yorum yaz",
+      "text": [
+        "Okuduğun kısa bir bölüm için yalnız dört cümlede açık ve kullanılabilir bir geri bildirim oluştur."
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "columns": 2,
+          "items": [
+            "Bir güçlü yönü somut biçimde belirt.",
+            "Bir geliştirme alanını gözlem olarak yaz.",
+            "Bu gözlemin okuma etkisini açıkla.",
+            "Genel izlenimini spoiler vermeden tamamla."
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "indigo",
+      "eyebrow": "İlkOku’da uygula",
+      "title": "Yorumunu gerçek bir eserde uygula.",
+      "text": [
+        "İlkOku’da okuduğun bir esere yalnız ‘beğendim’ demek yerine gözlem + etki + gerekçe yapısıyla katkı sağlayan bir yorum bırak."
+      ],
+      "blocks": [
+        {
+          "type": "actions",
+          "items": [
+            {
+              "label": "Okuyup yorumla",
+              "href": "/eserler"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

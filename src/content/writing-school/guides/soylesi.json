@@ -1,0 +1,428 @@
+{
+  "seoTitle": "Söyleşi Nasıl Yazılır? | İlkOku",
+  "seoDescription": "Ön araştırmadan soru mimarisine, aktif dinlemeden doğrulama ve editoryal düzenlemeye kadar adım adım söyleşi hazırlama eğitimi.",
+  "summary": "Soruları göstermek için değil cevapları açmak için hazırla; araştır, dinle, takip sorusu sor ve konuşanın sesini doğru biçimde metne taşı.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "İyi söyleşi, iyi sorudan önce iyi dinlemedir",
+      "body": "Söyleşi yalnız soru listesi değildir. Ön araştırma, konu akışı, takip soruları, sessizlik ve doğrulama birlikte çalışır. Amaç konuşanı kendi tezine uydurmak değil, okurun başka türlü ulaşamayacağı düşünce ve deneyimi açmaktır."
+    },
+    {
+      "type": "cards",
+      "heading": "Söyleşi konusunu dört ihtiyaçtan bul",
+      "intro": "Kişiyi değil okurun öğrenebileceği özgün alanı seç.",
+      "items": [
+        {
+          "title": "Süreç",
+          "text": "Bir işin veya eserin nasıl yapıldığını açacak kişiyle konuş."
+        },
+        {
+          "title": "Dönüm noktası",
+          "text": "Kararın arkasındaki süreci ilk elden araştır."
+        },
+        {
+          "title": "Uzmanlık",
+          "text": "Yanlış bilinen bir konuyu deneyim ve bilgiyle açıklayabilecek kişiyi seç."
+        },
+        {
+          "title": "Tanıklık",
+          "text": "Bir olay veya dönemi yaşamış kişinin benzersiz bakışını kaydet."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Konuktan söyleşi odağına geç",
+      "body": "‘Ünlü çevirmenle söyleşi’ yerine ‘Bir romanı yeniden çevirirken önceki çeviriye ne zaman karşı çıkılır?’ gibi odak belirle. Böylece sorular biyografi taramasından çıkıp gerçek çalışma kararlarına iner."
+    },
+    {
+      "type": "cards",
+      "heading": "Söyleşiyi anket ve tanıtımdan ayır",
+      "intro": "Soru-cevap biçimi tek başına söyleşi değildir.",
+      "items": [
+        {
+          "title": "Söyleşi ≠ anket",
+          "text": "Her kişiye aynı soruyu sormaktan çok cevap üzerinden derinleşir."
+        },
+        {
+          "title": "Söyleşi ≠ PR metni",
+          "text": "Konuk yalnız istediği mesajı tekrar etmez; gerçek sorular ve takipler vardır."
+        },
+        {
+          "title": "Söyleşi ≠ sorgu",
+          "text": "Zor soru sorulabilir ama amaç köşeye sıkıştırmak değil açıklık üretmektir."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Söyleşiyi 8 aşamada hazırla",
+      "intro": "Hazırlık ve sonrası, konuşma anı kadar önemlidir.",
+      "items": [
+        {
+          "title": "1 · Odak",
+          "text": "Okurun bu söyleşiden ne öğreneceğini yaz."
+        },
+        {
+          "title": "2 · Araştırma",
+          "text": "Konuğun temel işlerini ve önceki açıklamalarını incele."
+        },
+        {
+          "title": "3 · Soru mimarisi",
+          "text": "Açılış, derinleşme ve kritik soruları sırala."
+        },
+        {
+          "title": "4 · Görüşme",
+          "text": "Cevabı gerçekten dinle; listedeki sıraya körü körüne bağlı kalma."
+        },
+        {
+          "title": "5 · Takip sorusu",
+          "text": "Belirsiz, çelişkili veya özgün cevabı aç."
+        },
+        {
+          "title": "6 · Deşifre",
+          "text": "Konuşmayı doğru biçimde metne aktar."
+        },
+        {
+          "title": "7 · Edit",
+          "text": "Tekrarları azalt ama anlamı ve konuşan sesi bozma."
+        },
+        {
+          "title": "8 · Doğrulama",
+          "text": "İsim, tarih ve iddiaları kontrol et; gerekiyorsa teyit sürecini yönet."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Soru sırasını konuşmanın doğal derinleşmesine göre kur",
+      "intro": "En zor soruyla başlamak her zaman en iyi yöntem değildir.",
+      "items": [
+        {
+          "title": "Temas",
+          "text": "Konuşanın rahatça girebileceği somut bir başlangıç."
+        },
+        {
+          "title": "Süreç",
+          "text": "Nasıl yaptığına dair ayrıntı soruları."
+        },
+        {
+          "title": "Karar",
+          "text": "Neden bu yolu seçtiğini açan bölüm."
+        },
+        {
+          "title": "Gerilim",
+          "text": "Çelişki, eleştiri veya zor deneyim."
+        },
+        {
+          "title": "İleri bakış",
+          "text": "Bugünkü düşünce ve sonraki adım."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Söyleşinin anatomisi: araştırma, açık soru, takip, kayıt ve doğrulama",
+      "body": "- **Odak:** Söyleşinin asıl konusu ne?\n- **Araştırma:** Konuk hakkında zaten ne biliniyor?\n- **Açık soru:** Tek kelimelik cevabı engelliyor mu?\n- **Takip:** Cevabın içinden yeni soru doğuyor mu?\n- **Sessizlik:** Konuğa düşünme alanı veriyor musun?\n- **Kayıt:** İzin ve teknik güvenlik var mı?\n- **Edit:** Konuşan sesi korunuyor mu?\n- **Teyit:** Doğrulanabilir bilgi kontrol edildi mi?"
+    },
+    {
+      "type": "cards",
+      "heading": "Söyleşi öncesi dört çalışma dosyası hazırla",
+      "intro": "Hazırlık arttıkça daha az genel soru sormak zorunda kalırsın.",
+      "items": [
+        {
+          "title": "Araştırma notu",
+          "text": "Konuk hakkında zaten kamuya açık olan bilgileri toparla."
+        },
+        {
+          "title": "Soru ağacı",
+          "text": "Her ana sorunun 2-3 olası takip sorusunu yaz."
+        },
+        {
+          "title": "Kritik konu",
+          "text": "Mutlaka sorulması gereken zor başlığı açıkça işaretle."
+        },
+        {
+          "title": "Teyit listesi",
+          "text": "Görüşme sonrası doğrulanacak isim, tarih ve iddiaları kaydet."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Soru metnini not defteri değil yol haritası gibi kullan",
+      "intro": "Konuşmayı listedeki sıraya kurban etme.",
+      "items": [
+        {
+          "title": "Ana soru",
+          "text": "Mutlaka açmak istediğin başlık."
+        },
+        {
+          "title": "Takip ihtimali",
+          "text": "Cevabın açabileceği yönler."
+        },
+        {
+          "title": "Alıntı işareti",
+          "text": "Güçlü cümleleri zaman koduyla not et."
+        },
+        {
+          "title": "Teyit",
+          "text": "Sonradan kontrol edilmesi gereken bilgiyi işaretle."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Söyleşinin zanaatı: iyi cevap gelince soru listesinden vazgeçebilmek",
+      "body": "Konuk beklenmedik bir ayrıntı verdiğinde sıradaki hazır soruya atlama. ‘Bunu ilk ne zaman fark ettiniz?’, ‘Bir örnek verebilir misiniz?’, ‘Az önce söylediğinizle şu ifade nasıl bağlanıyor?’ gibi takipler gerçek söyleşiyi açar."
+    },
+    {
+      "type": "steps",
+      "heading": "Soru listesini bilgi toplama formundan gerçek konuşma mimarisine dönüştür",
+      "intro": "İyi söyleşi, hazır soruları bitirmekten çok konuğun cevaplarına göre derinleşir.",
+      "items": [
+        {
+          "title": "Araştırma",
+          "text": "Konuğun kolayca bulunabilen temel bilgilerini önceden öğren; zamanı yüzeysel sorulara harcama."
+        },
+        {
+          "title": "Açık soru",
+          "text": "Evet/hayır cevabı yerine deneyim, karar ve düşünme sürecini açan sorular kur."
+        },
+        {
+          "title": "Sıralama",
+          "text": "Güven kuran başlangıçtan daha hassas veya analitik sorulara doğru doğal akış planla."
+        },
+        {
+          "title": "Yedek hat",
+          "text": "Konuşma beklenmedik yönde kapanırsa kullanabileceğin alternatif soru kümeleri hazırla."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "En iyi takip sorusunu listede değil konuğun son cümlesinde ara",
+      "intro": "Aktif dinleme, söyleşiyi önceden hazırlanmış metinden canlı düşünceye taşır.",
+      "items": [
+        {
+          "title": "Belirsiz sözcük",
+          "text": "‘Zordu’, ‘değişti’, ‘başardık’ gibi geniş ifadelerde ‘nasıl?’ ve ‘ne değişti?’ diye derinleş."
+        },
+        {
+          "title": "Çelişki",
+          "text": "Önceki cevapla yeni cevap arasında fark varsa saldırmadan netleştirme iste."
+        },
+        {
+          "title": "Örnek",
+          "text": "Soyut görüşün gerçek olay veya an üzerinden anlatılmasını iste."
+        },
+        {
+          "title": "Sessizlik",
+          "text": "Sorudan sonra boşluğu hemen doldurma; konuğa düşünme süresi bırak."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Kaydı metne dönüştürürken konuğun anlamını düzeltme adına yeniden yazma",
+      "intro": "Okunabilirlik için edit yapılabilir; fakat kişinin söylediği şeyi başka bir iddiaya dönüştürmemelisin.",
+      "items": [
+        {
+          "title": "Kayıt izni",
+          "text": "Görüşme öncesi kayıt ve kullanım koşullarını netleştir."
+        },
+        {
+          "title": "Doğru deşifre",
+          "text": "Önemli alıntıları kayıtla yeniden karşılaştır; isim ve teknik terimleri doğrula."
+        },
+        {
+          "title": "Temizleme",
+          "text": "Dolgu sözcüklerini azaltırken ton ve anlamı koru."
+        },
+        {
+          "title": "Kesme bağlamı",
+          "text": "Parçaları birleştirerek kişinin söylemediği neden-sonuç veya kesinlik üretme."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Söyleşiyi yayımlarken başlık ve girişin konuşmadan daha iddialı olmasına izin verme",
+      "intro": "Okur çoğu zaman önce başlığı görür; çarpıcı olmak için bağlamı bozmak güveni zedeler.",
+      "items": [
+        {
+          "title": "Başlık",
+          "text": "Konuğun gerçek ifadesini anlamını değiştirecek şekilde sansasyonelleştirme."
+        },
+        {
+          "title": "Giriş",
+          "text": "Konuğu, görüşmenin zamanını ve neden önemli olduğunu kısa ve doğru bağlamla sun."
+        },
+        {
+          "title": "Fact-check",
+          "text": "Söyleşide geçen dış olguları mümkün olduğunda ayrıca doğrula; yanlış bilgiyi yalnız alıntı olduğu için koruma."
+        },
+        {
+          "title": "Hassas içerik",
+          "text": "Mahremiyet, güvenlik veya travma içeren bölümlerde yayın kararını zarar ve gereklilik açısından yeniden değerlendir."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "İlk metin, deşifrenin temizlenmiş kopyası değildir",
+      "intro": "Konuşmanın düşünce akışını koruyarak okur için düzenle.",
+      "items": [
+        {
+          "title": "Tam deşifreyi sakla",
+          "text": "Editlenmiş sürümden ayrı bir kaynak kopyan olsun."
+        },
+        {
+          "title": "Tekrarı azalt",
+          "text": "Konuşma dolgu sözcüklerini anlamı bozmadan temizle."
+        },
+        {
+          "title": "Cevabı yeniden yazma",
+          "text": "Konuğun dilini senin üslubuna dönüştürme."
+        },
+        {
+          "title": "Akışı kur",
+          "text": "Gerekirse soru sırasını anlamlı bloklar hâlinde düzenle."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Revizyonda doğruluk ve ses korumasını test et",
+      "intro": "Akıcılık uğruna konuğun anlamını değiştirme.",
+      "items": [
+        {
+          "title": "Alıntı testi",
+          "text": "Önemli cümleler kayıttaki anlamla aynı mı?"
+        },
+        {
+          "title": "Bağlam testi",
+          "text": "Cevabı bağlamından kopararak daha çarpıcı hâle getirdin mi?"
+        },
+        {
+          "title": "Soru dengesi",
+          "text": "Bütün söyleşi aynı uzunlukta monologlara mı dönüştü?"
+        },
+        {
+          "title": "Teyit testi",
+          "text": "Doğrulanabilir kritik bilgiler kontrol edildi mi?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — Bir Çevirmenin Masası",
+      "body": "**Konuk:** Aynı klasik romanı otuz yıl arayla ikinci kez çeviren deneyimli çevirmen.\n\n**Odak:** Yeni çeviride önceki kendi kararlarına neden karşı çıktı?\n\n**Hazırlık:** İki baskıdan aynı beş pasaj karşılaştırılıyor.\n\n**Kritik soru:** ‘Eski çevirinizde bugün yanlış bulduğunuz ama o zaman bilinçli seçtiğiniz bir cümle var mı?’\n\n**Takip:** Yanıt verilen pasaj üzerinden karar süreci açılıyor."
+    },
+    {
+      "type": "text",
+      "heading": "Örnek takip sorusu",
+      "body": "— Bu cümleyi bugün daha yalın çevirdiğinizi söylediniz.\n— Evet, eskiden ritmi korumaya çalışmışım.\n— Peki ritimden vazgeçmenize ne sebep oldu? Metinde hangi şeyi artık daha önemli görüyorsunuz?\n\nİkinci soru, ilk cevabın içinden doğar; önceden hazırlanmış genel bir soruya dönmez."
+    },
+    {
+      "type": "steps",
+      "heading": "Söyleşiyi yayıma hazırlarken dört kontrol yap",
+      "intro": "Kayıt, teyit ve edit kararlarını son kez gözden geçir.",
+      "items": [
+        {
+          "title": "İzin",
+          "text": "Kayıt ve yayımlama koşulları baştan kararlaştırıldı mı?"
+        },
+        {
+          "title": "İsim/tarih",
+          "text": "Doğrulanabilir bilgiler kontrol edildi mi?"
+        },
+        {
+          "title": "Alıntı bağlamı",
+          "text": "Çarpıcı cümleler anlamından koparılmadı mı?"
+        },
+        {
+          "title": "Başlık",
+          "text": "Konuğun söylemediği bir iddiayı başlığa taşımıyor musun?"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Bu eğitimden dört somut çıktı ile çık",
+      "intro": "İlk söyleşi dosyanı hazırlamaya başla.",
+      "items": [
+        {
+          "title": "1 odak cümlesi",
+          "text": "Söyleşinin okura ne açacağını yaz."
+        },
+        {
+          "title": "10 araştırma notu",
+          "text": "Konuğun zaten bilinen açıklamalarını çıkar."
+        },
+        {
+          "title": "8 ana soru",
+          "text": "Soru akışını üç blok halinde hazırla."
+        },
+        {
+          "title": "3 takip sorusu",
+          "text": "Muhtemel cevapların içinden doğacak soruları yaz."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "Söyleşide hazırlık, dinleme ve takip sorusunun nasıl derinlik ürettiğini incele.",
+      "items": [
+        {
+          "title": "Paris Review röportajları",
+          "text": "Yazarların çalışma süreçlerini somut ayrıntılarla açan uzun form soru mimarisini incele."
+        },
+        {
+          "title": "Studs Terkel",
+          "text": "Sıradan insanların deneyimlerini dikkatli dinleme ve seslerini koruyarak aktarma yaklaşımına bak."
+        },
+        {
+          "title": "Yaşar Kemal söyleşileri",
+          "text": "Anlatıcının sözlü ritmini ve düşünce akışını metinde koruma biçimini incele."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Söyleşi yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "Soruları önceden göndermeli miyim?",
+          "answer": "Bağlama göre değişir. Konu başlıklarını paylaşmak mümkün; fakat gerçek takip soruları konuşmadan doğar."
+        },
+        {
+          "question": "Cevapları kısaltabilir miyim?",
+          "answer": "Evet, anlamı ve sesi bozmadan tekrarları azaltabilirsin; önemli değişikliklerde editoryal mutabakat gerekebilir."
+        },
+        {
+          "question": "Kayıt almak şart mı?",
+          "answer": "Doğruluk için çok değerlidir. Kayıt öncesi açık izin ve güvenli saklama yöntemi gerekir."
+        },
+        {
+          "question": "Zor soru nasıl sorulur?",
+          "answer": "İddia yerine doğrulanmış bağlamı koy, kısa ve açık sor, cevabı kesmeden dinle."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Konuğunu değil, açmak istediğin gerçek soruyu seç.",
+      "text": "Araştırmanı yap, soru ağacını kur ve ilk söyleşi dosyanı İlkOku Yazar Alanı'nda hazırlamaya başla.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "related": [
+    "portre",
+    "biyografi",
+    "inceleme"
+  ]
+}

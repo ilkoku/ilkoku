@@ -1,0 +1,425 @@
+{
+  "seoTitle": "Akademik Makale Nasıl Yazılır? | İlkOku",
+  "seoDescription": "Araştırma sorusundan literatür taramasına, yöntem, bulgu, tartışma, atıf ve gönderim kontrolüne kadar adım adım akademik makale yazma eğitimi.",
+  "summary": "Bir konuyu anlatmakla yetinme; araştırılabilir soruyu, izlenebilir yöntemi, güvenilir kanıtı ve sınırları açık bir akademik argümana dönüştür.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Akademik makale, bilgi biriktiren metin değil savunulabilir araştırma iddiasıdır",
+      "body": "Makalenin merkezinde ‘ne biliyoruz?’ kadar ‘bu çalışmanın eklediği şey nedir?’ sorusu bulunur. Okur; araştırma sorusunu, yöntemi, kanıtı, yorumun sınırlarını ve kaynak izini görebilmelidir. Güçlü akademik yazı, iddiasını kanıttan daha büyük kurmaz."
+    },
+    {
+      "type": "cards",
+      "heading": "Makale konusunu araştırılabilir probleme dönüştür",
+      "intro": "Geniş bir ilgi alanını, veri veya kaynakla cevaplanabilecek dar bir soruya indir.",
+      "items": [
+        {
+          "title": "Literatür boşluğu",
+          "text": "Çalışmaların cevaplamadığı, çeliştiği veya güncel bağlamda yeniden sınanması gereken noktayı bul."
+        },
+        {
+          "title": "Gözlenen problem",
+          "text": "Sahada, kurumda, arşivde veya veri setinde tekrar eden bir sorunu araştırma sorusuna çevir."
+        },
+        {
+          "title": "Kuram sınaması",
+          "text": "Bir kavramın farklı örneklem, dönem veya bağlamda nasıl çalıştığını sınamayı düşün."
+        },
+        {
+          "title": "Yöntem fırsatı",
+          "text": "Yeni veri, karşılaştırma veya ölçüm biçiminin hangi soruyu daha iyi cevaplayabileceğini sor."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Konudan araştırma sorusuna, sorudan katkı iddiasına geç",
+      "body": "‘Kentlerde sıcaklık artışı’ yalnız konudur. ‘Yaz aylarında gölgesiz yaya akslarında yüzey sıcaklığı ile yaya bekleme süresi arasında nasıl bir ilişki vardır?’ araştırma sorusudur. Ardından hangi veriyle, hangi yöntemle ve hangi sınırlar içinde cevap vereceğini tanımlarsın."
+    },
+    {
+      "type": "cards",
+      "heading": "Akademik makaleyi benzer metinlerden ayır",
+      "intro": "Biçim benzer görünse bile kanıt standardı farklıdır.",
+      "items": [
+        {
+          "title": "Makale ≠ deneme",
+          "text": "Kişisel düşünce serbestçe ilerlemez; iddialar kaynak, yöntem ve kanıtla sınanır."
+        },
+        {
+          "title": "Makale ≠ rapor özeti",
+          "text": "Veriyi sıralamak yerine araştırma sorusuna cevap veren argüman kurar."
+        },
+        {
+          "title": "Makale ≠ literatür dökümü",
+          "text": "Kaynakları tek tek anlatmak yerine aralarındaki ilişkiyi ve boşluğu sentezler."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Akademik makaleyi 10 aşamada kur",
+      "intro": "Yazıya başlamadan önce araştırma mantığını görünür hale getir.",
+      "items": [
+        {
+          "title": "1 · Problem",
+          "text": "Araştırılmaya değer sorunun bağlamını ve önemini tanımla."
+        },
+        {
+          "title": "2 · Araştırma sorusu",
+          "text": "Tek, açık ve cevaplanabilir ana soruyu yaz."
+        },
+        {
+          "title": "3 · Literatür taraması",
+          "text": "Ana kavramları, uzlaşıları, çelişkileri ve boşluğu haritala."
+        },
+        {
+          "title": "4 · Katkı",
+          "text": "Çalışmanın neyi yeni, daha net veya farklı göstereceğini sınırlarıyla yaz."
+        },
+        {
+          "title": "5 · Yöntem",
+          "text": "Örneklem, veri, araç, prosedür ve analiz biçimini belirle."
+        },
+        {
+          "title": "6 · Analiz",
+          "text": "Soruyu cevaplayacak işlemleri önceden tanımla ve uygula."
+        },
+        {
+          "title": "7 · Bulgular",
+          "text": "Verinin gösterdiğini yorumdan ayırarak sun."
+        },
+        {
+          "title": "8 · Tartışma",
+          "text": "Bulguyu literatür, kuram ve alternatif açıklamalarla ilişkilendir."
+        },
+        {
+          "title": "9 · Sınırlılıklar",
+          "text": "Çalışmanın neyi söyleyemediğini açıkça belirt."
+        },
+        {
+          "title": "10 · Gönderim",
+          "text": "Dergi kapsamı, biçim, etik beyan ve kaynakça kontrolünü tamamla."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Makalenin bölümleri birbirini kanıt zinciriyle taşısın",
+      "intro": "Her bölüm bir önceki sorunun doğal devamı olmalı.",
+      "items": [
+        {
+          "title": "Giriş",
+          "text": "Problem → mevcut bilgi → boşluk → soru → katkı zincirini kur."
+        },
+        {
+          "title": "Literatür / çerçeve",
+          "text": "Kavram ve bulguları tematik olarak sentezle."
+        },
+        {
+          "title": "Yöntem",
+          "text": "Bir başkasının çalışmayı anlayıp değerlendirebileceği açıklığı sağla."
+        },
+        {
+          "title": "Bulgular",
+          "text": "Analizin ürettiği sonucu düzenli ve ölçülü biçimde sun."
+        },
+        {
+          "title": "Tartışma",
+          "text": "Sonucun ne anlama geldiğini, neyle uyumlu veya çelişkili olduğunu açıkla."
+        },
+        {
+          "title": "Sonuç",
+          "text": "Katkı, sınır ve sonraki araştırma yönünü kısa biçimde kapat."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Makalenin anatomisi: soru, yöntem, kanıt, yorum ve sınır",
+      "body": "- **Araştırma sorusu:** Metnin gerçekten cevapladığı şey.\n- **Literatür boşluğu:** Çalışmanın neden gerekli olduğunu gösterir.\n- **Yöntem:** Kanıtın nasıl üretildiğini açıklar.\n- **Bulgular:** Verinin veya kaynak analizinin ortaya koyduğu sonuç.\n- **Tartışma:** Bulguyu bağlama ve literatüre yerleştirir.\n- **Sınırlılık:** Sonucun genellenebileceği sınırı belirtir.\n- **Atıf izi:** Her dış iddianın kaynağını görünür kılar."
+    },
+    {
+      "type": "cards",
+      "heading": "Makale yazarken beş ayrı çalışma dosyası tut",
+      "intro": "Kaynak, veri ve argümanı tek belgede boğma.",
+      "items": [
+        {
+          "title": "Kaynak matrisi",
+          "text": "Kaynak, yöntem, örneklem, temel bulgu ve senin çalışmanla ilişkisini sütunlarda izle."
+        },
+        {
+          "title": "İddia–kanıt tablosu",
+          "text": "Her önemli iddianın hangi veri veya kaynağa dayandığını eşleştir."
+        },
+        {
+          "title": "Yöntem günlüğü",
+          "text": "Analiz kararlarını ve değişikliklerini tarihli kaydet."
+        },
+        {
+          "title": "Sınırlılık listesi",
+          "text": "Her yorumun nerede aşırı genellemeye kayabileceğini not et."
+        },
+        {
+          "title": "Kaynakça yöneticisi",
+          "text": "Atıf verisini en baştan düzenli tut; son gün elle toplamaya çalışma."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Makale dosyanı kanıt izlenebilirliğiyle düzenle",
+      "intro": "Revizyonda her cümlenin nereden geldiğini bulabilmelisin.",
+      "items": [
+        {
+          "title": "Bölüm amacı",
+          "text": "Her bölümün cevapladığı soruyu üst notta yaz."
+        },
+        {
+          "title": "Kaynak kodu",
+          "text": "Notlarını tam bibliyografik kayıtla eşleştir."
+        },
+        {
+          "title": "Tablo–metin bağı",
+          "text": "Her tablo veya şeklin hangi iddiayı desteklediğini belirt."
+        },
+        {
+          "title": "Sürüm disiplini",
+          "text": "Analiz ve metin değişikliklerini ayrı sürümlerde tut."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Akademik makalenin asıl zanaatı: iddianın büyüklüğünü kanıtın gücüne uydurmak",
+      "body": "Veri ‘ilişki’ gösteriyorsa ‘neden oldu’ deme; sınırlı bir örneklem varsa evrene yayma; tek kaynağı literatür uzlaşısı gibi sunma. Akademik güven, büyük cümleden değil ölçülü ve izlenebilir cümleden doğar."
+    },
+    {
+      "type": "steps",
+      "heading": "Literatür taramasını arama kutusundan sistematik senteze taşı",
+      "intro": "Amaç çok kaynak toplamak değil, alanın düşünce haritasını kurmaktır.",
+      "items": [
+        {
+          "title": "Anahtar kavramları çıkar",
+          "text": "Sorudaki kavramların eş ve yakın terimlerini yaz."
+        },
+        {
+          "title": "Arama dizilerini kaydet",
+          "text": "Hangi veri tabanında hangi terimlerle aradığını izlenebilir tut."
+        },
+        {
+          "title": "Dahil etme ölçütü koy",
+          "text": "Hangi kaynakların neden içeri girdiğini veya dışarıda kaldığını belirle."
+        },
+        {
+          "title": "Tematik sentez yap",
+          "text": "Kaynakları yazar sırasıyla değil görüş, yöntem ve bulgu kümeleriyle birleştir."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Yöntem, bulgu ve yorumu birbirine karıştırma",
+      "intro": "Akademik metinde üç katmanın sınırı açık olmalıdır.",
+      "items": [
+        {
+          "title": "Yöntem",
+          "text": "Ne yaptığını ve neden o yolu seçtiğini açıkla."
+        },
+        {
+          "title": "Bulgu",
+          "text": "Analizin doğrudan ürettiği sonucu sun."
+        },
+        {
+          "title": "Yorum",
+          "text": "Bulgudan hangi anlamın çıkarılabileceğini tartış."
+        },
+        {
+          "title": "Alternatif açıklama",
+          "text": "Aynı bulgunun başka neyle açıklanabileceğini sınamadan geçme."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Araştırma etiği, atıf ve şeffaflık son kontrol değil yazımın parçasıdır",
+      "intro": "Kaynağı ve araştırma kararlarını baştan izlenebilir tut.",
+      "items": [
+        {
+          "title": "Doğru atıf",
+          "text": "Başkasının düşüncesini yalnız kelimeleri değiştirerek kaynak göstermeden kullanma."
+        },
+        {
+          "title": "Etik onay / onam",
+          "text": "Gerekli araştırmalarda izin ve katılımcı onamını yöntemden önce planla."
+        },
+        {
+          "title": "Çıkar çatışması",
+          "text": "Finansman ve ilişki beyanlarını gizleme."
+        },
+        {
+          "title": "Veri şeffaflığı",
+          "text": "Mümkün olduğunda veri, kod, materyal ve analiz kararlarını erişilebilir veya açıklanabilir kıl."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "İlk taslakta önce mantık zincirini tamamla",
+      "intro": "Cümleleri cilalamadan önce soru–yöntem–bulgu–tartışma ilişkisinin çalıştığını gör.",
+      "items": [
+        {
+          "title": "Girişe son şeklini verme",
+          "text": "Analiz tamamlanmadan katkı cümlesini kesinleştirme."
+        },
+        {
+          "title": "Bulguyu yorumdan ayır",
+          "text": "İlk taslakta bile veri ile çıkarımı ayrı paragraflarda tut."
+        },
+        {
+          "title": "Her paragrafta tek iş",
+          "text": "Ana cümle, kanıt, açıklama ve geçiş düzenini koru."
+        },
+        {
+          "title": "Kaynağı anında ekle",
+          "text": "‘Sonra koyarım’ diye atıf boşluğu bırakma."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Makale revizyonunu dört ayrı turda yap",
+      "intro": "İçerik, kanıt, dil ve biçimi aynı anda düzeltmeye çalışma.",
+      "items": [
+        {
+          "title": "Argüman turu",
+          "text": "Soru gerçekten cevaplanıyor mu ve sonuç katkı iddiasını aşıyor mu?"
+        },
+        {
+          "title": "Kanıt turu",
+          "text": "Her iddianın yeterli veri veya kaynak dayanağı var mı?"
+        },
+        {
+          "title": "Paragraf turu",
+          "text": "Her paragrafın tek görevi ve açık geçişi var mı?"
+        },
+        {
+          "title": "Kaynak / biçim turu",
+          "text": "Atıf, kaynakça, tablo, şekil ve dergi kuralları tutarlı mı?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — Kentsel Isı Adaları ve Yaya Deneyimi",
+      "body": "**Soru:** Yaz aylarında gölgesiz yaya akslarında yüzey sıcaklığı ile yaya bekleme süresi arasında nasıl bir ilişki vardır?\n\n**Veri:** Üç farklı mahallede aynı saat diliminde yüzey sıcaklığı ölçümü + anonim yaya gözlemi.\n\n**Literatür boşluğu:** Isı ölçümleri yaygın; gündelik yaya davranışıyla birlikte ele alan yerel çalışma sınırlı.\n\n**Yöntem:** Karşılaştırmalı gözlemsel tasarım; aynı gün ve saat aralıkları; standart gözlem formu.\n\n**Sınır:** İlişki gözlemlenir; nedensellik iddia edilmez."
+    },
+    {
+      "type": "text",
+      "heading": "Örnek akademik paragraf: iddia + kanıt + sınır",
+      "body": "Gölgesiz duraklarda medyan bekleme süresi daha kısa gözlenmiştir. Ancak bu fark, yalnız yüzey sıcaklığına bağlanamaz; hat sıklığı ve yolcu yoğunluğu gibi değişkenler de davranışı etkileyebilir. Bu nedenle bulgu, sıcaklıkla ilişkili bir davranış örüntüsü olarak yorumlanmıştır."
+    },
+    {
+      "type": "steps",
+      "heading": "Gönderim öncesi bilimsel ve editoryal kontrolü tamamla",
+      "intro": "Metni yalnız yazım hatası için değil araştırma iddiasının güvenilirliği için de denetle.",
+      "items": [
+        {
+          "title": "Soru–sonuç uyumu",
+          "text": "Sonuç gerçekten araştırma sorusunu cevaplıyor mu?"
+        },
+        {
+          "title": "Atıf bütünlüğü",
+          "text": "Dış iddialar kaynak gösterilmiş mi, kaynakça kayıtları tam mı?"
+        },
+        {
+          "title": "Etik / beyan",
+          "text": "Gerekli izin, finansman ve çıkar çatışması beyanları hazır mı?"
+        },
+        {
+          "title": "Dergi uyumu",
+          "text": "Kapsam, kelime sınırı, biçim ve dosya gereklilikleri karşılanıyor mu?"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Bu eğitimden altı somut çıktı ile çık",
+      "intro": "Makaleyi yalnız anlamak değil, gerçek araştırma dosyasını kurmak hedeflenir.",
+      "items": [
+        {
+          "title": "1 araştırma sorusu",
+          "text": "Dar, açık ve cevaplanabilir ana sorunu yaz."
+        },
+        {
+          "title": "1 literatür matrisi",
+          "text": "En az temel kaynakları tema, yöntem ve bulguyla karşılaştır."
+        },
+        {
+          "title": "1 yöntem özeti",
+          "text": "Örneklem, veri, prosedür ve analiz planını yaz."
+        },
+        {
+          "title": "1 iddia–kanıt tablosu",
+          "text": "Ana sonuçların hangi kanıta dayandığını eşleştir."
+        },
+        {
+          "title": "1 örnek sonuç paragrafı",
+          "text": "Bulguyu ölçülü akademik dille yaz."
+        },
+        {
+          "title": "1 sınırlılık listesi",
+          "text": "Çalışmanın söyleyemediği şeyleri açıkla."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "Araştırma sorusu, argüman, açıklık ve akademik yazı disiplinini farklı kaynaklardan incele.",
+      "items": [
+        {
+          "title": "Wayne C. Booth ve çalışma arkadaşları",
+          "text": "Araştırma sorusunu probleme ve savunulabilir iddiaya dönüştürme yaklaşımını incele."
+        },
+        {
+          "title": "John W. Creswell",
+          "text": "Araştırma tasarımı ile soru, veri ve yöntem uyumunu incele."
+        },
+        {
+          "title": "Umberto Eco",
+          "text": "Kaynak çalışma, konu sınırı ve araştırma disiplinine dair yaklaşımını incele."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Makale yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "Makalenin girişini önce mi yazmalıyım?",
+          "answer": "Taslak giriş erken yazılabilir; ancak analiz ve tartışma tamamlandıktan sonra boşluk ve katkı cümleleri yeniden kontrol edilmelidir."
+        },
+        {
+          "question": "Çok kaynak kullanmak makaleyi güçlü yapar mı?",
+          "answer": "Tek başına hayır. Kaynakların uygun, güvenilir ve araştırma sorusuyla ilişkili olması; ayrıca sentezlenmesi gerekir."
+        },
+        {
+          "question": "Olumsuz veya beklenmedik sonuç yazılır mı?",
+          "answer": "Evet. Sonuç beklentiyi desteklemiyorsa bunu gizlemek yerine yöntem ve sınırlılıklarla birlikte dürüstçe raporlamak gerekir."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Makale araştırma dosyanı kur",
+      "text": "Sorunun, literatür haritan ve yöntem planın hazırsa İlkOku Yazar Alanı'nda makale taslağını oluşturmaya başla.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "related": [
+    "arastirma",
+    "akademik-inceleme",
+    "bildiri"
+  ]
+}

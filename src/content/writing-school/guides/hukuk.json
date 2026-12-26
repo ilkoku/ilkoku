@@ -1,0 +1,255 @@
+{
+  "seoTitle": "Hukuk Yazısı Nasıl Yazılır? | İlkOku",
+  "seoDescription": "Yargı alanı ve mevzuat tarihinden kaynak hiyerarşisine, somut olay sınırından süre ve usul riskine kadar hukuk yazarlığı eğitimi.",
+  "summary": "Kanun maddesini bağlamından koparmadan; ülke, yürürlük tarihi, içtihat, somut olay ve profesyonel tavsiye sınırını açık tutan hukuk metni yaz.",
+  "expertTopic": true,
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Hukuk yazısı, bilgi yığmak değil güvenilir bir açıklama yolu kurmaktır",
+      "body": "Hukuk yazısı madde numarası sıralamak değildir. Kuralın hangi yargı alanında ve hangi tarihte geçerli olduğunu, istisnalarını, içtihatla nasıl yorumlandığını ve somut olaya uygulanırken hangi ek bilgilere ihtiyaç duyulduğunu gösterir."
+    },
+    {
+      "type": "cards",
+      "heading": "Hukuk yazısı için güçlü konu nereden gelir?",
+      "intro": "Başlangıç noktası geniş alan değil, açıklanabilir ve kaynaklanabilir bir okur sorusudur.",
+      "items": [
+        {
+          "title": "Sık yanlış anlaşılan kural",
+          "text": "Gündelik dilde yanlış aktarılan bir hukuki kavramı kaynakla açıklığa kavuştur."
+        },
+        {
+          "title": "Süreç haritası",
+          "text": "Başvuru, itiraz, tebligat veya sözleşme sürecini adım adım anlat."
+        },
+        {
+          "title": "Kural–istisna",
+          "text": "Genel hükmün hangi koşullarda değiştiğini göster."
+        },
+        {
+          "title": "Karar karşılaştırması",
+          "text": "Benzer olaylarda farklı sonuca yol açan olguları incele."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Konuyu hukuk yazısı çekirdeğine dönüştür",
+      "body": "Ham konu başlığıyla başlama. Önce okurun sorusunu, kapsamı, kullanılacak ana kaynak türlerini ve metnin sonunda verilecek cevabı tek sayfada yaz. Ülke, mahkeme, mevzuat sürümü ve yürürlük tarihini baştan belirt; başka yargı alanına otomatik taşıma. Ardından iddia–kanıt eşleşmesini kur; kaynak bulamadığın güçlü cümleyi taslağın merkezine yerleştirme."
+    },
+    {
+      "type": "cards",
+      "heading": "Hukuk yazısını komşu metinlerden ayır",
+      "intro": "Biçim benzer görünse bile kanıt, kapsam ve okur vaadi farklı olabilir.",
+      "items": [
+        {
+          "title": "Hukuk yazısı ≠ kişisel hukuki görüş",
+          "text": "Kural, yorum ve tavsiyeyi ayrı etiketle."
+        },
+        {
+          "title": "Hukuk yazısı ≠ madde özeti",
+          "text": "Uygulama koşulu ve istisnaları göstermeden tamamlanmış sayılmaz."
+        },
+        {
+          "title": "Hukuk yazısı ≠ kesin sonuç garantisi",
+          "text": "Somut olay ve mahkeme değerlendirmesi sonucu değiştirebilir."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Ortak araştırma ve doğrulama sistemi",
+      "body": "Kaynak planı, iddia–kanıt eşleştirme, taslak düzeni ve yayın öncesi doğrulamanın bütün Bilgilendirici eserlerde ortak olan adımları **[Bilgilendirici Yazarlık Eğitimleri](/yazarlar-icin/bilgilendirici)** sayfasında tek çatı altında anlatılır. Bu sayfa ise **Hukuk** alanına özgü kaynak sorunlarına, yöntemlere, risklere, örnek projeye ve uygulama kararlarına odaklanır."
+    },
+    {
+      "type": "text",
+      "heading": "Hukuk yazısının zanaatı: doğru cümleyi doğru büyüklükte kurmak",
+      "body": "Süre, dava hakkı, ceza veya sözleşme sonucu gibi yüksek riskli noktada kesin kişisel tavsiye vermeden profesyonel değerlendirme sınırını göster. Bir kaynak yalnız olasılık gösteriyorsa cümleni kesin hükme büyütme; bir örnek yalnızca örnekse onu genelleme yapacak kanıt gibi kullanma. İyi bilgilendirici yazı, okuru etkileyen değil okurun tekrar kontrol edebileceği kadar açık metindir."
+    },
+    {
+      "type": "cards",
+      "heading": "Hukuk içeriğinde ülke, tarih ve mevzuat sürümünü baştan yaz",
+      "items": [
+        {
+          "title": "Yargı alanı",
+          "text": "Kuralın hangi ülke veya hukuk sistemine ait olduğunu belirt."
+        },
+        {
+          "title": "Yürürlük tarihi",
+          "text": "Maddenin veya düzenlemenin hangi tarihte geçerli olduğunu kontrol et."
+        },
+        {
+          "title": "Değişiklik",
+          "text": "Mülga, değişmiş veya geçici düzenlemeyi güncel kural gibi sunma."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Hukuki iddiayı birincil kaynağa bağla",
+      "items": [
+        {
+          "title": "Mevzuat",
+          "text": "Kanun, yönetmelik ve resmî düzenlemeyi ikincil özetten ayır."
+        },
+        {
+          "title": "İçtihat",
+          "text": "Kararın bağlayıcılık ve olay benzerliği sınırını belirt."
+        },
+        {
+          "title": "Doktrin",
+          "text": "Yorum ile pozitif hukuk kuralını aynı kesinlikte yazma."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Genel kural ile somut olay uygulamasını ayır",
+      "items": [
+        {
+          "title": "Kural",
+          "text": "Genel hukuki çerçeveyi kaynağıyla açıkla."
+        },
+        {
+          "title": "Unsurlar",
+          "text": "Kuralın uygulanması için gereken şartları sırala."
+        },
+        {
+          "title": "Belirsiz olay",
+          "text": "Somut olay bilgisi eksikse kesin sonuç yerine hangi bilginin gerekli olduğunu yaz."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Bilgilendirme ile kişiye özel hukuki tavsiyeyi ayır",
+      "items": [
+        {
+          "title": "Genel eğitim",
+          "text": "Kural ve süreç açıklaması genel tutulabilir."
+        },
+        {
+          "title": "Somut hak kaybı",
+          "text": "Süre, dava, ceza veya sözleşme riski olan durumda profesyonel yardım sınırını açıkça belirt."
+        },
+        {
+          "title": "Belge görmeden sonuç",
+          "text": "Sözleşme veya dosya içeriğini görmeden kesin hüküm verme."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Süre ve usul bilgisini yüksek riskli veri olarak işle",
+      "items": [
+        {
+          "title": "Başlangıç anı",
+          "text": "Sürenin hangi olaydan itibaren başladığını kaynakla belirt."
+        },
+        {
+          "title": "İstisna",
+          "text": "Tatil, tebligat veya özel usul kuralı gibi istisnaları araştır."
+        },
+        {
+          "title": "Güncellik",
+          "text": "Süre bilgisini yayımdan hemen önce tekrar doğrula."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Hukuki örneği gerçek kişi ve dosya güvenliğiyle yaz",
+      "items": [
+        {
+          "title": "Anonimleştirme",
+          "text": "Kişiyi dolaylı olarak tanımlayan ayrıntıları da değerlendir."
+        },
+        {
+          "title": "Masumiyet",
+          "text": "İddia ile kesinleşmiş olguyu dilde ayır."
+        },
+        {
+          "title": "İtibar",
+          "text": "Gereksiz suçlayıcı ve kesin ifadelerden kaçın."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — Sözleşmedeki Cayma Maddesi Ne Anlama Geliyor?",
+      "body": "**Soru:** Tüketici sözleşmesindeki cayma hakkı hangi koşullarda kullanılabilir?\n\n**Kaynak:** Güncel kanun/yönetmelik, resmî rehber ve ilgili kararlar.\n\n**Yapı:** Genel kural → kapsam → istisna → süre → bildirim → örnek olay.\n\n**Sınır:** Metin belirli bir kişinin sözleşmesi hakkında kesin hukuki görüş vermeyecek."
+    },
+    {
+      "type": "text",
+      "heading": "Örnek hukuk paragrafı: kuralı kapsamıyla yaz",
+      "body": "Bir düzenlemede ‘14 gün’ ifadesini görmek, her sözleşmede aynı başlangıç anı ve aynı istisnaların geçerli olduğu anlamına gelmez. Sürenin ne zaman başladığı, işlemin niteliği ve özel istisnalar güncel mevzuattan kontrol edilmelidir. Bu nedenle süre bilgisini tek cümlelik genel kural olarak vermek hak kaybı riski yaratabilir."
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "Hukuk alanında güçlü açıklamanın, kaynak disiplininin ve okurla güven ilişkisinin nasıl kurulduğunu incele.",
+      "items": [
+        {
+          "title": "Ronald Dworkin",
+          "text": "Hukuk kuralı, ilke ve yorum arasındaki ilişkiyi argümantatif biçimde kurma yaklaşımını incele."
+        },
+        {
+          "title": "H. L. A. Hart",
+          "text": "Hukuki kavramları açık ayrımlar ve örneklerle çözümleme biçimine bak."
+        },
+        {
+          "title": "Kemal Gözler",
+          "text": "Mevzuat, kavram ve sistematik ayrımı açık ders diliyle kurma biçimini incele."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Hukuk yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "Kanun maddesini kopyalamak yeterli mi?",
+          "answer": "Hayır. Güncel metin, kapsam, istisna ve uygulama bağlamı açıklanmalıdır."
+        },
+        {
+          "question": "Mahkeme kararını genelleyebilir miyim?",
+          "answer": "Kararın bağlayıcılığına, olay benzerliğine ve hukuk sistemine göre değişir; tek kararı genel kural gibi sunmamalısın."
+        },
+        {
+          "question": "Süre bilgisi verirken ne yapmalıyım?",
+          "answer": "Başlangıç anı, istisna ve güncel mevzuatı özellikle kontrol et; yüksek riskli durumda profesyonel yardıma yönlendir."
+        },
+        {
+          "question": "Hukuki örnek vaka yazabilir miyim?",
+          "answer": "Evet; kişisel veriyi ve tanınabilirliği koruyarak, örneğin amacının eğitim olduğunu açık tut."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Sorunun ve kaynak planın hazırsa hukuk taslağına başlayabilirsin.",
+      "text": "Araştırma dosyanı kur, ilk doğrulanmış bölümünü yaz ve hukuk eserini İlkOku Yazar Alanı'nda geliştirmeye başla.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mevzuat Bilgi Sistemi",
+      "publisher": "T.C. Cumhurbaşkanlığı",
+      "url": "https://www.mevzuat.gov.tr/",
+      "purpose": "Yürürlükteki kanun ve ikincil mevzuat metinlerinin doğrulanması için birincil kaynak."
+    },
+    {
+      "title": "Resmî Gazete",
+      "publisher": "T.C. Cumhurbaşkanlığı",
+      "url": "https://www.resmigazete.gov.tr/",
+      "purpose": "Yeni düzenlemelerin yayımlanma tarihi ve özgün metninin doğrulanması için resmî kaynak."
+    }
+  ],
+  "related": [
+    "siyaset",
+    "is-dunyasi",
+    "iletisim"
+  ]
+}

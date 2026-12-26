@@ -1,0 +1,86 @@
+.controls {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.controls section {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.controls section + section {
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--edge);
+}
+
+.controls h2 {
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.controls p {
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.45;
+}
+
+.controls p[role="alert"] {
+  color: var(--danger);
+  font-weight: 600;
+}
+
+.controls button {
+  min-height: 2.75rem;
+  padding-inline: 1.1rem;
+  border: 1px solid var(--edge);
+  border-radius: 999px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.controls button:hover {
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.status {
+  position: fixed;
+  bottom: 1rem;
+  left: 1rem;
+  z-index: 45;
+  max-width: min(34rem, calc(100vw - 2rem));
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.5rem 0.5rem 0.5rem 1.25rem;
+  border: 1px solid var(--edge);
+  border-radius: 999px;
+  color: var(--ink);
+  background: var(--panel);
+  box-shadow: 0 1rem 2.5rem rgba(24, 20, 48, 0.24);
+}
+
+.status p {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.status button {
+  flex: none;
+  min-height: 2.75rem;
+  padding-inline: 1.1rem;
+  border-radius: 999px;
+  color: var(--on-button);
+  background: var(--button);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+@media (max-width: 48rem) {
+  .status {
+    bottom: 5rem;
+  }
+}

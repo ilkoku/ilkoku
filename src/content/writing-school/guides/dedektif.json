@@ -1,0 +1,340 @@
+{
+  "seoTitle": "Dedektif Hikâyesi Nasıl Yazılır? | İlkOku",
+  "seoDescription": "Vaka kabulünden gözleme, çıkarımdan yüzleşmeye kadar araştırmacının düşünme sürecini merkezleyen dedektif yazarlık rehberi.",
+  "summary": "Dedektif hikâyesini yalnız suç üzerinden değil, araştırmacının yöntem, kör nokta ve çıkarım zinciri üzerinden kur.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Dedektif türünün motoru olay değil araştırma zihnidir",
+      "body": "Polisiyeyle akrabadır ama odak farklıdır: burada okurun asıl deneyimi **bir araştırmacının nasıl düşündüğünü, yanlış düşündüğünü ve yeniden kurduğunu** izlemektir. Vaka, dedektifin yöntemini görünür kılan laboratuvardır."
+    },
+    {
+      "type": "cards",
+      "heading": "Dedektif fikri nereden gelir?",
+      "intro": "İlhamı beklemek yerine türün kendi motorunu kullan. Aşağıdaki başlangıç yollarından biri tek cümlelik çekirdeğe dönüşebilir.",
+      "items": [
+        {
+          "title": "Gözlem / sorun",
+          "text": "Bir gözlem hatasından başla: herkesin gördüğü ama yanlış yorumladığı hangi küçük ayrıntı gerçeği saklıyor?"
+        },
+        {
+          "title": "Kural / karşıtlık",
+          "text": "Araştırmacıya yöntem ver; hafıza, mekân okuma, arşiv, davranış analizi veya teknik uzmanlık olay çözüm biçimini belirlesin."
+        },
+        {
+          "title": "Karakter / sonuç",
+          "text": "Vaka ile dedektifin kişisel kör noktasını çarpıştır; çözüm yalnız zekâ değil karakter gelişimi de gerektirsin."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Vakayı araştırmacının özel yeteneğine göre tasarla",
+      "body": "Önce “ne oldu?” değil, “bu dedektif hangi ayrıntıyı başkalarından farklı okuyabilir?” sorusunu kur. Sessiz Kat'ta özel dedektif Cemre Vural, apartman sakinlerinin **rutin seslerini** kaydederek yokluğu fark eder: suç gecesinde herkes bir ses duymuştur, ama normalde her gece çalışan asansör hiç kayda girmemiştir."
+    },
+    {
+      "type": "cards",
+      "heading": "Dedektif hangi komşu türlerden ayrılır?",
+      "intro": "Türü doğru konumlandırmak, fikrin hangi anlatı sözünü vermesi gerektiğini netleştirir.",
+      "items": [
+        {
+          "title": "Dedektif ≠ her polisiye",
+          "text": "Dedektif anlatısında araştırmacının düşünme ve soru sorma yöntemi eserin görünür motorudur."
+        },
+        {
+          "title": "Dedektif ≠ polis prosedürü zorunluluğu",
+          "text": "Kahraman polis olmak zorunda değildir; önemli olan sistemli araştırma ve kanıt yorumudur."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Dedektif eserini fikirden bitmiş taslağa götür",
+      "intro": "Bu rota türün kendi tekniğini, ilk taslak disiplinini ve final hazırlığını aynı üretim zincirinde tutar.",
+      "items": [
+        {
+          "title": "1 · Çekirdeği kur",
+          "text": "Vaka + dedektif yöntemi + yanıltıcı görünüm + gerçek açıklama eksenini tek cümlede yaz."
+        },
+        {
+          "title": "2 · Plan dosyasını aç",
+          "text": "Vakanın gerçeğini, dedektifin hipotezlerini, her hipotezi çürüten kanıtı ve son çıkarım zincirini ayrı tut."
+        },
+        {
+          "title": "3 · Sahne motorunu belirle",
+          "text": "Her araştırma sahnesinde dedektif yalnız bilgi almasın; bir varsayım kursun, sınasın ve gerekirse değiştirsin."
+        },
+        {
+          "title": "4 · İlk taslağı tamamla",
+          "text": "İlk taslakta kahramanı her şeyi bilen dâhi yapma; yanlış hipotezler yöntemi görünür kılar."
+        },
+        {
+          "title": "5 · Türe göre revize et",
+          "text": "Revizyonda çıkarım adımlarını denetle; dedektifin bildiği ile okurun bildiği arasındaki fark bilinçli olmalı."
+        },
+        {
+          "title": "6 · Bitmiş eser ölçütünü karşıla",
+          "text": "Final çözümü tek parlak tahmine değil gözlem, karşılaştırma ve eleme zincirine dayanmalı."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Dedektif hikâyesini araştırma kararlarıyla ilerlet",
+      "intro": "Her yeni bilgi dedektifin sonraki yöntemini değiştirsin.",
+      "items": [
+        {
+          "title": "1 · Vaka kabulü",
+          "text": "Müşteri veya olay, dedektife yüzeyde basit görünen bir problem getirir."
+        },
+        {
+          "title": "2 · Gözlem haritası",
+          "text": "Dedektif mekânı, rutinleri ve ilişkileri kendi yöntemiyle tarar."
+        },
+        {
+          "title": "3 · İlk çıkarım",
+          "text": "Parçalar bir teori üretir; bu teori dedektifin kör noktasını da taşır."
+        },
+        {
+          "title": "4 · Çürütme",
+          "text": "Yeni bir ayrıntı teoriye değil, yöntemin varsayımına saldırır."
+        },
+        {
+          "title": "5 · Yeniden modelleme",
+          "text": "Dedektif yalnız kanıtı değil, bakış biçimini değiştirir."
+        },
+        {
+          "title": "6 · Yüzleşme",
+          "text": "Çözüm, dedektifin düşünme zincirini görünür kılan bir yüzleşmeyle kapanır."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Dedektif anlatısının anatomisi",
+      "body": "- **Vakanın görünen sorusu**\n- **Dedektifin uzmanlığı / yöntemi**\n- **Kör noktası**\n- **Gözlem repertuvarı**\n- **Çıkarım zinciri**\n- **Yanlış teori**\n- **Müşteriyle güven ilişkisi**\n- **Çözümün kişisel bedeli**"
+    },
+    {
+      "type": "cards",
+      "heading": "Araştırmacı dosyasını ayrı tut",
+      "intro": "Dedektifin bildiği, varsaydığı ve henüz test etmediği şeyleri karıştırma.",
+      "items": [
+        {
+          "title": "Gözlem / yorum ayrımı",
+          "text": "‘Kapı açıktı’ gözlemdir; ‘aceleyle çıktı’ yorumdur. İkisini ayrı yaz."
+        },
+        {
+          "title": "Hipotez günlüğü",
+          "text": "Her teorinin hangi kanıta dayandığını ve hangi kanıtla çöktüğünü kaydet."
+        },
+        {
+          "title": "Soru planı",
+          "text": "Her görüşmede dedektifin neyi öğrenmek istediğini ve konuşanın neyi sakladığını belirle."
+        },
+        {
+          "title": "Yöntem sınırı",
+          "text": "Dedektifin güçlü olduğu alanın hangi durumda yanıltıcı olacağını tasarla."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Dedektif için yazım ve çalışma düzeni",
+      "intro": "Yazar hangi dosyaları, notları ve süreklilik kayıtlarını tutacağını bilmelidir.",
+      "items": [
+        {
+          "title": "Ana çalışma dosyası",
+          "text": "Hipotez defteri: her şüpheyi destekleyen ve çürüten kanıtları birlikte yaz."
+        },
+        {
+          "title": "Süreklilik / sistem kaydı",
+          "text": "Gözlem listesi: sahnede görülen ayrıntıyı yorumdan ayrı kaydet."
+        },
+        {
+          "title": "Kontrol dosyası",
+          "text": "Sorgu haritası: her görüşmenin amacı, alınan bilgi ve doğurduğu yeni soruyu takip et."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Dedektifin yeteneğine karşılık gelen bir kusur ver",
+      "body": "Cemre ses örüntülerini olağanüstü iyi fark eder ama insanların söylediklerinin duygusal anlamını küçümser. Vaka ilerledikçe “duymadığı” şeyin yalnız asansör sesi değil, müşterinin korkusu olduğunu anlar. Böylece çözüm kişisel dönüşümle aynı eksende yürür."
+    },
+    {
+      "type": "text",
+      "heading": "Dedektife tekrar edilebilir bir düşünme ve soruşturma yöntemi ver",
+      "body": "Dedektif yalnız herkesten zeki olduğu için çözmemeli. Gözlem, kaynak kontrolü, görüşme, hipotez kurma, çelişki yakalama veya saha takibi gibi belirli bir yöntem kullanmalı. Bu yöntem güçlü olduğu kadar hata üretmeye de açık olsun."
+    },
+    {
+      "type": "text",
+      "heading": "Delil ile yorum arasındaki farkı sürekli koru",
+      "body": "Bir ayak izi **delildir**; kime ait olduğuna dair çıkarım ise yorumdur. Dedektifin varsayımlarını gerçek bulgularla aynı cümlede kesinleştirme. Her büyük çıkarımdan önce hangi kanıtın onu desteklediğini ve hangi alternatif açıklamanın hâlâ mümkün olduğunu yaz."
+    },
+    {
+      "type": "text",
+      "heading": "Sorgu sahnesini soru-cevap tutanağından psikolojik çatışmaya dönüştür",
+      "body": "Görüşülen kişinin neyi sakladığını, neyi yanlış hatırladığını ve neyi gönüllü anlatmak istediğini ayır. Dedektif sorularını aldığı cevaba göre değiştirsin. Sessizlik, konu değiştirme ve gereğinden fazla ayrıntı da sahnenin verisi olabilir."
+    },
+    {
+      "type": "text",
+      "heading": "Dedektifin kişisel kör noktasını davanın içine bağla",
+      "body": "Araştırmacının geçmişi yalnız dekor olmasın. Önyargısı, takıntısı, sadakati veya korkusu bir kanıtı yanlış yorumlamasına yol açabilsin. İyi final, yalnız davanın çözülmesini değil dedektifin kendi yöntemini veya kendisi hakkındaki bir inancı sınamasını da sağlar."
+    },
+    {
+      "type": "steps",
+      "heading": "Dedektif ilk taslağını nasıl yazmalısın?",
+      "intro": "İlk taslağın işi kusursuz cümle üretmek değil, türün dramatik motorunu baştan sona çalışır hâle getirmektir.",
+      "items": [
+        {
+          "title": "Yazarken öncelik",
+          "text": "İlk taslakta kahramanı her şeyi bilen dâhi yapma; yanlış hipotezler yöntemi görünür kılar."
+        },
+        {
+          "title": "Şimdilik yapma",
+          "text": "Dedektifin çözümü yalnız yazarın bildiği görünmez bilgiye dayandırma."
+        },
+        {
+          "title": "Taslak ne zaman biter?",
+          "text": "Taslağı yanlış ana hipotezin kırıldığı ve gerçek açıklamanın kanıtlarla kurulabildiği noktaya kadar tamamla."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Revizyonda çıkarım zincirini denetle",
+      "intro": "Dedektifin sıçramaları okura sihir gibi görünmemeli.",
+      "items": [
+        {
+          "title": "Gözlemsiz çıkarım",
+          "text": "Dedektif sonucu hangi somut veriden çıkardı?"
+        },
+        {
+          "title": "Aşırı yetenek",
+          "text": "Tek bir beceri her problemi çözüyor mu?"
+        },
+        {
+          "title": "Müşteri işlevi",
+          "text": "Vaka sahibi yalnız bilgi vermek için mi var, yoksa güven çatışması yaratıyor mu?"
+        },
+        {
+          "title": "Yüzleşme kanıtı",
+          "text": "Final konuşması kanıtın yerini mi alıyor, yoksa kanıtı açıklıyor mu?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — Sessiz Kat",
+      "body": "**Vaka:** Bir apartman sakini, kaybolan kardeşinin gece binadan hiç çıkmadığını iddia eder.\n\n**Dedektif:** Cemre Vural; rutin ses ve davranış örüntülerini kaydetme alışkanlığı var.\n\n**Ana ayrıntı:** O gece herkes farklı bir gürültü hatırlar, fakat normalde her gece çalışan eski asansör sessizdir.\n\n**Dönüş:** Asansör arızalı değildir; elektrik bilerek kesilmiş ve kişi servis merdiveninden taşınmıştır.\n\n**Kişisel kırılma:** Cemre, müşterinin bazı ayrıntıları korkudan sakladığını ancak yöntemini insan davranışıyla birleştirince fark eder."
+    },
+    {
+      "type": "text",
+      "heading": "Örnek: çıkarımı sonuç değil süreç olarak göster",
+      "body": "Cemre kayıtları masaya dizdi. 23.11'de köpek havlamış, 23.14'te üst komşu suyu açmış, 23.18'de sokak kapısı kapanmıştı. Parmaklarını kağıttan çekti. “Asansör yok,” dedi. Müşteri anlamadı. Cemre de henüz açıklamadı; önce bakım defterini görmek istedi."
+    },
+    {
+      "type": "steps",
+      "heading": "Dedektif taslağını yayıma / paylaşmaya hazırlamadan önce",
+      "intro": "Önce yapıyı ve türe özgü tutarlılığı kapat; en son biçim ve son okuma turuna geç.",
+      "items": [
+        {
+          "title": "Türe özgü son kontrol",
+          "text": "Revizyonda çıkarım adımlarını denetle; dedektifin bildiği ile okurun bildiği arasındaki fark bilinçli olmalı."
+        },
+        {
+          "title": "Biçim ve süreklilik",
+          "text": "İpucu isimleri, tarihler, tanık ifadeleri ve dedektif notlarındaki tutarlılığı kontrol et."
+        },
+        {
+          "title": "İlk okur testi",
+          "text": "Okur dedektifin sonuca nasıl ulaştığını adım adım yeniden kurabilmeli."
+        },
+        {
+          "title": "Tamamlama kararı",
+          "text": "Final çözümü tek parlak tahmine değil gözlem, karşılaştırma ve eleme zincirine dayanmalı."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Şimdi sen yap — bu sayfadan çıkmadan 4 çıktı üret",
+      "intro": "Sessiz Kat örneğini okumak yetmez. Aynı adımları kendi dedektif eserin için uygula.",
+      "items": [
+        {
+          "title": "1 · Tek cümlelik çekirdek",
+          "text": "Vaka + dedektif yöntemi + yanıltıcı görünüm + gerçek açıklama eksenini tek cümlede yaz."
+        },
+        {
+          "title": "2 · Plan çıktısı",
+          "text": "En az üç hipotez ve her birini değiştirecek kanıtı sırala."
+        },
+        {
+          "title": "3 · İlk sahne",
+          "text": "Dedektifin ilk yorumunun yanlış çıktığı ama gözlemin doğru kaldığı bir sahne yaz."
+        },
+        {
+          "title": "4 · Revizyon notu",
+          "text": "Çözüm sıçraması yapan bir çıkarımı seç ve eksik ara kanıtı ekle."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "Araştırmacı kişiliğini ve çıkarım sürecini farklı geleneklerde incele.",
+      "items": [
+        {
+          "title": "Raymond Chandler",
+          "text": "Araştırmacının ahlaki duruşunu kirli çevreyle çatıştırma biçimine bak."
+        },
+        {
+          "title": "Georges Simenon",
+          "text": "Çözüm kadar insan davranışı ve sosyal çevreyi gözlemleme yöntemini incele."
+        },
+        {
+          "title": "Arthur Conan Doyle",
+          "text": "Gözlemden çıkarıma giden zincirin dramatik sunumuna bak."
+        },
+        {
+          "title": "P. D. James",
+          "text": "Araştırmacının kişisel dünyasını vaka atmosferiyle dengeli biçimde bağlama yöntemini incele."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Dedektif yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "Dedektif mutlaka polis dışı biri mi olmalı?",
+          "answer": "Hayır. Türün belirleyicisi meslek değil, araştırmacının düşünme ve soruşturma sürecinin merkezde olmasıdır."
+        },
+        {
+          "question": "Dahi dedektif yazmak şart mı?",
+          "answer": "Hayır. Tutarlı bir yöntem ve sınır, abartılı zekâdan daha inandırıcıdır."
+        },
+        {
+          "question": "Yanlış teori gerekli mi?",
+          "answer": "Zorunlu değil ama araştırmacının yöntemini sınamak ve gelişimini göstermek için çok işlevlidir."
+        },
+        {
+          "question": "Dedektifin özel hayatı ne kadar yer almalı?",
+          "answer": "Vakanın yöntemini, seçimini veya bedelini etkilediği kadar."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Vakayı buldun. Şimdi dedektifinin nasıl düşüneceğini tasarla.",
+      "text": "Bir özel yöntem, bir kör nokta ve ilk yanlış çıkarımı belirle; ardından Sessiz Kat gibi soruşturmayı başlat.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "related": [
+    "polisiye",
+    "gerilim",
+    "casusluk"
+  ]
+}

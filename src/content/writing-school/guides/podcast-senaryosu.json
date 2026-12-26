@@ -1,0 +1,447 @@
+{
+  "seoTitle": "Podcast Senaryosu Nasıl Yazılır? | İlkOku",
+  "seoDescription": "Format seçiminden bölüm akışına, anlatıcı sesinden araştırma, segment ritmi ve kayıt öncesi revizyona kadar adım adım podcast senaryosu eğitimi.",
+  "summary": "Dinleyicinin dikkatini yalnız bilgiyle değil; güçlü bir anlatıcı sesi, bölüm vaadi ve iyi kurulmuş işitsel ritimle taşı.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Podcast senaryosu, konuşmanın yazıya dökülmüş hali değildir",
+      "body": "İyi podcast bölümünde giriş vaadi, segmentler, kaynaklar, geçişler ve ses ritmi önceden düşünülür. Metin doğal duyulmalı ama yapısız olmamalıdır. Yazı, kayıtta konuşulabilir hale gelmelidir."
+    },
+    {
+      "type": "cards",
+      "heading": "Podcast fikrini format ve dinleyici vaadinden çıkar",
+      "intro": "Konu geniş olabilir; bölüm vaadi dar ve net olmalı.",
+      "items": [
+        {
+          "title": "Tek soru",
+          "text": "Bir bölümde gerçekten cevaplamak istediğin soruyu seç."
+        },
+        {
+          "title": "Karakter / tanık",
+          "text": "Bilgiyi insan deneyimi üzerinden taşı."
+        },
+        {
+          "title": "Arşiv izi",
+          "text": "Ses kaydı, mektup, haber veya belgeyi bölüm motoru yap."
+        },
+        {
+          "title": "Karşıt görüş",
+          "text": "Tek ses yerine gerilim yaratan iki açıklamayı karşılaştır."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Konuyu bölüm vaadine dönüştür",
+      "body": "‘İstanbul'un sesleri’ bir konu; ‘Bir semtin kimliğini beş kaybolan ses üzerinden yeniden kurabilir miyiz?’ ise bölüm vaadidir. Dinleyicinin neden sonuna kadar kalacağını tek cümlede açıklayabilmelisin."
+    },
+    {
+      "type": "cards",
+      "heading": "Podcast senaryosunu sohbet ve radyo oyunundan ayır",
+      "intro": "Doğal duyulmak, plansız olmak değildir.",
+      "items": [
+        {
+          "title": "Podcast senaryosu ≠ makale",
+          "text": "Kulak için yazılır; cümle uzunluğu ve bilgi yoğunluğu farklıdır."
+        },
+        {
+          "title": "Podcast senaryosu ≠ sohbet notu",
+          "text": "Bölüm vaadi, segment ritmi ve kaynak düzeni gerekir."
+        },
+        {
+          "title": "Podcast ≠ radyo tiyatrosu",
+          "text": "Kurgu yerine bilgi, anlatıcı veya röportaj merkezli olabilir; fakat ses dramaturjisini yine kullanır."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Podcast bölümünü 8 aşamada kur",
+      "intro": "Önce dinleyici vaadini, sonra metni yaz.",
+      "items": [
+        {
+          "title": "1 · Format",
+          "text": "Tek anlatıcı, röportaj, belgesel veya karma formatı seç."
+        },
+        {
+          "title": "2 · Bölüm sorusu",
+          "text": "Tek bölümde cevaplanacak soruyu daralt."
+        },
+        {
+          "title": "3 · Araştırma",
+          "text": "Kaynak, röportaj ve arşiv malzemesini topla."
+        },
+        {
+          "title": "4 · Hook",
+          "text": "İlk dakikada merak ve vaat kur."
+        },
+        {
+          "title": "5 · Segmentler",
+          "text": "Bilgi ve hikâyeyi dinlenebilir bloklara böl."
+        },
+        {
+          "title": "6 · Senaryo taslağı",
+          "text": "Konuşulabilir cümlelerle bölüm metnini yaz."
+        },
+        {
+          "title": "7 · Prova kaydı",
+          "text": "Metni okuyup doğal olmayan yerleri işaretle."
+        },
+        {
+          "title": "8 · Ses revizyonu",
+          "text": "Tempo, tekrar ve bilgi yoğunluğunu temizle."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Podcast bölümünü dikkat dalgalarıyla kur",
+      "intro": "Dinleyiciye düzenli aralıklarla yeni soru, örnek veya ses değişimi ver.",
+      "items": [
+        {
+          "title": "Hook",
+          "text": "Soruyu veya güçlü anı öne al."
+        },
+        {
+          "title": "Bağlam",
+          "text": "Dinleyicinin bilmesi gereken minimum bilgiyi ver."
+        },
+        {
+          "title": "İlk kanıt / hikâye",
+          "text": "Soyut konuyu somutlaştır."
+        },
+        {
+          "title": "Karşılık",
+          "text": "Yeni kaynak veya karşıt görüşle ilk yorumu zorla."
+        },
+        {
+          "title": "Birleştirme",
+          "text": "Parçaları ana soruya bağla."
+        },
+        {
+          "title": "Kapanış",
+          "text": "Soruyu kapat veya bilinçli açık bırak; dinleyici vaadini yerine getir."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Podcast anatomisi: vaat, anlatıcı sesi, kaynak ve ritim",
+      "body": "- **Format:** Bölüm nasıl işleyecek?\n- **Hook:** İlk dakikanın vaadi.\n- **Anlatıcı sesi:** Güven, ton ve kişilik.\n- **Kaynak:** İddianın dayanağı.\n- **Röportaj klibi:** İnsan sesi ve kanıt.\n- **Geçiş:** Segmentler arasında yön değişimi.\n- **Ses tasarımı:** Atmosfer ve bölümleme."
+    },
+    {
+      "type": "cards",
+      "heading": "Podcast üretiminde dört dosya tut",
+      "intro": "Araştırma ile senaryoyu karıştırmadan yönet.",
+      "items": [
+        {
+          "title": "Kaynak dosyası",
+          "text": "Her iddiayı kaynağıyla eşleştir."
+        },
+        {
+          "title": "Klip listesi",
+          "text": "Röportaj veya arşiv sesinin süre ve işlevini yaz."
+        },
+        {
+          "title": "Segment kartları",
+          "text": "Her bölüm parçasının sorusunu ve sonucunu belirle."
+        },
+        {
+          "title": "Telaffuz listesi",
+          "text": "Özel isim ve teknik terimlerin doğru söylenişini not et."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Podcast metnini kayıt okunabilirliğiyle düzenle",
+      "intro": "Göz için değil kulak ve nefes için yaz.",
+      "items": [
+        {
+          "title": "Kısa paragraflar",
+          "text": "Konuşurken nefes ve vurguya izin ver."
+        },
+        {
+          "title": "Kaynak etiketi",
+          "text": "İddianın yanında kaynağı editoryal olarak görünür tut."
+        },
+        {
+          "title": "Klip işareti",
+          "text": "Ses klibinin giriş ve çıkış noktasını belirt."
+        },
+        {
+          "title": "Tempo notu",
+          "text": "Yoğun bilgi sonrası örnek veya ses değişimi planla."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Podcast'in asıl zanaatı: yazılı metni konuşulabilir yapmak",
+      "body": "Sayfada doğru görünen cümle mikrofonda yapay duyulabilir. Uzun yan cümleleri böl, teknik terimi örnekle, dinleyiciye yön duygusu ver ve aynı bilgiyi farklı kelimelerle gereksiz tekrar etme."
+    },
+    {
+      "type": "cards",
+      "heading": "Podcast format bible'ı ile her bölümün neyi tekrar edeceğini tanımla",
+      "intro": "Tek iyi bölüm yerine sürdürülebilir bir yayın dili kurmak istiyorsan formatın sabit ve değişken parçalarını ayır.",
+      "items": [
+        {
+          "title": "Hedef dinleyici",
+          "text": "Kimin için yazdığını ve dinleyicinin konuya ne kadar ön bilgiyle geldiğini tanımla."
+        },
+        {
+          "title": "Bölüm vaadi",
+          "text": "Her bölümün dinleyiciye hangi tür bilgi, hikâye veya deneyim sunduğunu tek cümlede yaz."
+        },
+        {
+          "title": "Sabit segment",
+          "text": "Tekrar eden açılış, soru, veri veya kapanış parçalarını belirle."
+        },
+        {
+          "title": "Değişken alan",
+          "text": "Formatı bozmadan konuya göre değişebilecek bölüm parçalarını açık bırak."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Araştırma ve kaynak doğrulamayı kayıt öncesi editoryal sisteme bağla",
+      "intro": "Mikrofonda doğal konuşmak, kaynak disiplinini gevşetmek anlamına gelmez.",
+      "items": [
+        {
+          "title": "İddia listesi",
+          "text": "Bölümde doğrulanması gereken sayı, tarih, isim ve nedensel iddiaları ayrı çıkar."
+        },
+        {
+          "title": "Birincil kaynağa yaklaş",
+          "text": "Mümkün olduğunda özet habere değil belge, veri, doğrudan kayıt veya uzman kaynağa git."
+        },
+        {
+          "title": "Çelişkiyi not et",
+          "text": "Kaynaklar uyuşmuyorsa tekini seçip geçme; belirsizliği metinde doğru temsil et."
+        },
+        {
+          "title": "Kayıt sonrası kontrol",
+          "text": "Spontane konuşmada eklenen iddiaları final editinden önce tekrar doğrula."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Sunucu sesi ile röportaj tekniğini aynı bölümde dengeli kur",
+      "intro": "Güvenilir anlatıcı olmak, sürekli konuşmak değil doğru yerde alan açmaktır.",
+      "items": [
+        {
+          "title": "Sunucu tonu",
+          "text": "Bilgi düzeyine uygun sıcaklık, mesafe ve mizah seç; her bölümde kişilik değiştirme."
+        },
+        {
+          "title": "Açık soru",
+          "text": "Röportajda tek kelimelik cevaba kapanmayan, deneyim ve örnek isteyen sorular kullan."
+        },
+        {
+          "title": "Takip sorusu",
+          "text": "Hazır listedeki sıraya bağlı kalmadan önemli ayrıntının peşine git."
+        },
+        {
+          "title": "Kesinti disiplini",
+          "text": "Konuk konuşurken yalnız akışı hızlandırmak için araya girme; fakat yanlış veya belirsiz iddiayı gerektiğinde netleştir."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Metni göz için değil kulak, nefes ve dikkat için yeniden yaz",
+      "intro": "Dinleyici geriye bakamadığı için yönlendirme ve bilgi yoğunluğu yazılı metinden farklı çalışır.",
+      "items": [
+        {
+          "title": "Kısa cümle",
+          "text": "Bir nefeste okunamayacak karmaşık cümleyi doğal konuşma bloklarına böl."
+        },
+        {
+          "title": "Yön cümlesi",
+          "text": "Konu değişirken dinleyiciye nereden nereye geçtiğini kısa biçimde hatırlat."
+        },
+        {
+          "title": "Bilgi aralığı",
+          "text": "Yoğun veri sonrası örnek, hikâye, ses klibi veya kısa özet kullan."
+        },
+        {
+          "title": "Segment çıkışı",
+          "text": "Her bölüm parçasını bir sonraki soruya veya meraka bağla."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Ses hakları, editoryal bütünlük ve erişilebilirliği yayın paketinin parçası yap",
+      "intro": "Podcast yalnız ses dosyası değildir; kullanılan materyal ve yayın sonrası erişim de üretimin içindedir.",
+      "items": [
+        {
+          "title": "Klip hakkı",
+          "text": "Müzik, arşiv sesi ve üçüncü taraf kayıtlarının kullanım iznini veya lisans durumunu kontrol et."
+        },
+        {
+          "title": "Edit dürüstlüğü",
+          "text": "Röportaj cümlelerini bağlamı değiştirecek şekilde birleştirme veya kesme."
+        },
+        {
+          "title": "Bölüm notları",
+          "text": "Kaynak, konuk ve ek okuma bilgisini düzenli biçimde yayınla."
+        },
+        {
+          "title": "Transkript",
+          "text": "Mümkün olduğunda doğru transkript sağlayarak erişilebilirlik ve aranabilirliği güçlendir."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "İlk taslağı mikrofon için yaz",
+      "intro": "Metni yazarken yüksek sesle okuyabileceğin cümleler kur.",
+      "items": [
+        {
+          "title": "Hook'u erken ver",
+          "text": "Bölümün neden dinlenmesi gerektiğini ilk dakikada göster."
+        },
+        {
+          "title": "Bağlamı dozla",
+          "text": "Araştırmanın tamamını değil soruyu anlamaya yetecek kısmı kullan."
+        },
+        {
+          "title": "Klipleri metne yedir",
+          "text": "Röportaj sesi tekrar değil yeni bilgi veya duygu taşısın."
+        },
+        {
+          "title": "Yön cümleleri ekle",
+          "text": "Dinleyici bölümde nerede olduğunu kaybetmesin."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Podcast revizyonunu dinleyici kulağıyla yap",
+      "intro": "Prova kaydı yazılı revizyondan farklı kusurları gösterir.",
+      "items": [
+        {
+          "title": "Nefes testi",
+          "text": "Cümleler doğal nefesle okunabiliyor mu?"
+        },
+        {
+          "title": "Bilgi yoğunluğu",
+          "text": "Arka arkaya fazla sayı, isim veya kavram var mı?"
+        },
+        {
+          "title": "Kaynak testi",
+          "text": "Önemli iddiaların dayanağı editoryal olarak açık mı?"
+        },
+        {
+          "title": "Vaad testi",
+          "text": "Bölüm kapanışında girişte verilen soru karşılık buluyor mu?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — Bir Şehrin Beş Sesi",
+      "body": "**Bölüm sorusu:** Bir semtin hafızasını kaybolan beş gündelik ses üzerinden anlatabilir miyiz?\n\n**Sesler:** Vapur düdüğü, mahalle sineması zili, seyyar satıcı çağrısı, eski tramvay freni, sabah matbaa sesi.\n\n**Kaynak:** Arşiv kayıtları + esnaf ve sakin röportajları.\n\n**Yapı:** Her ses bir hikâye açar; finalde günümüz sessizliğiyle karşılaştırılır.\n\n**Kapanış:** Dinleyiciden kendi mahallesinden kaybolan bir sesi kaydetmesi istenir."
+    },
+    {
+      "type": "text",
+      "heading": "Örnek podcast açılışı: soru + ses",
+      "body": "[ESKİ VAPUR DÜDÜĞÜ] Bu sesi bugün hâlâ duyabilirsiniz. Ama otuz yıl önce aynı düdük, kıyıda yaşayan binlerce insan için saati gösteriyordu. Bu bölümde bir semtin hafızasını beş kaybolan sesin peşinden arıyoruz."
+    },
+    {
+      "type": "steps",
+      "heading": "Kayıt öncesi editoryal kontrolü yap",
+      "intro": "Metin, kaynak ve ses planını birlikte temizle.",
+      "items": [
+        {
+          "title": "Kaynak kontrolü",
+          "text": "İddialar doğrulanmış ve notlanmış mı?"
+        },
+        {
+          "title": "Telaffuz",
+          "text": "İsim ve terimler prova edildi mi?"
+        },
+        {
+          "title": "Süre",
+          "text": "Segmentler hedef bölüm süresine uyuyor mu?"
+        },
+        {
+          "title": "Prova kayıt",
+          "text": "Metin mikrofonda doğal duyuluyor mu?"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Bu eğitimden dört somut çıktı ile çık",
+      "intro": "Podcast fikrini kayda hazır bölüme dönüştür.",
+      "items": [
+        {
+          "title": "1 bölüm sorusu",
+          "text": "Dinleyici vaadini tek cümlede yaz."
+        },
+        {
+          "title": "1 segment haritası",
+          "text": "Bölümü bloklara ayır."
+        },
+        {
+          "title": "1 kaynak listesi",
+          "text": "Temel iddiaları dayanaklarıyla eşleştir."
+        },
+        {
+          "title": "1 açılış metni",
+          "text": "İlk 60–90 saniyeyi yaz."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "Anlatıcı sesi, araştırma örgüsü ve işitsel bölüm yapısını başarılı podcastlerden çözümle.",
+      "items": [
+        {
+          "title": "This American Life",
+          "text": "Hikâye segmentleri, anlatıcı köprüleri ve karakter sesini incele."
+        },
+        {
+          "title": "Radiolab",
+          "text": "Karmaşık bilgiyi ses tasarımı ve soru akışıyla açmayı incele."
+        },
+        {
+          "title": "99% Invisible",
+          "text": "Araştırma, merak ve gündelik ayrıntıdan bölüm kurmayı incele."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Podcast Senaryosu yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "Podcast senaryosu kelimesi kelimesine okunmalı mı?",
+          "answer": "Formatına bağlı. Anlatıcı bölümleri tam yazılabilir; röportaj ve sohbet kısımlarında daha esnek beat notları kullanılabilir."
+        },
+        {
+          "question": "Müzik her geçişte gerekli mi?",
+          "answer": "Hayır. Müzik yapısal veya duygusal işlev taşıdığında kullan; sırf boşluğu doldurmak için değil."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "İlk podcast bölümünün akışını kur",
+      "text": "Bölüm sorun ve segment haritan hazırsa, İlkOku Yazar Alanı'nda senaryonu oluşturmaya başla.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "related": [
+    "radyo-tiyatrosu",
+    "dizi-senaryosu",
+    "belgesel-senaryosu"
+  ]
+}

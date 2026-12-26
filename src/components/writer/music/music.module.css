@@ -1,0 +1,113 @@
+.form {
+  display: grid;
+  gap: 0.6rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--edge);
+}
+
+.form h3 {
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+.form p {
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.45;
+}
+
+.form p[role="alert"] {
+  color: var(--danger);
+}
+
+.form label {
+  display: grid;
+  gap: 0.35rem;
+  font-size: 0.875rem;
+}
+
+.form input {
+  min-width: 0;
+  min-height: 2.6rem;
+  padding-inline: 0.9rem;
+  border: 1px solid var(--edge);
+  border-radius: 12px;
+  background: var(--page);
+  font-size: 1rem;
+}
+
+.form > div {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.form button {
+  min-height: 2.5rem;
+  padding-inline: 1.1rem;
+  border: 1px solid var(--edge);
+  border-radius: 999px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.form button[type="submit"] {
+  border-color: transparent;
+  color: var(--on-button);
+  background: var(--button);
+}
+
+.dock {
+  position: sticky;
+  top: 8rem;
+  display: grid;
+  gap: 0.5rem;
+  padding: 0.6rem;
+  border: 1px solid var(--edge);
+  border-radius: 20px;
+  background: var(--panel);
+  box-shadow: var(--lift);
+  font-size: 0.875rem;
+  transition: opacity 0.7s ease;
+}
+
+.dock iframe {
+  width: 100%;
+  border: 0;
+  border-radius: 12px;
+}
+
+/* YouTube oynatıcısı en az 200 × 200 olmalı ve üstüne bir şey binmemeli. */
+.dock[data-service="youtube"] iframe {
+  min-width: 200px;
+  border-radius: 0;
+}
+
+.dock > button,
+.help > :is(summary, a, button) {
+  min-height: 2.2rem;
+  display: flex;
+  align-items: center;
+  padding-inline: 0.4rem;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+
+.help > :is(a, button) {
+  color: var(--accent);
+}
+
+.help summary {
+  list-style: none;
+}
+
+.help summary::-webkit-details-marker {
+  display: none;
+}
+
+.help p {
+  padding: 0 0.4rem 0.3rem;
+  color: var(--muted);
+  line-height: 1.45;
+}

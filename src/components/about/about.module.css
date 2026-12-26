@@ -1,0 +1,375 @@
+.page {
+  composes: page from "../ui/site.module.css";
+  --section-space: clamp(4.5rem, 8vw, 7.5rem);
+}
+
+.shell {
+  composes: shell from "../ui/site.module.css";
+}
+
+.eyebrow {
+  composes: eyebrow from "../ui/site.module.css";
+}
+
+.title {
+  composes: title from "../ui/site.module.css";
+  margin-top: 0.8rem;
+}
+
+.subtitle {
+  composes: subtitle from "../ui/site.module.css";
+}
+
+.text {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1.4rem;
+  color: var(--ilk-soft-muted);
+  font-size: 1.15rem;
+  line-height: 1.6;
+}
+
+.text strong {
+  color: var(--ilk-soft-ink);
+  font-weight: 600;
+}
+
+/* 1. Açılış: ortalı söz, altında geniş görsel */
+.hero {
+  background: linear-gradient(var(--ilk-mist) 70%, #fff);
+}
+
+.heroCopy {
+  display: grid;
+  justify-items: center;
+  padding: clamp(4rem, 6vw, 5.5rem) 0 clamp(2.5rem, 4vw, 3.5rem);
+  text-align: center;
+}
+
+.display {
+  composes: display from "../ui/site.module.css";
+  margin-top: 1rem;
+}
+
+.display em {
+  display: block;
+  color: var(--ilk-accent);
+  font-style: normal;
+}
+
+.summary {
+  composes: lead from "../ui/site.module.css";
+  max-width: 48rem;
+  margin-top: 1.5rem;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1.6rem;
+}
+
+.chips li {
+  padding: 0.5rem 1.2rem;
+  border-radius: 999px;
+  color: var(--ilk-accent-deep);
+  background: #fff;
+  font-weight: 600;
+}
+
+.updated {
+  margin-top: 1.1rem;
+  color: var(--ilk-soft-muted);
+  font-size: 0.95rem;
+}
+
+.heroArt {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 12px;
+  background: var(--ilk-lilac);
+}
+
+.heroArt img {
+  object-fit: cover;
+}
+
+/* 2. İlk cümleden keşfe */
+.opening {
+  width: min(62rem, 100% - 3rem);
+  display: grid;
+  justify-items: center;
+  gap: 1.2rem;
+  margin-inline: auto;
+  padding-top: var(--section-space);
+  text-align: center;
+}
+
+.opening .eyebrow ~ p {
+  margin-top: 1rem;
+  font-size: clamp(1.45rem, 2.5vw, 2.1rem);
+  font-weight: 500;
+  line-height: 1.35;
+  letter-spacing: -0.018em;
+  text-wrap: pretty;
+}
+
+/* 3. Dört rol */
+.roles {
+  padding-block: var(--section-space);
+}
+
+.heading {
+  composes: heading from "../ui/site.module.css";
+}
+
+.roles .heading {
+  max-width: none;
+}
+
+.roles .title {
+  font-size: clamp(2.2rem, 4.6vw, 4.1rem);
+}
+
+.roleGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.roleGrid article {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(1.7rem, 3.2vw, 2.9rem);
+  border-radius: 12px;
+  background: var(--ilk-mist);
+}
+
+.roleGrid article:nth-child(4n + 2),
+.roleGrid article:nth-child(4n + 3) {
+  background: var(--ilk-blush);
+}
+
+.roleTop {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.roleTop p {
+  color: var(--ilk-accent-deep);
+  font-weight: 600;
+}
+
+.roleGrid h3 {
+  margin-top: 1.1rem;
+}
+
+.roleGrid h3 ~ p {
+  margin-top: 0.9rem;
+  color: var(--ilk-soft-muted);
+}
+
+.roleLink {
+  composes: textLink from "../ui/site.module.css";
+  min-height: 44px;
+  display: flex;
+  align-items: end;
+  gap: 0.35rem;
+  width: fit-content;
+  margin-top: auto;
+  padding-top: 1.2rem;
+}
+
+/* 4. Eser Pasaportu */
+.passport {
+  composes: tinted from "../ui/site.module.css";
+  padding-block: var(--section-space);
+}
+
+.passportLayout {
+  display: grid;
+  grid-template-columns: minmax(20rem, 0.8fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(3rem, 7vw, 6rem);
+}
+
+.card {
+  min-height: 20rem;
+  display: flex;
+  flex-direction: column;
+  padding: clamp(1.5rem, 3vw, 2.4rem);
+  border-radius: 12px;
+  background: var(--ilk-lilac);
+}
+
+.cardTop {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.cardTop span {
+  padding: 0.45rem 1.1rem;
+  border-radius: 999px;
+  color: var(--ilk-accent-deep);
+  background: #fff;
+  font-weight: 600;
+}
+
+.card > p {
+  margin-top: auto;
+  padding-top: 1.5rem;
+  color: var(--ilk-soft-muted);
+}
+
+.card ul {
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  gap: 0.6rem 1.2rem;
+  margin-top: 0.7rem;
+  padding: 1.1rem 1.3rem;
+  border-radius: 12px;
+  background: #fff;
+  font-weight: 600;
+}
+
+.card li {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.card li::before {
+  content: "";
+  width: 9px;
+  height: 9px;
+  flex: none;
+  border-radius: 50%;
+  background: var(--ilk-accent);
+}
+
+/* 5. Güven */
+.trust {
+  padding-block: var(--section-space) 0;
+}
+
+.trust header {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+}
+
+.trust header .eyebrow {
+  margin-top: 0.8rem;
+}
+
+.trust .text {
+  max-width: 52rem;
+  margin-inline: auto;
+}
+
+.principles {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 2.6rem;
+}
+
+.principles li {
+  padding: 1.6rem;
+  border-radius: 12px;
+  color: var(--ilk-soft-muted);
+  background: var(--ilk-mist);
+}
+
+.principles strong {
+  display: block;
+  color: var(--ilk-soft-ink);
+  font-size: 1.4rem;
+  font-weight: 650;
+  letter-spacing: -0.022em;
+}
+
+/* 6. Gelecek ve çağrı */
+.future {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(22rem, 0.7fr);
+  align-items: center;
+  gap: clamp(3rem, 7vw, 6rem);
+  padding-block: var(--section-space);
+}
+
+.future aside {
+  padding: clamp(1.7rem, 3.2vw, 2.9rem);
+  border-radius: 12px;
+  background: var(--ilk-blush);
+}
+
+.actions {
+  composes: actions from "../ui/site.module.css";
+  margin-top: 1.4rem;
+}
+
+.primary {
+  composes: primary from "../ui/site.module.css";
+}
+
+.secondary {
+  composes: secondary from "../ui/site.module.css";
+}
+
+/* 7. Kapanış */
+.closing {
+  display: grid;
+  justify-items: center;
+  padding: var(--section-space) 1.5rem;
+  background: linear-gradient(#fff, var(--ilk-mist));
+  text-align: center;
+}
+
+.closing p {
+  margin-top: 1.2rem;
+  color: var(--ilk-soft-muted);
+  font-size: 1.25rem;
+}
+
+.closingLine {
+  composes: title from "../ui/site.module.css";
+}
+
+.closing .closingLine {
+  max-width: 52rem;
+  margin-top: 0.5rem;
+  color: var(--ilk-soft-ink);
+  font-size: clamp(2.2rem, 4.4vw, 3.8rem);
+}
+
+.closingLine strong {
+  font-weight: inherit;
+}
+
+@media (max-width: 64rem) {
+  .passportLayout,
+  .future {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 42rem) {
+  .opening {
+    width: calc(100% - 32px);
+  }
+
+  .roleGrid,
+  .principles {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+}

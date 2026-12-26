@@ -1,0 +1,24 @@
+/*
+ * Erişilebilirlik ayarlarının sayfadaki etkisi. Ayarlar kök öğeye işlenir (usePageAccessibility);
+ * bu yüzden aynı kurallar sitenin her sayfasında çalışır.
+ */
+:root[data-large-text="true"] {
+  font-size: 125%;
+}
+
+:root[data-readable-font="true"] {
+  --ilk-font-display: var(--font-readable);
+}
+
+:root[data-big-buttons="true"] :is(button, summary, select, input[type="text"], input[type="url"], [role="button"]):not([aria-hidden="true"] *) {
+  min-width: 3rem;
+  min-height: 3rem;
+}
+
+:root[data-stillness="true"] *,
+:root[data-stillness="true"] *::before,
+:root[data-stillness="true"] *::after {
+  animation: none !important;
+  scroll-behavior: auto !important;
+  transition: none !important;
+}

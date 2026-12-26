@@ -1,0 +1,282 @@
+{
+  "seoTitle": "Editör Notu ve Geri Bildirim | İlkOku Editörlük Okulu",
+  "seoDescription": "Editoryal tespiti kanıta, okur etkisine ve uygulanabilir revizyona dönüştürmeyi; editör mektubu ile satır içi notu doğru kullanmayı öğren.",
+  "lead": "Tespiti hükme değil gerekçeye; gerekçeyi de yazarın gerçekten kullanabileceği bir revizyon yönüne dönüştür.",
+  "summary": "Güçlü geri bildirim yalnız doğru bir sorunu bulmaz. Sorunun metinde nerede göründüğünü, okur deneyiminde ne ürettiğini ve hangi tür revizyon seçeneklerinin düşünülebileceğini açık eder. Editör yolu görünür kılar; eserin sahibi olmaya çalışmaz.",
+  "highlights": [
+    "Tespit",
+    "Kanıt",
+    "Etki",
+    "Revizyon seçeneği",
+    "Öncelik"
+  ],
+  "sections": [
+    {
+      "tone": "white",
+      "eyebrow": "Bu eğitim sana ne kazandıracak?",
+      "title": "“Düzelt” demek yerine yazara çalışabileceği bir editoryal yol haritası ver.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Tespiti gerekçelendir",
+              "text": "‘Burada sorun var’ demek yerine hangi metin unsurunun hangi nedenle çalışmadığını göster. Editör notu, yorumu metinden izlenebilir bir gerekçeye bağlar."
+            },
+            {
+              "title": "Etkiyi tarif et",
+              "text": "Sorunun yalnız varlığını değil, okurun bilgi, duygu, tempo, karakter veya güven ilişkisini nasıl etkilediğini açıkla. Böylece yazar neden revizyon gerektiğini anlayabilir."
+            },
+            {
+              "title": "Öncelik kur",
+              "text": "Her not aynı ağırlıkta değildir. Önce eserin bütününü etkileyen yapısal meseleleri, sonra sahne ve paragraf düzeyini, en son ince dil tercihlerini ele al."
+            },
+            {
+              "title": "Yazarın karar alanını koru",
+              "text": "Editör seçenek sunar, soruyu keskinleştirir ve sonucu görünür kılar; fakat metni kendi zevkine göre yeniden yazmaz. Son yaratıcı karar yazara aittir."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "lavender",
+      "eyebrow": "Geri bildirim zinciri",
+      "title": "Tespit → kanıt → etki → revizyon seçeneği.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 4,
+          "items": [
+            {
+              "title": "Tespit",
+              "text": "Metinde gözlemlediğin somut durumu tarafsız biçimde adlandır: bilgi tekrarı, motivasyon boşluğu, sahne hedefinin belirsizliği, ton kayması veya benzeri."
+            },
+            {
+              "title": "Kanıt",
+              "text": "Tespiti belirli sahne, paragraf, tekrar eden örüntü veya metin içi davranışla destekle. Yazar yorumunun nereden geldiğini görebilmeli."
+            },
+            {
+              "title": "Etki",
+              "text": "Bu unsur okur deneyiminde ne üretiyor? Merakı azaltıyor, karakter kararını zayıflatıyor, ritmi kesiyor, anlamı bulanıklaştırıyor veya gereksiz açıklama mı yaratıyor?"
+            },
+            {
+              "title": "Revizyon seçeneği",
+              "text": "Tek bir zorunlu cümle yazmak yerine çözüm yönü öner: bilgiyi geciktirmek, sahne hedefini netleştirmek, tekrarı azaltmak, motivasyonu daha önce hazırlamak gibi."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Bu zincirin amacı her notu uzun bir rapora çevirmek değildir. Karmaşık veya önemli meselelerde gerekçeyi görünür tut; küçük ve açık sorunlarda daha kısa olabilirsin."
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "eyebrow": "Not katmanları",
+      "title": "Her sorunu aynı büyüklükte ve aynı yerde anlatma.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Editör mektubu",
+              "text": "Eserin bütününe bakan üst düzey değerlendirmedir. Güçlü yönleri, ana revizyon önceliklerini, tekrar eden örüntüleri ve önerilen çalışma sırasını bir arada gösterir."
+            },
+            {
+              "title": "Bölüm / sahne notu",
+              "text": "Belirli bir bölümün amacı, tempo, bilgi düzeni, karakter hareketi veya sahne sonucu gibi orta ölçekli sorunları ele alır. Üst düzey raporla bağlantısını korur."
+            },
+            {
+              "title": "Satır içi not",
+              "text": "Cümle, kelime, geçiş veya küçük anlatım sorunlarında kullanılır. Yapısal problemi yüzlerce mikro yorumla gizleme; aynı örüntü tekrar ediyorsa önce genel notta açıkla."
+            },
+            {
+              "title": "Soru notu",
+              "text": "Editörün kesin hüküm vermek için yeterli bağlamı olmadığı yerde soruyu kullan. ‘Bu sahnede amaç X mi?’ gibi bir soru, varsayım yapmaktan daha doğru olabilir."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "night",
+      "eyebrow": "Revizyon önceliği",
+      "title": "Önce bütün, sonra sahne, sonra cümle.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 3,
+          "items": [
+            {
+              "title": "Önce bütün",
+              "text": "Ana çatışma, karakter motivasyonu, anlatı mantığı, bölüm sırası veya tür vaadi gibi kararlar çok sayıda alt notu etkileyebilir. Büyük revizyon çözülmeden mikro düzeltmeye gömülme."
+            },
+            {
+              "title": "Sonra sahne",
+              "text": "Sahne hedefi, bilgi zamanı, dramatik sonuç, tempo ve geçişler gibi orta ölçekli sorunları bütün yapı netleştikten sonra ele al."
+            },
+            {
+              "title": "Sonra cümle",
+              "text": "Akıcılık, tekrar, sözcük seçimi ve küçük anlatım sorunları önemlidir; fakat büyük revizyonda silinecek bir sahneyi önce satır satır parlatmak verimsiz olabilir."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "eyebrow": "Geri bildirim dili",
+      "title": "Kişisel hükmü editoryal gerekçeye çevir.",
+      "blocks": [
+        {
+          "type": "comparison",
+          "weakLabel": "Zayıf not",
+          "strongLabel": "Gerekçeli not",
+          "items": [
+            {
+              "title": "Hüküm değil gözlem",
+              "weak": "Bu bölüm kötü ve sıkıcı.",
+              "strong": "Bölümün ortasında aynı bilgi üç kez açıklandığı için ana çatışma yaklaşık iki sahne boyunca ilerlemiyor; bu tekrarlar ritmi yavaşlatıyor."
+            },
+            {
+              "title": "Zihin okuma değil etki",
+              "weak": "Okur burada kesinlikle karakterden nefret eder.",
+              "strong": "Kararın hazırlığı görünmediği için karakterin bu anda neden böyle davrandığını takip etmek zorlaşıyor; önceki bölümde motivasyona küçük bir hazırlık eklemek düşünülebilir."
+            },
+            {
+              "title": "Emir değil seçenek",
+              "weak": "Bu sahneyi sil ve yerine kavga yaz.",
+              "strong": "Sahnenin mevcut halinde ilişki gerilimi sonuç üretmiyor. Çatışmayı görünür bir karara, kayba veya yeni bilgiye bağlamak sahnenin işlevini güçlendirebilir."
+            },
+            {
+              "title": "Beğeni değil ölçüt",
+              "weak": "Ben bu anlatım tarzını sevmiyorum.",
+              "strong": "Metnin geri kalanında yakın üçüncü kişi korunurken burada anlatıcı karakterin bilemeyeceği bilgiye geçiyor. Bu kırılma bilinçliyse işlevini netleştirmek, değilse bakış açısını tutarlılaştırmak gerekir."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "lavender",
+      "eyebrow": "Örnek vaka",
+      "title": "Aynı tespit, iki farklı geri bildirim kalitesi.",
+      "text": [
+        "Bir gizem romanında şüpheli karakter, finalden hemen önce daha önce hiç anılmamış bir geçmiş olay nedeniyle suçlu ilan ediliyor. Çözüm şaşırtıcı; ancak okurun bu sonuca yaklaşabileceği önceki veri çok sınırlı."
+      ],
+      "blocks": [
+        {
+          "type": "versus",
+          "items": [
+            {
+              "label": "Zayıf editör notu",
+              "text": "“Final olmamış. Katili daha iyi hazırlamalısın.”",
+              "note": "Tespit var; fakat kanıt, okur etkisi ve uygulanabilir yön yok. Yazar neyi neden değiştireceğini hâlâ tahmin etmek zorunda."
+            },
+            {
+              "label": "Gerekçeli editör notu",
+              "text": "“Finaldeki açıklama sürpriz yaratıyor; ancak suçluyu belirleyen geçmiş olay ilk kez çözüm anında geldiği için okur önceki bölümlerde aynı olasılığı sınayamıyor. Özellikle 4–7. bölümlerde bu geçmişe doğrudan cevap vermeyen ama geriye dönük anlam kazanacak bir iz bırakmak, çözümün hem şaşırtıcı hem de adil hissedilmesini güçlendirebilir. Bunu açık ipucu yerine davranış, çelişkili bilgi veya eksik bir kayıt üzerinden kurmayı düşünebilirsin.”",
+              "note": "Bu not sorunun tür mantığıyla ilişkisini açıklar, metindeki yerini işaret eder ve yazarı tek çözüme kilitlemeden revizyon yönü sunar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "eyebrow": "Profesyonel sınır",
+      "title": "Geri bildirim metni güçlendirsin; editörü metnin sahibi yapmasın.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Metni sahiplenme",
+              "text": "‘Ben olsam şöyle yazardım’ editoryal ölçüt değildir. Önerinin amacı editörün tercih ettiği metni üretmek değil, yazarın kendi hedefini daha güçlü gerçekleştirmesine yardım etmektir."
+            },
+            {
+              "title": "Kesinlik rolü oynama",
+              "text": "Tek bir okuma deneyimini bütün okurlar adına konuşma. Gerektiğinde ‘benim okumamda’, ‘bu bağlamda’ veya ‘metindeki mevcut hazırlıkla’ diyerek yorumunun kapsamını açık tut."
+            },
+            {
+              "title": "Kişiye değil metne konuş",
+              "text": "Yazarın yeteneği, karakteri veya niyeti hakkında hüküm verme. ‘Bunu anlamamışsın’ yerine metinde görünen sonucu ve eksik bağlantıyı tarif et."
+            },
+            {
+              "title": "Çözümü zorunlu kılma",
+              "text": "Birden fazla çözüm mümkünse tek seçeneği doğru cevap gibi dayatma. Sorunun editoryal nedenini netleştir; yaratıcı çözüm alanını yazara bırak."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "night",
+      "eyebrow": "Kendin dene",
+      "title": "Bir editör notunu baştan sona gerekçeli hale getir.",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Kullanma iznin olan kısa bir metin seç ve önce hiçbir öneri vermeden yalnız üç somut editoryal tespit yaz.",
+            "Her tespitin yanına metinden kanıt ekle: belirli sahne, tekrar eden örüntü, bilgi boşluğu veya cümle davranışı.",
+            "Her kanıt için okur etkisini tek cümleyle tarif et. ‘Bence kötü’ yerine merak, açıklık, tempo, karakter veya duygu üzerinden konuş.",
+            "Her sorun için en az iki farklı revizyon yönü düşün. Böylece öneriyi tek zorunlu çözüme dönüştürmeden yazarın karar alanını koru.",
+            "Notlarını üç gruba ayır: bütün eser, bölüm/sahne ve satır düzeyi. En önemli üç revizyonu en üste taşı.",
+            "Son olarak güçlü çalışan iki alanı da metinden kanıtla belirt. Övgüyü genel tutma; yazar hangi tercihin işe yaradığını anlayabilsin."
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "cream",
+      "eyebrow": "İlkOku’da uygula",
+      "title": "Raporunu eserin belirli sürümüne bağla ve gerekçeni izlenebilir bırak.",
+      "text": [
+        "İlkOku editör akışında değerlendirme belirli bir eser sürümüne dayanır. Bu yüzden raporunda hangi örüntüyü gördüğünü, bunun metinde nerede tekrarlandığını ve hangi revizyon önceliğini önerdiğini açık tut. İkinci editör bağımsız değerlendirme yaptığı için kendi raporunu başka bir görüşü tahmin etmeye göre değil, eserin kendisine göre kur."
+      ],
+      "blocks": [
+        {
+          "type": "actions",
+          "items": [
+            {
+              "label": "Editör çalışma alanına git",
+              "href": "/editor/incelemeler"
+            },
+            {
+              "label": "Editoryal Standartları oku",
+              "href": "/editoryal-standartlar"
+            },
+            {
+              "label": "Önceki eğitim: Tür Editörlüğü",
+              "href": "/editorler-icin/egitim/tur-editorlugu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "eyebrow": "Kapanış kontrolü",
+      "title": "Bir notu göndermeden önce beş soru sor.",
+      "blocks": [
+        {
+          "type": "list",
+          "columns": 2,
+          "items": [
+            "Tespitim metinden gösterilebilir mi?",
+            "Okur etkisini gerekçelendirdim mi?",
+            "Sorunun önceliğini doğru belirledim mi?",
+            "Önerim yazarın karar alanını koruyor mu?",
+            "Aynı şeyi daha açık, daha kısa ve daha profesyonel söyleyebilir miyim?"
+          ]
+        }
+      ]
+    }
+  ]
+}

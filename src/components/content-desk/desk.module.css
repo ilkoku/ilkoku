@@ -1,0 +1,201 @@
+/* Genel bakıştaki bölümler */
+.groups {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
+  gap: 0 3rem;
+}
+
+.groups a {
+  height: 100%;
+  display: grid;
+  align-content: start;
+  gap: 0.25rem;
+  padding-block: 0.95rem;
+  border-top: 1px solid var(--line);
+}
+
+.groups a:hover strong {
+  color: var(--link);
+}
+
+.groups strong {
+  font-size: 1.05rem;
+  font-weight: 650;
+}
+
+.groups span {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/* Metin listesi */
+.texts li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.6rem;
+  border-top: 1px solid var(--line);
+}
+
+.texts li:first-child {
+  border-top: 0;
+}
+
+.texts a {
+  min-width: min(100%, 16rem);
+  flex: 1;
+  display: grid;
+  gap: 0.15rem;
+  padding-block: 0.95rem;
+}
+
+.texts a:hover strong {
+  color: var(--link);
+}
+
+.texts strong {
+  font-size: 1.05rem;
+  font-weight: 650;
+}
+
+.texts a span {
+  color: var(--muted);
+  font-size: 0.9rem;
+  overflow-wrap: anywhere;
+}
+
+/* Düzenleyici ve sağındaki kutular */
+.columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 19rem;
+  align-items: start;
+  gap: 3.5rem;
+}
+
+.side {
+  min-width: 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.revisions {
+  display: grid;
+  gap: 0.7rem;
+}
+
+.revisions li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.revisions p {
+  display: grid;
+  font-size: 0.95rem;
+}
+
+.revisions small {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+@media (max-width: 1100px) {
+  .columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Görsel kitaplığı */
+.library {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr));
+  gap: 2rem 1.75rem;
+}
+
+.library li {
+  min-width: 0;
+  display: grid;
+  align-content: start;
+  justify-items: start;
+  gap: 0.5rem;
+}
+
+.library img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  border-radius: 0.6rem;
+  background: var(--quiet);
+  object-fit: contain;
+}
+
+.library strong {
+  font-size: 1rem;
+  overflow-wrap: anywhere;
+}
+
+.library form {
+  display: grid;
+  gap: 0.6rem;
+}
+
+.library form + form {
+  margin-top: 1rem;
+}
+
+.library label {
+  display: grid;
+  gap: 0.3rem;
+  font-size: 0.9rem;
+}
+
+/* Silmeden önceki onay kutusu */
+:is(.side, .library) label:has([type="checkbox"]) {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+/* Gelen mesajlar */
+.messages {
+  display: grid;
+}
+
+.messages li {
+  display: grid;
+  gap: 0.8rem;
+  padding-block: 1.4rem;
+  border-top: 1px solid var(--line);
+}
+
+.messages header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.messages header small {
+  display: block;
+  margin-top: 0.2rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+  overflow-wrap: anywhere;
+}
+
+.messages footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 0.8rem 1.5rem;
+}
+
+.messages label {
+  display: grid;
+  gap: 0.3rem;
+  font-size: 0.9rem;
+}

@@ -1,0 +1,35 @@
+.effects {
+  display: grid;
+  gap: 0.4rem;
+  margin-block: 0.9rem;
+  padding-left: 1.2rem;
+  color: var(--muted);
+  list-style: disc;
+}
+
+.confirm summary {
+  width: fit-content;
+  padding-block: 0.6rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.confirm form {
+  max-width: 30rem;
+  margin-top: 0.8rem;
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  cursor: pointer;
+}
+
+.check input {
+  width: 1.2rem;
+  height: 1.2rem;
+  flex: none;
+}

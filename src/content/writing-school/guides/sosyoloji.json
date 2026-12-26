@@ -1,0 +1,222 @@
+{
+  "seoTitle": "Sosyoloji Yazısı Nasıl Yazılır? | İlkOku",
+  "seoDescription": "Toplumsal kategorilerden veri ve saha etiğine, mikro deneyimden yapısal açıklamaya kadar adım adım sosyoloji yazarlığı eğitimi.",
+  "summary": "Bireysel hikâyeyi yapısal iddia yerine koymadan; kurum, sınıf, ağ, kültür ve veri arasındaki ilişkiyi ölçekleri ayırarak anlat.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Sosyoloji yazısı, bilgi yığmak değil güvenilir bir açıklama yolu kurmaktır",
+      "body": "Sosyoloji yazısı tek bir insan hikâyesinden bütün toplum hakkında hüküm vermez. Mikro deneyim, kurum düzeyi ve makro yapıyı birbirinden ayırır; toplumsal kategorilerin nasıl üretildiğini ve verinin hangi tanımlarla toplandığını görünür kılar."
+    },
+    {
+      "type": "cards",
+      "heading": "Sosyoloji yazısı için güçlü konu nereden gelir?",
+      "intro": "Başlangıç noktası geniş alan değil, açıklanabilir ve kaynaklanabilir bir okur sorusudur.",
+      "items": [
+        {
+          "title": "Gündelik kural",
+          "text": "Herkesin doğal kabul ettiği bir davranışın hangi kurum veya normla sürdüğünü sor."
+        },
+        {
+          "title": "Eşitsizlik deseni",
+          "text": "Aynı hizmete erişimde grup, bölge veya sınıf farkını incele."
+        },
+        {
+          "title": "Kurum",
+          "text": "Okul, işyeri, aile veya platformun davranışı nasıl biçimlendirdiğini araştır."
+        },
+        {
+          "title": "Değişim",
+          "text": "Bir toplumsal pratiğin kuşaklar veya dönemler arasında nasıl dönüştüğünü izle."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Konuyu sosyoloji yazısı çekirdeğine dönüştür",
+      "body": "Ham konu başlığıyla başlama. Önce okurun sorusunu, kapsamı, kullanılacak ana kaynak türlerini ve metnin sonunda verilecek cevabı tek sayfada yaz. Toplum, kuşak veya sınıf gibi büyük etiketlerin hangi veri ve coğrafyaya dayandığını yaz. Ardından iddia–kanıt eşleşmesini kur; kaynak bulamadığın güçlü cümleyi taslağın merkezine yerleştirme."
+    },
+    {
+      "type": "cards",
+      "heading": "Sosyoloji yazısını komşu metinlerden ayır",
+      "intro": "Biçim benzer görünse bile kanıt, kapsam ve okur vaadi farklı olabilir.",
+      "items": [
+        {
+          "title": "Sosyoloji ≠ bireysel psikoloji",
+          "text": "Kişisel özellikten çok toplumsal ilişki ve kurumları açıklama merkezine alır."
+        },
+        {
+          "title": "Sosyoloji ≠ anket özeti",
+          "text": "Yüzdeleri sıralamakla kalmaz; kategorilerin ve ilişkilerin ne anlama geldiğini sorgular."
+        },
+        {
+          "title": "Sosyoloji ≠ stereotip",
+          "text": "Grup ortalamasını bireylerin değişmez özelliği gibi sunmaz."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Ortak araştırma ve doğrulama sistemi",
+      "body": "Kaynak planı, iddia–kanıt eşleştirme, taslak düzeni ve yayın öncesi doğrulamanın bütün Bilgilendirici eserlerde ortak olan adımları **[Bilgilendirici Yazarlık Eğitimleri](/yazarlar-icin/bilgilendirici)** sayfasında tek çatı altında anlatılır. Bu sayfa ise **Sosyoloji** alanına özgü kaynak sorunlarına, yöntemlere, risklere, örnek projeye ve uygulama kararlarına odaklanır."
+    },
+    {
+      "type": "text",
+      "heading": "Sosyoloji yazısının zanaatı: doğru cümleyi doğru büyüklükte kurmak",
+      "body": "Bireysel davranıştan doğrudan toplumsal neden çıkarmadan önce kurum, kaynak dağılımı ve norm mekanizmasını göster. Bir kaynak yalnız olasılık gösteriyorsa cümleni kesin hükme büyütme; bir örnek yalnızca örnekse onu genelleme yapacak kanıt gibi kullanma. İyi bilgilendirici yazı, okuru etkileyen değil okurun tekrar kontrol edebileceği kadar açık metindir."
+    },
+    {
+      "type": "cards",
+      "heading": "Bireysel örnek ile yapısal iddiayı ayır",
+      "items": [
+        {
+          "title": "Mikro",
+          "text": "Birey ve küçük grup deneyimini göster."
+        },
+        {
+          "title": "Mezo",
+          "text": "Kurum, örgüt ve ağ düzeyini ayrı analiz et."
+        },
+        {
+          "title": "Makro",
+          "text": "Sınıf, devlet, ekonomi ve kültürel yapı iddialarını geniş veriyle destekle."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Toplumsal kategorilerin nasıl tanımlandığını açıkla",
+      "items": [
+        {
+          "title": "Operasyonel tanım",
+          "text": "Araştırmada kategori nasıl ölçülmüş veya sınıflanmış?"
+        },
+        {
+          "title": "Tarihsel değişim",
+          "text": "Kategori zaman ve toplum arasında aynı kalmayabilir."
+        },
+        {
+          "title": "Özdeşlik sınırı",
+          "text": "Araştırma etiketini insanların kendi kimliğiyle otomatik eşitleme."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Oran, ortalama ve dağılımı birbirine karıştırma",
+      "items": [
+        {
+          "title": "Payda",
+          "text": "Yüzdenin hangi toplam üzerinden hesaplandığını belirt."
+        },
+        {
+          "title": "Dağılım",
+          "text": "Ortalamanın içindeki büyük farklılıkları görünmez kılma."
+        },
+        {
+          "title": "Karşılaştırılabilirlik",
+          "text": "Farklı veri setlerinin tanım ve örneklem farklarını açıkla."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Saha gözlemi ve anlatıda etik mesafe",
+      "items": [
+        {
+          "title": "Onam",
+          "text": "Özel ortam ve kişisel anlatıları yayımlarken onam sınırını düşün."
+        },
+        {
+          "title": "Anonimlik",
+          "text": "Küçük topluluklarda isim silmenin tek başına anonimlik sağlamayabileceğini hesaba kat."
+        },
+        {
+          "title": "Temsil",
+          "text": "Bir kişiyi tüm grubun sözcüsü gibi sunma."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Toplumsal ilişkilerde tek nedenli açıklamadan kaçın",
+      "items": [
+        {
+          "title": "İlişkiyi göster",
+          "text": "Birlikte değişen unsurları önce tanımla."
+        },
+        {
+          "title": "Mekanizmayı ara",
+          "text": "İki değişkeni bağlayan kurum veya süreç ne?"
+        },
+        {
+          "title": "Rakip açıklama",
+          "text": "Üçüncü değişken ve ters nedensellik olasılığını tartış."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — Mahallede Uzaktan Çalışma",
+      "body": "**Soru:** Uzaktan çalışma bir mahallenin gündüz kullanımını nasıl değiştiriyor?\n\n**Veri:** Yaya sayımı, esnaf görüşmeleri, toplu taşıma kullanımı ve çalışan görüşmeleri.\n\n**Ölçekler:** Bireysel rutin → yerel işletme → ulaşım ve mekân kullanımı.\n\n**Sınır:** Tek mahalle bulgusu şehir geneline otomatik genellenmeyecek."
+    },
+    {
+      "type": "text",
+      "heading": "Örnek sosyoloji paragrafı",
+      "body": "Öğle saatinde kafelerdeki yoğunluk artışı tek başına ‘mahalle zenginleşti’ sonucunu desteklemez. Görüşmeler, uzaktan çalışanların hafta içi gündüz harcamasını artırdığını gösterirken, aynı dönemde kira artışı küçük işletmeler için farklı bir baskı yaratıyor. Aynı değişim, farklı gruplar için farklı sonuç üretebilir."
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "Sosyoloji alanında güçlü açıklamanın, kaynak disiplininin ve okurla güven ilişkisinin nasıl kurulduğunu incele.",
+      "items": [
+        {
+          "title": "C. Wright Mills",
+          "text": "Kişisel sorun ile toplumsal yapı arasındaki bağı kurma biçimini incele."
+        },
+        {
+          "title": "Erving Goffman",
+          "text": "Gündelik etkileşimde küçük davranışların toplumsal düzeni nasıl görünür kıldığına bak."
+        },
+        {
+          "title": "Pierre Bourdieu",
+          "text": "Sermaye, alan ve habitus gibi kavramlarla birey–yapı ilişkisini nasıl kurduğunu incele."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Sosyoloji yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "Bir röportajla toplumsal sonuç çıkarabilir miyim?",
+          "answer": "Tek görüşme değerli örnek olabilir; yaygınlık veya genelleme için yeterli değildir."
+        },
+        {
+          "question": "İstatistik kullanmak şart mı?",
+          "answer": "Hayır. Nitel sosyoloji güçlü olabilir; ancak kullandığın yöntem hangi iddiayı destekleyebileceğini belirler."
+        },
+        {
+          "question": "Toplumsal kategorileri nasıl tanımlamalıyım?",
+          "answer": "Veri setinin veya araştırmanın operasyonel tanımını açıkla ve kategoriyi değişmez öz gibi sunma."
+        },
+        {
+          "question": "Kendi gözlemimi kullanabilir miyim?",
+          "answer": "Evet; fakat gözlem konumunu, kapsamını ve seçilim sınırını belirt."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Sorunun ve kaynak planın hazırsa sosyoloji taslağına başlayabilirsin.",
+      "text": "Araştırma dosyanı kur, ilk doğrulanmış bölümünü yaz ve sosyoloji eserini İlkOku Yazar Alanı'nda geliştirmeye başla.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "related": [
+    "psikoloji",
+    "tarih",
+    "siyaset"
+  ]
+}

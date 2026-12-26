@@ -1,0 +1,130 @@
+.footer {
+  padding-top: 3.5rem;
+  color: var(--ilk-soft-muted);
+  background: var(--ilk-mist);
+  font-family: var(--ilk-font-display);
+}
+.grid,
+.bottom {
+  width: min(80rem, 100% - 3rem);
+  margin-inline: auto;
+}
+.grid {
+  display: grid;
+  grid-template-columns: 1.4fr repeat(4, 1fr) 1.15fr;
+  gap: 2rem 1.5rem;
+  padding-bottom: 2.6rem;
+}
+.brand img {
+  width: 96px;
+  height: auto;
+}
+.brand p {
+  max-width: 11rem;
+  margin-top: 0.9rem;
+  color: var(--ilk-soft-ink);
+  font-size: 1.15rem;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.018em;
+}
+.brand strong {
+  color: var(--ilk-accent);
+  font-weight: 600;
+}
+.column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.column h2 {
+  margin-bottom: 0.4rem;
+  color: var(--ilk-soft-ink);
+  font-size: 0.94rem;
+  font-weight: 600;
+}
+.column :is(a, button) {
+  cursor: pointer;
+  min-height: 2rem;
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.95rem;
+}
+.footer a:hover {
+  color: var(--ilk-accent);
+}
+.contact {
+  margin-top: 0.6rem;
+}
+.social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 0.4rem;
+}
+.social a {
+  width: 1.9rem;
+  min-height: 1.9rem;
+  justify-content: center;
+  border-radius: 50%;
+  color: var(--ilk-accent-deep);
+  background: var(--ilk-lilac);
+}
+.social svg {
+  width: 15px;
+  height: 15px;
+}
+.bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 1.5rem;
+  padding-block: 0.8rem 1.2rem;
+  border-top: 1px solid #ddd6f2;
+  font-size: 0.9rem;
+}
+.bottom nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.3rem;
+}
+.bottom a {
+  min-height: 2.75rem;
+  display: inline-flex;
+  align-items: center;
+}
+.footer a:focus-visible {
+  outline: 3px solid var(--ilk-accent);
+  outline-offset: 3px;
+}
+@media (max-width: 60rem) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .brand {
+    grid-column: 1 / -1;
+  }
+  .column :is(a, button) {
+  cursor: pointer;
+    min-height: 2.5rem;
+    font-size: 1rem;
+  }
+  .bottom {
+    padding-top: 1.2rem;
+  }
+  .social {
+    flex-wrap: nowrap;
+    gap: 3px;
+  }
+  .social a {
+    width: 2.25rem;
+    min-height: 2.25rem;
+  }
+}
+@media (max-width: 700px) {
+  .grid,
+  .bottom {
+    width: calc(100% - 32px);
+  }
+}

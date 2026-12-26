@@ -1,0 +1,136 @@
+/* Araba kâğıdın arkasında, gövde önünde durur; ikisi de ekrana sabittir, kâğıt aralarından geçer. */
+.side {
+  --unit: 0.6px;
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(3rem);
+  transition:
+    opacity 0.45s ease,
+    transform 0.7s var(--ilk-ease-out);
+}
+
+.side[data-shown="true"] {
+  opacity: 1;
+  transform: none;
+}
+
+.side[data-shown="true"] :is(.ground, .key, .lever) {
+  pointer-events: auto;
+}
+
+.back {
+  composes: side;
+  z-index: -1;
+}
+
+.front {
+  composes: side;
+  z-index: 5;
+}
+
+.part {
+  position: absolute;
+  top: calc(var(--line) - 197 * var(--unit));
+  left: calc(var(--middle) - 755 * var(--unit));
+  width: calc(1510 * var(--unit));
+  background-size: 100% 100%;
+}
+
+.carriage {
+  composes: part;
+  transform: translateX(var(--drift));
+  transition: transform var(--pace, 0ms) cubic-bezier(0.3, 0.9, 0.4, 1);
+}
+
+.body {
+  composes: part;
+}
+
+/* Tuşların arasına ya da gövdeye tıklamak arkadaki kâğıda geçmez. */
+.ground {
+  position: absolute;
+  inset: calc(270 * var(--unit)) calc(110 * var(--unit)) 0;
+}
+
+.lever {
+  position: absolute;
+  cursor: pointer;
+}
+
+.key {
+  position: absolute;
+  display: grid;
+  grid-auto-rows: max-content;
+  justify-items: center;
+  padding-top: calc(12 * var(--unit));
+  color: #f6ead2;
+  background-repeat: no-repeat;
+  font-size: calc(27 * var(--unit));
+  font-weight: 600;
+  line-height: 1;
+  text-shadow: 0 calc(-1 * var(--unit)) 0 rgba(20, 8, 30, 0.6);
+  touch-action: manipulation;
+  user-select: none;
+  cursor: pointer;
+}
+
+.key[data-double="true"] {
+  padding-top: calc(11 * var(--unit));
+  font-size: calc(20 * var(--unit));
+}
+
+.key small {
+  font-size: calc(16 * var(--unit));
+  line-height: 0.95;
+}
+
+.key svg {
+  width: calc(27 * var(--unit));
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Büyük harf açık ya da kilitli: tuş aşağıda ve aydınlık durur. */
+.key[data-held="true"] {
+  color: #ffe08a;
+  filter: brightness(1.25);
+  transform: translateY(calc(8 * var(--unit)));
+}
+
+.bell {
+  position: absolute;
+  top: calc(var(--line) - 2.6rem);
+  left: calc(var(--middle) + 380 * var(--unit));
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  color: #2c2300;
+  background: #ffd84d;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  white-space: nowrap;
+  opacity: 0;
+}
+
+.hammer {
+  position: absolute;
+  top: calc(400 * var(--unit));
+  left: calc(747 * var(--unit));
+  width: calc(16 * var(--unit));
+  height: calc(126 * var(--unit));
+  background-size: 100% 100%;
+  opacity: 0;
+  transform-origin: 50% 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .side,
+  .carriage {
+    transition: none;
+  }
+}

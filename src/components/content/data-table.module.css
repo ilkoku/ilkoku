@@ -1,0 +1,49 @@
+.tableFrame {
+  overflow-x: auto;
+  border-radius: 12px;
+  color: var(--ilk-soft-ink);
+  background: #fff;
+  font-family: var(--ilk-font-display);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.tableFrame:focus-visible {
+  outline: 3px solid var(--ilk-accent);
+  outline-offset: 3px;
+}
+
+.tableFrame table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.tableFrame[data-wide] table {
+  min-width: 52rem;
+}
+
+.tableFrame :is(th, td) {
+  min-width: 9rem;
+  padding: 1rem 1.25rem;
+  vertical-align: top;
+}
+
+.tableFrame thead th {
+  color: var(--ilk-accent-deep);
+  background: var(--ilk-lilac);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.tableFrame tbody th {
+  font-weight: 600;
+}
+
+.tableFrame tbody td {
+  color: var(--ilk-soft-muted);
+}
+
+.tableFrame tbody tr + tr {
+  border-top: 1px solid var(--ilk-lilac);
+}

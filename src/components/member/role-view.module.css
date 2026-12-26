@@ -1,0 +1,27 @@
+.banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  margin-bottom: 1.25rem;
+  padding: 0.85rem 1.2rem;
+  border-radius: 12px;
+  color: #3f3d47;
+  background: #f1eef8;
+  font-size: 0.95rem;
+}
+
+.banner button {
+  min-height: 2.6rem;
+  padding-inline: 1.2rem;
+  border-radius: 999px;
+  color: #fff;
+  background: #3e2a70;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.banner button:hover {
+  background: #2f1f58;
+}

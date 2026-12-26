@@ -1,0 +1,39 @@
+name: Zamanlanmış işler
+
+# Saatler UTC'dir; Türkiye üç saat ileridedir.
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+    - cron: "17,47 * * * *"
+    - cron: "5 5 * * *"
+    - cron: "20 5 * * 1"
+  workflow_dispatch:
+    inputs:
+      job:
+        description: Çalıştırılacak iş
+        required: true
+        type: choice
+        options: [content-schedule, book-index, writer-daily-summary, weekly-discovery-summary, email-operations]
+
+permissions: {}
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      JOB: >-
+        ${{ inputs.job
+        || (github.event.schedule == '5 5 * * *' && 'writer-daily-summary')
+        || (github.event.schedule == '20 5 * * 1' && 'weekly-discovery-summary')
+        || (github.event.schedule == '17,47 * * * *' && 'book-index')
+        || 'content-schedule' }}
+      SECRET: ${{ secrets.WRITER_DAILY_SUMMARY_SECRET }}
+    steps:
+      - name: İşi çağır
+        run: |
+          curl --fail-with-body --silent --show-error --max-time 300 \
+            --request POST \
+            --header "Authorization: Bearer $SECRET" \
+            --header "X-IlkOku-Scheduler: github" \
+            "https://ilkoku.com/api/internal/$JOB"

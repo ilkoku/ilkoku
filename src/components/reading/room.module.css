@@ -1,0 +1,139 @@
+/* Okuma odasının üç teması. Yorumlar, formlar ve editörün inceleme paneli de renklerini buradan alır. */
+.room {
+  composes: day from "../account/day.module.css";
+  --ink: #2f2d36;
+  --ink-muted: rgba(47, 45, 54, 0.7);
+  --ink-faint: rgba(47, 45, 54, 0.32);
+  --paper-shade: rgba(47, 45, 54, 0.05);
+  --paper-shadow: 0 18px 50px rgba(47, 45, 54, 0.07);
+  /* Türün rengi yalnız bölüm adının altında ve ilerleme çizgisinde görünür. */
+  --trace: var(--genre);
+  /* Çerez penceresi için bırakılan boşluk da bu alanın renginde olsun */
+  margin-bottom: calc(-1 * var(--consent-space, 0px));
+  padding-bottom: var(--consent-space, 0px);
+}
+
+.room[data-theme="sepia"] {
+  --gold: #6b5230;
+  --gold-bright: #553f22;
+  --gold-soft: #e9dfc8;
+  --on-gold: #fdf8ec;
+  --button: #5a4427;
+  --button-hover: #6b5230;
+  --outline-surface: #e7dcc3;
+  --outline-hover: #ddd0b3;
+  --text: #4a3a26;
+  --heading: #4a3a26;
+  --muted: #6d5c43;
+  --night: #f1e8d4;
+  --surface: #ebe0c9;
+  --card: #f8f1e0;
+  --line: #ddd0b5;
+  --line-strong: #c9b996;
+  --edge: #ddd0b5;
+  --edge-soft: #ddd0b5;
+  --edge-strong: #c9b996;
+  --empty-line: #c9b996;
+  --field: #f8f1e0;
+  --field-line: #94815f;
+  --field-line-strong: #6b5230;
+  --accent: #6d5c43;
+  --accent-soft: rgba(107, 82, 48, 0.25);
+  --focus: rgba(107, 82, 48, 0.5);
+  --hover: #e9dfc8;
+  --badge-surface: #ebe0c9;
+  --progress-track: #ddd0b5;
+  --notice-surface: #ebe0c9;
+  --floating: rgba(248, 241, 224, 0.95);
+  --lift: 0 24px 54px rgba(74, 58, 38, 0.2);
+  --success: #2f5f39;
+  --success-line: #a9bd94;
+  --success-surface: #e4e6c9;
+  --ink: #4a3a26;
+  --ink-muted: rgba(74, 58, 38, 0.82);
+  --ink-faint: rgba(74, 58, 38, 0.38);
+  --paper-shade: rgba(74, 58, 38, 0.06);
+  --paper-shadow: 0 18px 50px rgba(74, 58, 38, 0.1);
+}
+
+.room[data-theme="dark"] {
+  --gold: #cbc0e8;
+  --gold-bright: #ded6f3;
+  --gold-soft: #2c2933;
+  --on-gold: #241c3a;
+  --button: #cbc0e8;
+  --button-hover: #ded6f3;
+  --outline-surface: #2a2723;
+  --outline-hover: #37332d;
+  --text: #d9d1c3;
+  --heading: #d9d1c3;
+  --muted: #a8a092;
+  --night: #161513;
+  --surface: #211f1b;
+  --card: #1d1b18;
+  --line: #302d28;
+  --line-strong: #4a463e;
+  --edge: #302d28;
+  --edge-soft: #302d28;
+  --edge-strong: #4a463e;
+  --empty-line: #4a463e;
+  --field: #211f1b;
+  --field-line: #7b7467;
+  --field-line-strong: #cbc0e8;
+  --accent: #b9b0cd;
+  --accent-soft: rgba(203, 192, 232, 0.25);
+  --focus: rgba(203, 192, 232, 0.5);
+  --danger: #f0a49c;
+  --error: #f0a49c;
+  --success: #9fd0ae;
+  --success-line: #3f6149;
+  --success-surface: #1e2a21;
+  --important: #e3bb77;
+  --hover: #26241f;
+  --badge-surface: #2a2723;
+  --progress-track: #302d28;
+  --notice-surface: #211f1b;
+  --floating: rgba(29, 27, 24, 0.95);
+  --lift: 0 24px 54px rgba(0, 0, 0, 0.55);
+  --veil: rgba(0, 0, 0, 0.66);
+  --ink: #d9d1c3;
+  --ink-muted: rgba(217, 209, 195, 0.7);
+  --ink-faint: rgba(217, 209, 195, 0.38);
+  --paper-shade: rgba(0, 0, 0, 0.16);
+  --paper-shadow: none;
+  --watermark: rgba(203, 192, 232, 0.05);
+  --mark-highlight: rgba(255, 224, 92, 0.24);
+  --mark-underline: #d9ab5c;
+  --mark-note: #b3a2ec;
+  --mark-pin: #a48ff0;
+  --mark-position: #d9ab5c;
+  --trace: color-mix(in srgb, var(--genre) 62%, #fff);
+  color-scheme: dark;
+}
+
+/* Sayfa parmakla esnetilince kenarda görünen zemin de aynı tonda olsun */
+html:has(.room) body {
+  background: #fff;
+}
+
+html:has(.room[data-theme="sepia"]) body {
+  background: #f1e8d4;
+}
+
+html:has(.room[data-theme="dark"]) body {
+  background: #161513;
+}
+
+.skip {
+  position: absolute;
+  left: -100vw;
+  z-index: 90;
+  padding: 0.75rem 1rem;
+  color: var(--on-gold);
+  background: var(--button);
+}
+
+.skip:focus {
+  left: 1rem;
+  top: 1rem;
+}

@@ -1,0 +1,188 @@
+/* Bekleyen işler */
+.queue {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 24rem), 1fr));
+  gap: 0 4rem;
+}
+
+.queue a {
+  height: 100%;
+  display: grid;
+  grid-template-columns: 2.6rem minmax(0, 1fr);
+  align-content: center;
+  gap: 0.1rem 0.9rem;
+  padding-block: 1rem;
+  border-top: 1px solid var(--line);
+}
+
+.queue a:hover strong {
+  color: var(--link);
+}
+
+.queue b {
+  grid-row: span 2;
+  align-self: center;
+  color: var(--accent);
+  font-size: 1.6rem;
+  font-weight: 650;
+  line-height: 1;
+}
+
+.queue strong {
+  font-size: 1.05rem;
+  font-weight: 650;
+}
+
+.queue span {
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+/* Bugünün sayıları */
+.today {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 2.25rem;
+}
+
+.today a {
+  display: flex;
+  align-items: baseline;
+  gap: 0.45rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.today a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.today strong {
+  color: var(--text);
+  font-size: 1.1rem;
+  font-weight: 650;
+  line-height: 1.1;
+}
+
+.today [data-empty="true"] strong {
+  color: var(--muted);
+}
+
+/* Son yedi gün */
+.trends {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 10.5rem), 1fr));
+  gap: 1.5rem;
+}
+
+.trends > li > p {
+  margin-top: 0.15rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.bars {
+  height: 8.5rem;
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  align-items: end;
+  gap: 2px;
+  margin-top: 0.6rem;
+}
+
+.bars li {
+  display: grid;
+  justify-items: center;
+  gap: 0.2rem;
+  font-size: 0.8125rem;
+}
+
+.bars span {
+  font-weight: 700;
+}
+
+.bars span[data-empty="true"] {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.bars small {
+  order: 1;
+  color: var(--muted);
+  font-size: 0.75rem;
+  letter-spacing: -0.02em;
+}
+
+/* Sıfırda da ince bir çizgi görünür. */
+.bars li::after {
+  content: "";
+  width: 100%;
+  max-width: 1.6rem;
+  height: calc(2px + var(--share) * 5.5rem);
+  border-radius: 4px 4px 0 0;
+  background: var(--chart);
+}
+
+.shares {
+  display: grid;
+  gap: 0.8rem;
+  font-size: 0.95rem;
+}
+
+.shares > div {
+  display: grid;
+  grid-template-columns: 7rem minmax(0, 1fr) 3rem;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.shares meter {
+  width: 100%;
+  height: 0.55rem;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--quiet);
+  appearance: none;
+}
+
+.shares meter::-webkit-meter-bar {
+  height: 0.55rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--quiet);
+}
+
+.shares meter::-webkit-meter-optimum-value {
+  border-radius: 999px;
+  background: var(--chart);
+}
+
+.shares meter::-moz-meter-bar {
+  border-radius: 999px;
+  background: var(--chart);
+}
+
+.shares dd:last-child {
+  font-weight: 700;
+  text-align: right;
+}
+
+.activity li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.15rem 0.75rem;
+  padding-block: 0.75rem;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.95rem;
+}
+
+.activity :is(time, small) {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.activity small {
+  grid-column: 1 / -1;
+}

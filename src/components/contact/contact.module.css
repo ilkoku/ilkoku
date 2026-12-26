@@ -1,0 +1,271 @@
+/* İletişim */
+.page {
+  composes: page from "../ui/site.module.css";
+}
+
+.icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  flex: none;
+  border-radius: 50%;
+  color: var(--ilk-accent);
+  background: #fff;
+}
+
+.icon svg {
+  width: 46%;
+}
+
+/* 1. Açılış */
+.hero {
+  composes: shell from "../ui/site.module.css";
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  align-items: center;
+  gap: clamp(2.5rem, 6vw, 6rem);
+  padding-block: clamp(3.5rem, 7vw, 6.5rem);
+}
+
+.title {
+  composes: display from "../ui/site.module.css";
+  margin-top: 0.6rem;
+}
+
+.title span {
+  display: block;
+  color: var(--ilk-accent);
+}
+
+.summary {
+  composes: lead from "../ui/site.module.css";
+  max-width: 38rem;
+  margin-top: 1.4rem;
+}
+
+.topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 1.6rem;
+}
+
+.topics li {
+  padding: 0.4rem 1.1rem;
+  border-radius: 999px;
+  color: var(--ilk-accent-deep);
+  background: var(--ilk-lilac);
+  font-weight: 600;
+}
+
+/* 2. Hızlı yönlendirme */
+.shortcuts {
+  padding: clamp(1.3rem, 2.6vw, 2rem);
+  border-radius: 12px;
+  background: var(--ilk-mist);
+}
+
+.shortcuts header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.4rem;
+}
+
+.shortcuts header p {
+  color: var(--ilk-accent-deep);
+  font-weight: 600;
+}
+
+.shortcuts h2 {
+  font-size: clamp(1.5rem, 2.2vw, 1.95rem);
+  font-weight: 650;
+  line-height: 1.16;
+  letter-spacing: -0.024em;
+}
+
+.shortcuts ul {
+  display: grid;
+  gap: 8px;
+}
+
+.shortcuts a {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.1rem 1.2rem;
+  border-radius: 12px;
+  background: #fff;
+  transition: background-color 180ms ease;
+}
+
+.shortcuts a:hover {
+  background: var(--ilk-lilac);
+}
+
+.shortcuts a .icon {
+  background: var(--ilk-mist);
+}
+
+.shortcuts a > span:not(.icon) {
+  flex: 1;
+  min-width: 0;
+  color: var(--ilk-soft-muted);
+}
+
+.shortcuts a strong {
+  display: block;
+  color: var(--ilk-soft-ink);
+  font-size: 1.15rem;
+  font-weight: 650;
+}
+
+.shortcuts b {
+  color: var(--ilk-accent);
+}
+
+/* 3. Mesaj bölümü */
+.message {
+  composes: shell from "../ui/site.module.css";
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(2.5rem, 6vw, 6rem);
+  padding-block: clamp(2rem, 4vw, 3.5rem) clamp(5rem, 9vw, 8rem);
+}
+
+.messageCopy {
+  position: sticky;
+  top: calc(var(--ilk-header-height) + 52px);
+}
+
+.messageText {
+  margin-top: 1.2rem;
+  color: var(--ilk-soft-muted);
+  font-size: 1.15rem;
+}
+
+.privacy {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.8rem;
+  padding: 1.4rem;
+  border-radius: 12px;
+  color: var(--ilk-soft-muted);
+  background: var(--ilk-blush);
+}
+
+.privacy strong {
+  display: block;
+  margin-bottom: 0.2rem;
+  color: var(--ilk-soft-ink);
+  font-size: 1.15rem;
+  font-weight: 650;
+}
+
+/* 4. Form */
+.formCard {
+  padding: clamp(1.3rem, 3vw, 2.4rem);
+  border-radius: 12px;
+  background: var(--ilk-mist);
+}
+
+.formCard header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.4rem 1.5rem;
+  margin-bottom: 1.6rem;
+}
+
+.formCard h2 {
+  font-size: clamp(1.5rem, 2.2vw, 1.95rem);
+  font-weight: 650;
+  line-height: 1.16;
+  letter-spacing: -0.024em;
+}
+
+.formCard header p,
+.formFooter p {
+  color: var(--ilk-soft-muted);
+  font-size: 1rem;
+}
+
+.notice {
+  margin-top: 1.2rem;
+  padding: 1rem 1.2rem;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.notice[data-tone="success"] {
+  color: #1f6b43;
+  background: #e4f4ea;
+}
+
+.notice[data-tone="error"] {
+  color: #9c2f2c;
+  background: #fbe7e5;
+}
+
+.form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.2rem 12px;
+}
+
+.form b {
+  color: var(--ilk-accent-deep);
+}
+
+.form textarea {
+  min-height: 12rem;
+  resize: vertical;
+}
+
+.wide,
+.formFooter {
+  grid-column: 1 / -1;
+}
+
+.formFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.4rem;
+}
+
+.formFooter button {
+  flex: none;
+  cursor: pointer;
+}
+
+@media (max-width: 62rem) {
+  .hero,
+  .message {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .messageCopy {
+    position: static;
+  }
+}
+
+@media (max-width: 48rem) {
+  .form {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .formFooter {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shortcuts a {
+    transition: none;
+  }
+}

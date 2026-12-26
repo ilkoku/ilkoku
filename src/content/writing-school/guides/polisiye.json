@@ -1,0 +1,340 @@
+{
+  "seoTitle": "Polisiye Nasıl Yazılır? | İlkOku",
+  "seoDescription": "Suçtan ipucuna, şüpheli ağından adil çözüme kadar okurla sözleşmesini koruyan polisiye yazarlık rehberi.",
+  "summary": "Suçu saklama; gerçeği parçalar hâlinde dağıt. Okur çözümü son anda öğrenebilir ama çözüm için gereken kanıtlar önceden sahnede olmalı.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Polisiyenin ana sözleşmesi: çözüm şaşırtıcı ama geriye dönüp bakınca kaçınılmaz olmalı",
+      "body": "Polisiye yalnız “katil kim?” sorusu değildir. Okurla bir **kanıt adaleti** anlaşması yaparsın. İpucu, tanık, zaman, mekân ve motivasyon birbirini desteklemeli; finalde dedektif yeni bir bilgi icat etmemelidir."
+    },
+    {
+      "type": "cards",
+      "heading": "Polisiye fikri nereden gelir?",
+      "intro": "İlhamı beklemek yerine türün kendi motorunu kullan. Aşağıdaki başlangıç yollarından biri tek cümlelik çekirdeğe dönüşebilir.",
+      "items": [
+        {
+          "title": "Gözlem / sorun",
+          "text": "Önce çözümü bilinen bir suç veya sır kur; sonra okurun hangi izlerle geriye doğru ilerleyeceğini tasarla."
+        },
+        {
+          "title": "Kural / karşıtlık",
+          "text": "Sıradan bir davranıştaki küçük çelişkiyi ipucuna dönüştür: saat, rota, alışkanlık veya tanıklık neden tutmuyor?"
+        },
+        {
+          "title": "Karakter / sonuç",
+          "text": "Suçtan önce ilişki ağı kur; kimin neyi kaybetmekten korktuğu şüpheli listesini doğal biçimde üretir."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Önce suçu değil, gerçeğin saklanma biçimini tasarla",
+      "body": "**Gerçek olay:** Galeri sahibi 21.40'ta arşiv odasında öldürüldü.\n\n**Yanlış görünüm:** Güvenlik kaydı ölümün 22.05'te olduğunu düşündürüyor.\n\n**Ana mekanizma:** Duvar saatinin sesi kayda sonradan eklenmiş.\n\n**Gizlenen ilişki:** Kurban, sahte eser satışını ortaya çıkarmak üzereydi.\n\nPolisiyede önce gerçek olay çizgisini kusursuz kur; sonra karakterlerin bu gerçeği hangi nedenle çarpıttığını yaz."
+    },
+    {
+      "type": "cards",
+      "heading": "Polisiye hangi komşu türlerden ayrılır?",
+      "intro": "Türü doğru konumlandırmak, fikrin hangi anlatı sözünü vermesi gerektiğini netleştirir.",
+      "items": [
+        {
+          "title": "Polisiye ≠ yalnız suç",
+          "text": "Suç başlangıçtır; türün motoru bilgi dağıtımı, ipucu, şüpheli ve adil çözüm ilişkisidir."
+        },
+        {
+          "title": "Polisiye ≠ gerilim",
+          "text": "Gerilim baskıyı merkezleyebilir; polisiye okurun ve araştırmacının gerçeğe ulaşabileceği iz zincirini de kurmak zorundadır."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Polisiye eserini fikirden bitmiş taslağa götür",
+      "intro": "Bu rota türün kendi tekniğini, ilk taslak disiplinini ve final hazırlığını aynı üretim zincirinde tutar.",
+      "items": [
+        {
+          "title": "1 · Çekirdeği kur",
+          "text": "Suç + araştırmacı hedefi + ana çelişki + çözüm anahtarını tek cümlede yaz."
+        },
+        {
+          "title": "2 · Plan dosyasını aç",
+          "text": "Gerçek çözüm, sahte ihtimaller, ipuçları, kırmızı ringalar ve şüphelilerin bilgi sınırını ayrı tabloda kur."
+        },
+        {
+          "title": "3 · Sahne motorunu belirle",
+          "text": "Her sorgu veya keşif sahnesi en az bir yeni bilgi versin ama aynı anda yeni bir soru da doğursun."
+        },
+        {
+          "title": "4 · İlk taslağı tamamla",
+          "text": "İlk taslakta ipuçlarını sonradan serpiştirmeye güvenme; çözümün temel kanıtlarını baştan yerleştir."
+        },
+        {
+          "title": "5 · Türe göre revize et",
+          "text": "Revizyonda çözümün geriye dönük adilliğini test et: okur gerekli kanıtları görmüş mü, yoksa finalde yeni bilgi mi uydurulmuş?"
+        },
+        {
+          "title": "6 · Bitmiş eser ölçütünü karşıla",
+          "text": "Final, yalnız suçluyu söylemek değil, delil zincirinin neden başka bir açıklamayı dışladığını da göstermeli."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Polisiyeyi kanıt dağılımıyla 6 aşamada kur",
+      "intro": "Her aşamada okurun bildiğiyle araştırmacının bildiği arasındaki fark değişsin.",
+      "items": [
+        {
+          "title": "1 · Suç ve ilk görünüm",
+          "text": "Olay yeri güçlü ama eksik bir hikâye anlatır."
+        },
+        {
+          "title": "2 · Şüpheli çemberi",
+          "text": "En az birkaç kişinin mantıklı motivasyonu ve erişim imkânı vardır."
+        },
+        {
+          "title": "3 · İlk teori",
+          "text": "Kanıtların bir bölümü erken ve ikna edici bir açıklama üretir."
+        },
+        {
+          "title": "4 · Çelişki",
+          "text": "Küçük bir zaman, nesne veya ifade detayı ilk teoriyi bozar."
+        },
+        {
+          "title": "5 · Yeniden kurma",
+          "text": "Eski ipuçları yeni bağlamda birleşir; kırmızı ringalar açıklanır."
+        },
+        {
+          "title": "6 · Kanıtlı çözüm",
+          "text": "Suçlu, yöntem ve motivasyon aynı kanıt zincirinde kapanır."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Polisiye anatomisi: suç, fırsat, motivasyon ve kanıt birbirine kilitlenir",
+      "body": "- **Gerçek olay çizgisi**\n- **Suç yöntemi**\n- **Motivasyon**\n- **Fırsat ve erişim**\n- **Adil ipuçları**\n- **Kırmızı ringalar**\n- **Şüpheli ağları**\n- **Çözümü doğrulayan bağımsız kanıt**\n\nBir parça yalnız finalde işe yarıyorsa değil, daha önce yanlış bir teoriye de hizmet edebiliyorsa daha değerlidir."
+    },
+    {
+      "type": "cards",
+      "heading": "Polisiye için dört kontrol tablosu kur",
+      "intro": "Yazar gerçeği baştan bilir; okur ise kontrollü sırayla öğrenir.",
+      "items": [
+        {
+          "title": "Dakika çizelgesi",
+          "text": "Suç günü herkesin nerede olduğunu beş-on dakikalık aralıklarla takip et."
+        },
+        {
+          "title": "İpucu defteri",
+          "text": "Her ipucunun ilk anlamını, gerçek anlamını ve hangi bölümde göründüğünü kaydet."
+        },
+        {
+          "title": "Şüpheli matrisi",
+          "text": "Motivasyon, fırsat, yalan ve saklanan sırları aynı tabloda karşılaştır."
+        },
+        {
+          "title": "Çözüm testi",
+          "text": "Final açıklamasından yeni bilgi çıkarıldığında çözüm hâlâ çalışıyor mu kontrol et."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Polisiye için yazım ve çalışma düzeni",
+      "intro": "Yazar hangi dosyaları, notları ve süreklilik kayıtlarını tutacağını bilmelidir.",
+      "items": [
+        {
+          "title": "Ana çalışma dosyası",
+          "text": "İpucu çizelgesi: ipucu nerede görünür, kim fark eder, hangi yanlış yoruma izin verir?"
+        },
+        {
+          "title": "Süreklilik / sistem kaydı",
+          "text": "Şüpheli matrisi: fırsat, motivasyon, sır, alibi ve bilgi düzeyini karşılaştır."
+        },
+        {
+          "title": "Kontrol dosyası",
+          "text": "Zaman çizelgesi: suç öncesi, suç anı ve araştırma sürecindeki hareketleri saat bazında eşleştir."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Araştırmacıya yalnız zeka değil yöntem ver",
+      "body": "Leyla Demir'in güçlü yanı “her şeyi anlaması” değil, **tanıkların söylediklerini zaman çizelgesiyle karşılaştırmasıdır**. Kendi kör noktası ise maddi motivasyonu fazla önemseyip duygusal sadakati küçümsemesidir. Böylece çözüm hem yöntem hem karakter gelişimi üzerinden ilerler."
+    },
+    {
+      "type": "text",
+      "heading": "Suç, soruşturma ve çözüm arasındaki mantık zincirini baştan kur",
+      "body": "Önce olayın gerçekte nasıl gerçekleştiğini yazar olarak bil. **Kim, neden, nasıl, ne zaman, hangi fırsatla ve neyi saklamak için** hareket etti? Sonra okurun bu gerçeğe hangi sırayla yaklaşacağını planla. Çözüm sonradan eklenen sürpriz değil, önceden bırakılmış parçaların doğru birleşimi olmalı."
+    },
+    {
+      "type": "text",
+      "heading": "İpucunu saklama; anlamını geciktir",
+      "body": "İyi polisiye okuru kandırmak için kanıtı yok etmez. Kritik bilgi metinde bulunabilir ama ilk anda önemsiz, yanlış bağlama oturmuş veya birden çok yoruma açık olabilir. Revizyonda her ana çıkarımın metinde gerçek bir dayanağı bulunduğunu kontrol et."
+    },
+    {
+      "type": "text",
+      "heading": "Şüphelileri yalnız isim listesi değil ihtimal sistemi olarak yönet",
+      "body": "Her şüpheli için **motivasyon, fırsat, erişim, yalan, gerçek sır ve görünen davranış** satırları tut. Kırmızı ringa gerçek bir insan davranışından doğsun; yalnız okuru yanlış yola sokmak için anlamsız sahte kanıt üretme."
+    },
+    {
+      "type": "text",
+      "heading": "Çözümü bilgi dökümü değil nedensellik gösterisi hâline getir",
+      "body": "Finalde dedektif yalnız sonucu açıklamasın. Çelişen ayrıntıların neden artık tek açıklamaya bağlandığını göster. Suçlunun motivasyonu, yöntemi ve hatası aynı mantık içinde birleşsin; çözümden sonra karakter ve dünya üzerinde kalan sonuç da görünür olsun."
+    },
+    {
+      "type": "steps",
+      "heading": "Polisiye ilk taslağını nasıl yazmalısın?",
+      "intro": "İlk taslağın işi kusursuz cümle üretmek değil, türün dramatik motorunu baştan sona çalışır hâle getirmektir.",
+      "items": [
+        {
+          "title": "Yazarken öncelik",
+          "text": "İlk taslakta ipuçlarını sonradan serpiştirmeye güvenme; çözümün temel kanıtlarını baştan yerleştir."
+        },
+        {
+          "title": "Şimdilik yapma",
+          "text": "Finalde suçluyu kurtarmak için tesadüf, gizli ikiz, son anda çıkan belge veya okurun hiç görmediği kanıt kullanma."
+        },
+        {
+          "title": "Taslak ne zaman biter?",
+          "text": "Taslağı gerçek çözüm, yanlış çözüm ihtimali ve kanıtların yeniden anlam kazandığı final yüzleşmesine kadar tamamla."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Revizyonda polisiye adaletini test et",
+      "intro": "Okur kandırılmış değil, ustaca yönlendirilmiş hissetmeli.",
+      "items": [
+        {
+          "title": "Finalde yeni bilgi",
+          "text": "Çözümü mümkün kılan bilgi yalnız son bölümde mi ortaya çıkıyor?"
+        },
+        {
+          "title": "İmkânsız fırsat",
+          "text": "Suçlunun fiziksel olarak suçu işlemesi gerçekten mümkün mü?"
+        },
+        {
+          "title": "Kırmızı ringa borcu",
+          "text": "Yanıltıcı ipuçlarının masum ama mantıklı açıklaması var mı?"
+        },
+        {
+          "title": "Motivasyon ağırlığı",
+          "text": "Suç yöntemi güçlü ama motivasyon yüzeysel mi kaldı?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — Kırık Saat",
+      "body": "**Olay:** Galeri sahibi Rauf Erten arşiv odasında ölü bulunur.\n\n**Araştırmacı:** Başkomiser Leyla Demir.\n\n**Görünen kanıt:** Kamera kaydında 22.05'te duvar saatinin on kez çaldığı duyulur.\n\n**Çatlak:** O saatin mekanizması iki haftadır bozuktur.\n\n**Şüpheliler:** Galeri ortağı, konservatör, sanatçının kızı ve sigorta danışmanı.\n\n**Gerçek mekanizma:** Ses kaydı, ölüm saatini değiştirmek için daha eski bir videodan bindirilmiştir.\n\n**Final kanıtı:** Ses dosyasındaki deniz vapuru düdüğü, kaydın başka bir güne ait olduğunu doğrular."
+    },
+    {
+      "type": "text",
+      "heading": "Örnek sahne: ipucunu vurgulama, doğal ortamına bırak",
+      "body": "Leyla kayıt videosunu ikinci kez oynattı. Saatin vuruşlarından sonra uzak bir düdük duyuldu. Kimse dönüp bakmadı. “Pencere açık mıydı?” diye sordu. Konservatör, “Arşivde pencere yok,” dedi. Leyla videoyu kapattı; henüz neden önemli olduğunu söylemedi.\n\nİpucu sahnede vardır, fakat finalin altı çizilmez."
+    },
+    {
+      "type": "steps",
+      "heading": "Polisiye taslağını yayıma / paylaşmaya hazırlamadan önce",
+      "intro": "Önce yapıyı ve türe özgü tutarlılığı kapat; en son biçim ve son okuma turuna geç.",
+      "items": [
+        {
+          "title": "Türe özgü son kontrol",
+          "text": "Revizyonda çözümün geriye dönük adilliğini test et: okur gerekli kanıtları görmüş mü, yoksa finalde yeni bilgi mi uydurulmuş?"
+        },
+        {
+          "title": "Biçim ve süreklilik",
+          "text": "İsim, saat, tarih, rota ve kanıt konumlarının sahneler arasında çelişmediğini kontrol et."
+        },
+        {
+          "title": "İlk okur testi",
+          "text": "Dikkatli bir okur finalden önce doğru ihtimali kurabilmeli; fakat çözüm yine de yeterince zor olmalı."
+        },
+        {
+          "title": "Tamamlama kararı",
+          "text": "Final, yalnız suçluyu söylemek değil, delil zincirinin neden başka bir açıklamayı dışladığını da göstermeli."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Şimdi sen yap — bu sayfadan çıkmadan 4 çıktı üret",
+      "intro": "Kırık Saat örneğini okumak yetmez. Aynı adımları kendi polisiye eserin için uygula.",
+      "items": [
+        {
+          "title": "1 · Tek cümlelik çekirdek",
+          "text": "Suç + araştırmacı hedefi + ana çelişki + çözüm anahtarını tek cümlede yaz."
+        },
+        {
+          "title": "2 · Plan çıktısı",
+          "text": "Gerçek ipuçlarını, kırmızı ringaları ve her birinin görüneceği sahneyi sırala."
+        },
+        {
+          "title": "3 · İlk sahne",
+          "text": "Aynı ayrıntının ilk bakışta masum, ikinci okumada anlamlı olduğu bir sorgu sahnesi yaz."
+        },
+        {
+          "title": "4 · Revizyon notu",
+          "text": "Finalde kullanılan her kanıtın daha önce görünür olup olmadığını işaretle."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "İpucu adaleti, şüpheli ağı ve çözüm ritmini farklı geleneklerde incele.",
+      "items": [
+        {
+          "title": "Agatha Christie",
+          "text": "Az sayıda şüpheli içinde motivasyon ve yanlış yönlendirmeyi ekonomik kullanma biçimini incele."
+        },
+        {
+          "title": "Arthur Conan Doyle",
+          "text": "Gözlem ayrıntısını çıkarıma dönüştürme ve araştırmacı yöntemini dramatize etme biçimine bak."
+        },
+        {
+          "title": "Dorothy L. Sayers",
+          "text": "Karakter psikolojisini yalnız bulmacaya hizmet eden araç olmaktan çıkarma yaklaşımını incele."
+        },
+        {
+          "title": "Ahmet Ümit",
+          "text": "Şehir, tarih ve toplumsal arka planı soruşturmanın atmosferi ve motivasyonuyla bağlama yöntemine bak."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Polisiye yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "Suçluyu ilk bölümde gösterebilir miyim?",
+          "answer": "Evet. Gizem kimlikten çok yöntem, motivasyon veya kanıtın nasıl ispatlanacağı üzerine kurulabilir."
+        },
+        {
+          "question": "Kırmızı ringa şart mı?",
+          "answer": "Şart değil; fakat doğal yanlış yorumlar polisiye ritmini zenginleştirir."
+        },
+        {
+          "question": "Okurdan bilgi saklamak hile midir?",
+          "answer": "Bakış açısının doğal olarak bilmediği şeyi saklamak normaldir. Araştırmacının bildiği kritik kanıtı keyfi biçimde gizlemek adalet duygusunu bozar."
+        },
+        {
+          "question": "Polisiyede kaç şüpheli olmalı?",
+          "answer": "Sabit sayı yok. Her şüphelinin işlevi ve birbirinden ayrılan motivasyonu olmalı."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Gerçek olay çizgin hazır. Şimdi okura parçaları adil sırayla ver.",
+      "text": "Suç, şüpheliler ve ilk üç ipucunu belirle; sonra Kırık Saat gibi kendi soruşturmanın açılış sahnesini yaz.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "related": [
+    "dedektif",
+    "gerilim",
+    "casusluk"
+  ]
+}

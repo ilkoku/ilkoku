@@ -1,0 +1,240 @@
+{
+  "seoTitle": "Yapay Zekâ Hakkında Nasıl Yazılır? | İlkOku",
+  "seoDescription": "Model sürümünden benchmark sınırına, halüsinasyon doğrulamadan mahremiyet ve etik risklere kadar yapay zekâ yazarlığı eğitimi.",
+  "summary": "AI ürünlerini büyülü kutu gibi anlatmadan; model, sürüm, test, doğrulama, veri mahremiyeti ve otomasyon riskini görünür tutan güncel içerik yaz.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Yapay Zekâ yazısı, bilgi yığmak değil güvenilir bir açıklama yolu kurmaktır",
+      "body": "Yapay zekâ hakkında yazmak model çıktısını gerçek kabul etmek veya her yeni özelliği devrim ilan etmek değildir. Model adı, sürüm, erişim planı ve test tarihini kaydeder; benchmark ile gerçek görevi ayırır; model çıktısını kritik olgular için bağımsız kaynaktan doğrular."
+    },
+    {
+      "type": "cards",
+      "heading": "Yapay Zekâ yazısı için güçlü konu nereden gelir?",
+      "intro": "Başlangıç noktası geniş alan değil, açıklanabilir ve kaynaklanabilir bir okur sorusudur.",
+      "items": [
+        {
+          "title": "Görev testi",
+          "text": "Modeli soyut zekâ yerine somut bir iş akışında ölç."
+        },
+        {
+          "title": "Sürüm farkı",
+          "text": "Aynı promptun farklı model veya sürümlerde nasıl değiştiğini karşılaştır."
+        },
+        {
+          "title": "Hata sınıfı",
+          "text": "Halüsinasyon, aşırı güven, yanlılık veya format hatasının hangi koşulda çıktığını incele."
+        },
+        {
+          "title": "İnsan–model iş bölümü",
+          "text": "Hangi adımda model hız kazandırıyor, hangi adımda insan doğrulaması şart oluyor?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Konuyu yapay zekâ yazısı çekirdeğine dönüştür",
+      "body": "Ham konu başlığıyla başlama. Önce okurun sorusunu, kapsamı, kullanılacak ana kaynak türlerini ve metnin sonunda verilecek cevabı tek sayfada yaz. Model, sürüm, tarih, dil, araç erişimi ve test görevi değiştiğinde sonucu yeniden sınırla. Ardından iddia–kanıt eşleşmesini kur; kaynak bulamadığın güçlü cümleyi taslağın merkezine yerleştirme."
+    },
+    {
+      "type": "cards",
+      "heading": "Yapay Zekâ yazısını komşu metinlerden ayır",
+      "intro": "Biçim benzer görünse bile kanıt, kapsam ve okur vaadi farklı olabilir.",
+      "items": [
+        {
+          "title": "AI yazısı ≠ ürün demosu",
+          "text": "Seçilmiş başarılı örneği genel performans kanıtı yapmaz."
+        },
+        {
+          "title": "AI yazısı ≠ model çıktısı",
+          "text": "Modelin kendi hakkında söylediği şeyi kaynak kabul etmez."
+        },
+        {
+          "title": "AI yazısı ≠ gelecek kehaneti",
+          "text": "Senaryo ile ölçülmüş güncel kapasiteyi ayırır."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Ortak araştırma ve doğrulama sistemi",
+      "body": "Kaynak planı, iddia–kanıt eşleştirme, taslak düzeni ve yayın öncesi doğrulamanın bütün Bilgilendirici eserlerde ortak olan adımları **[Bilgilendirici Yazarlık Eğitimleri](/yazarlar-icin/bilgilendirici)** sayfasında tek çatı altında anlatılır. Bu sayfa ise **Yapay Zekâ** alanına özgü kaynak sorunlarına, yöntemlere, risklere, örnek projeye ve uygulama kararlarına odaklanır."
+    },
+    {
+      "type": "text",
+      "heading": "Yapay Zekâ yazısının zanaatı: doğru cümleyi doğru büyüklükte kurmak",
+      "body": "‘Anlıyor’, ‘biliyor’, ‘düşünüyor’ gibi insanlaştırıcı kelimeleri teknik mekanizma kanıtı gibi kullanma; gözlenen davranışı tarif et. Bir kaynak yalnız olasılık gösteriyorsa cümleni kesin hükme büyütme; bir örnek yalnızca örnekse onu genelleme yapacak kanıt gibi kullanma. İyi bilgilendirici yazı, okuru etkileyen değil okurun tekrar kontrol edebileceği kadar açık metindir."
+    },
+    {
+      "type": "cards",
+      "heading": "Yapay zekâ içeriğinde model, sürüm ve tarih üçlüsünü yaz",
+      "items": [
+        {
+          "title": "Model",
+          "text": "Hangi model veya sistem hakkında konuştuğunu açıkça belirt."
+        },
+        {
+          "title": "Sürüm / erişim",
+          "text": "Aynı ürün adının farklı sürüm ve planlarda değişebileceğini hesaba kat."
+        },
+        {
+          "title": "Test tarihi",
+          "text": "Davranışın zamanla değişebileceği için gözlem tarihini kaydet."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Benchmark sonucunu gerçek kullanım başarısı gibi sunma",
+      "items": [
+        {
+          "title": "Veri seti",
+          "text": "Testin neyi ölçtüğünü ve neyi ölçmediğini açıkla."
+        },
+        {
+          "title": "Kontaminasyon",
+          "text": "Modelin değerlendirme verisini görmüş olma olasılığını hesaba kat."
+        },
+        {
+          "title": "Görev uyumu",
+          "text": "Laboratuvar metriği ile kullanıcının gerçek görevini eşitleme."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Model çıktısını kaynak yerine taslak kabul et",
+      "items": [
+        {
+          "title": "İddiaları ayır",
+          "text": "Doğrulanabilir olguları metinden çıkar."
+        },
+        {
+          "title": "Birincil kaynak",
+          "text": "Her kritik olguyu bağımsız ve güvenilir kaynaktan kontrol et."
+        },
+        {
+          "title": "Belirsizliği işaretle",
+          "text": "Doğrulayamadığın bilgiyi kesin cümleye dönüştürme."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Prompt ve veri kullanımında mahremiyet sınırı koy",
+      "items": [
+        {
+          "title": "Kişisel veri",
+          "text": "Gerekmedikçe tanımlayıcı kişisel bilgiyi modele yüklemeyi önermemelisin."
+        },
+        {
+          "title": "Kurumsal sır",
+          "text": "Gizli belge ve müşteri verisinde kurum politikasını ve sağlayıcı şartlarını kontrol et."
+        },
+        {
+          "title": "Saklama",
+          "text": "Verinin nasıl saklandığına dair güncel sağlayıcı politikasını kaynakla."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Yapay zekâ hatasını yalnız teknik hata olarak görme",
+      "items": [
+        {
+          "title": "Yanlılık",
+          "text": "Farklı gruplarda hata oranlarının değişebileceğini tartış."
+        },
+        {
+          "title": "Otomasyon etkisi",
+          "text": "İnsanların sistem çıktısına gereğinden fazla güvenebileceğini hesaba kat."
+        },
+        {
+          "title": "Sorumluluk",
+          "text": "Karar yetkisini belirsiz biçimde modele devretme."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "AI rehberini yaşayan belge gibi yönet",
+      "items": [
+        {
+          "title": "Kaynak kesim tarihi",
+          "text": "Dokümantasyon ve ürün davranışı için son kontrol tarihini yaz."
+        },
+        {
+          "title": "Tekrar test",
+          "text": "Önemli örnekleri sürüm değişiminde yeniden çalıştır."
+        },
+        {
+          "title": "Değişiklik notu",
+          "text": "Eski davranış geçersiz olduğunda revizyon kaydı tut."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — Aynı Soruda Üç Model",
+      "body": "**Görev:** Kaynaklı kısa araştırma özeti hazırlama.\n\n**Modeller:** Üç güncel model aynı talimat ve aynı kaynak setiyle test edilecek.\n\n**Ölçüt:** Kaynak doğruluğu, atıf eşleşmesi, eksik bilgi, süre ve maliyet.\n\n**Kural:** Model cevabı doğrulama kaynağı olmayacak; her kritik iddia orijinal kaynakla karşılaştırılacak."
+    },
+    {
+      "type": "text",
+      "heading": "Örnek AI değerlendirme paragrafı",
+      "body": "Model A daha uzun bir özet üretti, ancak verilen altı atıftan ikisi kaynakta bulunmayan iddialara bağlandı. Bu nedenle ‘daha ayrıntılı’ çıktıyı ‘daha doğru’ kabul etmek mümkün değil. Bu testte başarı, kelime sayısından çok kaynakla eşleşen doğrulanabilir iddia oranıyla ölçülmelidir."
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "Yapay Zekâ alanında güçlü açıklamanın, kaynak disiplininin ve okurla güven ilişkisinin nasıl kurulduğunu incele.",
+      "items": [
+        {
+          "title": "Melanie Mitchell",
+          "text": "Yapay zekâ kapasitesini abartmadan, mekanizma ve sınırlara odaklanan açıklama biçimini incele."
+        },
+        {
+          "title": "Fei-Fei Li",
+          "text": "AI araştırmasını veri, algı ve insan merkezli bağlamla anlatma yaklaşımına bak."
+        },
+        {
+          "title": "Arvind Narayanan",
+          "text": "AI iddialarını ölçüm, hype ve gerçek kullanım ayrımıyla sınama biçimini incele."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Yapay Zekâ yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "Modelin cevabını kaynak gösterebilir miyim?",
+          "answer": "Model çıktısını üretim kaydı olarak belirtebilirsin; olgusal iddianın doğrulama kaynağı olarak birincil veya güvenilir dış kaynak kullanmalısın."
+        },
+        {
+          "question": "Benchmark en iyi modeli gösterir mi?",
+          "answer": "Yalnız ölçtüğü görev ve koşul için sinyal verir; gerçek kullanım görevin farklı olabilir."
+        },
+        {
+          "question": "Promptlarımı paylaşmalı mıyım?",
+          "answer": "Tekrarlanabilir değerlendirme yapıyorsan prompt, ayar ve sürümü paylaşmak yararlıdır; gizli veri içermediğinden emin ol."
+        },
+        {
+          "question": "AI içeriği ne sıklıkla güncellenmeli?",
+          "answer": "Ürün ve model davranışı hızlı değiştiği için önemli rehberleri sürüm değişimlerinde yeniden test etmek gerekir."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Sorunun ve kaynak planın hazırsa yapay zekâ taslağına başlayabilirsin.",
+      "text": "Araştırma dosyanı kur, ilk doğrulanmış bölümünü yaz ve yapay zekâ eserini İlkOku Yazar Alanı'nda geliştirmeye başla.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "related": [
+    "teknoloji",
+    "programlama",
+    "egitim"
+  ]
+}

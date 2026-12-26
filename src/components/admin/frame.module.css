@@ -1,0 +1,381 @@
+/* Yönetim ve içerik alanlarının ortak görünümü: düz beyaz zemin, ince gri çizgi, kısık mor. */
+.frame {
+  --accent: #3e2a70;
+  --accent-strong: #2f1f58;
+  --accent-soft: #f1eef8;
+  --link: #574a80;
+  --chart: #8d82ad;
+  --text: #3f3d47;
+  --muted: #605e69;
+  --surface: #fff;
+  --quiet: #f8f8f9;
+  --button: #efeff2;
+  --button-hover: #e5e5ea;
+  --line: #e8e8ec;
+  --field-line: #8f8d95;
+  /* Üye alanlarıyla ortak parçaların (bildirim listesi) çizgileri */
+  --card: var(--surface);
+  --gold: var(--accent);
+  --edge: var(--line);
+  --edge-soft: var(--line);
+  --edge-strong: #d3d3d9;
+  --line-strong: #d3d3d9;
+  --good: #1f6b45;
+  --good-soft: #e9f6ee;
+  --wait: #8a5a12;
+  --wait-soft: #fbf3e2;
+  --bad: #9c2f2c;
+  --bad-soft: #fbeeec;
+  /* Eser Pasaportu bu alanda alanın renklerini alır. */
+  --ilk-accent: var(--accent);
+  --ilk-accent-deep: var(--link);
+  --ilk-lilac: var(--button);
+  --ilk-mist: var(--quiet);
+  --ilk-blush: var(--quiet);
+  min-height: 100vh;
+  /* Çerez penceresi için bırakılan boşluk da bu alanın renginde olsun */
+  margin-bottom: calc(-1 * var(--consent-space, 0px));
+  padding-bottom: var(--consent-space, 0px);
+  color: var(--text);
+  color-scheme: light;
+  background: var(--surface);
+  font-family: var(--ilk-font-display);
+}
+
+.frame :is(a, button, summary, input, select, textarea):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.skip {
+  position: absolute;
+  left: -100vw;
+  z-index: 60;
+  padding: 0.75rem 1rem;
+  color: #fff;
+  background: var(--accent);
+}
+
+.skip:focus {
+  left: 1rem;
+  top: 1rem;
+}
+
+.sidebar {
+  position: fixed;
+  inset: 0 auto 0 0;
+  z-index: 40;
+  width: 16rem;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  flex: none;
+  gap: 0.75rem;
+  padding: 1rem 1.25rem;
+}
+
+.brand img {
+  width: 3.25rem;
+  height: auto;
+}
+
+.brand p {
+  font-size: 1.1rem;
+  font-weight: 650;
+  line-height: 1.25;
+}
+
+.areas {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  flex: none;
+  gap: 0.25rem;
+  margin: 0 1rem 0.75rem;
+  padding: 0.25rem;
+  border-radius: 0.75rem;
+  background: var(--quiet);
+}
+
+.areas a {
+  min-height: 2.25rem;
+  display: grid;
+  place-items: center;
+  border-radius: 0.55rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.areas a[aria-current] {
+  color: var(--text);
+  background: var(--surface);
+  box-shadow: 0 1px 3px rgb(47 45 54 / 0.14);
+}
+
+.menu {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden auto;
+  padding: 0 1rem 1.25rem;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+}
+
+.menu section + section {
+  margin-top: 1.1rem;
+}
+
+.menu h2 {
+  padding: 0.35rem 0.75rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.menu a {
+  min-height: 2.35rem;
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding-inline: 0.75rem;
+  border-radius: 0.6rem;
+  font-size: 0.95rem;
+}
+
+.menu a:hover {
+  background: var(--quiet);
+}
+
+.menu a[aria-current] {
+  color: var(--accent);
+  background: var(--button);
+  font-weight: 600;
+}
+
+.menu svg {
+  width: 1.05rem;
+  flex: none;
+}
+
+.menu b {
+  margin-left: auto;
+  padding: 0.1rem 0.5rem;
+  border-radius: 999px;
+  color: #fff;
+  background: var(--link);
+  font-size: 0.75rem;
+}
+
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 35;
+  background: rgb(47 45 54 / 0.45);
+}
+
+.column {
+  min-width: 0;
+  margin-left: 16rem;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 25;
+  min-height: 4rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.5rem 2rem;
+  border-bottom: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.toggle {
+  width: 2.75rem;
+  height: 2.75rem;
+  display: none;
+  place-items: center;
+  flex: none;
+  border: 1px solid var(--field-line);
+  border-radius: 0.7rem;
+  background: var(--surface);
+  cursor: pointer;
+}
+
+.search {
+  flex: 1 1 18rem;
+  max-width: 28rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding-left: 0.85rem;
+  border: 1px solid var(--field-line);
+  border-radius: 999px;
+  color: var(--muted);
+}
+
+.search input {
+  width: 100%;
+  min-height: 2.6rem;
+  padding-right: 0.85rem;
+  border-radius: 999px;
+  color: var(--text);
+  background: none;
+  font-size: 0.95rem;
+}
+
+.account {
+  display: flex;
+  align-items: center;
+  flex: none;
+  gap: 0.6rem;
+  margin-left: auto;
+}
+
+.account p {
+  display: grid;
+  font-size: 0.95rem;
+  line-height: 1.35;
+  text-align: right;
+}
+
+.account small {
+  color: var(--muted);
+  font-size: 0.8125rem;
+}
+
+.account :is(a, button) {
+  min-height: 2.4rem;
+  display: inline-flex;
+  align-items: center;
+  padding-inline: 1rem;
+  border-radius: 999px;
+  color: var(--accent);
+  background: var(--button);
+  font-size: 0.9rem;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.account :is(a, button):hover {
+  background: var(--button-hover);
+}
+
+.main {
+  min-width: 0;
+  max-width: 88rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2.25rem;
+  padding: 2.75rem 2.75rem 4rem;
+}
+
+@media (max-width: 1100px) {
+  .account p {
+    display: none;
+  }
+}
+
+@media (max-width: 900px) {
+  .sidebar {
+    visibility: hidden;
+    transform: translateX(-100%);
+    transition:
+      transform 250ms ease,
+      visibility 250ms;
+  }
+
+  .sidebar[data-open="true"] {
+    visibility: visible;
+    transform: none;
+  }
+
+  .column {
+    margin-left: 0;
+  }
+
+  .toggle {
+    display: grid;
+  }
+
+  .header {
+    padding-inline: 1rem;
+  }
+
+  .main {
+    padding: 1.5rem 1.25rem 3rem;
+  }
+}
+
+@media (max-width: 680px) {
+  .search {
+    display: none;
+  }
+}
+
+/* Biten işlemin sonucu: işlem yapılan satır listeden çıksa da görünür. */
+.announcement {
+  position: fixed;
+  z-index: 90;
+  top: 5rem;
+  left: 50%;
+  width: max-content;
+  max-width: min(36rem, calc(100% - 2rem));
+  translate: -50% 0;
+}
+
+.announcement p {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.8rem 1rem 0.8rem 1.2rem;
+  border-radius: 0.9rem;
+  color: #fff;
+  background: var(--text);
+  box-shadow: 0 0.8rem 2.5rem rgb(47 45 54 / 0.3);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.announcement button {
+  flex: none;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 0.5rem;
+  color: inherit;
+  background: rgb(255 255 255 / 0.12);
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+/* Yazdırınca yalnız sayfanın içeriği kalır. */
+@media print {
+  .frame {
+    background: none;
+  }
+
+  .sidebar,
+  .header,
+  .announcement {
+    display: none;
+  }
+
+  .column {
+    margin: 0;
+  }
+
+  .main {
+    max-width: none;
+    padding: 0;
+  }
+}

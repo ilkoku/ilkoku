@@ -1,0 +1,9 @@
+.actions {
+  composes: actions from "../ui/site.module.css";
+  align-items: center;
+  justify-content: center;
+}
+
+.actions button {
+  cursor: pointer;
+}

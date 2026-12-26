@@ -1,0 +1,193 @@
+{
+  "seoTitle": "Okumaya Başlama Eğitimi | İlkOku Okurluk Okulu",
+  "seoDescription": "Eser seçimi, okuma amacı, odaklanma ve sürdürülebilir okuma alışkanlığı için adım adım İlkOku okur eğitimi.",
+  "lead": "Okuma alışkanlığı, yalnızca daha fazla sayfa çevirmek değil; doğru eseri doğru beklentiyle seçip dikkatini sürdürebileceğin bir düzen kurmaktır.",
+  "summary": "Ne okuyacağını seç, kendi okuma düzenini ve sürdürülebilir okuma alışkanlığını oluştur.",
+  "highlights": [
+    "Öğren",
+    "Örneği incele",
+    "Metni çöz",
+    "Kendin dene",
+    "İlkOku’da uygula"
+  ],
+  "intent": {
+    "eyebrow": "Okurluk Okulu · başlangıç",
+    "question": "Okumaya nasıl başlanır ve sürdürülebilir bir okuma düzeni nasıl kurulur?",
+    "answer": "Okuma hedefini soyut bir 'daha çok kitap' isteğinden çıkar; amaç, eser seçimi, zaman planı ve okuma sonrası kısa kayıtlarla tekrar edilebilir bir pratiğe dönüştür.",
+    "caseLabel": "Bu eğitimi diğerlerinden ayıran şey",
+    "caseText": "Bu sayfanın odağı hız veya yıllık kitap sayısı değildir. Okurun kendi ilgisine ve zamanına uygun başlangıç koşulunu bulması, neden bıraktığını fark etmesi ve devam edebileceği küçük bir düzen kurmasıdır.",
+    "outputsLabel": "Eğitim sonunda elinde olacaklar",
+    "outputs": [
+      "Kişisel okuma amacı",
+      "Eser seçme ölçütleri",
+      "Gerçekçi okuma zamanı planı",
+      "Okuma sonrası kısa düşünce kaydı"
+    ]
+  },
+  "sections": [
+    {
+      "tone": "white",
+      "eyebrow": "Bu eğitim sana ne kazandıracak?",
+      "title": "Okuma davranışını görünür ve geliştirilebilir hâle getir.",
+      "text": [
+        "Bu eğitim, rastgele kitap seçmekten bilinçli eser seçimine; ertelemekten uygulanabilir bir okuma planına geçmeni sağlar."
+      ],
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Doğru eser seçimi",
+              "text": "İlgi, amaç, zorluk seviyesi ve mevcut zamanına göre hangi eserin sana uygun olduğunu ayırt et."
+            },
+            {
+              "title": "Gerçekçi okuma planı",
+              "text": "Sayfa hedefi yerine sürdürülebilir zaman ve dikkat bloklarıyla kendine uygun bir ritim kur."
+            },
+            {
+              "title": "Yarım bırakma kararı",
+              "text": "Bir eseri neden bıraktığını anlayıp suçluluk yerine bilinçli seçim yapmayı öğren."
+            },
+            {
+              "title": "Okuma hafızası",
+              "text": "Bitirdiğin eserleri hatırlamak ve sonraki seçimlerini iyileştirmek için basit kayıt yöntemleri kullan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "night",
+      "eyebrow": "Öğrenme yolu",
+      "title": "Bilgiyi okumaktan bilinçli okuma pratiğine geç.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 3,
+          "numbering": "stage",
+          "items": [
+            {
+              "title": "Neden okuyorsun?",
+              "text": "Keyif, öğrenme, araştırma veya keşif amacını belirle."
+            },
+            {
+              "title": "Eseri tanı",
+              "text": "Tür, uzunluk, anlatım yoğunluğu ve beklentiyi okumadan önce değerlendir."
+            },
+            {
+              "title": "Zamanını seç",
+              "text": "Günün dikkatinin daha güçlü olduğu kısa ama tekrar edilebilir bir okuma alanı oluştur."
+            },
+            {
+              "title": "İlk temasını yap",
+              "text": "İlk bölümde ritim, dil ve merak düzeyini gözlemle."
+            },
+            {
+              "title": "Devam kararını ver",
+              "text": "Zorlanma ile uyumsuzluğu birbirinden ayır ve bilinçli devam et."
+            },
+            {
+              "title": "Okuma izini tut",
+              "text": "Bitirdiğin ya da bıraktığın eserden tek cümlelik bir öğrenme notu çıkar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "cream",
+      "eyebrow": "Temel analiz araçları",
+      "title": "Okurken hangi işaretlere bakacağını bil.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Amaç",
+              "text": "Aynı eser keyif için, araştırma için veya eleştirel inceleme için farklı biçimde okunabilir."
+            },
+            {
+              "title": "Beklenti",
+              "text": "Kapak, tür ve tanıtım metni beklenti kurar; okur bu beklentinin metinle uyuşup uyuşmadığını fark etmelidir."
+            },
+            {
+              "title": "Ritim",
+              "text": "Her kitabın ve her okurun temposu farklıdır. Hız değil, sürdürülebilir dikkat önceliklidir."
+            },
+            {
+              "title": "Seçim",
+              "text": "Bir eseri bırakmak başarısızlık değildir; neden bıraktığını bilmek sonraki seçimi güçlendirir."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pair": [
+        {
+          "tone": "violet",
+          "eyebrow": "Örneği incele",
+          "title": "İki eser arasında nasıl seçim yapılır?",
+          "text": [
+            "Bir okurun akşamları yalnızca yirmi dakikası olduğunu düşün. 700 sayfalık yoğun bir tarih incelemesi ile kısa bölümlü bir roman arasında seçim yaparken yalnız ilgi değil; mevcut zaman, amaç ve zihinsel enerji de karara katılır."
+          ]
+        },
+        {
+          "tone": "white",
+          "eyebrow": "Kendine sor",
+          "blocks": [
+            {
+              "type": "questions",
+              "items": [
+                "Bu eseri neden şimdi okumak istiyorum?",
+                "Bu hafta ne kadar kesintisiz zamanım var?",
+                "Metnin dili ve yapısı şu anki dikkatime uygun mu?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "eyebrow": "Kendin dene",
+      "title": "Kendi okuma başlangıç planını kur",
+      "text": [
+        "Bir sonraki eserin için on dakikada uygulanabilecek küçük bir başlangıç planı hazırla."
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "columns": 2,
+          "items": [
+            "Okuma amacını tek cümleyle yaz.",
+            "Eserden beklentini üç kelimeyle tanımla.",
+            "Haftada üç gerçekçi okuma zamanı seç.",
+            "İlk 30–50 sayfa sonunda devam kararını hangi ölçüte göre vereceğini belirle."
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "indigo",
+      "eyebrow": "İlkOku’da uygula",
+      "title": "Şimdi bir eser seç ve başla.",
+      "text": [
+        "Öğrendiğin seçim ölçütlerini İlkOku’daki gerçek eserlerde dene; türleri karşılaştır ve sana uygun ilk okumayı seç."
+      ],
+      "blocks": [
+        {
+          "type": "actions",
+          "items": [
+            {
+              "label": "Eserleri keşfet",
+              "href": "/eserler"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

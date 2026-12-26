@@ -1,0 +1,25 @@
+.list {
+  max-width: 52rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.list > article > div > a {
+  display: inline-block;
+  padding-block: 0.6rem;
+  color: var(--gold);
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+.list > article > div > a:hover {
+  text-decoration: underline;
+}
+
+.list blockquote {
+  margin-top: 0.6rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}

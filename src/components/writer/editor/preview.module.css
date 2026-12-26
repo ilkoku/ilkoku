@@ -1,0 +1,368 @@
+/* Eserin okurla buluşmadan önceki son hali: ortada okurun göreceği kitap, çevresinde sade yayın düğmeleri. */
+.preview {
+  composes: day from "../../account/day.module.css";
+  /* Kâğıt okuma ekranındakiyle aynı: room.module.css */
+  --paper: #fff;
+  --paper-left: #fff;
+  --ink: #2f2d36;
+  --ink-muted: rgba(47, 45, 54, 0.7);
+  --ink-faint: rgba(47, 45, 54, 0.32);
+  --trace: var(--paper-accent);
+  --book-lift: 0 1px 3px rgba(47, 45, 54, 0.14), 0 1.75rem 3.5rem rgba(47, 45, 54, 0.16);
+  width: 100vw;
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  border: 0;
+}
+
+.preview[open] {
+  display: flex;
+  flex-direction: column;
+  animation: appear 0.35s ease;
+}
+
+.bar {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.6rem clamp(0.75rem, 3vw, 2rem);
+  border-bottom: 1px solid var(--line);
+  background: var(--floating);
+}
+
+.bar button:first-child {
+  justify-self: start;
+}
+
+.bar button:last-child:not(:first-child) {
+  justify-self: end;
+}
+
+.bar p {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-weight: 600;
+}
+
+.bar img {
+  width: 2.75rem;
+  height: auto;
+}
+
+.preview button,
+.done a {
+  min-height: 2.75rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding-inline: 1.25rem;
+  border-radius: 999px;
+  color: var(--gold);
+  background: var(--outline-surface);
+  font-size: var(--size-note);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.preview button:not(.confirm, [aria-disabled="true"]):hover,
+.done a:not(.confirm):hover {
+  background: var(--outline-hover);
+}
+
+.preview .confirm {
+  color: var(--on-gold);
+  background: var(--button);
+}
+
+.preview .confirm:hover:not([aria-disabled="true"]) {
+  background: var(--button-hover);
+}
+
+.preview button[aria-disabled="true"] {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.columns {
+  width: min(100%, 86rem);
+  flex: 1;
+  display: grid;
+  grid-template-columns: minmax(12rem, 17rem) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1.5rem, 3vw, 3.5rem);
+  margin-inline: auto;
+  padding: 1.25rem clamp(0.75rem, 2.5vw, 2rem);
+}
+
+.columns section {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.columns section > p {
+  color: var(--muted);
+  font-size: var(--size-note);
+  line-height: 1.6;
+}
+
+.columns section > p:first-child {
+  color: var(--accent);
+  font-size: var(--eyebrow-size);
+  font-weight: 600;
+}
+
+.columns ul {
+  display: grid;
+  gap: 0.6rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--line);
+  color: var(--text);
+  font-size: var(--size-note);
+  line-height: 1.5;
+}
+
+.columns h2 {
+  font-size: 2.1rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.12;
+  overflow-wrap: anywhere;
+}
+
+.columns section > [role="alert"] {
+  padding: 0.8rem 1rem;
+  border: 1px solid color-mix(in srgb, var(--danger) 26%, transparent);
+  border-radius: 14px;
+  color: var(--danger);
+  background: color-mix(in srgb, var(--danger) 5%, transparent);
+}
+
+.stage {
+  min-width: 0;
+  display: grid;
+  justify-items: center;
+}
+
+/* Açık kitap: iki sayfa ortadaki kat yerinde buluşur; ilk ve son sayfanın karşısı boş kalır. */
+.book {
+  display: grid;
+  border-radius: 0.32rem;
+}
+
+.book[data-spread] {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+/* Karşısında sayfa olmayan ilk ya da son sayfanın yanında kapağın iç yüzü görünür. */
+.book[data-spread][data-side]::before {
+  grid-row: 1;
+  border: 1px solid var(--line);
+  border-radius: 0.32rem 0 0 0.32rem;
+  background: var(--surface);
+  content: "";
+}
+
+.book[data-side="left"]::before {
+  grid-column: 2;
+  border-radius: 0 0.32rem 0.32rem 0;
+}
+
+.left,
+.right {
+  grid-row: 1;
+  position: relative;
+  overflow: hidden;
+  border-radius: 0.32rem;
+  box-shadow: var(--book-lift);
+}
+
+.book[data-spread] .left {
+  --paper: var(--paper-left);
+  grid-column: 1;
+  border-radius: 0.32rem 0 0 0.32rem;
+}
+
+.book[data-spread] .right {
+  grid-column: 2;
+  border-radius: 0 0.32rem 0.32rem 0;
+}
+
+.book[data-spread] :is(.left, .right)::after {
+  position: absolute;
+  inset-block: 0;
+  z-index: 4;
+  width: 12%;
+  content: "";
+  pointer-events: none;
+}
+
+.book[data-spread] .left::after {
+  right: 0;
+  background: linear-gradient(to left, rgba(85, 66, 39, 0.14), transparent);
+}
+
+.book[data-spread] .right::after {
+  left: 0;
+  background: linear-gradient(to right, rgba(85, 66, 39, 0.14), transparent);
+}
+
+/* Okurun gördüğü kapağın kendisi; sırtı ve gölgesiyle elde duran bir kitap gibi. */
+.cover {
+  position: relative;
+  width: min(100%, 25rem, 46vh);
+  overflow: hidden;
+  border-radius: 4px 12px 12px 4px;
+  box-shadow: var(--book-lift);
+  animation: rise 0.7s var(--ilk-ease-out);
+}
+
+.cover::after {
+  position: absolute;
+  inset-block: 0;
+  left: 0;
+  width: 1.1rem;
+  background: linear-gradient(to right, rgba(24, 20, 48, 0.16), rgba(255, 255, 255, 0.28) 45%, rgba(24, 20, 48, 0.1) 70%, transparent);
+  content: "";
+  pointer-events: none;
+}
+
+.preview nav {
+  position: sticky;
+  bottom: 0;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  padding: 0.7rem 0.75rem;
+  border-top: 1px solid var(--line);
+  background: var(--floating);
+}
+
+.preview nav button {
+  min-width: 8.5rem;
+}
+
+.preview nav label {
+  width: min(100%, 27rem);
+  min-width: 0;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--muted);
+  font-size: var(--size-tiny);
+  white-space: nowrap;
+}
+
+.preview nav select {
+  min-width: 0;
+  min-height: 2.75rem;
+  padding-inline: 0.9rem;
+  border: 1px solid var(--field-line);
+  border-radius: 12px;
+  color: var(--text);
+  background: var(--field);
+  font-size: var(--size-note);
+  text-overflow: ellipsis;
+}
+
+.done {
+  flex: 1;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 0.9rem;
+  padding: 2rem 1rem 3rem;
+  text-align: center;
+}
+
+.done .cover {
+  width: min(60vw, 15rem, 30vh);
+  margin-bottom: 1.25rem;
+}
+
+.done h2 {
+  outline: none;
+  font-size: clamp(2.6rem, 6vw, 4.25rem);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+}
+
+.done p {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  color: var(--muted);
+  font-size: 1.2rem;
+}
+
+.done p:last-child {
+  margin-top: 0.75rem;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(1.75rem);
+  }
+}
+
+@media (max-width: 60rem) {
+  .columns {
+    grid-template-columns: minmax(0, 1fr);
+    align-content: start;
+    padding-block: 1.5rem 2rem;
+  }
+
+  .bar {
+    grid-template-columns: auto auto;
+    justify-content: space-between;
+  }
+
+  .bar p {
+    display: none;
+  }
+}
+
+@media (max-width: 40rem) {
+  .preview nav {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.5rem 0.6rem;
+  }
+
+  .preview nav label {
+    width: 100%;
+    grid-column: 1 / -1;
+    grid-row: 1;
+  }
+
+  .preview nav button {
+    min-width: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .preview[open],
+  .cover {
+    animation: none;
+  }
+}

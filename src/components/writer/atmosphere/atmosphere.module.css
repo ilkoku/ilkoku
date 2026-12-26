@@ -1,0 +1,176 @@
+.scene {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.scene :is(canvas, img) {
+  width: 100%;
+  height: 100%;
+  animation: appear 1.4s ease both;
+}
+
+.scene img {
+  object-fit: cover;
+}
+
+/* Yumuşatılan görselin kenarı içeri kaçmasın diye biraz taşar. */
+.scene[data-small="true"] {
+  inset: -24px;
+  filter: blur(8px);
+}
+
+.scene[data-soft="true"] {
+  opacity: 0.45;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+  }
+}
+
+.arrival {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  display: grid;
+  place-items: center;
+  align-content: center;
+  padding-inline: max(1.5rem, calc(50vw - 21rem));
+  color: var(--ink);
+  background: color-mix(in srgb, var(--ground) 55%, transparent);
+  font-family: var(--display);
+  font-size: clamp(2rem, 1.2rem + 2.6vw, 3.4rem);
+  line-height: 1.18;
+  text-align: center;
+  text-wrap: balance;
+  pointer-events: none;
+  animation: arrive var(--arrival, 3.6s) var(--ilk-ease-out) both;
+}
+
+@keyframes arrive {
+  0% {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  28%,
+  78% {
+    opacity: 1;
+    transform: none;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+.controls {
+  display: grid;
+  gap: 1rem;
+}
+
+.controls h2 {
+  font-family: var(--display);
+  font-size: 1.5rem;
+  line-height: 1.15;
+}
+
+.levels {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.2rem;
+  padding: 0.2rem;
+  border-radius: 999px;
+  background: var(--page);
+}
+
+.levels button {
+  min-height: 2.4rem;
+  border-radius: 999px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.levels button[aria-pressed="true"] {
+  color: var(--on-button);
+  background: var(--button);
+}
+
+.background {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.background button {
+  min-height: 2.5rem;
+  padding-inline: 1.1rem;
+  border: 1px solid var(--edge);
+  border-radius: 999px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.background button:hover {
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.background p {
+  flex-basis: 100%;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.background p[role="alert"] {
+  color: var(--danger);
+}
+
+.switches {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.question {
+  display: grid;
+  gap: 0.6rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--edge);
+}
+
+.question h3 {
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.question p {
+  min-height: 3lh;
+  font-size: 1.0625rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.question button,
+.controls a {
+  justify-self: start;
+  min-height: 2rem;
+  color: var(--accent);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .arrival {
+    display: none;
+  }
+
+  .scene :is(canvas, img) {
+    animation: none;
+  }
+}

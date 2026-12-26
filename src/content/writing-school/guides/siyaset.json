@@ -1,0 +1,240 @@
+{
+  "seoTitle": "Siyaset Yazısı Nasıl Yazılır? | İlkOku",
+  "seoDescription": "Olgu ve yorum ayrımından anket metodolojisine, kaynak taraflılığından güncellik ve adil temsile kadar siyaset yazarlığı eğitimi.",
+  "summary": "Parti söylemini olgu gibi aktarmadan; kaynak, veri, karşı görüş, zaman damgası ve kanıt gücünü görünür tutan dengeli siyaset metni yaz.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Siyaset yazısı, bilgi yığmak değil güvenilir bir açıklama yolu kurmaktır",
+      "body": "Siyaset yazısı tarafsız görünmek için her iddiaya eşit ağırlık vermek değildir. Doğrulanabilir olguyu yorumdan ayırır, tarafların kendi beyanını kaynak olarak etiketler, anket ve seçim verisinin metodolojisini açıklar ve kanıt gücü eşit değilse bunu saklamaz."
+    },
+    {
+      "type": "cards",
+      "heading": "Siyaset yazısı için güçlü konu nereden gelir?",
+      "intro": "Başlangıç noktası geniş alan değil, açıklanabilir ve kaynaklanabilir bir okur sorusudur.",
+      "items": [
+        {
+          "title": "Politika sonucu",
+          "text": "Bir kararın farklı gruplar üzerindeki ölçülebilir etkisini incele."
+        },
+        {
+          "title": "Söylem–oylama farkı",
+          "text": "Siyasi aktörün beyanıyla fiilî oy veya karar kaydını karşılaştır."
+        },
+        {
+          "title": "Anket okuması",
+          "text": "Başlıkta büyük görünen farkın hata payı ve örneklemle ne anlama geldiğini açıkla."
+        },
+        {
+          "title": "Kurum süreci",
+          "text": "Bir tasarı veya kararın hangi kurumsal aşamalardan geçtiğini anlat."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Konuyu siyaset yazısı çekirdeğine dönüştür",
+      "body": "Ham konu başlığıyla başlama. Önce okurun sorusunu, kapsamı, kullanılacak ana kaynak türlerini ve metnin sonunda verilecek cevabı tek sayfada yaz. Ülke, kurum, seçim sistemi, tarih ve anket evrenini açıkla; yerel sonuçtan bütün seçmene genelleme yapma. Ardından iddia–kanıt eşleşmesini kur; kaynak bulamadığın güçlü cümleyi taslağın merkezine yerleştirme."
+    },
+    {
+      "type": "cards",
+      "heading": "Siyaset yazısını komşu metinlerden ayır",
+      "intro": "Biçim benzer görünse bile kanıt, kapsam ve okur vaadi farklı olabilir.",
+      "items": [
+        {
+          "title": "Siyaset yazısı ≠ propaganda",
+          "text": "Bir tarafın çerçevesini doğrulamadan metnin varsayılan dili hâline getirme."
+        },
+        {
+          "title": "Siyaset yazısı ≠ sahte denge",
+          "text": "Kanıt gücü eşit değilse iki iddiayı sırf simetri için eşitlemez."
+        },
+        {
+          "title": "Siyaset yazısı ≠ sosyal medya tepkisi",
+          "text": "Gürültülü azınlığı kamuoyu verisi gibi sunmaz."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Ortak araştırma ve doğrulama sistemi",
+      "body": "Kaynak planı, iddia–kanıt eşleştirme, taslak düzeni ve yayın öncesi doğrulamanın bütün Bilgilendirici eserlerde ortak olan adımları **[Bilgilendirici Yazarlık Eğitimleri](/yazarlar-icin/bilgilendirici)** sayfasında tek çatı altında anlatılır. Bu sayfa ise **Siyaset** alanına özgü kaynak sorunlarına, yöntemlere, risklere, örnek projeye ve uygulama kararlarına odaklanır."
+    },
+    {
+      "type": "text",
+      "heading": "Siyaset yazısının zanaatı: doğru cümleyi doğru büyüklükte kurmak",
+      "body": "Rakibin niyetini kanıt olmadan zihinsel durum olarak yazma; politika, eylem, kayıt ve açık beyana odaklan. Bir kaynak yalnız olasılık gösteriyorsa cümleni kesin hükme büyütme; bir örnek yalnızca örnekse onu genelleme yapacak kanıt gibi kullanma. İyi bilgilendirici yazı, okuru etkileyen değil okurun tekrar kontrol edebileceği kadar açık metindir."
+    },
+    {
+      "type": "cards",
+      "heading": "Siyasi kaynakta taraf, çıkar ve birincillik bilgisini görünür kıl",
+      "items": [
+        {
+          "title": "Birincil beyan",
+          "text": "Parti veya siyasetçinin kendi iddiasını bağımsız doğrulama gibi sunma."
+        },
+        {
+          "title": "Resmî veri",
+          "text": "Resmî istatistiğin tanım ve metodolojisini yine kontrol et."
+        },
+        {
+          "title": "Bağımsız kaynak",
+          "text": "Tartışmalı olguları mümkün olduğunda birden fazla bağımsız kaynaktan doğrula."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Olgu, yorum ve değer yargısını dilde ayır",
+      "items": [
+        {
+          "title": "Olgu",
+          "text": "Doğrulanabilir iddiayı kaynakla."
+        },
+        {
+          "title": "Yorum",
+          "text": "Neden-sonuç veya niyet çıkarımını analiz olarak etiketle."
+        },
+        {
+          "title": "Değer yargısı",
+          "text": "Normatif tercih ile ampirik iddiayı birbirine dönüştürme."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Anket ve seçim verisini metodolojisiz kullanma",
+      "items": [
+        {
+          "title": "Örneklem",
+          "text": "Kimlerin ve nasıl seçildiğini belirt."
+        },
+        {
+          "title": "Hata payı",
+          "text": "Tek puan farkını kesin üstünlük gibi sunma."
+        },
+        {
+          "title": "Soru etkisi",
+          "text": "Soru biçimi ve kararsız dağılımının sonucu değiştirebileceğini açıkla."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Karşı görüşü çarpıtmadan temsil et",
+      "items": [
+        {
+          "title": "Güçlü sürüm",
+          "text": "Rakip görüşün en zayıf değil en ciddi gerekçesini aktar."
+        },
+        {
+          "title": "Asimetri",
+          "text": "Kanıt gücü eşit değilse yalnız biçimsel denge uğruna eşit ağırlık verme."
+        },
+        {
+          "title": "Dil",
+          "text": "Hakaret ve etiket yerine politika, karar ve kanıta odaklan."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Siyasi içeriği yayın anında yeniden doğrula",
+      "items": [
+        {
+          "title": "Görev ve unvan",
+          "text": "Kişinin güncel görevini kontrol et."
+        },
+        {
+          "title": "Mevzuat / sonuç",
+          "text": "Oylama, seçim, karar veya yasa durumunun değişip değişmediğini doğrula."
+        },
+        {
+          "title": "Zaman damgası",
+          "text": "Hızla değişen metne güncelleme tarihi ekle."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Şiddet ve nefret söylemini bağlamlandır",
+      "items": [
+        {
+          "title": "Alıntı ekonomisi",
+          "text": "Zararlı söylemi gereğinden fazla tekrar etme."
+        },
+        {
+          "title": "Hedef grup",
+          "text": "İnsanları kimlikleri üzerinden insanlıktan çıkaran dili normalleştirme."
+        },
+        {
+          "title": "Şiddet",
+          "text": "Tehdit ve şiddet çağrısını haber değeri dışında büyütme veya teşvik edici biçimde sunma."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — Bir Seçim Vaadinin İzini Sürmek",
+      "body": "**Soru:** Seçim kampanyasında açıklanan konut vaadi iki yıl içinde hangi aşamaya geldi?\n\n**Kaynak:** Parti programı, bütçe belgeleri, meclis kayıtları, resmî proje verisi ve bağımsız denetim.\n\n**Yapı:** Vaat → yetki → bütçe → uygulama → ölçülebilir çıktı.\n\n**Kural:** Siyasi tarafların başarı/başarısızlık değerlendirmeleri olgudan ayrı aktarılacak."
+    },
+    {
+      "type": "text",
+      "heading": "Örnek siyaset paragrafı: olgu ile yorumu ayır",
+      "body": "Programda 100 bin konut hedefi yer alıyor; ancak bütçe belgesindeki kaynak tahsisi doğrudan tamamlanan konut sayısını göstermiyor. Resmî ilerleme verisi 18 bin teslimatı bildirirken muhalefet hedefin gerisinde kalındığını savunuyor. İlk iki bilgi doğrulanabilir kayıt; son ifade ise siyasi değerlendirmedir ve bu ayrım metinde korunmalıdır."
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "Siyaset alanında güçlü açıklamanın, kaynak disiplininin ve okurla güven ilişkisinin nasıl kurulduğunu incele.",
+      "items": [
+        {
+          "title": "Hannah Arendt",
+          "text": "Siyasi kavramları tarihsel bağlam ve düşünsel ayrımlarla ele alma biçimini incele."
+        },
+        {
+          "title": "George Orwell",
+          "text": "Siyasi dilin düşünceyi nasıl örtebildiğine dair açıklık ve dil eleştirisini incele."
+        },
+        {
+          "title": "Timothy Snyder",
+          "text": "Tarihsel belge ve güncel siyasi kavram arasında bağ kurarken kaynak kullanımına bak."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Siyaset yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "Tarafsız olmak için iki tarafa eşit yer vermeli miyim?",
+          "answer": "Her zaman değil. İlgili görüşleri adil temsil et; ancak kanıt gücü eşit değilse bunu da açıkça söyle."
+        },
+        {
+          "question": "Sosyal medya paylaşımı kaynak olur mu?",
+          "answer": "Kişinin kendi beyanı için birincil kaynak olabilir; içindeki olgular ayrıca doğrulanmalıdır."
+        },
+        {
+          "question": "Anket sonucu kesin tahmin midir?",
+          "answer": "Hayır. Örneklem, hata payı, saha tarihi ve kararsızların işlenişi sonucu sınırlar."
+        },
+        {
+          "question": "Siyasi yorum yapabilir miyim?",
+          "answer": "Evet; olgu ile yorumun sınırını açık tutup gerekçeni kanıtla desteklemelisin."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Sorunun ve kaynak planın hazırsa siyaset taslağına başlayabilirsin.",
+      "text": "Araştırma dosyanı kur, ilk doğrulanmış bölümünü yaz ve siyaset eserini İlkOku Yazar Alanı'nda geliştirmeye başla.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "related": [
+    "tarih",
+    "sosyoloji",
+    "hukuk"
+  ]
+}

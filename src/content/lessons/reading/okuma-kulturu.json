@@ -1,0 +1,179 @@
+{
+  "seoTitle": "Okuma Kültürü Eğitimi | İlkOku Okurluk Okulu",
+  "seoDescription": "Okuma grubu, farklı yorumlar, spoiler etiği, yazar-okur iletişimi, telif ve topluluk davranışı için okur eğitimi.",
+  "lead": "Okuma kültürü yalnız kaç kitap bitirdiğinle değil; farklı yorumlarla nasıl konuştuğun, spoiler ve telife nasıl yaklaştığın ve topluluğa nasıl katkı verdiğinle oluşur.",
+  "summary": "Okurluğu bireysel bir alışkanlıktan saygılı tartışma, paylaşım ve ortak keşif deneyimine dönüştür.",
+  "highlights": [
+    "Öğren",
+    "Örneği incele",
+    "Metni çöz",
+    "Kendin dene",
+    "İlkOku’da uygula"
+  ],
+  "sections": [
+    {
+      "tone": "white",
+      "eyebrow": "Bu eğitim sana ne kazandıracak?",
+      "title": "Okuma davranışını görünür ve geliştirilebilir hâle getir.",
+      "text": [
+        "Bu eğitim, okuma tartışmasını kazanılacak bir yarış yerine anlamı çoğaltan bir ortak çalışma olarak kurmana yardımcı olur."
+      ],
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Farklı yoruma alan açmak",
+              "text": "Aynı metinden farklı sonuç çıkmasının her zaman yanlış okuma anlamına gelmediğini gör."
+            },
+            {
+              "title": "Spoiler etiği",
+              "text": "Başka okurun keşif deneyimini korurken tartışmayı sürdürebilecek sınırlar kur."
+            },
+            {
+              "title": "Yazar–okur mesafesi",
+              "text": "Eser hakkında özgürce konuşurken kişisel sınırları ve saygılı iletişimi koru."
+            },
+            {
+              "title": "Telif bilinci",
+              "text": "Bir eseri tartışmakla uzun bölümleri izinsiz paylaşmak arasındaki farkı bil."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "night",
+      "eyebrow": "Öğrenme yolu",
+      "title": "Bilgiyi okumaktan bilinçli okuma pratiğine geç.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 3,
+          "numbering": "stage",
+          "items": [
+            {
+              "title": "Yorumunu sahiplen",
+              "text": "‘Metin kesinlikle budur’ yerine yorumunun dayandığı işaretleri açıkla."
+            },
+            {
+              "title": "Karşı yorumu dinle",
+              "text": "Önce diğer okurun hangi ayrıntıdan yola çıktığını anlamaya çalış."
+            },
+            {
+              "title": "Spoileri yönet",
+              "text": "Tartışmanın bağlamına göre uyarı, gizleme veya genelleştirme kullan."
+            },
+            {
+              "title": "Sınırı koru",
+              "text": "Eser, fikir ve anlatı seçimi hakkında konuş; kişisel saldırıdan kaçın."
+            },
+            {
+              "title": "Kaynağı belirt",
+              "text": "Alıntı, fikir veya dış kaynak kullandığında kaynağı görünür kıl."
+            },
+            {
+              "title": "Keşfi büyüt",
+              "text": "Tartışmayı yeni eser, yazar veya bakış açısına açılan bir kapıya dönüştür."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "cream",
+      "eyebrow": "Temel analiz araçları",
+      "title": "Okurken hangi işaretlere bakacağını bil.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Çoğul yorum",
+              "text": "Yorumlar farklı olabilir; önemli olan yorumun metinsel dayanağının ve akıl yürütmesinin görünür olmasıdır."
+            },
+            {
+              "title": "Spoiler",
+              "text": "Spoiler yalnız olay sonucu değildir; bir eserin keşif mekanizmasını erken açığa çıkaran bilgi de olabilir."
+            },
+            {
+              "title": "Topluluk",
+              "text": "Sağlıklı okur topluluğu benzer fikirlerden değil, farklı fikirlerin güvenle ifade edilebildiği kurallardan doğar."
+            },
+            {
+              "title": "Telif",
+              "text": "Eleştiri için kısa alıntı ile eserin önemli bölümünü yeniden yayımlamak aynı şey değildir."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pair": [
+        {
+          "tone": "violet",
+          "eyebrow": "Örneği incele",
+          "title": "Aynı karakter hakkında iki zıt yorum nasıl birlikte değerli olabilir?",
+          "text": [
+            "Bir okur karakterin sessizliğini güç, diğeri kaçınma olarak okuyabilir. Tartışmanın kalitesi ‘kim haklı?’ sorusundan önce her iki yorumun hangi sahnelere dayandığını açığa çıkarmakla yükselir."
+          ]
+        },
+        {
+          "tone": "white",
+          "eyebrow": "Kendine sor",
+          "blocks": [
+            {
+              "type": "questions",
+              "items": [
+                "Diğer okur hangi metinsel işaretten yola çıkıyor?",
+                "Benim yorumumu hangi sahne destekliyor?",
+                "İki yorum aynı anda kısmen doğru olabilir mi?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "eyebrow": "Kendin dene",
+      "title": "Bir okuma tartışmasını güvenli biçimde aç",
+      "text": [
+        "Bir eser hakkında farklı görüşleri davet eden kısa bir tartışma başlangıcı hazırla."
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "columns": 2,
+          "items": [
+            "Spoiler sınırını baştan belirt.",
+            "Kendi yorumunu kesin hüküm yerine gerekçeli görüş olarak yaz.",
+            "Diğer okurlara açık uçlu bir soru sor.",
+            "Yanıtlarda esere odaklanan dili koru."
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "indigo",
+      "eyebrow": "İlkOku’da uygula",
+      "title": "Okuma deneyimini toplulukla büyüt.",
+      "text": [
+        "İlkOku’da bir eser keşfet, yorumları oku ve farklı görüşlere kendi metinsel gerekçenle katkı ver."
+      ],
+      "blocks": [
+        {
+          "type": "actions",
+          "items": [
+            {
+              "label": "Topluluğa katıl",
+              "href": "/eserler"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

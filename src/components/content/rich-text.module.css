@@ -1,0 +1,52 @@
+.text {
+  display: grid;
+  gap: 1.1rem;
+  color: var(--ilk-soft-muted);
+  font-size: 1.15rem;
+  line-height: 1.65;
+}
+
+.text h3 {
+  padding-top: 0.9rem;
+  color: var(--ilk-soft-ink);
+  font-size: clamp(1.4rem, 2.2vw, 1.7rem);
+  font-weight: 650;
+  line-height: 1.2;
+  letter-spacing: -0.022em;
+}
+
+.text p {
+  white-space: pre-line;
+}
+
+.text strong {
+  color: var(--ilk-soft-ink);
+  font-weight: 600;
+}
+
+.text a {
+  color: var(--ilk-accent-deep);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.text ul {
+  display: grid;
+  gap: 0.7rem;
+}
+
+.text li {
+  position: relative;
+  padding-left: 1.25rem;
+}
+
+.text li::before {
+  content: "";
+  position: absolute;
+  top: 0.68rem;
+  left: 0;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--ilk-accent);
+}

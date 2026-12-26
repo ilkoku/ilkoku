@@ -1,0 +1,770 @@
+.home {
+  composes: page from "../ui/site.module.css";
+}
+
+.shell {
+  composes: shell from "../ui/site.module.css";
+}
+
+.heading {
+  composes: heading from "../ui/site.module.css";
+}
+
+.eyebrow {
+  composes: eyebrow from "../ui/site.module.css";
+  margin-bottom: 0.9rem;
+}
+
+.title {
+  composes: title from "../ui/site.module.css";
+}
+
+.lead {
+  composes: lead from "../ui/site.module.css";
+}
+
+.heading > p:last-child:not(.eyebrow),
+.lead {
+  max-width: 41rem;
+  margin: 1.4rem auto 0;
+}
+
+.heading > p:last-child:not(.eyebrow) {
+  color: var(--ilk-soft-muted);
+  font-size: clamp(1.16rem, 1.65vw, 1.44rem);
+  line-height: 1.45;
+  text-wrap: pretty;
+}
+
+.lineIcon {
+  width: 22px;
+  height: 22px;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Düğmeler */
+.actions {
+  composes: actions from "../ui/site.module.css";
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.primary {
+  composes: primary from "../ui/site.module.css";
+}
+
+.secondary {
+  composes: secondary from "../ui/site.module.css";
+}
+
+.home .chips a:active,
+.role:active strong {
+  transform: scale(0.97);
+}
+
+/* 1. Açılış */
+.heroCopy {
+  width: min(82rem, 100% - 3rem);
+  margin-inline: auto;
+  padding-block: clamp(2.5rem, 4.4vw, 4rem) clamp(2.5rem, 4vw, 3.5rem);
+  text-align: center;
+}
+
+.hero .eyebrow {
+  margin-bottom: 1.7rem;
+}
+
+.hero h1 {
+  font-size: clamp(3.4rem, 8.3vw, 8rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.042em;
+}
+
+.hero h1 span {
+  display: inline-block;
+  margin-inline: 0.1em;
+}
+.hero h1 span:nth-child(2) {
+  color: var(--ilk-accent);
+}
+
+.heroPhoto {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1.6;
+  max-height: 64rem;
+  overflow: hidden;
+  background: #cbb394;
+}
+.heroPhoto img {
+  object-fit: cover;
+  object-position: 50% 54%;
+}
+
+/* Sayfanın tek gösterisi: kaydırdıkça oda kenardan kenara açılır. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .heroPhoto {
+      animation: open linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 95%;
+    }
+  }
+}
+
+@keyframes open {
+  from {
+    clip-path: inset(0 9vw round 36px);
+  }
+  to {
+    clip-path: inset(0 0 round 0);
+  }
+}
+
+.proof {
+  display: flex;
+  justify-content: center;
+  gap: clamp(1.5rem, 6vw, 6rem);
+  padding: 1.8rem 1.5rem;
+}
+.proof li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--ilk-accent-deep);
+  font-size: 1.12rem;
+  font-weight: 650;
+}
+
+/* 2. Hikâyenin yolculuğu */
+.history .heading > p:last-child {
+  max-width: 56rem;
+}
+.history {
+  padding-top: clamp(5rem, 9vw, 8.5rem);
+}
+.eras {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  padding-bottom: clamp(5rem, 9vw, 8.5rem);
+}
+.era img {
+  width: 100%;
+  aspect-ratio: 5 / 4;
+  border-radius: 12px;
+  object-fit: cover;
+}
+.era > div {
+  padding-top: 1.3rem;
+  line-height: 1.45;
+}
+.eraPeriod {
+  color: var(--ilk-accent);
+  font-weight: 600;
+}
+.era h3 {
+  margin: 0.3rem 0 0.7rem;
+  font-size: 1.65rem;
+  font-weight: 650;
+  line-height: 1.1;
+  letter-spacing: -0.026em;
+}
+.eraLead {
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+.eraLead + p {
+  color: var(--ilk-soft-muted);
+}
+
+.now {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: clamp(2rem, 5vw, 5rem);
+  width: min(80rem, 100% - 3rem);
+  margin-inline: auto;
+}
+.nowScene {
+  position: relative;
+  aspect-ratio: 1;
+  max-height: 54rem;
+  width: 100%;
+}
+.nowScene img {
+  border-radius: 12px;
+  object-fit: cover;
+}
+.nowStory {
+  max-width: 43rem;
+}
+.nowEyebrow {
+  color: var(--ilk-accent);
+  font-size: 1.2rem;
+  font-weight: 650;
+}
+.nowStory h3 {
+  margin-top: 0.8rem;
+  font-size: clamp(2.4rem, 4.3vw, 4.1rem);
+  font-weight: 650;
+  line-height: 1.06;
+  letter-spacing: -0.032em;
+}
+.nowStory ol {
+  display: grid;
+  gap: 0.7rem;
+  margin-top: 2rem;
+  color: var(--ilk-soft-muted);
+  font-size: 1.25rem;
+  line-height: 1.4;
+}
+.nowQuestion {
+  margin-top: 2rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+.nowClosing {
+  margin-top: 0.4rem;
+  font-size: 1.2rem;
+}
+.nowClosing b {
+  color: var(--ilk-accent);
+}
+
+/* 3. Dört rol: kenardan kenara dört açık yüzey */
+.roles {
+  padding-block: clamp(4.5rem, 8vw, 7rem) 12px;
+}
+.roles > .shell {
+  width: 100%;
+}
+.roles .heading {
+  padding-inline: 1.5rem;
+}
+.roleGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  padding-inline: 12px;
+}
+
+.role {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: clamp(3rem, 5vw, 4.75rem) 1.5rem;
+  background: var(--ilk-blush);
+  text-align: center;
+}
+.role:is(:nth-child(1), :nth-child(4)) {
+  background: var(--ilk-mist);
+}
+.role img {
+  width: 136px;
+  height: 136px;
+  object-fit: contain;
+}
+.role h3 {
+  margin-top: 1.1rem;
+  font-size: clamp(2.4rem, 4.2vw, 3.5rem);
+  font-weight: 650;
+  line-height: 1.05;
+  letter-spacing: -0.032em;
+}
+.role p {
+  max-width: 25rem;
+  margin-top: 0.7rem;
+  font-size: 1.25rem;
+  line-height: 1.4;
+  text-wrap: balance;
+}
+.role ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2px 22px;
+  margin-block: 1rem 1.7rem;
+  font-weight: 600;
+}
+.role strong {
+  min-height: 46px;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: auto;
+  padding-inline: 22px;
+  border-radius: 999px;
+  color: #fff;
+  background: var(--ilk-button);
+  font-weight: 600;
+  transition:
+    background-color 180ms ease,
+    transform 140ms var(--ilk-ease-out);
+}
+
+/* 4. Eser Pasaportu */
+.passport {
+  padding-block: clamp(5rem, 9vw, 8.5rem);
+  background: linear-gradient(#fff, var(--ilk-mist) 22%, var(--ilk-mist) 78%, #fff);
+}
+.passport .heading {
+  max-width: 66rem;
+}
+.passport .heading > p:last-child {
+  max-width: 46rem;
+}
+
+.record {
+  padding-top: 1rem;
+}
+.recordHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 24px;
+}
+.recordHead strong {
+  font-size: 1.5rem;
+  font-weight: 650;
+  letter-spacing: -0.025em;
+}
+.recordHead small {
+  margin-left: 8px;
+  color: var(--ilk-soft-muted);
+  font-size: 1rem;
+}
+.recordStatus {
+  color: var(--ilk-soft-muted);
+}
+.recordStatus strong {
+  margin-left: 6px;
+  color: #2f7658;
+  font-size: inherit;
+  letter-spacing: 0;
+}
+
+.numbers {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-block: clamp(1.8rem, 4vw, 3.4rem);
+  text-align: center;
+}
+.numbers dd {
+  font-size: clamp(4rem, 15vw, 13.5rem);
+  font-weight: 650;
+  line-height: 0.95;
+  letter-spacing: -0.055em;
+  color: var(--ilk-accent);
+}
+.numbers div:nth-child(2) dd {
+  color: #7f69e2;
+}
+.numbers div:nth-child(3) dd {
+  color: #8d79e2;
+}
+.numbers dt {
+  margin-top: 0.6rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.timeline {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.timeline li {
+  padding-top: 1.1rem;
+  border-top: 2px solid #cfc4f2;
+}
+.timeline b {
+  display: block;
+  font-size: 1.15rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+.timeline small {
+  color: var(--ilk-soft-muted);
+  font-size: 1rem;
+}
+.record figcaption {
+  margin-top: 2rem;
+  color: var(--ilk-soft-muted);
+  font-size: 0.92rem;
+}
+
+.checks {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 28px;
+  margin-top: 2.8rem;
+}
+.checks li {
+  color: var(--ilk-soft-ink);
+  font-size: 1.0625rem;
+  line-height: 1.4;
+}
+.checks li::before {
+  content: "✓";
+  display: block;
+  margin-bottom: 6px;
+  color: var(--ilk-accent);
+  font-size: 1.4rem;
+  font-weight: 800;
+}
+.passport .actions {
+  margin-top: 3rem;
+}
+
+/* 5. Neden İlkOku? */
+.why {
+  padding-block: clamp(5rem, 9vw, 8.5rem);
+}
+.benefitGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(2.5rem, 4.5vw, 4rem) clamp(2rem, 4vw, 4rem);
+}
+.benefitGrid img {
+  width: 76px;
+  height: 76px;
+  object-fit: contain;
+}
+.benefitGrid h3 {
+  margin-top: 1rem;
+  font-size: 1.5rem;
+  font-weight: 650;
+  line-height: 1.15;
+  letter-spacing: -0.022em;
+}
+.benefitGrid p {
+  margin-top: 0.6rem;
+  color: var(--ilk-soft-muted);
+  font-size: 1.1rem;
+  line-height: 1.45;
+}
+
+/* 6. Yazarlık Okulu */
+.school .eyebrow {
+  color: var(--ilk-accent-deep);
+}
+.school {
+  padding-block: clamp(5rem, 9vw, 8.5rem);
+  background: linear-gradient(#fff, var(--ilk-lilac) 24%, var(--ilk-lilac) 76%, #fff);
+}
+.schoolGrid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: clamp(2.2rem, 4vw, 3.6rem) clamp(1.5rem, 3vw, 3rem);
+}
+.schoolGrid li {
+  grid-column: span 3;
+}
+.schoolGrid li:nth-child(n + 5) {
+  grid-column: span 4;
+}
+.schoolGrid a {
+  display: block;
+}
+.schoolGrid strong {
+  display: block;
+  font-size: clamp(1.6rem, 2.5vw, 2.2rem);
+  font-weight: 650;
+  line-height: 1.1;
+  letter-spacing: -0.028em;
+}
+.schoolGrid span {
+  display: block;
+  color: var(--ilk-soft-muted);
+  margin-top: 0.6rem;
+  font-size: 1.0625rem;
+  line-height: 1.45;
+}
+
+.guides {
+  margin-top: clamp(3rem, 5vw, 4.5rem);
+  text-align: center;
+}
+.guides > p {
+  margin-bottom: 1.2rem;
+  font-size: 1.5rem;
+  font-weight: 650;
+  letter-spacing: -0.022em;
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+.chips a {
+  min-height: 46px;
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 20px;
+  border-radius: 999px;
+  color: var(--ilk-accent-deep);
+  background: #fff;
+  font-size: 1.0625rem;
+  font-weight: 550;
+  line-height: 1.3;
+  transition:
+    background-color 180ms ease,
+    transform 140ms var(--ilk-ease-out);
+}
+
+/* 7. Yeni eserler */
+.works {
+  padding-block: clamp(5rem, 9vw, 8.5rem) 1.5rem;
+}
+.covers {
+  display: grid;
+  /* Altıdan az eser varsa kapaklar ortalanır. */
+  grid-template-columns: repeat(auto-fit, calc((100% - 80px) / 6));
+  justify-content: center;
+  gap: 16px;
+}
+
+.covers a {
+  aspect-ratio: 0.7;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.2rem;
+  border-radius: 6px;
+  color: var(--ilk-soft-ink);
+  background: var(--cover);
+  transition: transform 240ms var(--ilk-ease-out);
+}
+
+.covers li:nth-child(6n + 1) {
+  --cover: #ddd4f5;
+}
+.covers li:nth-child(6n + 2) {
+  --cover: #f3e4e2;
+}
+.covers li:nth-child(6n + 3) {
+  --cover: #e8e2f8;
+}
+.covers li:nth-child(6n + 4) {
+  --cover: #dfe0f4;
+}
+.covers li:nth-child(6n + 5) {
+  --cover: #f4eadd;
+}
+.covers li:nth-child(6n) {
+  --cover: #e6d9ee;
+}
+.covers strong {
+  font-size: 1.5rem;
+  font-weight: 650;
+  line-height: 1.1;
+  letter-spacing: -0.024em;
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
+.covers span {
+  font-size: 0.98rem;
+  font-weight: 550;
+}
+
+/* Üzerine gelme etkileri yalnız fareyle; dokunmatikte takılı kalmasın. */
+@media (hover: hover) and (pointer: fine) {
+  .role:hover strong {
+    background: var(--ilk-button-hover);
+  }
+  .schoolGrid a:hover strong {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 6px;
+  }
+  .chips a:hover {
+    background: var(--ilk-mist);
+  }
+  .covers a:hover {
+    transform: translateY(-4px);
+  }
+}
+
+@media (max-width: 1080px) {
+  .checks {
+    grid-template-columns: 1fr 1fr;
+  }
+  .benefitGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .schoolGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .schoolGrid li:nth-child(n) {
+    grid-column: auto;
+  }
+  .schoolGrid li:last-child {
+    grid-column: 1 / -1;
+  }
+  .covers {
+    grid-template-columns: repeat(auto-fit, calc((100% - 32px) / 3));
+  }
+  .eras {
+    grid-template-columns: 1fr 1fr;
+    row-gap: 3rem;
+  }
+  .now {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+  }
+}
+
+@media (max-width: 700px) {
+  .heroCopy,
+  .now {
+    width: calc(100% - 32px);
+  }
+  .hero h1 {
+    font-size: clamp(3rem, 15.6vw, 5rem);
+  }
+  .hero h1 span {
+    display: block;
+    margin-inline: 0;
+  }
+  .heroCopy .actions {
+    flex-direction: column;
+  }
+  .heroPhoto {
+    aspect-ratio: 1;
+  }
+  .heroPhoto img {
+    object-position: 50% 50%;
+  }
+  .proof {
+    justify-content: space-between;
+    gap: 8px;
+    padding: 1.3rem 16px;
+  }
+  .proof li {
+    flex: 1;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 0.95rem;
+    line-height: 1.2;
+    text-align: center;
+  }
+
+  .roles .heading {
+    padding-inline: 16px;
+  }
+  .roleGrid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+    padding-inline: 0;
+  }
+  .role {
+    padding-block: 2.4rem 2.6rem;
+  }
+  .role img {
+    width: 108px;
+    height: 108px;
+  }
+  .role h3 {
+    margin-top: 0.7rem;
+  }
+  .role p {
+    font-size: 1.15rem;
+  }
+
+  .numbers {
+    margin-block: 1.8rem 2.2rem;
+  }
+  .numbers dd {
+    font-size: clamp(3.6rem, 21vw, 6rem);
+  }
+  .numbers dt {
+    font-size: 0.98rem;
+  }
+  .timeline {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+  .checks {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+  .checks li {
+    display: flex;
+    gap: 12px;
+  }
+  .checks li::before {
+    margin: 0;
+    font-size: 1.1rem;
+  }
+
+  .benefitGrid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+  }
+  .benefitGrid article {
+    display: grid;
+    grid-template-columns: 60px 1fr;
+    column-gap: 16px;
+  }
+  .benefitGrid img {
+    grid-row: 1 / 3;
+    width: 60px;
+    height: 60px;
+  }
+  .benefitGrid h3 {
+    margin-top: 0;
+    font-size: 1.4rem;
+  }
+  .benefitGrid p {
+    margin-top: 0.35rem;
+    font-size: 1.05rem;
+  }
+
+  .schoolGrid {
+    gap: 2rem 1.2rem;
+  }
+  .schoolGrid strong {
+    font-size: 1.45rem;
+  }
+  .schoolGrid span {
+    margin-top: 0.35rem;
+    font-size: 1rem;
+  }
+
+  /* Eserler ve tarih telefonda yana kayar; sayfa kısalır, sonraki kartın ucu görünür. */
+  .covers,
+  .eras {
+    display: flex;
+    gap: 14px;
+    margin-inline: -16px;
+    padding-inline: 16px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: 16px;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+  }
+  .covers li {
+    flex: 0 0 44%;
+    scroll-snap-align: start;
+  }
+  .era {
+    flex: 0 0 80%;
+    scroll-snap-align: start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home :is(a, strong) {
+    transition: none;
+  }
+}

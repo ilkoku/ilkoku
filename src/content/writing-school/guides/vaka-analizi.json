@@ -1,0 +1,433 @@
+{
+  "seoTitle": "Akademik Vaka Analizi Nasıl Yazılır? | İlkOku",
+  "seoDescription": "Vaka seçiminden sınır koymaya, veri üçgenlemesine, kronoloji, kanıt zinciri, açıklama, etik ve raporlamaya kadar adım adım akademik vaka analizi eğitimi.",
+  "summary": "Tek bir örneği hikâye gibi anlatma; vakayı neden seçtiğini, sınırlarını, kanıt kaynaklarını ve hangi analitik soruya cevap verdiğini görünür kıl.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Vaka analizi, ilginç bir olay anlatısı değil sınırları tanımlı analitik incelemedir",
+      "body": "Vaka; kişi, kurum, olay, proje, yer veya süreç olabilir. Güçlü analiz, vakanın nerede başlayıp bittiğini, neden bu vakanın seçildiğini ve iddiaların hangi farklı kanıt kaynaklarına dayandığını açıklar."
+    },
+    {
+      "type": "cards",
+      "heading": "Vakayı analitik değerine göre seç",
+      "intro": "‘İlginç’ olması yetmez; araştırma sorusuna bilgi sağlamalıdır.",
+      "items": [
+        {
+          "title": "Tipik vaka",
+          "text": "Yaygın bir örüntünün nasıl işlediğini ayrıntılı gösterir."
+        },
+        {
+          "title": "Aykırı vaka",
+          "text": "Genel beklentiye uymayan sonuç üzerinden açıklamayı sınar."
+        },
+        {
+          "title": "Kritik vaka",
+          "text": "Bir teori veya iddia için güçlü sınama koşulu sunar."
+        },
+        {
+          "title": "Dönüşüm vakası",
+          "text": "Önce–sonra değişimini süreç içinde incelemeye izin verir."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Vakayı hikâyeden araştırma birimine dönüştür",
+      "body": "‘Bir kütüphanenin yenilenmesi’ olaydır. ‘Mahalle kütüphanesinin ortak çalışma alanına dönüşmesi, farklı yaş gruplarının mekân kullanımını nasıl değiştirdi?’ sorusu; vaka sınırı, zaman aralığı ve kanıt kaynakları belirlemeye izin verir."
+    },
+    {
+      "type": "cards",
+      "heading": "Vaka analizini anekdot ve örnekten ayır",
+      "intro": "Tek örnek kullanmak tek başına vaka çalışması değildir.",
+      "items": [
+        {
+          "title": "Vaka ≠ anekdot",
+          "text": "Sistemli veri toplama ve analiz gerekir."
+        },
+        {
+          "title": "Vaka ≠ örnek kutusu",
+          "text": "Metinde fikri süslemek değil araştırma sorusunu incelemek için seçilir."
+        },
+        {
+          "title": "Vaka ≠ kronoloji",
+          "text": "Olay sırası önemlidir ama analitik açıklamanın yerine geçmez."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Vaka analizini 10 aşamada kur",
+      "intro": "Önce vakanın sınırını ve kanıt planını sabitle.",
+      "items": [
+        {
+          "title": "1 · Analitik soru",
+          "text": "Vaka üzerinden neyi anlamaya çalıştığını yaz."
+        },
+        {
+          "title": "2 · Vaka seçimi",
+          "text": "Neden bu vakanın bilgi değeri taşıdığını açıkla."
+        },
+        {
+          "title": "3 · Sınır",
+          "text": "Yer, zaman, kurum, aktör ve süreç sınırlarını tanımla."
+        },
+        {
+          "title": "4 · Kaynak planı",
+          "text": "Belge, görüşme, gözlem, veri ve arşiv kaynaklarını belirle."
+        },
+        {
+          "title": "5 · Etik",
+          "text": "Gizlilik, rol çatışması ve hassas bilgiyi planla."
+        },
+        {
+          "title": "6 · Kronoloji",
+          "text": "Olay ve karar dizisini doğrulanabilir biçimde kur."
+        },
+        {
+          "title": "7 · Kodlama / tema",
+          "text": "Veride tekrar eden mekanizma ve gerilimleri çıkar."
+        },
+        {
+          "title": "8 · Üçgenleme",
+          "text": "Aynı iddiayı farklı kaynaklarla sınamaya çalış."
+        },
+        {
+          "title": "9 · Açıklama",
+          "text": "Ne oldu sorusundan nasıl ve neden oldu sorusuna geç."
+        },
+        {
+          "title": "10 · Sınır / aktarılabilirlik",
+          "text": "Bu vakadan hangi koşullarda daha genel ders çıkarılabileceğini ölçülü yaz."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Vaka raporunu kronoloji ile analizi dengede tutarak kur",
+      "intro": "Okur hem ne olduğunu hem bunun ne anlama geldiğini takip etsin.",
+      "items": [
+        {
+          "title": "Vaka ve bağlam",
+          "text": "Sınırları ve neden seçildiğini açıkla."
+        },
+        {
+          "title": "Araştırma sorusu",
+          "text": "Analitik odağı netleştir."
+        },
+        {
+          "title": "Yöntem ve kaynak",
+          "text": "Kanıtın nasıl toplandığını göster."
+        },
+        {
+          "title": "Kronoloji / dönemler",
+          "text": "Kritik olayları ve karar noktalarını kur."
+        },
+        {
+          "title": "Tematik analiz",
+          "text": "Kaynaklar arası örüntüleri ve çelişkileri yorumla."
+        },
+        {
+          "title": "Sonuç",
+          "text": "Mekanizma, ders, sınır ve yeni soruları yaz."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Vaka analizinin anatomisi: sınır, kaynak, kronoloji ve mekanizma",
+      "body": "- **Vaka birimi:** Tam olarak ne inceleniyor?\n- **Sınır:** Nerede, ne zaman ve kimlerle?\n- **Seçim gerekçesi:** Bu vaka neden analitik olarak değerli?\n- **Kanıt kaynakları:** Belge, görüşme, gözlem, veri.\n- **Kronoloji:** Kritik olay ve karar sırası.\n- **Mekanizma:** Sonucu hangi süreçler üretti?\n- **Karşı kanıt:** İlk açıklamayı zorlayan veri var mı?"
+    },
+    {
+      "type": "cards",
+      "heading": "Vaka analizi için beş kanıt dosyası tut",
+      "intro": "Tek kaynağın anlatıyı ele geçirmesine izin verme.",
+      "items": [
+        {
+          "title": "Kaynak envanteri",
+          "text": "Her belge, görüşme ve gözlemi tarih ve kökenle kaydet."
+        },
+        {
+          "title": "Kronoloji",
+          "text": "Doğrulanmış olayları kaynak referansıyla sırala."
+        },
+        {
+          "title": "İddia–kaynak matrisi",
+          "text": "Her analitik iddiayı destekleyen ve çürüten kaynakları yan yana koy."
+        },
+        {
+          "title": "Aktör haritası",
+          "text": "Tarafların rol, çıkar ve karar etkisini göster."
+        },
+        {
+          "title": "Çelişki listesi",
+          "text": "Kaynakların birbirini tutmadığı noktaları özellikle sakla."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Vaka dosyanı kaynak türlerini karıştırmadan düzenle",
+      "intro": "Belge, görüşme ve araştırmacı yorumunu birbirinden ayır.",
+      "items": [
+        {
+          "title": "Belge klasörü",
+          "text": "Resmi ve kurumsal kayıtları tam künyeyle sakla."
+        },
+        {
+          "title": "Görüşme klasörü",
+          "text": "Onam, kod, tarih ve anonimlik kararlarını kaydet."
+        },
+        {
+          "title": "Gözlem günlüğü",
+          "text": "Ne gördüğün ile yorumunu ayrı satırlarda tut."
+        },
+        {
+          "title": "Analiz notu",
+          "text": "Temaları ve mekanizma hipotezlerini kaynak kodlarıyla bağla."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Vaka analizinin asıl zanaatı: güçlü hikâyeyi güçlü kanıtla karıştırmamak",
+      "body": "Bir katılımcının etkileyici anlatısı gerçeğin tamamı değildir. Resmi belge de tek başına tarafsız olmayabilir. Farklı kaynakların nerede birleştiğini, nerede ayrıştığını ve araştırmacının hangi çıkarımı hangi kanıttan yaptığını açıkça göster."
+    },
+    {
+      "type": "cards",
+      "heading": "Vakanın sınırlarını yazmadan veri toplamaya başlama",
+      "intro": "Sınır belirsizse vaka sürekli büyür ve analiz dağılır.",
+      "items": [
+        {
+          "title": "Mekân sınırı",
+          "text": "Hangi yer veya kurum içeri giriyor, hangisi dışarıda?"
+        },
+        {
+          "title": "Zaman sınırı",
+          "text": "Analiz hangi başlangıç ve bitiş noktasını kapsıyor?"
+        },
+        {
+          "title": "Aktör sınırı",
+          "text": "Hangi taraflar analizin parçası ve neden?"
+        },
+        {
+          "title": "Süreç sınırı",
+          "text": "Tüm kurum tarihini değil hangi karar veya dönüşüm sürecini inceliyorsun?"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Kanıt üçgenlemesini sistematik yap",
+      "intro": "Aynı iddiayı mümkün olduğunda farklı türden kaynaklarla sınamaya çalış.",
+      "items": [
+        {
+          "title": "İddiayı yaz",
+          "text": "Önce tam olarak neyi söylediğini netleştir."
+        },
+        {
+          "title": "Destekleyen kaynakları bul",
+          "text": "Belge, görüşme, gözlem veya nicel veri dayanaklarını ekle."
+        },
+        {
+          "title": "Karşı kanıt ara",
+          "text": "İlk açıklamayı zayıflatabilecek veriyi özellikle ara."
+        },
+        {
+          "title": "Kaynak farkını açıkla",
+          "text": "Çelişki varsa ‘hangisi doğru?’ demeden önce neden farklı olabileceğini analiz et."
+        },
+        {
+          "title": "İddia düzeyini ayarla",
+          "text": "Kanıt karışıksa sonucu daha dar ve koşullu yaz."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Vaka analizinde etik ve anonimlik kararlarını bağlama göre ver",
+      "intro": "Özellikle küçük kurum ve topluluklarda isim kaldırmak tek başına anonimlik sağlamayabilir.",
+      "items": [
+        {
+          "title": "Yeniden tanınma riski",
+          "text": "Rol, tarih ve olay ayrıntıları kişinin kimliğini ele veriyor mu?"
+        },
+        {
+          "title": "Güç ilişkisi",
+          "text": "Araştırmacı ile katılımcı arasında iş, eğitim veya kurum bağı var mı?"
+        },
+        {
+          "title": "Hassas belge",
+          "text": "Yasal erişim ile etik kullanım aynı şey değildir; zarar riskini ayrıca değerlendir."
+        },
+        {
+          "title": "Alıntı kontrolü",
+          "text": "Bağlamdan koparılan güçlü cümleler kişiyi yanlış temsil ediyor mu?"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "İlk taslakta kronolojiyi yaz ama analizi erteleme",
+      "intro": "‘Sonra ne oldu?’ kadar ‘bu neden önemli?’ sorusunu da her bölümde cevapla.",
+      "items": [
+        {
+          "title": "Kritik olayları seç",
+          "text": "Tüm ayrıntıları değil mekanizmayı değiştiren olayları yaz."
+        },
+        {
+          "title": "Kaynak kodu ekle",
+          "text": "Olay ve iddianın yanına dayanağını ilk taslakta koy."
+        },
+        {
+          "title": "Çelişkiyi saklama",
+          "text": "Kaynaklar uyuşmuyorsa metinde görünür bırak."
+        },
+        {
+          "title": "Analitik ara sonuç",
+          "text": "Her bölüm sonunda ne öğrendiğini kısa yaz."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Vaka revizyonunda hikâye akıcılığından önce kanıt zincirini denetle",
+      "intro": "Akıcı anlatı, kanıtsız nedensellik üretmemeli.",
+      "items": [
+        {
+          "title": "Kaynak testi",
+          "text": "Her önemli olay ve iddianın izi var mı?"
+        },
+        {
+          "title": "Nedensellik testi",
+          "text": "Sırf iki olay art arda geldi diye neden-sonuç mu kurulmuş?"
+        },
+        {
+          "title": "Karşı ses testi",
+          "text": "Vakanın yalnız tek aktörün anlatısına dönüşmüş yeri var mı?"
+        },
+        {
+          "title": "Aktarılabilirlik testi",
+          "text": "Tek vakadan çıkarılan ders koşulları belirtilmeden genelleniyor mu?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — Bir Mahalle Kütüphanesinin Dönüşümü",
+      "body": "**Soru:** Geleneksel mahalle kütüphanesinin ortak çalışma ve etkinlik merkezine dönüşmesi, farklı yaş gruplarının mekân kullanımını nasıl değiştirdi?\n\n**Sınır:** Dönüşüm kararından açılıştan sonraki ilk 12 aya kadar.\n\n**Kaynak:** Belediye kararları, kullanım sayıları, personel görüşmeleri, kullanıcı görüşmeleri, yerinde gözlem.\n\n**Kritik çelişki:** Ziyaretçi sayısı artarken sessiz çalışma alanı kullanan yaşlı kullanıcıların memnuniyeti düşüyor.\n\n**Analitik amaç:** ‘Başarı = daha çok kullanıcı’ varsayımını çoklu kullanıcı deneyimiyle sınamak."
+    },
+    {
+      "type": "text",
+      "heading": "Örnek vaka paragrafı: olay + kaynak + analitik gerilim",
+      "body": "Açılıştan sonraki altı ayda toplam ziyaretçi sayısı yüzde 38 arttı. Ancak üç ayrı gözlem gününde sessiz çalışma bölümündeki oturum süresi önceki döneme göre daha kısa kaydedildi. Personel görüşmeleri, etkinlik alanından taşan sesin özellikle öğleden sonra bu bölümü etkilediğini gösteriyor."
+    },
+    {
+      "type": "steps",
+      "heading": "Vaka raporunu kapatmadan önce kanıt ve temsil kontrolü yap",
+      "intro": "Vakayı güçlü bir hikâyeye dönüştürürken araştırma sınırlarını kaybetme.",
+      "items": [
+        {
+          "title": "Sınır",
+          "text": "Vakanın başlangıç, bitiş ve analiz birimi açık mı?"
+        },
+        {
+          "title": "Üçgenleme",
+          "text": "Ana iddialar birden fazla kaynak türüyle sınandı mı?"
+        },
+        {
+          "title": "Etik",
+          "text": "Anonimlik ve hassas bilgi kararları gerçek bağlamda yeterli mi?"
+        },
+        {
+          "title": "Genelleme",
+          "text": "Sonuçlar tek vakanın taşıyabileceğinden daha büyük yazılmış mı?"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Bu eğitimden yedi somut çıktı ile çık",
+      "intro": "Vakayı sistemli analize dönüştür.",
+      "items": [
+        {
+          "title": "1 analitik soru",
+          "text": "Vakadan ne öğrenmek istediğini yaz."
+        },
+        {
+          "title": "1 vaka sınırı",
+          "text": "Yer, zaman, aktör ve süreci belirle."
+        },
+        {
+          "title": "1 seçim gerekçesi",
+          "text": "Bu vakanın neden anlamlı olduğunu açıkla."
+        },
+        {
+          "title": "1 kaynak envanteri",
+          "text": "Belge, görüşme, gözlem ve veriyi sırala."
+        },
+        {
+          "title": "1 kronoloji",
+          "text": "Kritik olayları kaynaklarıyla diz."
+        },
+        {
+          "title": "1 iddia–kaynak matrisi",
+          "text": "Ana açıklamaları destekleyen ve zorlayan kanıtı eşleştir."
+        },
+        {
+          "title": "1 etik not",
+          "text": "Anonimlik, onam ve hassas bilgi kararlarını yaz."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "Vaka seçimi, kanıt zinciri ve analitik genelleme yaklaşımını farklı yöntem kaynaklarıyla incele.",
+      "items": [
+        {
+          "title": "Robert K. Yin",
+          "text": "Vaka tasarımı, kanıt zinciri ve çoklu kaynak kullanımı yaklaşımını incele."
+        },
+        {
+          "title": "Robert E. Stake",
+          "text": "Vakanın bağlamı, özgüllüğü ve nitel derinliği üzerine yaklaşımını incele."
+        },
+        {
+          "title": "Bent Flyvbjerg",
+          "text": "Vaka seçimi ve tekil örneklerden öğrenmenin sınırları üzerine tartışmalarını incele."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Vaka Analizi yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "Tek vaka akademik olarak yeterli olabilir mi?",
+          "answer": "Evet, araştırma sorusu ve vaka seçimi gerekçesi uygunsa tek vaka derin analitik değer taşıyabilir; fakat genelleme biçimi dikkatle sınırlandırılmalıdır."
+        },
+        {
+          "question": "Kurum adını vermek zorunda mıyım?",
+          "answer": "Hayır. Araştırma amacı, etik onay, katılımcı riski ve yeniden tanınma olasılığına göre anonimleştirme kararı verilebilir."
+        },
+        {
+          "question": "Vaka analizinde nicel veri kullanılabilir mi?",
+          "answer": "Evet. Vaka analizi yalnız nitel olmak zorunda değildir; soruya uygunsa nicel, nitel veya karma kanıt birlikte kullanılabilir."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Vaka analiz dosyanı kur",
+      "text": "Analitik soru ve vaka sınırın hazırsa İlkOku Yazar Alanı'nda kaynak ve kronoloji dosyanı oluşturmaya başla.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "related": [
+    "arastirma",
+    "akademik-inceleme",
+    "makale"
+  ]
+}

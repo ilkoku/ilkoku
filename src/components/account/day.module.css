@@ -1,0 +1,81 @@
+/* Üyelerin açık renkli sayfaları: Hesabım; okur, yazar, editör ve yayınevi alanları. Adlar night.module.css ile aynıdır;
+   iki görünümü de tanıyan stil dosyaları yalnız bu adları okur. Yüzeyler düz beyazdır,
+   ayrımı ince çizgi yapar; mor yalnız düğme, bağlantı ve seçili öğededir, --mark rakam ve etiketlerin rengidir. */
+.day {
+  --gold: #574a80;
+  --mark: var(--text);
+  --gold-bright: #3e2a70;
+  --gold-soft: #f4f4f6;
+  --on-gold: #fff;
+  --button: var(--ilk-button);
+  --button-hover: var(--ilk-button-hover);
+  --button-radius: 999px;
+  --button-weight: 600;
+  --outline-line: transparent;
+  --outline-surface: #efeff2;
+  --outline-hover: #e5e5ea;
+  --text: #3f3d47;
+  --heading: #3f3d47;
+  --muted: #605e69;
+  --night: #fff;
+  --surface: #f8f8f9;
+  --card: #fff;
+  --line: #e8e8ec;
+  --line-strong: #d3d3d9;
+  --edge: #e8e8ec;
+  --edge-soft: #e8e8ec;
+  --edge-strong: #d3d3d9;
+  --empty-line: #d3d3d9;
+  --field-line: #8f8d95;
+  --field-line-strong: #574a80;
+  --field-radius: 12px;
+  --field-padding: 1rem;
+  --placeholder-opacity: 1;
+  --focus: rgba(87, 74, 128, 0.5);
+  --accent: #5e5873;
+  --accent-soft: rgba(87, 74, 128, 0.25);
+  --field: #fff;
+  --danger: #9c2f2c;
+  --error: #9c2f2c;
+  --success: #1f6b45;
+  --success-line: #a9d8bf;
+  --success-surface: #e9f6ee;
+  --important: #8a5a12;
+  --hover: #f4f4f6;
+  --badge-surface: #f8f8f9;
+  --progress-track: #e8e8ec;
+  --cover-surface: linear-gradient(160deg, #ebebef, #f6f6f8);
+  --cover-text: #3f3d47;
+  --veil: rgba(47, 45, 54, 0.4);
+  --lift: 0 24px 54px rgba(47, 45, 54, 0.14);
+  --notice-surface: #f8f8f9;
+  --swatch-line: #8f8d95;
+  --floating: rgba(255, 255, 255, 0.95);
+  --title-weight: 650;
+  --section-size: 1.5rem;
+  --title-spacing: -0.03em;
+  --eyebrow-case: none;
+  --eyebrow-spacing: 0;
+  --eyebrow-size: 1.0625rem;
+  --size-tiny: 0.875rem;
+  --size-small: 0.9375rem;
+  --size-note: 1rem;
+  --size-text: 1.0625rem;
+  --label-size: 1rem;
+  --hint-size: 0.9375rem;
+  --part-title-size: 1.25rem;
+  --intro-line: transparent;
+  min-height: 100vh;
+  color: var(--text);
+  color-scheme: light;
+  background: var(--night);
+  font-family: var(--ilk-font-display);
+  font-size: 1.0625rem;
+  line-height: 1.5;
+}
+
+.day a:focus-visible,
+.day button:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+}

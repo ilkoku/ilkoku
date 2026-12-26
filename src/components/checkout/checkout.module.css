@@ -1,0 +1,539 @@
+.page {
+  width: min(100%, 72rem);
+  display: grid;
+  gap: 1.1rem;
+  margin-inline: auto;
+  padding-top: 1rem;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: clamp(1rem, 2.5vw, 1.5rem);
+  border: 1px solid var(--edge, #63512f);
+  border-radius: 18px;
+  background: var(--card-lit, linear-gradient(110deg, #211c30 0%, #1a1e26 64%, #25232a 100%));
+}
+
+.hero h1,
+.panel h1 {
+  margin-block: 0.35rem;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  font-weight: 600;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.hero p:last-child,
+.panel > p:not(:first-child),
+.panel li > p {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.quiet {
+  min-height: 2.75rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding-inline: 1.1rem;
+  border: 1px solid var(--outline-line, #7d6996);
+  border-radius: 10px;
+  color: var(--outline-text, #f5ecff);
+  background: var(--outline-surface, #30283c);
+  font-size: 0.875rem;
+  text-align: center;
+  cursor: pointer;
+}
+
+.quiet:hover:not(:disabled) {
+  background: var(--outline-hover, #403150);
+}
+
+.quiet:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.links a:not([class]),
+.coupons a,
+.refund summary {
+  width: fit-content;
+  padding-block: 0.6rem;
+  color: var(--outline-text, #e1c3ff);
+  font-size: 0.875rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.refund label {
+  display: grid;
+  gap: 0.4rem;
+  font-size: 0.875rem;
+}
+
+.refund textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid var(--field-line, #66532d);
+  border-radius: 10px;
+  color: inherit;
+  background: var(--field, #16171d);
+  font-size: 1rem;
+  resize: vertical;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  counter-reset: step;
+}
+
+.steps li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-content: center;
+  gap: 0.2rem 0.75rem;
+  padding: 0.9rem;
+  border: 1px solid var(--edge, #655434);
+  border-radius: 12px;
+  background: var(--sheet, #23232b);
+  counter-increment: step;
+}
+
+.steps li::before {
+  width: 1.8rem;
+  height: 1.8rem;
+  grid-row: span 2;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--on-gold);
+  background: var(--gold);
+  font-weight: 800;
+  content: counter(step);
+}
+
+.steps strong {
+  font-size: 0.88rem;
+}
+
+.steps small {
+  color: var(--muted);
+  font-size: 0.76rem;
+  line-height: 1.35;
+}
+
+.notice {
+  display: grid;
+  gap: 0.75rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--edge, #786032);
+  border-radius: 12px;
+  color: var(--notice-text, #ffe6ac);
+  background: var(--notice-surface, #302717);
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(17rem, 21rem);
+  align-items: start;
+  gap: clamp(1rem, 2.5vw, 1.75rem);
+}
+
+.panel {
+  min-width: 0;
+  display: grid;
+  align-content: start;
+  gap: 0.75rem;
+  padding: clamp(1rem, 2vw, 1.5rem);
+  border: 1px solid var(--edge, #4b4535);
+  border-radius: 18px;
+  background: var(--sheet, #1b1f27);
+  box-shadow: var(--sheet-shadow, 0 12px 26px rgba(0, 0, 0, 0.18));
+}
+
+.panel h2 {
+  font-size: clamp(1.16rem, 2vw, 1.5rem);
+  font-weight: 600;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.form {
+  display: grid;
+  gap: 1rem;
+}
+
+.form > button {
+  justify-self: start;
+}
+
+.form > button:disabled {
+  opacity: 0.62;
+  cursor: not-allowed;
+}
+
+.methods {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  gap: 0.65rem;
+}
+
+.methods legend {
+  margin-bottom: 0.65rem;
+  font-size: 0.97rem;
+  font-weight: 600;
+}
+
+.methods label {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-content: start;
+  gap: 0.35rem 0.55rem;
+  padding: 0.85rem 0.7rem;
+  border: 1px solid var(--edge, #4d505d);
+  border-radius: 14px;
+  background: var(--sheet, #252a34);
+  cursor: pointer;
+}
+
+.methods label:has(input:checked) {
+  border-color: var(--chosen, #bd9843);
+  background: var(--hover, #342944);
+  box-shadow: 0 0 0 1px var(--chosen, #bd9843);
+}
+
+.methods label:has(input:disabled) {
+  color: var(--quiet-text, #b4b5c0);
+  background: var(--sheet, #22262e);
+  cursor: not-allowed;
+}
+
+.methods input,
+.consent input {
+  margin-top: 0.2rem;
+  accent-color: var(--gold);
+}
+
+.methods strong {
+  font-size: 0.9rem;
+}
+
+.methods small {
+  grid-column: 2;
+  font-size: 0.78rem;
+  line-height: 1.35;
+}
+
+.terms {
+  border: 1px solid var(--edge, #595164);
+  border-radius: 14px;
+  background: var(--sheet, #22262f);
+  overflow: hidden;
+}
+
+.terms header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.8rem 1rem;
+  border-bottom: 1px solid var(--edge, #595164);
+  background: var(--sheet, #292b35);
+}
+
+.terms span,
+.terms > div {
+  color: var(--quiet-text, #c1c4d0);
+  font-size: 0.875rem;
+}
+
+.terms > div {
+  max-height: 17rem;
+  padding: 1rem;
+  overflow-y: auto;
+  line-height: 1.65;
+}
+
+.consent {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0.7rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--edge, #555a66);
+  border-radius: 12px;
+  background: var(--sheet, #242932);
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+.amounts {
+  padding: 0.5rem 0.8rem;
+  border: 1px solid var(--edge, #625131);
+  border-radius: 14px;
+  background: var(--sheet, #242630);
+}
+
+.amounts div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+  padding-block: 0.55rem;
+}
+
+.amounts div + div {
+  border-top: 1px solid var(--edge, #45464d);
+}
+
+.amounts dt {
+  color: var(--quiet-text, #d0ced7);
+  font-size: 0.86rem;
+}
+
+.amounts dd {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.amounts div:last-child {
+  border-top-color: var(--edge-strong, #806632);
+}
+
+.amounts div:last-child :is(dt, dd) {
+  color: var(--gold-bright);
+  font-weight: 800;
+}
+
+.amounts div:last-child dd {
+  font-size: clamp(1.3rem, 2.5vw, 1.65rem);
+}
+
+.coupons {
+  display: grid;
+  gap: 0.8rem;
+  padding: 0.95rem;
+  border: 1px solid var(--edge, #675334);
+  border-radius: 14px;
+  background: var(--sheet, #242730);
+}
+
+.coupons h3 {
+  font-size: 1.02rem;
+}
+
+.coupons p {
+  color: var(--quiet-text, #c8c5d0);
+  font-size: 0.8rem;
+  line-height: 1.45;
+}
+
+.coupons form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 0.6rem;
+}
+
+.coupons label {
+  display: grid;
+  gap: 0.35rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.coupons input {
+  width: 100%;
+  min-height: 2.75rem;
+  padding-inline: 0.75rem;
+  border: 1px solid var(--field-line, #656070);
+  border-radius: 10px;
+  color: var(--text);
+  background: var(--field, #262a33);
+  font-weight: 400;
+}
+
+.coupons input:disabled {
+  opacity: 0.55;
+}
+
+.page :is(input, .terms > div):focus-visible {
+  outline: 3px solid var(--gold-bright);
+  outline-offset: 2px;
+}
+
+.coupons p.applied,
+.applied {
+  color: var(--success, #a7e8c6);
+}
+
+.coupons p.invalid,
+.invalid {
+  color: var(--error, #ffb4a8);
+}
+
+aside > .facts {
+  display: grid;
+  gap: 0.45rem;
+  color: var(--quiet-text, #c1c4d0);
+  font-size: 0.83rem;
+  overflow-wrap: anywhere;
+}
+
+aside > .facts strong {
+  color: var(--text);
+}
+
+.orders {
+  display: grid;
+  gap: 1rem;
+}
+
+dl.facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
+  gap: 0.6rem;
+}
+
+dl.facts div {
+  padding: 0.75rem;
+  border: 1px solid var(--edge, #45464d);
+  border-radius: 12px;
+  background: var(--sheet, #242630);
+}
+
+dl.facts dt {
+  margin-bottom: 0.3rem;
+  color: var(--quiet-text, #c1c4d0);
+  font-size: 0.82rem;
+}
+
+dl.facts dd {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.refund {
+  display: grid;
+  gap: 0.5rem;
+  padding: 1rem;
+  border: 1px solid var(--edge, #66532d);
+  border-radius: 14px;
+  background: var(--sheet, #29252e);
+}
+
+.refund p {
+  color: var(--quiet-text, #c1c4d0);
+  font-size: 0.875rem;
+  line-height: 1.55;
+}
+
+@media (max-width: 50rem) {
+  .layout,
+  .steps {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .layout > aside {
+    grid-row: 1;
+  }
+
+  .hero {
+    align-items: start;
+    flex-direction: column;
+  }
+}
+
+/* Okurun açık alanı: kutu içinde kutu yok, bölümler ince çizgiyle ayrılır, yazılar büyür */
+[data-layout="open"] .page {
+  --card-lit: none;
+  --sheet: transparent;
+  --sheet-shadow: none;
+  --quiet-text: var(--muted);
+  --notice-text: var(--text);
+  --chosen: var(--gold);
+  --outline-line: transparent;
+  --outline-text: var(--gold);
+  max-width: 64rem;
+  gap: 1.75rem;
+  margin-inline: 0;
+  padding-top: 0;
+}
+
+[data-layout="open"] .hero {
+  padding: 0;
+  border: 0;
+}
+
+[data-layout="open"] :is(.hero h1, .panel h1) {
+  font-size: clamp(2.2rem, 4vw, 3.2rem);
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+[data-layout="open"] .quiet {
+  border-radius: 999px;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+[data-layout="open"] .panel {
+  gap: 0.9rem;
+  padding: 1.5rem 0 0;
+  border-width: 1px 0 0;
+  border-radius: 0;
+}
+
+[data-layout="open"] .panel :is(h2, h3) {
+  font-weight: 650;
+}
+
+[data-layout="open"] :is(.steps li, .amounts, .coupons, dl.facts div) {
+  padding-inline: 0;
+  border: 0;
+  border-radius: 0;
+}
+
+[data-layout="open"] .steps li::before {
+  background: var(--button);
+}
+
+[data-layout="open"] .amounts div:last-child :is(dt, dd) {
+  color: var(--text);
+}
+
+[data-layout="open"] :is(.coupons, .refund) {
+  padding: 1.25rem 0 0;
+  border-width: 1px 0 0;
+  border-style: solid;
+  border-color: var(--edge);
+  border-radius: 0;
+}
+
+[data-layout="open"] dl.facts div {
+  padding-block: 0.25rem;
+}
+
+[data-layout="open"] :is(.steps strong, .notice, .methods strong, .consent, .amounts dt, .coupons label, aside > .facts, .links a:not([class]), .refund summary) {
+  font-size: 1rem;
+}
+
+[data-layout="open"] :is(.steps small, .methods small, .terms span, .terms > div, .coupons p, dl.facts dt, .refund label, .refund p) {
+  font-size: 0.9375rem;
+}

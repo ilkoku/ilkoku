@@ -1,0 +1,386 @@
+/* Bölüm rengi: her tone yalnız zemini ve kart rengini belirler. */
+.section {
+  --surface: transparent;
+  --card: var(--ilk-mist);
+}
+
+.section:is([data-tone="lavender"], [data-tone="amber"]) {
+  --surface: var(--ilk-mist);
+  --card: #fff;
+}
+
+.section[data-tone="amber"] {
+  --surface: var(--ilk-blush);
+}
+
+.section:is([data-tone="violet"], [data-tone="night"], [data-tone="indigo"]) {
+  --surface: var(--ilk-lilac);
+  --card: #fff;
+}
+
+.lesson {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(2.8rem, 5vw, 4.5rem);
+  color: var(--ilk-soft-ink);
+  font-family: var(--ilk-font-display);
+  font-size: 1.0625rem;
+  line-height: 1.55;
+  overflow-wrap: break-word;
+}
+
+/* Okurluk Okulu ana sayfası: menüsüz, kenardan kenara açılışlı. */
+.home {
+  composes: page from "../ui/site.module.css";
+}
+
+.homeLesson {
+  composes: lesson;
+  composes: shell from "../ui/site.module.css";
+  padding-block: clamp(4.5rem, 8vw, 7.5rem) clamp(2.5rem, 5vw, 4rem);
+}
+
+.eyebrow {
+  color: var(--ilk-accent-deep);
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+/* Açılış */
+.hero {
+  padding: clamp(2.4rem, 5vw, 4.2rem) clamp(1.4rem, 4vw, 3.5rem);
+  border-radius: 12px;
+  background: var(--ilk-mist);
+}
+
+.hero h1 {
+  margin-top: 0.7rem;
+  font-size: clamp(2.7rem, 6vw, 4.8rem);
+  font-weight: 700;
+  line-height: 1.02;
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+
+.lead {
+  max-width: 46rem;
+  margin-top: 1.3rem;
+  font-size: clamp(1.25rem, 2vw, 1.55rem);
+  font-weight: 550;
+  line-height: 1.4;
+  letter-spacing: -0.012em;
+  text-wrap: pretty;
+}
+
+.summary {
+  max-width: 44rem;
+  margin-top: 1rem;
+  color: var(--ilk-soft-muted);
+  font-size: 1.15rem;
+  text-wrap: pretty;
+}
+
+.home .hero {
+  padding-block: clamp(4.5rem, 8vw, 7.5rem);
+  border-radius: 0;
+  text-align: center;
+}
+
+.home .hero h1 {
+  max-width: 64rem;
+  margin-inline: auto;
+  font-size: clamp(3rem, 7vw, 6.4rem);
+}
+
+.home .hero :is(.lead, .summary) {
+  margin-inline: auto;
+}
+
+.highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 1.6rem;
+  font-weight: 600;
+}
+
+.highlights li {
+  padding: 0.45rem 1rem;
+  border-radius: 999px;
+  color: var(--ilk-accent-deep);
+  background: #fff;
+}
+
+.principle {
+  margin-top: 1.6rem;
+  color: var(--ilk-accent-deep);
+  font-weight: 600;
+}
+
+/* Bölüm: beyaz bölümler kutusuz, renkli olanlar yumuşak yüzeyli */
+.section:not([data-tone="white"], [data-tone="cream"]),
+.pair .section {
+  padding: clamp(1.8rem, 4vw, 3.2rem) clamp(1.3rem, 3.6vw, 3rem);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.pair .section:is([data-tone="white"], [data-tone="cream"]) {
+  --surface: var(--ilk-blush);
+  --card: #fff;
+}
+
+.section h2,
+.open h2 {
+  max-width: 44rem;
+  margin-top: 0.4rem;
+  font-size: clamp(1.9rem, 3.4vw, 2.8rem);
+  font-weight: 650;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+
+.text {
+  max-width: 46rem;
+  margin-top: 1rem;
+  color: var(--ilk-soft-muted);
+  text-wrap: pretty;
+}
+
+.text strong {
+  color: var(--ilk-soft-ink);
+}
+
+/* Ana sayfada başlıklar ortalı ve daha büyüktür. */
+.homeLesson :is(.section, .open) > :is(.eyebrow, h2, .text) {
+  margin-inline: auto;
+  text-align: center;
+}
+
+.homeLesson :is(.section, .open) > h2 {
+  font-size: clamp(2.1rem, 4.4vw, 3.7rem);
+}
+
+.homeLesson :is(.section, .open) > .text {
+  font-size: 1.2rem;
+}
+
+.homeLesson .actions {
+  justify-content: center;
+}
+
+.pair {
+  display: grid;
+  gap: 12px;
+}
+
+/* Kartlar */
+.cards,
+.versus,
+.comparison,
+.list {
+  display: grid;
+  gap: 12px;
+  margin-top: 1.8rem;
+}
+
+.cards li,
+.versus > div,
+.comparison li {
+  padding: clamp(1.3rem, 2.4vw, 1.9rem);
+  border-radius: 12px;
+  background: var(--card);
+}
+
+.section h3 {
+  font-size: 1.3rem;
+  font-weight: 650;
+  line-height: 1.22;
+  letter-spacing: -0.018em;
+}
+
+.cards h3 + p {
+  margin-top: 0.5rem;
+  color: var(--ilk-soft-muted);
+}
+
+.stage {
+  margin-bottom: 0.4rem;
+  color: var(--ilk-accent-deep);
+  font-weight: 600;
+}
+
+/* Alıştırma listesi */
+.list li {
+  padding: 1rem 1.3rem;
+  border-radius: 12px;
+  background: var(--card);
+}
+
+.questions {
+  display: grid;
+  gap: 0.8rem;
+  margin-top: 1.2rem;
+}
+
+.questions li {
+  position: relative;
+  padding-left: 1.25rem;
+}
+
+.questions li::before {
+  content: "";
+  position: absolute;
+  top: 0.62rem;
+  left: 0;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--ilk-accent);
+}
+
+/* Zayıf ve güçlü örnekler */
+.section :is(.weak, .strong) {
+  font-size: 1.0625rem;
+  font-weight: 650;
+  line-height: 1.3;
+  letter-spacing: 0;
+}
+
+.section .weak {
+  color: #96465a;
+}
+
+.section .strong {
+  color: #2f7658;
+}
+
+.comparison li {
+  display: grid;
+  gap: 1rem 1.6rem;
+}
+
+.comparison :is(.weak, .strong) + p {
+  margin-top: 0.3rem;
+  color: var(--ilk-soft-muted);
+}
+
+.versus h3 + p {
+  margin-top: 0.7rem;
+}
+
+.versusNote {
+  margin-top: 0.9rem;
+  color: var(--ilk-soft-muted);
+}
+
+/* Notlar ve bağlantılar */
+.note {
+  margin-top: 1.5rem;
+  padding: clamp(1.3rem, 2.6vw, 2rem);
+  border-radius: 12px;
+  background: var(--ilk-blush);
+}
+
+.note[data-night],
+.section[data-tone="amber"] .note {
+  background: var(--ilk-lilac);
+}
+
+.section:is([data-tone="violet"], [data-tone="night"], [data-tone="indigo"]) .note {
+  background: #fff;
+}
+
+.note strong {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-size: 1.3rem;
+  font-weight: 650;
+  letter-spacing: -0.018em;
+}
+
+.link {
+  composes: textLink from "../ui/site.module.css";
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  margin-top: 1rem;
+}
+
+.actions {
+  composes: actions from "../ui/site.module.css";
+  margin-top: 1.7rem;
+}
+
+.primary,
+.nextLink {
+  composes: primary from "../ui/site.module.css";
+}
+
+.secondary {
+  composes: secondary from "../ui/site.module.css";
+}
+
+.section:not([data-tone="white"], [data-tone="cream"]) .secondary {
+  background: #fff;
+}
+
+.next {
+  padding: clamp(1.8rem, 4vw, 3rem);
+  border-radius: 12px;
+  background: var(--ilk-lilac);
+}
+
+.next h2 {
+  font-size: clamp(1.7rem, 3vw, 2.3rem);
+  font-weight: 650;
+  line-height: 1.12;
+  letter-spacing: -0.028em;
+}
+
+.next p {
+  max-width: 46rem;
+  margin-block: 0.8rem 1.4rem;
+  color: var(--ilk-soft-muted);
+}
+
+@media (min-width: 640px) {
+  .cards,
+  .list[data-columns] {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .list[data-columns] li:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 1024px) {
+  .pair {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  }
+
+  .cards[data-columns="3"] {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .cards[data-columns="4"] {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .versus {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .comparison li {
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr) minmax(0, 1.4fr);
+  }
+}
+
+@media (max-width: 42rem) {
+  .homeLesson .actions {
+    flex-direction: column;
+  }
+}

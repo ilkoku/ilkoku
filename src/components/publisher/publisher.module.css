@@ -1,0 +1,875 @@
+/* Bölüm başlığı */
+.heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.heading h2,
+.card > h2 {
+  margin-top: 0.3rem;
+  font-size: 1.5rem;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+
+.heading p:not([class]) {
+  margin-top: 0.3rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.heading > strong {
+  flex: none;
+  font-size: 0.9375rem;
+}
+
+.section {
+  display: grid;
+  gap: 1rem;
+  margin-top: 0.75rem;
+}
+
+.card {
+  min-width: 0;
+  display: grid;
+  align-content: start;
+  gap: 0.85rem;
+  padding: 1.6rem 0 0.4rem;
+  border-top: 1px solid var(--line);
+}
+
+.card > h2 {
+  margin-top: -0.4rem;
+}
+
+.card p:not([class]) {
+  color: color-mix(in srgb, var(--text) 80%, transparent);
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+}
+
+.hint {
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.empty {
+  padding-block: 0.25rem;
+  color: var(--muted);
+}
+
+.links,
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.links {
+  gap: 0.2rem 1.6rem;
+}
+
+.links a {
+  min-height: 2.2rem;
+  display: inline-flex;
+  align-items: center;
+  font-weight: 600;
+  color: var(--gold);
+}
+
+.links a:hover {
+  color: var(--gold-bright);
+}
+
+.back {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 1.6rem;
+  font-weight: 600;
+  color: var(--gold);
+}
+
+.back a:hover {
+  color: var(--gold-bright);
+}
+
+.status {
+  align-self: center;
+  color: var(--gold);
+  font-weight: 650;
+}
+
+.status[data-tone="good"] {
+  color: var(--success);
+}
+
+.status[data-tone="bad"] {
+  color: var(--danger);
+}
+
+/* Başvuru havuzunun süzgeçleri */
+.filters {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  padding: 0 0 0.4rem;
+}
+
+.filters label {
+  min-width: 0;
+  display: grid;
+  gap: 0.45rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.filters :is(input, select) {
+  width: 100%;
+  min-width: 0;
+  min-height: 3rem;
+  padding-inline: 0.75rem;
+  border: 1px solid var(--field-line);
+  border-radius: 12px;
+  color: var(--text);
+  background-color: var(--field);
+  font-size: 0.9375rem;
+}
+
+.filters > div {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.list {
+  display: grid;
+}
+
+/* Başvuru kartı */
+.submission {
+  composes: card;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: 1rem 2rem;
+  padding-block: 1.6rem;
+}
+
+.submission h3 {
+  margin-block: 0.25rem;
+  font-size: 1.35rem;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+  letter-spacing: -0.02em;
+}
+
+.submission > :nth-child(n + 3) {
+  grid-column: 1 / -1;
+}
+
+.submission > a {
+  justify-self: start;
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(7.5rem, 1fr));
+  gap: 0.9rem 1rem;
+}
+
+.facts dt {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.facts dd {
+  margin-top: 0.2rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.activity {
+  display: grid;
+}
+
+.activity li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.4rem 1rem;
+  padding: 1rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.activity strong {
+  font-size: 1.15rem;
+  font-weight: 650;
+}
+
+.activity time {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.activity span {
+  color: color-mix(in srgb, var(--text) 80%, transparent);
+}
+
+/* Başvuru ayrıntısı */
+.detail {
+  display: grid;
+  grid-template-columns: minmax(0, 2.05fr) minmax(16rem, 1fr);
+  align-items: start;
+  gap: 3.5rem;
+}
+
+.detail > * {
+  min-width: 0;
+  display: grid;
+  gap: 1.6rem;
+}
+
+.detail > * > :first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.detail > aside {
+  padding-left: 2.5rem;
+  border-left: 1px solid var(--line);
+}
+
+.detail > aside h2 {
+  font-size: 1.25rem;
+}
+
+/* Dar sütunda her bilgi bir satır: solda adı, sağda değeri */
+.detail > aside .facts {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.detail > aside .facts > div {
+  display: grid;
+  grid-template-columns: 7rem minmax(0, 1fr);
+  align-items: baseline;
+  gap: 0.75rem;
+}
+
+.detail > aside .facts dd {
+  margin-top: 0;
+}
+
+.operation {
+  display: grid;
+  gap: 1.6rem;
+}
+
+.box {
+  min-width: 0;
+  display: grid;
+  align-content: start;
+  gap: 1rem;
+}
+
+.box > header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+}
+
+.box h3 {
+  font-size: 1.15rem;
+  font-weight: 650;
+}
+
+.box small {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.pairs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: 1rem 0.75rem;
+  align-items: start;
+}
+
+.timeline li {
+  position: relative;
+  display: grid;
+  gap: 0.35rem;
+  padding: 0 0 1.5rem 2rem;
+}
+
+.timeline li::before {
+  content: "";
+  position: absolute;
+  top: 0.35rem;
+  left: 0;
+  width: 0.7rem;
+  height: 0.7rem;
+  border: 2px solid var(--gold);
+  border-radius: 50%;
+}
+
+.timeline li:first-child::before {
+  background: var(--gold);
+}
+
+.timeline li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  inset: 1.35rem auto 0 0.3rem;
+  width: 1px;
+  background: var(--line);
+}
+
+.timeline header {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.timeline time,
+.timeline small {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.timeline h3 {
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.file {
+  composes: card;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  padding-block: 1.2rem;
+}
+
+.file h3 {
+  font-size: 1rem;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+
+.decision {
+  display: grid;
+  gap: 0.75rem;
+}
+
+/* Eser ve yazar işlemleri: teklif dolu düğme, ötekiler sessiz bağlantı */
+.offer.offer {
+  color: var(--on-gold);
+  background: var(--gold-bright);
+  font-weight: 600;
+}
+
+.interest {
+  min-height: 2.6rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding-inline: 1rem;
+  border-radius: 999px;
+  color: var(--gold);
+  font-size: 0.9375rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.interest:hover,
+.interest[aria-pressed="true"] {
+  background: var(--hover);
+}
+
+.interest[aria-pressed="true"] {
+  color: var(--gold-bright);
+  font-weight: 650;
+}
+
+.interest:disabled {
+  opacity: 0.55;
+  cursor: progress;
+}
+
+.note {
+  flex-basis: 100%;
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.dialog {
+  width: min(34rem, calc(100vw - 2rem));
+  max-height: calc(100dvh - 2rem);
+  margin: auto;
+  padding: 1.5rem;
+  overflow-y: auto;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  color: var(--text);
+  background: var(--card);
+  text-align: left;
+}
+
+.dialog::backdrop {
+  background: rgba(47, 45, 54, 0.45);
+}
+
+.dialog > div {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.dialog header {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.dialog h2 {
+  font-size: 1.25rem;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+
+.dialog section {
+  display: grid;
+  gap: 0.75rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+}
+
+.dialog section > h3 {
+  font-size: 1rem;
+  font-weight: 650;
+}
+
+.recipients {
+  display: grid;
+  gap: 0.1rem;
+}
+
+.recipients legend {
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.4rem 0;
+  font-size: 0.95rem;
+  font-weight: 500;
+  line-height: 1.45;
+  cursor: pointer;
+}
+
+.option input {
+  width: 1rem;
+  height: 1rem;
+  flex: none;
+  accent-color: var(--gold);
+}
+
+.option small {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+/* Teklif ve pasaport girişi */
+.notice {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.8fr);
+  align-items: start;
+  gap: 1rem 2rem;
+  padding: 1.6rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.notice:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.notice > * {
+  display: grid;
+  justify-items: start;
+  gap: 0.6rem;
+}
+
+.notice form {
+  width: 100%;
+}
+
+:is(.card, .notice, .tile) form > button[type="submit"] {
+  justify-self: start;
+  padding-inline: 1.6rem;
+}
+
+.card input[type="file"] {
+  padding-block: 0.85rem;
+}
+
+.notice h2 {
+  font-size: 1.35rem;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+
+.notice p:not([class]) {
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* Ekip */
+.permissions {
+  min-width: 0;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.permissions legend {
+  font-weight: 650;
+  font-size: 1.15rem;
+}
+
+.groups {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem 3rem;
+  margin-top: 0.4rem;
+}
+
+.groups > div {
+  display: grid;
+  align-content: start;
+  gap: 0.2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+
+.groups header {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.groups small {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.member {
+  padding-bottom: 1.6rem;
+}
+
+.member > button {
+  justify-self: start;
+}
+
+.member > header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.member h3 {
+  margin-block: 0.3rem;
+  font-size: 1.35rem;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+
+.member summary {
+  min-height: 2.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-weight: 650;
+  cursor: pointer;
+  list-style: none;
+  width: fit-content;
+  color: var(--gold);
+}
+
+.member summary::-webkit-details-marker {
+  display: none;
+}
+
+.member summary::after {
+  content: "›";
+  font-size: 1.35rem;
+  transition: transform 160ms ease;
+}
+
+.member details[open] > summary::after {
+  transform: rotate(90deg);
+}
+
+.member summary small {
+  font-weight: 650;
+}
+
+.member details > :not(summary) {
+  margin-top: 0.9rem;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.chips li {
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  color: color-mix(in srgb, var(--text) 82%, transparent);
+  font-size: 0.875rem;
+  background: var(--hover);
+}
+
+.locked {
+  padding: 0.9rem 1.1rem;
+  border-radius: 12px;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  background: var(--surface);
+}
+
+.locked p {
+  color: var(--muted);
+}
+
+/* Yetkilerim */
+.access {
+  display: grid;
+  gap: 1.8rem;
+}
+
+.count {
+  font-weight: 650;
+}
+
+.limit {
+  padding: 1.4rem 0 0;
+  color: var(--muted);
+  line-height: 1.6;
+  border-top: 1px solid var(--line);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 3rem;
+}
+
+.tile {
+  min-width: 0;
+  display: grid;
+  justify-items: start;
+  gap: 0.6rem 0.9rem;
+  padding: 0.85rem 0;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  border-top: 1px solid var(--line);
+}
+
+.tile:has(form) {
+  padding-bottom: 1.6rem;
+}
+
+.tile > :is(p, form) {
+  grid-column: 1 / -1;
+}
+
+.tile > form {
+  justify-self: stretch;
+}
+
+.badge {
+  padding: 0.3rem 0.65rem;
+  border-radius: 999px;
+  color: var(--success);
+  background: var(--success-surface);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.badge[data-tone="wait"] {
+  color: var(--important);
+  background: #fbf3e2;
+}
+
+.badge[data-tone="off"] {
+  color: var(--muted);
+  background: var(--hover);
+}
+
+.badge[data-tone="violet"] {
+  color: var(--gold);
+  background: #f1eef8;
+}
+
+.review {
+  composes: tile;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.85fr);
+  justify-items: stretch;
+  gap: 1rem 2rem;
+  align-items: start;
+}
+
+.review > div {
+  display: grid;
+  align-content: start;
+  gap: 0.5rem;
+}
+
+/* Paylaşılanlar */
+.shared {
+  composes: card;
+  padding-block: 1.6rem;
+}
+
+/* Okunmamış paylaşımın adının önünde nokta durur */
+.shared[data-unread="true"] h3::before {
+  content: "";
+  display: inline-block;
+  width: 0.55rem;
+  height: 0.55rem;
+  margin-right: 0.6rem;
+  border-radius: 50%;
+  vertical-align: 0.12em;
+  background: var(--gold-bright);
+}
+
+.shared > header,
+.shared > footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.shared h3 {
+  margin-top: 0.4rem;
+  font-size: 1.35rem;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+
+.shared blockquote {
+  padding: 0.85rem 1rem;
+  border-left: 3px solid var(--gold);
+  border-radius: 0 10px 10px 0;
+  background: var(--surface);
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+}
+
+.shared .box {
+  padding: 1.25rem 1.4rem;
+  border-radius: 14px;
+  background: var(--surface);
+}
+
+.shared small {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/* Yayınevinin logosu; yoksa adının ilk harfi */
+.logo {
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  width: 5rem;
+  height: 5rem;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  font-size: 1.6rem;
+  background: var(--card);
+}
+
+.logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.sent {
+  margin-top: 1rem;
+  padding: 0.9rem 1.2rem;
+  border-radius: 0.8rem;
+  background: var(--success-surface);
+  color: var(--success);
+}
+
+@media (max-width: 72rem) {
+  .detail,
+  .submission {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .detail {
+    gap: 2rem;
+  }
+
+  .detail > aside {
+    padding-left: 0;
+    border-left: 0;
+  }
+
+  .detail > aside > :first-child {
+    padding-top: 1.6rem;
+    border-top: 1px solid var(--line);
+  }
+
+  .filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 48rem) {
+  .file,
+  .groups,
+  .grid,
+  .notice,
+  .review {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .groups {
+    gap: 1.25rem;
+  }
+
+  .interest {
+    min-height: 2.75rem;
+    padding-inline: 0.5rem;
+  }
+}
+
+@media (max-width: 30rem) {
+  .filters label:nth-child(-n + 2) {
+    grid-column: 1 / -1;
+  }
+}

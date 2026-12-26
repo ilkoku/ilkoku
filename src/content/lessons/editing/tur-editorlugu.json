@@ -1,0 +1,243 @@
+{
+  "seoTitle": "Tür Editörlüğü | İlkOku Editörlük Okulu",
+  "seoDescription": "Tür editörlüğü eğitiminde okur vaadini, anlatı mantığını, alt tür ve tür beklentilerini değerlendirmeyi; klişeye düşmeden editörlük yapmayı öğren.",
+  "lead": "Bir eseri genel bir “iyi metin” kalıbına göre değil, kendi türünün okura verdiği söz ve anlatı mantığı içinde değerlendirmeyi öğren.",
+  "summary": "Tür editörlüğü bir formül denetimi değildir. Editör, türün okur beklentisini tanır; metnin bu beklentiyle nasıl konuştuğunu, nerede bilinçli biçimde ayrıldığını ve hangi noktada verdiği sözü istemeden bozduğunu teşhis eder.",
+  "highlights": [
+    "Tür sözleşmesi",
+    "Alt tür",
+    "Okur beklentisi",
+    "Konvansiyon",
+    "Hibrit eser"
+  ],
+  "sections": [
+    {
+      "tone": "white",
+      "eyebrow": "Bu eğitim sana ne kazandıracak?",
+      "title": "Aynı editoryal cetveli her esere dayatmamayı öğren.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Tür sözleşmesini tanı",
+              "text": "Bir eserin okura hangi temel deneyimi vaat ettiğini belirle. Tür etiketi yalnız raftaki kategori değil; gerilim, merak, duygu, bilgi veya hayretin nasıl kurulacağına ilişkin bir okur beklentisidir."
+            },
+            {
+              "title": "Yanlış ölçüt kullanma",
+              "text": "Polisiyeyi romantik romanın, çocuk kitabını yetişkin edebiyatının ya da fantastik eseri katı gerçekçi romanın ölçütleriyle değerlendirme. Önce metnin kendi oyun alanını tanı."
+            },
+            {
+              "title": "Konvansiyon ile klişeyi ayır",
+              "text": "Türün temel vaadini taşıyan yapısal ihtiyaçlarla ezbere tekrar edilen kalıpları birbirinden ayır. Editörün görevi eseri formüle zorlamak değil, verdiği sözü tutup tutmadığını sınamaktır."
+            },
+            {
+              "title": "Hibrit eseri doğru oku",
+              "text": "Bir eser birden fazla türe yaslanabilir. Hangi türün ana deneyimi taşıdığını, diğer türlerin hangi işlevi üstlendiğini ve beklentilerin nerede çatıştığını görünür hale getir."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "lavender",
+      "eyebrow": "Tür sözleşmesi",
+      "title": "Önce eserin okura ne vaat ettiğini tarif et.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Okur vaadi",
+              "text": "Okur bu eseri seçtiğinde nasıl bir temel deneyim bekliyor? Bir gizemde çözüm aramak, romantik eserde ilişkinin duygusal yolculuğunu izlemek, korkuda tehdit ve tekinsizlik yaşamak gibi."
+            },
+            {
+              "title": "Ana soru",
+              "text": "Türün okuru sayfada tutan baskın sorusu ne? ‘Kim yaptı?’, ‘Bu ilişki nereye varacak?’, ‘Bu dünyanın kuralı nasıl işleyecek?’, ‘Tehditten çıkılabilecek mi?’ gibi sorular metnin motorunu belirleyebilir."
+            },
+            {
+              "title": "Bilgi düzeni",
+              "text": "Okurun neyi ne zaman bilmesi gerektiği türe göre değişir. Gizemde bilgi saklama adil olmalı; gerilimde yaklaşan tehlike bilinebilir; fantastikte dünya bilgisi anlatıyı boğmadan kurulmalıdır."
+            },
+            {
+              "title": "Kapanış beklentisi",
+              "text": "Her tür aynı biçimde kapanmaz; fakat eserin kurduğu temel soru ve vaatle final arasındaki ilişki editoryal olarak sınanmalıdır. Bilinçli açık uç ile eksik çözümü birbirinden ayır."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "eyebrow": "Türe göre editoryal mercek",
+      "title": "Aynı soru her türde aynı ağırlığa sahip değildir.",
+      "text": [
+        "Aşağıdaki başlıklar kesin formüller değil, editörün dikkatini doğru yere yönelten örnek merceklerdir. Alt tür, hedef okur ve yazarın bilinçli tercihleri her zaman ayrıca değerlendirilir."
+      ],
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 3,
+          "surface": "sand",
+          "items": [
+            {
+              "title": "Polisiye / Gizem",
+              "text": "İpucu zinciri, şüpheli düzeni, bilgi adaleti, yanlış yönlendirme ve çözümün geriye dönük olarak anlaşılabilir olup olmadığına bak. Final yalnız şaşırtıcı değil, metnin kurduğu verilerle savunulabilir olmalı."
+            },
+            {
+              "title": "Fantastik / Bilimkurgu",
+              "text": "Dünya kuralları, güç veya teknoloji sınırları, neden-sonuç ilişkisi ve bilgi yükünü incele. Yeni bir kural yalnız ihtiyaç anında ortaya çıkıyorsa çözüm kolaylığı yaratabilir; fakat her eser aynı açıklama yoğunluğunu istemez."
+            },
+            {
+              "title": "Romantik",
+              "text": "Merkezdeki ilişkinin gerçekten anlatının ana hareketini taşıyıp taşımadığını, iki tarafın karar ve dönüşümünü, duygusal ilerlemeyi ve metnin kendi alt türüne uygun kapanış vaadini değerlendir."
+            },
+            {
+              "title": "Korku / Gerilim",
+              "text": "Tehdit, belirsizlik, beklenti, ritim ve güvenlik duygusunun nasıl bozulduğunu izle. Sürekli yüksek ses yerine gerilimin kurulup boşaltılması, tehdidin giderek anlam kazanması ve sonuç üretmesi önemlidir."
+            },
+            {
+              "title": "Çocuk / Genç Yetişkin",
+              "text": "Hedef yaş grubunu yalnız kelime zorluğuyla ölçme. Bakış açısı, deneyim alanı, duygusal erişilebilirlik, bilgi yükü, karakter özerkliği ve okurun gelişim düzeyi birlikte değerlendirilmelidir."
+            },
+            {
+              "title": "Kurgu dışı / Akademik",
+              "text": "Ana iddia, kapsam, kaynak ilişkisi, kavramların tanımı, bölüm mantığı ve okurun bilgi ihtiyacını değerlendir. Edebi akıcılık önemli olabilir; fakat doğruluk ve kanıt yapısının yerine geçmez."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pair": [
+        {
+          "tone": "indigo",
+          "eyebrow": "Örnek vaka",
+          "title": "“Katil son bölümde ilk kez ortaya çıksın; daha şaşırtıcı olur.”",
+          "text": [
+            "Bir gizem eserinde yalnız sürpriz üretmek için çözümün ana unsurunu son anda metne eklemek, okurun soruşturma sürecine katılma vaadini bozabilir. Sorun “final şaşırtıcı olmasın” değildir; okurun geriye baktığında çözümün izlerini görebilmesi gerekir.",
+            "Editör böylece kişisel beğenisini değil, **tür vaadi → bilgi düzeni → okur deneyimi** ilişkisini gerekçelendirir."
+          ]
+        },
+        {
+          "tone": "amber",
+          "eyebrow": "Kontrol sorusu",
+          "title": "Bu gerçekten tür kuralı mı, yoksa alışkanlık mı?",
+          "text": [
+            "Bir öneriyi “bu türde böyle yapılır” diye yazmadan önce işlevini açıkla. Okur deneyimini taşıyan yapısal beklenti ile yalnız sık görülen bir kalıbı birbirine karıştırma."
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "lavender",
+      "eyebrow": "Hibrit eser ve alt tür",
+      "title": "Etiketi değil, anlatıdaki görevi takip et.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Birincil türü bul",
+              "text": "Eser rafta birden fazla etikete sahip olabilir. Okur deneyimini ve ana çatışmayı hangi tür mantığı taşıyor? Birincil tür, editoryal öncelikleri belirlemeye yardımcı olur."
+            },
+            {
+              "title": "Alt türü belirle",
+              "text": "Aynı ana tür içinde beklentiler değişebilir. Kapalı oda polisiyesiyle polisiye gerilim, epik fantastikle büyülü gerçekçilik veya tarihsel romantikle çağdaş romantik aynı kontrol listesini istemez."
+            },
+            {
+              "title": "Türlerin görevini ayır",
+              "text": "Romantik alt hikâye karakter dönüşümünü mü taşıyor, yoksa eser gerçekten romantik roman mı? Gizem unsuru atmosfer mi yaratıyor, yoksa çözülmesi gereken ana soru mu? Etiket yerine işlevi takip et."
+            },
+            {
+              "title": "Çatışan beklentiyi görünür kıl",
+              "text": "İki türün tempo, açıklama veya kapanış beklentileri çakışabilir. Editör hangi vaadin baskın olduğunu yazarla netleştirir; metni tek bir kategoriye zorlamak zorunda değildir."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "eyebrow": "Konvansiyon, klişe ve bilinçli ihlal",
+      "title": "Tür bilgisi eseri standartlaştırmak için değil, tercihin işlevini anlamak için kullanılır.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "surface": "sand",
+          "items": [
+            {
+              "title": "Konvansiyon",
+              "text": "Okurun türü tanımasını ve ana deneyimi yaşayabilmesini sağlayan işlevsel beklentidir. Örneğin bir gizemin çözümü için metinde izlenebilir veri bulunması yapısal bir beklenti olabilir."
+            },
+            {
+              "title": "Klişe",
+              "text": "İşlevi sorgulanmadan tekrar edilen tanıdık kalıptır. Tanıdık olmak tek başına hata değildir; sorun, kalıbın esere yeni anlam, gerilim veya karakter işlevi katmadan kullanılmasıdır."
+            },
+            {
+              "title": "Bilinçli ihlal",
+              "text": "Yazar tür beklentisini bilerek bozabilir. Editör ‘kurala uymuyor’ demeden önce ihlalin ne ürettiğini ve okurun beklentisini nasıl yeniden çerçevelediğini değerlendirir."
+            },
+            {
+              "title": "Yanlış konumlandırma",
+              "text": "Bazen metnin sorunu yazıda değil, kendisini sunduğu türdedir. Eser başka bir tür mantığıyla daha tutarlı çalışıyorsa bunu hüküm olarak değil, gerekçeli bir konumlandırma sorusu olarak aç."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "indigo",
+      "eyebrow": "Editoryal sınır",
+      "title": "Tür bilgisi hüküm vermek değil, daha doğru soru sormaktır.",
+      "text": [
+        "Editör “bu eser satmaz”, “yayınevi bunu kabul etmez” ya da “bu tür yalnız böyle yazılır” gibi doğrulanamaz hükümler kurmaz. Tür bilgisi; okur vaadini, metnin kendi tercihlerini ve olası beklenti kırılmalarını gerekçeli biçimde tartışmak için kullanılır."
+      ]
+    },
+    {
+      "tone": "night",
+      "eyebrow": "Kendin dene",
+      "title": "Bir metin için tür odaklı editör haritası çıkar.",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Kullanma iznin olan bir metin seç ve yazarın belirttiği tür ile senin okur olarak algıladığın türü ayrı ayrı yaz.",
+            "Metnin okura verdiği temel tür vaadini tek cümleyle tanımla: ‘Bu eser okura hangi ana deneyimi yaşatmayı vaat ediyor?’",
+            "Birincil türü ve varsa alt türü belirle; ardından yalnız bu esere özgü beş editoryal kontrol sorusu üret.",
+            "Metinde tür beklentisini karşılayan iki güçlü alan ve okur vaadini zayıflatan iki alan bul; tespitlerini somut kanıtla destekle.",
+            "Bir konvansiyon ile bir klişe örneğini ayır. Her ikisinin de metindeki işlevini açıklamadan silme veya koruma kararı verme.",
+            "Eser hibritse iki türün beklentilerinin nerede birbirini desteklediğini, nerede çatıştığını kısa bir editör notuyla yaz."
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "eyebrow": "İlkOku’da uygula",
+      "title": "Tür bilgisini editör notunun gerekçesine dönüştür.",
+      "text": [
+        "İlkOku’da bir eseri değerlendirirken tür etiketini otomatik bir kontrol listesi gibi kullanma. Önce eserin gerçek okur vaadini ve alt türünü tanımla; sonra tespitini metindeki örnek, okur üzerindeki etki ve eserin kendi hedefiyle ilişkilendir."
+      ],
+      "blocks": [
+        {
+          "type": "actions",
+          "items": [
+            {
+              "label": "Editör olarak başvur",
+              "href": "/kayit?rol=editor"
+            },
+            {
+              "label": "Editoryal standartları aç",
+              "href": "/editoryal-standartlar"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "seoTitle": "İletişim Kitabı Nasıl Yazılır? | İlkOku",
+  "seoDescription": "Hedef kitle ve mesaj mimarisinden kriz iletişimi ve ölçüme kadar adım adım iletişim yazarlığı eğitimi.",
+  "summary": "Mesajı yalnız güzel cümleye indirgemeden; amaç, hedef kitle, kanal, kanıt ve davranış sonucuyla birlikte iletişim rehberi yaz.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "İletişim yazısı, bilgi yığmak değil güvenilir bir açıklama yolu kurmaktır",
+      "body": "İletişim yazısı ‘doğru kelimeyi bulursan herkes ikna olur’ yaklaşımı değildir. Mesajın kime, hangi kanalda, hangi amaçla gittiğini; alıcının ne bildiğini, ne hissettiğini ve hangi eyleme ihtiyaç duyduğunu birlikte ele alır."
+    },
+    {
+      "type": "cards",
+      "heading": "İletişim yazısı için güçlü konu nereden gelir?",
+      "intro": "Başlangıç noktası geniş alan değil, açıklanabilir ve kaynaklanabilir bir okur sorusudur.",
+      "items": [
+        {
+          "title": "Yanlış anlaşılan mesaj",
+          "text": "Neden açık görünen bir cümlenin farklı kitlelerde başka anlam ürettiğini incele."
+        },
+        {
+          "title": "Kanal farkı",
+          "text": "Aynı mesajın toplantı, e-posta ve sosyal medyada nasıl değişmesi gerektiğini karşılaştır."
+        },
+        {
+          "title": "Kriz anı",
+          "text": "Bilgi eksikken güveni koruyan ilk açıklamanın nasıl kurulacağını araştır."
+        },
+        {
+          "title": "Davranış hedefi",
+          "text": "İletişimin yalnız görülmek değil hangi eylemi üretmesi gerektiğini seç."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Konuyu iletişim yazısı çekirdeğine dönüştür",
+      "body": "Ham konu başlığıyla başlama. Önce okurun sorusunu, kapsamı, kullanılacak ana kaynak türlerini ve metnin sonunda verilecek cevabı tek sayfada yaz. Hedef kitle, kanal, kültür ve amaç değiştiğinde aynı mesaj kuralını otomatik genelleme. Ardından iddia–kanıt eşleşmesini kur; kaynak bulamadığın güçlü cümleyi taslağın merkezine yerleştirme."
+    },
+    {
+      "type": "cards",
+      "heading": "İletişim yazısını komşu metinlerden ayır",
+      "intro": "Biçim benzer görünse bile kanıt, kapsam ve okur vaadi farklı olabilir.",
+      "items": [
+        {
+          "title": "İletişim ≠ güzel konuşma",
+          "text": "Amaç ve alıcıyla bağ kurmayan akıcı dil sonuç üretmeyebilir."
+        },
+        {
+          "title": "İletişim ≠ manipülasyon",
+          "text": "Bilgiyi saklayarak kısa vadeli davranış üretmek güveni zedeler."
+        },
+        {
+          "title": "İletişim ≠ erişim metriği",
+          "text": "Görüntülenme, anlama ve davranış aynı sonuç değildir."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Ortak araştırma ve doğrulama sistemi",
+      "body": "Kaynak planı, iddia–kanıt eşleştirme, taslak düzeni ve yayın öncesi doğrulamanın bütün Bilgilendirici eserlerde ortak olan adımları **[Bilgilendirici Yazarlık Eğitimleri](/yazarlar-icin/bilgilendirici)** sayfasında tek çatı altında anlatılır. Bu sayfa ise **İletişim** alanına özgü kaynak sorunlarına, yöntemlere, risklere, örnek projeye ve uygulama kararlarına odaklanır."
+    },
+    {
+      "type": "text",
+      "heading": "İletişim yazısının zanaatı: doğru cümleyi doğru büyüklükte kurmak",
+      "body": "Okurun davranışını etkilemek için gerekli bilgiyi saklayan veya yanıltıcı çerçeve kuran taktikleri başarı gibi öğretme. Bir kaynak yalnız olasılık gösteriyorsa cümleni kesin hükme büyütme; bir örnek yalnızca örnekse onu genelleme yapacak kanıt gibi kullanma. İyi bilgilendirici yazı, okuru etkileyen değil okurun tekrar kontrol edebileceği kadar açık metindir."
+    },
+    {
+      "type": "cards",
+      "heading": "İletişim önerisini hedef kitle ve bağlamla sınırla",
+      "items": [
+        {
+          "title": "Kitle",
+          "text": "Aynı mesajın çalışan, müşteri, kamu ve uzman için farklı okunacağını hesaba kat."
+        },
+        {
+          "title": "Kanal",
+          "text": "E-posta, toplantı, sosyal medya ve kriz açıklamasının ritmi farklıdır."
+        },
+        {
+          "title": "Amaç",
+          "text": "Bilgilendirme, ikna ve ilişki kurma hedeflerini birbirine karıştırma."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Mesajı ana fikir → kanıt → eylem şeklinde kur",
+      "items": [
+        {
+          "title": "Ana fikir",
+          "text": "Okurun tek cümlede ne anlaması gerektiğini belirle."
+        },
+        {
+          "title": "Kanıt",
+          "text": "İddiayı destekleyen örnek veya veriyi seç."
+        },
+        {
+          "title": "Eylem",
+          "text": "Okurdan ne yapmasını beklediğini netleştir."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Kriz iletişiminde hız ile doğruluğu dengele",
+      "items": [
+        {
+          "title": "Bilinen",
+          "text": "Doğrulanmış olguyu açıkça söyle."
+        },
+        {
+          "title": "Bilinmeyen",
+          "text": "Henüz doğrulanmayan noktayı gizleme veya tahminle doldurma."
+        },
+        {
+          "title": "Sonraki güncelleme",
+          "text": "Yeni bilginin ne zaman ve hangi kanaldan paylaşılacağını belirt."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "İletişim başarısını yalnız görüntülenmeyle ölçme",
+      "items": [
+        {
+          "title": "Anlama",
+          "text": "Mesaj doğru anlaşılmış mı?"
+        },
+        {
+          "title": "Davranış",
+          "text": "İstenen eylem gerçekleşmiş mi?"
+        },
+        {
+          "title": "Güven",
+          "text": "Kısa vadeli tıklama uzun vadeli güveni zedeliyor mu?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — Kesinti Mesajını Yeniden Yazmak",
+      "body": "**Durum:** Dijital hizmet iki saat erişilemiyor.\n\n**Kitleler:** Mevcut müşteriler, destek ekibi ve kamu.\n\n**Mesaj yapısı:** Bilinen → etkilenme alanı → geçici çözüm → sonraki güncelleme saati.\n\n**Ölçüm:** Destek başvurularındaki tekrar eden sorular ve mesajın anlaşılma oranı."
+    },
+    {
+      "type": "text",
+      "heading": "Örnek kriz iletişimi paragrafı",
+      "body": "‘Teknik sorun yaşıyoruz’ demek hızlıdır ama okurun temel sorularını cevaplamaz. Daha yararlı mesaj, hangi hizmetlerin etkilendiğini, verilerin güvende olup olmadığı hakkında neyin bilindiğini, kullanıcıdan beklenen geçici adımı ve bir sonraki güncellemenin saatini açıkça vermelidir."
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "İletişim alanında güçlü açıklamanın, kaynak disiplininin ve okurla güven ilişkisinin nasıl kurulduğunu incele.",
+      "items": [
+        {
+          "title": "Marshall McLuhan",
+          "text": "Mesaj ile iletişim aracının birbirini nasıl değiştirdiğini düşünme biçimini incele."
+        },
+        {
+          "title": "Nancy Duarte",
+          "text": "Karmaşık mesajı yapı ve görsel anlatımla sadeleştirme yöntemine bak."
+        },
+        {
+          "title": "Edward Tufte",
+          "text": "Bilgi sunumunda açıklık, veri yoğunluğu ve gereksiz süsü azaltma yaklaşımını incele."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "İletişim yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "İletişimde tek doğru ton var mı?",
+          "answer": "Hayır. Amaç, ilişki, kanal ve kriz düzeyi tonu değiştirir."
+        },
+        {
+          "question": "Kısa mesaj her zaman daha iyi mi?",
+          "answer": "Hayır. Gerekli bilgiyi atacak kadar kısaltmak güven ve anlaşılmayı bozabilir."
+        },
+        {
+          "question": "İkna tekniği öğretilebilir mi?",
+          "answer": "Evet; etik sınırı, bilgi doğruluğunu ve alıcının özerkliğini koruyarak."
+        },
+        {
+          "question": "Başarıyı görüntülenmeyle ölçebilir miyim?",
+          "answer": "Görüntülenme erişimi ölçer; anlama, güven veya davranış için ek metrik gerekir."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Sorunun ve kaynak planın hazırsa iletişim taslağına başlayabilirsin.",
+      "text": "Araştırma dosyanı kur, ilk doğrulanmış bölümünü yaz ve iletişim eserini İlkOku Yazar Alanı'nda geliştirmeye başla.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "related": [
+    "is-dunyasi",
+    "egitim",
+    "teknoloji"
+  ]
+}

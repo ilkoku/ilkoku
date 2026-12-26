@@ -1,0 +1,324 @@
+/* Eser satırları: kapak, ad, ilerleme ve işlemler ince çizgilerle ayrılır */
+.head,
+.row {
+  display: grid;
+  grid-template-columns: minmax(0, 2.4fr) 7rem 9rem 2.4rem 17.5rem;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.head {
+  padding-bottom: 0.6rem;
+  color: var(--muted);
+  font-size: var(--size-tiny, 0.875rem);
+}
+
+.row {
+  position: relative;
+  padding-block: 1.35rem;
+  border-top: 1px solid var(--line);
+}
+
+.work {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 1.35rem;
+}
+
+.cover {
+  width: 5.25rem;
+}
+
+.work h3 {
+  font-size: 1.2rem;
+  font-weight: 650;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.work h3 a:hover {
+  color: var(--gold);
+}
+
+.work p {
+  margin-top: 0.4rem;
+  color: var(--muted);
+  font-size: var(--size-small, 0.9375rem);
+  line-height: 1.5;
+}
+
+.work p span {
+  display: inline-block;
+}
+
+.work p span + span::before {
+  margin-inline: 0.4rem;
+  content: "·";
+}
+
+.kind {
+  display: grid;
+  justify-items: start;
+  gap: 0.25rem;
+  font-size: var(--size-small, 0.9375rem);
+}
+
+.kind strong {
+  font-weight: 600;
+}
+
+.kind span {
+  color: var(--muted);
+  font-size: var(--size-tiny, 0.875rem);
+}
+
+.progress {
+  display: grid;
+  gap: 0.4rem;
+  font-size: var(--size-small, 0.9375rem);
+}
+
+.progress small {
+  color: var(--muted);
+  font-size: var(--size-tiny, 0.875rem);
+}
+
+.progress progress {
+  width: min(100%, 7rem);
+  height: 0.3rem;
+  overflow: hidden;
+  appearance: none;
+  border: 0;
+  border-radius: 999px;
+  background: var(--progress-track, var(--line-strong));
+}
+
+.progress progress::-webkit-progress-bar {
+  background: transparent;
+}
+
+.progress progress::-webkit-progress-value {
+  background: var(--gold);
+}
+
+.progress progress::-moz-progress-bar {
+  background: var(--gold);
+}
+
+.info {
+  position: relative;
+}
+
+.info > summary {
+  width: 2.25rem;
+  height: 2.25rem;
+  display: grid;
+  place-items: center;
+  list-style: none;
+  border-radius: 50%;
+  color: var(--gold);
+  background: var(--outline-surface, var(--card));
+  font-family: Georgia, serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.info > summary::-webkit-details-marker {
+  display: none;
+}
+
+.info > div {
+  position: absolute;
+  top: 50%;
+  right: calc(100% + 0.7rem);
+  z-index: 10;
+  width: 14.5rem;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--edge);
+  border-radius: 16px;
+  background: var(--card);
+  box-shadow: var(--lift, 0 18px 40px rgba(0, 0, 0, 0.5));
+  transform: translateY(-50%);
+}
+
+.info dl {
+  display: grid;
+  grid-template-columns: 4.5rem minmax(0, 1fr);
+  gap: 0.4rem;
+  margin-top: 0.55rem;
+  font-size: var(--size-tiny, 0.875rem);
+}
+
+.info dt {
+  color: var(--muted);
+}
+
+.info dd {
+  font-weight: 650;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+}
+
+.button,
+.primary {
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  padding-inline: 1.1rem;
+  border: 1px solid var(--outline-line, var(--edge-soft));
+  border-radius: var(--button-radius, 10px);
+  color: var(--gold);
+  background: var(--outline-surface, var(--surface));
+  font-size: var(--size-small, 0.9375rem);
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: var(--outline-hover, var(--gold-soft));
+}
+
+.button[aria-pressed="true"] {
+  color: var(--gold-bright);
+}
+
+.button:disabled {
+  opacity: 0.5;
+}
+
+.primary {
+  border-color: transparent;
+  color: var(--on-gold);
+  background: var(--button, var(--gold));
+}
+
+.primary:hover {
+  background: var(--button-hover, var(--gold-bright));
+}
+
+/* Yandan açılan eser detayı */
+.detail {
+  width: min(32rem, 100vw);
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0 0 0 auto;
+  padding: 0;
+  border: 0;
+  border-left: 1px solid var(--edge);
+  color: var(--text);
+  background: var(--night);
+}
+
+.detail::backdrop {
+  background: var(--veil, rgba(0, 0, 0, 0.66));
+}
+
+.detail > div {
+  min-height: 100%;
+  display: grid;
+  align-content: start;
+  gap: 1.5rem;
+  padding: 1.75rem;
+}
+
+.detail header {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 1.1rem;
+}
+
+.detail header .button {
+  padding: 0;
+}
+
+.detail h2 {
+  margin-block: 0.3rem;
+  font-size: 1.5rem;
+  font-weight: 650;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.detail header p:last-child,
+.description {
+  color: var(--muted);
+  font-size: var(--size-note, 0.9375rem);
+}
+
+.description {
+  line-height: 1.65;
+  white-space: pre-line;
+}
+
+.detail dl > div {
+  display: grid;
+  grid-template-columns: 9.5rem minmax(0, 1fr);
+  gap: 1rem;
+  padding-block: 0.65rem;
+  border-bottom: 1px solid var(--line);
+  font-size: var(--size-small, 0.9375rem);
+}
+
+.detail dt {
+  color: var(--muted);
+}
+
+.detail footer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem;
+}
+
+.detail footer :is(.button, .primary) {
+  width: 100%;
+}
+
+@media (max-width: 80rem) {
+  .head {
+    display: none;
+  }
+
+  .row {
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    gap: 0.8rem 1.25rem;
+  }
+
+  .work {
+    grid-column: 1 / -1;
+    align-items: flex-start;
+  }
+
+  .kind {
+    display: flex;
+    align-items: baseline;
+    gap: 0.6rem;
+  }
+
+  .actions {
+    grid-column: 1 / -1;
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 40rem) {
+  .actions > :last-child {
+    flex: 1;
+  }
+
+  .actions > :last-child .primary,
+  .actions > .primary {
+    width: 100%;
+  }
+}

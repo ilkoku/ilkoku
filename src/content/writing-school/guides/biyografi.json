@@ -1,0 +1,428 @@
+{
+  "seoTitle": "Biyografi Nasıl Yazılır? | İlkOku",
+  "seoDescription": "Konu seçiminden kaynak doğrulamaya, zaman çizelgesinden sahne kurmaya ve etik revizyona kadar adım adım biyografi yazarlık eğitimi.",
+  "summary": "Bir hayatı olay listesine çevirmeden araştır; kaynak, bağlam, çelişki ve dönüm noktalarıyla güvenilir bir yaşam anlatısı kur.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Biyografi, bir hayatın kronolojisi değil anlamlı ve kanıtlı bir anlatısıdır",
+      "body": "Doğumdan ölüme olay sıralamak biyografi için yeterli değildir. Yazar, kişinin hangi sorular etrafında anlaşılacağını seçer; kaynakları karşılaştırır, çelişkileri açık eder ve bilmediği yeri kurmacayla doldurmaz."
+    },
+    {
+      "type": "cards",
+      "heading": "Biyografi konusunu dört araştırma açısından seç",
+      "intro": "Kişinin ünlü olması tek başına yeterli gerekçe değildir.",
+      "items": [
+        {
+          "title": "Dönüşüm",
+          "text": "Hayatında belirgin bir yön değişimi olan kişiyi araştır."
+        },
+        {
+          "title": "Yanlış bilinen dönem",
+          "text": "Kamu anlatısında atlanan veya basitleştirilen bir dönemi seç."
+        },
+        {
+          "title": "Etkisi büyük, görünürlüğü az",
+          "text": "Bir alanı değiştirmiş ama hikâyesi az anlatılmış kişiye odaklan."
+        },
+        {
+          "title": "Çelişki",
+          "text": "Kamu imajı ile özel kararları arasında araştırılabilir fark bulunan kişiyi seç."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Kişiden biyografi tezine geç",
+      "body": "‘Bu kişinin hayatını anlatacağım’ yerine ‘En yaratıcı döneminden önce neden sekiz yıl üretmedi?’ gibi araştırılabilir bir merkez soru kur. Bu soru, hangi kaynaklara ihtiyaç duyacağını ve hangi döneme daha fazla yer vereceğini belirler."
+    },
+    {
+      "type": "cards",
+      "heading": "Biyografiyi profil ve otobiyografiden ayır",
+      "intro": "Kapsam ve kaynak yükü türün sorumluluğunu değiştirir.",
+      "items": [
+        {
+          "title": "Biyografi ≠ portre",
+          "text": "Portre seçilmiş özellik ve sahnelere yoğunlaşabilir; biyografi daha geniş yaşam ve kaynak sorumluluğu taşır."
+        },
+        {
+          "title": "Biyografi ≠ otobiyografi",
+          "text": "Yazar kendi hafızasına değil dış kaynak ve tanıklıklara dayanır."
+        },
+        {
+          "title": "Biyografi ≠ kurmaca hayat",
+          "text": "Dramatik boşluklar uydurma düşünce ve diyalogla doldurulamaz."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Biyografiyi 8 aşamada kur",
+      "intro": "Araştırma ile yazımı ayrı ama bağlantılı yürüt.",
+      "items": [
+        {
+          "title": "1 · Merkez soru",
+          "text": "Bu hayatı hangi açıdan anlamaya çalıştığını yaz."
+        },
+        {
+          "title": "2 · Kaynak envanteri",
+          "text": "Birincil ve ikincil kaynakları ayır."
+        },
+        {
+          "title": "3 · Zaman çizelgesi",
+          "text": "Kesin tarihleri ve boşlukları görünür kıl."
+        },
+        {
+          "title": "4 · Dönem bağlamı",
+          "text": "Kişinin kararlarını çağının koşullarına yerleştir."
+        },
+        {
+          "title": "5 · Çelişki dosyası",
+          "text": "Kaynakların uyuşmadığı noktaları kaydet."
+        },
+        {
+          "title": "6 · Bölüm planı",
+          "text": "Hayatı eşit yıllara değil anlamlı dönemlere böl."
+        },
+        {
+          "title": "7 · İlk taslak",
+          "text": "Kaynak gösterimini koruyarak anlatıyı tamamla."
+        },
+        {
+          "title": "8 · Doğruluk revizyonu",
+          "text": "İddia, alıntı ve tarihleri yeniden kontrol et."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Biyografiyi dönüm noktaları ve sonuçlarla yapılandır",
+      "intro": "Kronoloji omurgadır; dramatik ağırlık her yıla eşit dağılmaz.",
+      "items": [
+        {
+          "title": "Kurucu dönem",
+          "text": "Kişinin değer ve alışkanlıklarının oluştuğu çevreyi kur."
+        },
+        {
+          "title": "İlk yön",
+          "text": "Hayatın ilk ciddi seçimini göster."
+        },
+        {
+          "title": "Kırılma",
+          "text": "Eski yolu değiştiren olay veya karar."
+        },
+        {
+          "title": "Üretim/etki",
+          "text": "Kişinin alanında ne yaptığı ve bunun sonuçları."
+        },
+        {
+          "title": "Geç dönem ve miras",
+          "text": "Son yıllar ile sonradan oluşan imajı birbirinden ayır."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Biyografinin anatomisi: kişi, kaynak, bağlam ve çelişki",
+      "body": "- **Merkez soru:** Bu hayatı hangi bakışla okuyorsun?\n- **Birincil kaynak:** Mektup, günlük, arşiv, röportaj?\n- **İkincil kaynak:** Önceki çalışmalar ne söylüyor?\n- **Zaman çizelgesi:** Kesin ve belirsiz dönemler?\n- **Bağlam:** Dönem koşulları kararları nasıl etkiliyor?\n- **Çelişki:** Kaynaklar nerede uyuşmuyor?\n- **Etki:** Kişinin yaşamı başkalarını nasıl değiştirmiş?\n- **Sınır:** Bilmediğin yerde neyi söyleyemezsin?"
+    },
+    {
+      "type": "cards",
+      "heading": "Biyografi için dört araştırma dosyası tut",
+      "intro": "Kaynağı metinden ayırmadan yazarsan doğrulama zorlaşır.",
+      "items": [
+        {
+          "title": "Kaynak kartı",
+          "text": "Her belge için tarih, köken, güvenilirlik ve ilgili iddiayı kaydet."
+        },
+        {
+          "title": "Zaman çizelgesi",
+          "text": "Olayları kesin / yaklaşık / tartışmalı olarak sınıflandır."
+        },
+        {
+          "title": "Kişi ağı",
+          "text": "Aile, çalışma ve çatışma ilişkilerini haritala."
+        },
+        {
+          "title": "Çelişki tablosu",
+          "text": "Aynı olayın farklı anlatımlarını yan yana koy."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Biyografi dosyasında iddia ile kaynağı eşleştir",
+      "intro": "Her güçlü cümlenin arkasında hangi kanıtın olduğunu bulabilmelisin.",
+      "items": [
+        {
+          "title": "İddia",
+          "text": "Metinde söylediğin doğrulanabilir cümle."
+        },
+        {
+          "title": "Kaynak",
+          "text": "İddiayı destekleyen belge veya tanıklık."
+        },
+        {
+          "title": "Güven düzeyi",
+          "text": "Birincil, ikincil, tartışmalı veya yorum olduğunu işaretle."
+        },
+        {
+          "title": "Kullanım kararı",
+          "text": "Metinde kesin, ihtiyatlı veya hiç kullanmama kararını kaydet."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Biyografinin zanaatı: sahne kurarken kurmaca üretmemek",
+      "body": "Bir sahnenin yeri, tarihi ve tanıkları biliniyorsa ayrıntıları kaynaklarla canlandırabilirsin; fakat kişinin zihninden geçenleri kaynak yoksa kesin cümlelerle yazamazsın. ‘Muhtemelen’, ‘mektubuna göre’ gibi epistemik sınırlar zayıflık değil güvenilirliktir."
+    },
+    {
+      "type": "steps",
+      "heading": "Biyografiyi güçlü anlatıdan önce doğrulanabilir kaynak sistemi üzerine kur",
+      "intro": "Tek bir tanığın veya popüler anlatının çekiciliği, biyografik gerçeğin yerine geçmez.",
+      "items": [
+        {
+          "title": "Birincil kaynak",
+          "text": "Mektup, günlük, resmi belge, kayıt, fotoğraf ve doğrudan tanıklıkları ayrı sınıflandır."
+        },
+        {
+          "title": "İkincil kaynak",
+          "text": "Önceki biyografi, makale ve araştırmaların hangi kaynaklara dayandığını kontrol et."
+        },
+        {
+          "title": "Çelişki kaydı",
+          "text": "Kaynaklar uyuşmadığında birini sessizce seçmek yerine çelişkiyi ve gerekçeni not et."
+        },
+        {
+          "title": "İddia seviyesi",
+          "text": "Kanıtın gücüne göre ‘oldu’, ‘muhtemelen’, ‘iddia edildi’ gibi dil seviyesini ayarla."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Kronolojiyi omurga olarak kullan ama yaşamı tarih listesine dönüştürme",
+      "intro": "Biyografi, olayların sırasını korurken neden bazı dönemlerin diğerlerinden daha önemli olduğunu da göstermelidir.",
+      "items": [
+        {
+          "title": "Zaman çizgisi",
+          "text": "Temel tarihleri ve yer değişikliklerini ayrı bir doğrulama çizelgesinde tut."
+        },
+        {
+          "title": "Dönem bölümü",
+          "text": "Bölümleri yalnız yaş aralığına değil değişim, ilişki veya üretim dönemlerine göre kur."
+        },
+        {
+          "title": "Geri dönüş",
+          "text": "Kronolojiden ayrılıyorsan okurun nerede olduğunu net biçimde yeniden kur."
+        },
+        {
+          "title": "Boşluk",
+          "text": "Kaynağın sustuğu dönemi kurmaca ayrıntıyla doldurma; bilinmeyeni bilinmeyen olarak bırak."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Kişiyi döneminden koparma, dönemi de kişinin önüne geçirme",
+      "intro": "Biyografik bağlam, öznenin seçimlerini anlamayı sağlar; onu yalnız çağının ürünü ilan etmez.",
+      "items": [
+        {
+          "title": "Kurumsal bağlam",
+          "text": "Okul, iş, siyaset, sanat çevresi veya aile yapısının gerçek etkisini kaynakla göster."
+        },
+        {
+          "title": "Seçim alanı",
+          "text": "Aynı koşullardaki herkesin aynı kararı vermediğini hatırla; öznenin özgün kararlarını koru."
+        },
+        {
+          "title": "Dönem dili",
+          "text": "Bugünün kavramlarını geçmişe otomatik uygulamadan önce tarihsel anlam farkını araştır."
+        },
+        {
+          "title": "Karşılaştırma",
+          "text": "Gerekliyse çağdaş kişilerle kısa karşılaştırmalar yap ama biyografiyi genel tarih kitabına dönüştürme."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Biyografide kamu yararı, mahremiyet ve itibar riskini editoryal kararın parçası yap",
+      "intro": "Özellikle yaşayan kişiler ve yakın dönem anlatılarında doğruluk kadar gereklilik de önemlidir.",
+      "items": [
+        {
+          "title": "Kaynak güveni",
+          "text": "Ağır iddiaları tek ve çıkar ilişkisi olabilecek bir kaynağa dayandırma."
+        },
+        {
+          "title": "Özel hayat",
+          "text": "Kişinin eserini veya tarihsel rolünü anlamaya katkı vermeyen mahrem ayrıntıyı sırf ilgi çekici diye kullanma."
+        },
+        {
+          "title": "Cevap hakkı",
+          "text": "Tartışmalı yakın dönem iddialarında mümkünse ilgili tarafın görüşünü veya kayıtlı karşı anlatıyı araştır."
+        },
+        {
+          "title": "Uzman kontrol",
+          "text": "Hukuki risk taşıyan ciddi iddialarda yayımdan önce uzman editoryal/hukuki inceleme düşün."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "İlk taslakta kaynak zincirini kaybetme",
+      "intro": "Akıcı yazmak için kanıt notlarını silme.",
+      "items": [
+        {
+          "title": "Bölüm sorusu",
+          "text": "Her bölümün cevapladığı tek soruyu yaz."
+        },
+        {
+          "title": "Kaynak işareti",
+          "text": "Taslakta alıntı ve iddiaların kaynağını yerinde tut."
+        },
+        {
+          "title": "Boşluğu görünür bırak",
+          "text": "Araştırılmamış noktayı uydurarak kapatma."
+        },
+        {
+          "title": "Yorum sınırı",
+          "text": "Kendi yorumun ile kaynağın söylediğini birbirinden ayır."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Revizyonda biyografiyi kanıt ve adalet testine sok",
+      "intro": "Anlatı güçlü olsa bile tek taraflı kaynakla hüküm kurma.",
+      "items": [
+        {
+          "title": "Kaynak testi",
+          "text": "Her kritik iddia en güvenilir erişilebilir kaynağa dayanıyor mu?"
+        },
+        {
+          "title": "Karşı kaynak",
+          "text": "Kişi hakkında zıt kanıt veya görüşleri yeterince araştırdın mı?"
+        },
+        {
+          "title": "Bağlam testi",
+          "text": "Bugünün değerlerini geçmişe sorgusuz uyguluyor musun?"
+        },
+        {
+          "title": "Dramatik abartı",
+          "text": "Akıcılık için kesin olmayan ayrıntıyı kesinleştirdin mi?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — Bir Ustanın Sessiz Yılları",
+      "body": "**Konu:** 1960'larda tanınmış bir seramik sanatçısının sekiz yıl üretime ara vermesi.\n\n**Merkez soru:** Bu sessizlik kişisel kriz mi, ekonomik zorunluluk mu, bilinçli bir estetik geri çekilme mi?\n\n**Kaynaklar:** Atölye defterleri, aile mektupları, dönemin gazete arşivi ve iki öğrencinin sözlü tarihi.\n\n**Çelişki:** Sonraki röportajlarda sanatçı bu dönemi ‘tercih’ diye anlatırken vergi kayıtları mali baskıyı gösteriyor."
+    },
+    {
+      "type": "text",
+      "heading": "Örnek paragraf: yorumun kaynağını göster",
+      "body": "1972 tarihli mektubunda ‘atölyeyi kapatmak zorunda kaldım’ diye yazıyordu. Yirmi yıl sonraki söyleşide aynı dönemi ‘kendimi geri çektiğim yıllar’ diye tanımlayacaktı. Bu iki cümle arasındaki fark, sessizliğin nedenini değil, yıllar içinde nasıl hatırlandığını gösteriyor."
+    },
+    {
+      "type": "steps",
+      "heading": "Biyografiyi yayıma hazırlarken dört doğruluk kontrolü yap",
+      "intro": "Kaynakça ve iddia dili son aşamada yeniden taranmalı.",
+      "items": [
+        {
+          "title": "Tarih ve isimler",
+          "text": "Bütün temel verileri yeniden doğrula."
+        },
+        {
+          "title": "Alıntılar",
+          "text": "Kelimesi kelimesine aktarımları kaynağıyla karşılaştır."
+        },
+        {
+          "title": "Kaynakça",
+          "text": "Kullandığın ve yönlendirdiğin kaynakları eksiksiz düzenle."
+        },
+        {
+          "title": "Hukuk/etik",
+          "text": "Yaşayan kişilerle ilgili iddia ve mahremiyet risklerini gözden geçir."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Bu eğitimden dört somut çıktı ile çık",
+      "intro": "Biyografi projenin araştırma omurgasını kur.",
+      "items": [
+        {
+          "title": "1 merkez soru",
+          "text": "Hayatı hangi açıdan okuyacağını yaz."
+        },
+        {
+          "title": "1 kaynak envanteri",
+          "text": "En az 10 birincil/ikincil kaynak adayı çıkar."
+        },
+        {
+          "title": "1 zaman çizelgesi",
+          "text": "Dönüm noktalarını ve boşlukları işaretle."
+        },
+        {
+          "title": "1 bölüm taslağı",
+          "text": "Kaynaklarıyla birlikte ilk bölümünü yaz."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "Biyografide araştırma, anlatı ve etik mesafenin nasıl birlikte çalıştığını incele.",
+      "items": [
+        {
+          "title": "Walter Isaacson",
+          "text": "Çok sayıda tanık ve belgeyi kronolojik anlatı içinde sentezleme yöntemine bak."
+        },
+        {
+          "title": "Claire Tomalin",
+          "text": "Arşiv, dönem bağlamı ve karakter yorumunu dengeli biçimde bir araya getirme yaklaşımını incele."
+        },
+        {
+          "title": "Andrew Mango",
+          "text": "Tarihsel kişilikleri geniş siyasal ve toplumsal bağlam içinde konumlandırma yöntemine bak."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Biyografi yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "Biyografi yazmak için izin gerekir mi?",
+          "answer": "Hukuki durum ülkeye ve kullanılan materyale göre değişebilir; özellikle özel arşiv, telifli içerik, yaşayan kişiler ve mahrem bilgiler için izin ve hukuk kontrolü gerekebilir."
+        },
+        {
+          "question": "Diyalog yazabilir miyim?",
+          "answer": "Kaynakta veya güvenilir tanıklıkta dayanağı varsa aktarabilirsin; uydurma diyaloğu gerçekmiş gibi kullanmamalısın."
+        },
+        {
+          "question": "Kronolojik yazmak şart mı?",
+          "answer": "Hayır, tematik yapı mümkündür; fakat okurun zaman çizgisini kaybetmemesi gerekir."
+        },
+        {
+          "question": "Kişi hakkında olumsuz bilgi varsa ne yapmalıyım?",
+          "answer": "Kanıt, bağlam ve karşı kaynakları dikkatle değerlendir; sansasyon yerine doğrulanabilirlik ve adil temsil önceliklidir."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Merkez sorunu ve ilk kaynaklarını belirlediysen araştırma başlamış demektir.",
+      "text": "Kaynak envanterini kur, zaman çizelgeni çıkar ve biyografi projenin ilk bölümünü İlkOku Yazar Alanı'nda geliştirmeye başla.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "related": [
+    "otobiyografi",
+    "portre",
+    "ani"
+  ]
+}

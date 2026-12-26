@@ -1,0 +1,222 @@
+{
+  "seoTitle": "Mimarlık Yazısı Nasıl Yazılır? | İlkOku",
+  "seoDescription": "Plan ve kesit okumadan kent bağlamına, teknik iddia sınırından kullanım sonrası değerlendirmeye kadar mimarlık yazarlığı eğitimi.",
+  "summary": "Yapıyı yalnız fotoğraf ve estetik sıfatlarla anlatmadan; plan, kesit, iklim, kullanım, teknik kaynak ve kent ilişkisi üzerinden mimarlık metni kur.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Mimarlık yazısı, bilgi yığmak değil güvenilir bir açıklama yolu kurmaktır",
+      "body": "Mimarlık yazısı cepheyi beğenip beğenmediğini söylemek değildir. Plan, kesit, malzeme, dolaşım, iklim, kent dokusu ve gerçek kullanımın birbirini nasıl etkilediğini araştırır. Fotoğraftan taşıyıcı güvenlik veya enerji performansı hakkında kesin teknik hüküm çıkarmaz."
+    },
+    {
+      "type": "cards",
+      "heading": "Mimarlık yazısı için güçlü konu nereden gelir?",
+      "intro": "Başlangıç noktası geniş alan değil, açıklanabilir ve kaynaklanabilir bir okur sorusudur.",
+      "items": [
+        {
+          "title": "Dolaşım",
+          "text": "Bir yapıda girişten ana mekâna kadar hareketin nasıl yönlendirildiğini izle."
+        },
+        {
+          "title": "İklim kararı",
+          "text": "Güneş, rüzgâr veya gölgenin plan ve cepheye etkisini araştır."
+        },
+        {
+          "title": "Kullanım sonrası",
+          "text": "Açılıştan yıllar sonra yapının gerçekten nasıl kullanıldığını incele."
+        },
+        {
+          "title": "Kent ilişkisi",
+          "text": "Zemin kat, sokak ve kamusal alan arasındaki ilişkiyi çözümle."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Konuyu mimarlık yazısı çekirdeğine dönüştür",
+      "body": "Ham konu başlığıyla başlama. Önce okurun sorusunu, kapsamı, kullanılacak ana kaynak türlerini ve metnin sonunda verilecek cevabı tek sayfada yaz. Brüt-net alan, proje/uygulama farkı, tarih ve yerel mevzuatı açık yaz; çizimden gerçekleşmiş yapı sonucu çıkarma. Ardından iddia–kanıt eşleşmesini kur; kaynak bulamadığın güçlü cümleyi taslağın merkezine yerleştirme."
+    },
+    {
+      "type": "cards",
+      "heading": "Mimarlık yazısını komşu metinlerden ayır",
+      "intro": "Biçim benzer görünse bile kanıt, kapsam ve okur vaadi farklı olabilir.",
+      "items": [
+        {
+          "title": "Mimarlık yazısı ≠ emlak ilanı",
+          "text": "Metrekare ve özellik listesi mekânsal analiz değildir."
+        },
+        {
+          "title": "Mimarlık yazısı ≠ fotoğraf yorumu",
+          "text": "Plan, kesit ve kullanım bilgisi olmadan mekân hakkında aşırı sonuç çıkarmaz."
+        },
+        {
+          "title": "Mimarlık yazısı ≠ mühendislik raporu",
+          "text": "Teknik güvenlik iddiasında uzmanlık ve belge sınırını korur."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Ortak araştırma ve doğrulama sistemi",
+      "body": "Kaynak planı, iddia–kanıt eşleştirme, taslak düzeni ve yayın öncesi doğrulamanın bütün Bilgilendirici eserlerde ortak olan adımları **[Bilgilendirici Yazarlık Eğitimleri](/yazarlar-icin/bilgilendirici)** sayfasında tek çatı altında anlatılır. Bu sayfa ise **Mimarlık** alanına özgü kaynak sorunlarına, yöntemlere, risklere, örnek projeye ve uygulama kararlarına odaklanır."
+    },
+    {
+      "type": "text",
+      "heading": "Mimarlık yazısının zanaatı: doğru cümleyi doğru büyüklükte kurmak",
+      "body": "Yapıyı yalnız mimarın niyetiyle değerlendirme; gerçek kullanıcı davranışı ve zaman içindeki değişimi de mümkünse araştır. Bir kaynak yalnız olasılık gösteriyorsa cümleni kesin hükme büyütme; bir örnek yalnızca örnekse onu genelleme yapacak kanıt gibi kullanma. İyi bilgilendirici yazı, okuru etkileyen değil okurun tekrar kontrol edebileceği kadar açık metindir."
+    },
+    {
+      "type": "cards",
+      "heading": "Mimarlık yazısında plan, kesit ve fotoğrafın farklı bilgi taşıdığını öğret",
+      "items": [
+        {
+          "title": "Plan",
+          "text": "Dolaşım ve mekânsal ilişkiyi gösterir; insan deneyimini tek başına açıklamaz."
+        },
+        {
+          "title": "Kesit",
+          "text": "Yükseklik, ışık ve düşey ilişkiyi görünür kılar."
+        },
+        {
+          "title": "Fotoğraf",
+          "text": "Seçilmiş bakış açısıdır; bütün yapıyı temsil ettiğini varsayma."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Yapıyı parselden ve kentten koparma",
+      "items": [
+        {
+          "title": "İklim",
+          "text": "Güneş, rüzgâr ve yağış kararlarının tasarıma etkisini incele."
+        },
+        {
+          "title": "Doku",
+          "text": "Sokak, komşuluk, yoğunluk ve erişim ilişkisini göster."
+        },
+        {
+          "title": "Toplum",
+          "text": "Yapının kim için ve nasıl kullanıldığını estetik yorumdan ayrı araştır."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Taşıyıcı sistem ve performans iddiasında uzmanlık sınırı koy",
+      "items": [
+        {
+          "title": "Kaynak",
+          "text": "Strüktür, yangın ve enerji performansı iddiasını güvenilir teknik kaynağa bağla."
+        },
+        {
+          "title": "Gözlem sınırı",
+          "text": "Fotoğraftan mühendislik sonucu çıkarmayı kesin bilgi gibi sunma."
+        },
+        {
+          "title": "Mevzuat",
+          "text": "Kod ve standartların ülke ve tarihe göre değiştiğini belirt."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Alan ve yoğunluk verisini tanımıyla birlikte ver",
+      "items": [
+        {
+          "title": "Brüt / net",
+          "text": "Alan türünü açıkça belirt."
+        },
+        {
+          "title": "Emsal",
+          "text": "Planlama terimini yerel mevzuat bağlamında açıkla."
+        },
+        {
+          "title": "Kapasite",
+          "text": "Kullanıcı sayısı veya birim sayısını yalnız toplam alandan türetme."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Mimarlığı yalnız açılış fotoğrafıyla değerlendirme",
+      "items": [
+        {
+          "title": "Kullanım",
+          "text": "Yapının zaman içindeki gerçek kullanımını araştır."
+        },
+        {
+          "title": "Bakım",
+          "text": "Malzeme ve sistemlerin bakım davranışını hesaba kat."
+        },
+        {
+          "title": "Uyarlama",
+          "text": "Mekânın değişen ihtiyaçlara nasıl cevap verdiğini incele."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — Mahalle Kütüphanesinin İlk Beş Yılı",
+      "body": "**Soru:** Yeni kütüphane tasarımındaki açık zemin kat gerçekten mahalle kullanımı yaratıyor mu?\n\n**Kaynak:** Planlar, yerinde gözlem, kullanıcı sayımı, personel görüşmesi ve proje raporu.\n\n**Analiz:** Sokak bağlantısı → dolaşım → oturma alanı → gün/saat kullanım farkı.\n\n**Sınır:** Taşıyıcı ve yangın performansı yalnız yetkili teknik belgeden aktarılacak."
+    },
+    {
+      "type": "text",
+      "heading": "Örnek mimarlık paragrafı",
+      "body": "Zemin kattaki geçirgen cephe görsel olarak açıklık hissi yaratıyor; fakat kamusal kullanımın asıl göstergesi yalnız şeffaflık değil dolaşım davranışıdır. Öğleden sonra yapılan gözlemde sokaktan doğrudan avluya geçen kullanıcıların önemli kısmı kütüphane salonuna girmeden oturma alanını kullanıyor. Bu, tasarımın bina sınırını kamusal eşik olarak çalıştırdığına dair daha güçlü bir işarettir."
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "Mimarlık alanında güçlü açıklamanın, kaynak disiplininin ve okurla güven ilişkisinin nasıl kurulduğunu incele.",
+      "items": [
+        {
+          "title": "Jane Jacobs",
+          "text": "Kent yaşamını gözlem, sokak kullanımı ve gündelik davranış üzerinden anlatma biçimini incele."
+        },
+        {
+          "title": "Jan Gehl",
+          "text": "Mekânsal tasarım ile insan davranışı arasındaki ilişkiyi ölçülebilir gözlemle kurma yöntemine bak."
+        },
+        {
+          "title": "Juhani Pallasmaa",
+          "text": "Mekân deneyimini görmenin ötesindeki duyular ve beden üzerinden anlatma biçimini incele."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Mimarlık yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "Plan görmeden mimarlık yazısı yazılır mı?",
+          "answer": "Bazı türlerde evet; ancak mekânsal ilişki iddiası kuruyorsan plan veya güvenilir mekân verisi güçlü destek sağlar."
+        },
+        {
+          "question": "Fotoğraftan yapı güvenliği yorumlanabilir mi?",
+          "answer": "Genellikle hayır; teknik performans belge ve uzman incelemesi gerektirir."
+        },
+        {
+          "question": "Mimarın açıklamasını kaynak alabilir miyim?",
+          "answer": "Niyet için evet; gerçek kullanım ve performans için bağımsız gözlem/veri gerekir."
+        },
+        {
+          "question": "Metrekareleri nasıl vermeliyim?",
+          "answer": "Brüt/net tanımını ve kaynağı açıkça belirt."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Sorunun ve kaynak planın hazırsa mimarlık taslağına başlayabilirsin.",
+      "text": "Araştırma dosyanı kur, ilk doğrulanmış bölümünü yaz ve mimarlık eserini İlkOku Yazar Alanı'nda geliştirmeye başla.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "related": [
+    "sanat",
+    "tarih",
+    "seyahat"
+  ]
+}

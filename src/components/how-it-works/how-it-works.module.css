@@ -1,0 +1,348 @@
+.quickStart,
+.roles,
+.guarantees,
+.status,
+.startLayout,
+.school {
+  composes: shell from "../ui/site.module.css";
+}
+
+.subtitle {
+  composes: subtitle from "../ui/site.module.css";
+}
+
+.bullets {
+  composes: bullets from "../ui/site.module.css";
+}
+
+.sectionTitle {
+  composes: title from "../ui/site.module.css";
+}
+
+/* 1. Hızlı başlangıç */
+.quickStart {
+  margin-bottom: var(--section-space);
+  padding: clamp(1.7rem, 5vw, 4rem);
+  border-radius: 12px;
+  background: var(--ilk-lilac);
+}
+
+.quickStart ol {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 1.4rem;
+  padding-left: 1.5rem;
+  color: var(--ilk-soft-muted);
+  list-style: decimal;
+}
+
+.quickStart li::marker {
+  color: var(--ilk-accent-deep);
+  font-weight: 650;
+}
+
+.quickStart nav a:not(:first-child) {
+  background: #fff;
+}
+
+/* 2. Dokuz adım */
+.journey {
+  composes: tinted from "../ui/site.module.css";
+  padding-block: var(--section-space);
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.step {
+  padding: clamp(1.5rem, 2.6vw, 2.2rem);
+  border-radius: 12px;
+  background: #fff;
+}
+
+.step:last-child {
+  grid-column: 1 / -1;
+}
+
+.step h3 {
+  margin-top: 1rem;
+}
+
+.step p {
+  margin-top: 0.8rem;
+  color: var(--ilk-soft-muted);
+}
+
+.step[data-passport] {
+  grid-column: span 2;
+  display: grid;
+  grid-template-columns: 3.5rem minmax(0, 1fr);
+  align-content: start;
+  gap: 1.4rem;
+  background: var(--ilk-lilac);
+}
+
+.step[data-passport] h3 {
+  margin-top: 0.4rem;
+}
+
+.trail {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1.6rem;
+}
+
+.trail li {
+  padding: 0.45rem 1.1rem;
+  border-radius: 999px;
+  color: var(--ilk-accent-deep);
+  background: #fff;
+  font-weight: 600;
+}
+
+/* 3. Roller */
+.roles {
+  padding-block: var(--section-space);
+}
+
+.roleGrid,
+.guarantees {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.role {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(1.6rem, 3vw, 2.6rem);
+  border-radius: 12px;
+  background: var(--ilk-mist);
+}
+
+.role:nth-child(4n + 2),
+.role:nth-child(4n + 3) {
+  background: var(--ilk-blush);
+}
+
+.role header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.role header p {
+  color: var(--ilk-accent-deep);
+  font-weight: 600;
+}
+
+.role ul {
+  margin-block: 1.4rem 1rem;
+  color: var(--ilk-soft-muted);
+}
+
+.roleLink,
+.textLink {
+  composes: textLink from "../ui/site.module.css";
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  width: fit-content;
+}
+
+.roleLink {
+  margin-top: auto;
+}
+
+/* 4. Görünürlük */
+.visibility {
+  composes: tinted from "../ui/site.module.css";
+  padding-block: var(--section-space);
+}
+
+.visibilityPanel > p,
+.statusPanel > p {
+  max-width: 56rem;
+  margin: 1.5rem auto 0;
+  color: var(--ilk-soft-muted);
+  text-align: center;
+}
+
+/* 5. Haklar, kazanımlar ve güncel durum */
+.guarantees {
+  padding-bottom: var(--section-space);
+}
+
+.guarantees article {
+  padding: clamp(1.7rem, 4vw, 3.4rem);
+  border-radius: 12px;
+  background: var(--ilk-blush);
+}
+
+.guarantees [data-night] {
+  background: var(--ilk-lilac);
+}
+
+.guarantees :is(p, ul) {
+  margin-top: 1.1rem;
+  color: var(--ilk-soft-muted);
+}
+
+.status {
+  padding-bottom: var(--section-space);
+}
+
+.statusPanel {
+  padding: clamp(1rem, 3vw, 2.4rem);
+  border-radius: 12px;
+  background: var(--ilk-mist);
+}
+
+/* 6. Başlangıç çağrısı */
+.start {
+  padding-block: var(--section-space);
+  background: var(--ilk-mist);
+}
+
+.startLayout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(18rem, 0.75fr);
+  align-items: center;
+  gap: clamp(2rem, 6vw, 6rem);
+}
+
+.start h2 {
+  margin-block: 0.7rem 1.4rem;
+}
+
+.start h2 ~ p {
+  max-width: 44rem;
+  color: var(--ilk-soft-muted);
+}
+
+.start h2 ~ p + p {
+  margin-top: 1rem;
+}
+
+.start aside {
+  padding: clamp(1.7rem, 3vw, 2.5rem);
+  border-radius: 12px;
+  background: #fff;
+}
+
+.start aside p {
+  margin-block: 0.7rem 1.4rem;
+  color: var(--ilk-soft-muted);
+}
+
+.start aside .textLink {
+  margin-top: 0.5rem;
+}
+
+/* 7. Okur eğitimleri ve sitenin devamı */
+.school {
+  padding-block: var(--section-space) clamp(3rem, 6vw, 5rem);
+}
+
+.lessons {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.lessons a {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 1.6rem 1.5rem;
+  border-radius: 12px;
+  color: var(--ilk-soft-muted);
+  background: var(--ilk-lilac);
+  transition: background-color 180ms ease;
+}
+
+.lessons a:hover {
+  background: #e1daf5;
+}
+
+.lessons strong {
+  margin-bottom: 0.6rem;
+  color: var(--ilk-soft-ink);
+  font-size: 1.4rem;
+  font-weight: 650;
+  line-height: 1.18;
+  letter-spacing: -0.022em;
+}
+
+.lessons em {
+  margin-top: auto;
+  padding-top: 1.2rem;
+  color: var(--ilk-accent-deep);
+  font-style: normal;
+  font-weight: 600;
+}
+
+.relatedHeading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.4rem 2rem;
+  margin-block: clamp(3rem, 6vw, 5rem) 1.4rem;
+}
+
+.relatedHeading p {
+  color: var(--ilk-soft-muted);
+}
+
+@media (max-width: 64rem) {
+  .lessons {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 53rem) {
+  .startLayout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .step[data-passport] {
+    grid-column: auto;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.6rem;
+  }
+}
+
+@media (max-width: 42rem) {
+  .steps,
+  .roleGrid,
+  .guarantees {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .quickStart nav {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 36rem) {
+  .lessons {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lessons a {
+    transition: none;
+  }
+}

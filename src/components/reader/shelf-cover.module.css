@@ -1,0 +1,47 @@
+/* Raftaki kapak. Genişliğini kullanan sayfa verir; yazılar kapakla birlikte büyür. */
+.cover {
+  aspect-ratio: 2 / 3;
+  display: block;
+  flex: none;
+  overflow: hidden;
+  container-type: inline-size;
+  border-radius: 5px;
+  background: var(--cover-surface, var(--surface));
+  box-shadow:
+    0 1px 2px rgba(47, 45, 54, 0.16),
+    0 10px 24px rgba(47, 45, 54, 0.12);
+}
+
+.cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.plain {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 4cqw;
+  padding: 11cqw 10cqw;
+  color: #41318c;
+  background: linear-gradient(160deg, #e9e3fa, #cfc2f3);
+  font-family: var(--ilk-font-display);
+  text-align: left;
+}
+
+.plain small {
+  font-size: 7cqw;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.plain strong {
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  font-size: 13cqw;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.12;
+}

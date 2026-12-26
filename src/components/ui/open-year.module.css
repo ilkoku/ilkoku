@@ -1,0 +1,17 @@
+.year {
+  white-space: nowrap;
+}
+.key {
+  display: inline-block;
+  width: auto;
+  height: 1.15em;
+  margin-inline: 0.1em 0.16em;
+  overflow: visible;
+  /* Rakamlardan büyüktür; ortası rakamların ortasına gelir. */
+  vertical-align: -0.225em;
+  fill: none;
+  stroke: var(--ilk-key-gold);
+  stroke-width: 4.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}

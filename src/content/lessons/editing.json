@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "editorluge-baslama",
+    "title": "Editörlüğe Başlama",
+    "summary": "Editörün rolünü, sorumluluğunu, etik sınırlarını ve yazarla çalışma çerçevesini öğren."
+  },
+  {
+    "slug": "metin-degerlendirme",
+    "title": "Metin Değerlendirme",
+    "summary": "Bir eserin güçlü ve geliştirmeye açık yönlerini ilk okumadan itibaren sistemli biçimde çözümle."
+  },
+  {
+    "slug": "yapisal-editorluk",
+    "title": "Yapısal Editörlük",
+    "summary": "Kurgu, olay örgüsü, karakter, tempo, bölüm yapısı ve anlatı bütünlüğünü değerlendirmeyi öğren."
+  },
+  {
+    "slug": "dil-ve-anlatim-editorlugu",
+    "title": "Dil ve Anlatım Editörlüğü",
+    "summary": "Cümle, akıcılık, tekrar, anlatım, ton ve üslup sorunlarını metnin sesini koruyarak ele al."
+  },
+  {
+    "slug": "tur-editorlugu",
+    "title": "Tür Editörlüğü",
+    "summary": "Farklı eser türlerinin editoryal ihtiyaçlarını kendi anlatı mantığı ve okur beklentisiyle değerlendir."
+  },
+  {
+    "slug": "editor-notu-ve-geri-bildirim",
+    "title": "Editör Notu ve Geri Bildirim",
+    "summary": "Tespiti gerekçeye, gerekçeyi yazara yol gösterecek uygulanabilir geri bildirime dönüştür."
+  },
+  {
+    "slug": "yazarla-calismak",
+    "title": "Yazarla Çalışmak",
+    "summary": "Revizyon, fikir ayrılığı, iletişim ve müdahale sınırlarını profesyonel bir çalışma ilişkisine dönüştür."
+  },
+  {
+    "slug": "yayincilik-ve-profesyonel-editorluk",
+    "title": "Yayıncılık ve Profesyonel Editörlük",
+    "summary": "Dosya değerlendirmeden yayıma hazırlığa uzanan profesyonel editörlük ve yayıncılık sürecini tanı."
+  }
+]

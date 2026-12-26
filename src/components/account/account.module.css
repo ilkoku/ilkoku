@@ -1,0 +1,250 @@
+/* Giriş, kayıt, şifre ve rol seçimi: açık tema */
+.page {
+  composes: page from "../ui/site.module.css";
+  --gold: var(--ilk-accent);
+  --gold-bright: var(--ilk-accent-deep);
+  --gold-soft: var(--ilk-lilac);
+  --on-gold: #fff;
+  --muted: var(--ilk-soft-muted);
+  --surface: #fff;
+  --card: var(--ilk-mist);
+  --line: transparent;
+  --error: #9c2f2c;
+  --field-line: #908aa6;
+  --field-line-strong: var(--ilk-accent);
+  --field-radius: 12px;
+  --field-padding: 1rem;
+  --placeholder-opacity: 1;
+  --label-size: 1.0625rem;
+  --hint-size: 1rem;
+  --part-title-size: 1.3rem;
+  --intro-line: transparent;
+  --option-text: var(--ilk-accent-deep);
+  --button: var(--ilk-button);
+  --button-hover: var(--ilk-button-hover);
+  --button-radius: 999px;
+  --button-weight: 600;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header,
+.footer {
+  composes: shell from "../ui/site.module.css";
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  color: var(--muted);
+}
+
+.header {
+  min-height: 76px;
+}
+
+.header img {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+}
+
+.footer {
+  padding-block: 1.5rem;
+  font-size: 1rem;
+}
+
+.main {
+  composes: shell from "../ui/site.module.css";
+  flex: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 34rem);
+  align-items: start;
+  gap: clamp(2.5rem, 7vw, 7rem);
+  padding-block: clamp(2.5rem, 6vw, 5.5rem);
+}
+
+.main[data-wide="true"] {
+  grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr);
+}
+
+/* Karşılama */
+.intro {
+  min-width: 0;
+  display: grid;
+  gap: clamp(2rem, 5vw, 4rem);
+}
+
+.eyebrow {
+  color: var(--ilk-accent-deep);
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.title {
+  margin-top: 0.6rem;
+  font-size: clamp(2.8rem, 5.4vw, 5rem);
+  font-weight: 700;
+  line-height: 1.02;
+  letter-spacing: -0.042em;
+  overflow-wrap: break-word;
+  text-wrap: balance;
+}
+
+.main[data-wide="true"] .title {
+  font-size: clamp(2.6rem, 4vw, 3.8rem);
+}
+
+.lead {
+  composes: lead from "../ui/site.module.css";
+  max-width: 34rem;
+  margin-top: 1.3rem;
+}
+
+.intro blockquote {
+  max-width: 30rem;
+  display: grid;
+  gap: 0.6rem;
+  padding: 1.6rem 1.8rem;
+  border-radius: 12px;
+  background: var(--ilk-blush);
+}
+
+.intro blockquote p {
+  font-size: 1.2rem;
+  font-weight: 550;
+  line-height: 1.4;
+}
+
+.intro blockquote footer {
+  color: var(--ilk-accent-deep);
+  font-weight: 600;
+}
+
+/* Form kartı */
+.card {
+  min-width: 0;
+  display: grid;
+  gap: 1.8rem;
+  padding: clamp(1.4rem, 3.4vw, 2.6rem);
+  border-radius: 12px;
+  background: var(--ilk-mist);
+}
+
+.card h2 {
+  margin-top: 0.3rem;
+  font-size: clamp(1.9rem, 3vw, 2.6rem);
+  font-weight: 650;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+
+.card h2 + p {
+  margin-top: 0.7rem;
+  color: var(--muted);
+}
+
+.card a {
+  color: var(--ilk-accent-deep);
+  font-weight: 600;
+}
+
+.card a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+}
+
+.options > * {
+  min-height: 46px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.checkbox,
+.terms {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  cursor: pointer;
+}
+
+.terms {
+  align-items: start;
+}
+
+.checkbox input,
+.terms input {
+  width: 22px;
+  height: 22px;
+  flex: none;
+  accent-color: var(--ilk-accent);
+}
+
+.switch,
+.privacy {
+  color: var(--muted);
+}
+
+.switch {
+  text-align: center;
+}
+
+/* Kayıttaki rol seçimi */
+.roles {
+  min-width: 0;
+}
+
+.roles legend {
+  font-weight: 600;
+}
+
+.roles > p {
+  margin-block: 0.2rem 0.9rem;
+  color: var(--muted);
+}
+
+.roles > div {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+@media (max-width: 62rem) {
+  .main,
+  .main[data-wide="true"] {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .intro blockquote {
+    display: none;
+  }
+
+  .card {
+    width: min(100%, 40rem);
+  }
+}
+
+@media (max-width: 36rem) {
+  .header > span {
+    display: none;
+  }
+
+  .main {
+    padding-top: 1.5rem;
+  }
+
+  .roles > div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "seoTitle": "Yazarla Çalışmak | İlkOku Editörlük Okulu",
+  "seoDescription": "Editör-yazar ilişkisinde hedef, kapsam, revizyon süreci, fikir ayrılığı, profesyonel iletişim ve yazarın yaratıcı karar alanını korumayı öğren.",
+  "lead": "Editör haklı çıkmaya değil, revizyon sürecini ilerletmeye çalışır.",
+  "summary": "Profesyonel editörlük yalnız metin üzerinde yapılan bir iş değildir; aynı zamanda iki ayrı yaratıcı ve profesyonel rolün birlikte çalışabilmesini gerektirir. Güçlü editör, görüşünü saklamaz ama görüşünü otoriteye de dönüştürmez; hedefi, kanıtı, sınırı ve yazarın karar alanını aynı anda korur.",
+  "highlights": [
+    "Ortak hedef",
+    "Revizyon döngüsü",
+    "Fikir ayrılığı",
+    "Profesyonel sınır",
+    "Yazar özerkliği"
+  ],
+  "sections": [
+    {
+      "tone": "white",
+      "eyebrow": "Bu eğitim sana ne kazandıracak?",
+      "title": "Metinle birlikte çalışma ilişkisini de profesyonelce yönet.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Ortak hedef kur",
+              "text": "Editörlük ilişkisinin amacı editörün metni kendi zevkine yaklaştırması değil, yazarın eser için belirlediği hedefi daha güçlü gerçekleştirmesine yardım etmektir. Önce bu hedefi ortaklaştır."
+            },
+            {
+              "title": "Kapsamı görünür tut",
+              "text": "Hangi sürüm üzerinde çalışıldığını, hangi editoryal düzeyin ele alındığını ve hangi konuların bu görevin dışında kaldığını açık tut. Belirsiz kapsam gereksiz çatışma üretir."
+            },
+            {
+              "title": "Fikir ayrılığını yönet",
+              "text": "Yazar öneriyi reddettiğinde savunmaya geçme. Ortak hedefe, metindeki kanıta ve okur etkisine dön; gerekirse birden fazla çözüm yolu göster."
+            },
+            {
+              "title": "Yazar özerkliğini koru",
+              "text": "Editör profesyonel görüşünü açık ve gerekçeli biçimde sunar; son yaratıcı kararın yazara ait olduğunu unutmaz. İkna ile baskıyı birbirinden ayır."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "lavender",
+      "eyebrow": "Çalışma çerçevesi",
+      "title": "İyi ilişkiyi iyi niyete bırakma; beklentiyi görünür hale getir.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Eser hedefi",
+              "text": "Yazar bu eserle ne yapmak istiyor? Hedef okur, tür, ton, anlatı yaklaşımı ve temel niyet bilinmeden yapılan doğru bir tespit bile yanlış yöne hizmet edebilir."
+            },
+            {
+              "title": "Çalışma kapsamı",
+              "text": "Yapısal editörlük mü, dil ve anlatım mı, değerlendirme raporu mu? Editörün hangi düzeyde müdahale edeceğini baştan netleştirmek beklenti çatışmasını azaltır."
+            },
+            {
+              "title": "Sürüm ve karar kaydı",
+              "text": "Hangi dosya veya sürüm değerlendiriliyor? Büyük revizyonlardan sonra eski notların hâlâ geçerli olduğu varsayılmamalıdır. Kararlar mümkün olduğunca izlenebilir tutulmalıdır."
+            },
+            {
+              "title": "İletişim çerçevesi",
+              "text": "Soruların, ek açıklamaların ve revizyon yanıtlarının hangi kanaldan ve hangi bağlamla yürütüleceğini belirle. Profesyonel ilişki sürekli erişilebilir olmak anlamına gelmez."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "eyebrow": "Revizyon döngüsü",
+      "title": "Geri bildirim teslimi işin sonu değil, yeni okuma turunun başlangıcıdır.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Geri bildirimi teslim et",
+              "text": "Ana öncelikleri görünür sırayla sun. Yüzlerce küçük notun içinde büyük revizyon kararlarını kaybetme; yazar önce hangi problemi çözmesi gerektiğini anlayabilsin."
+            },
+            {
+              "title": "Soruyu aç",
+              "text": "Yazarın anlamadığı veya katılmadığı noktayı açıklamasına alan bırak. Savunmayı hemen yanlış direnç olarak yorumlama; bazen editör eserin amacını eksik okumuş olabilir."
+            },
+            {
+              "title": "Revizyonu değerlendir",
+              "text": "Yazar önerinin aynısını uygulamak zorunda değildir. Yeni çözümün ilk editoryal problemi giderip gidermediğini kontrol et; yönteme değil işleve bak."
+            },
+            {
+              "title": "Döngüyü kapat",
+              "text": "Çözülen, açık kalan ve yazarın bilinçli biçimde koruduğu kararları birbirinden ayır. Aynı tartışmayı her turda sıfırdan başlatmak yerine revizyon geçmişini takip et."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "night",
+      "eyebrow": "Fikir ayrılığı",
+      "title": "Öneri reddedildiğinde problemi kaybetme.",
+      "text": [
+        "Yazarın bir editör önerisini kabul etmemesi editörlüğün başarısız olduğu anlamına gelmez. Asıl soru, alttaki editoryal problemin ortak biçimde anlaşılmış olup olmadığıdır."
+      ],
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Hedef ile çözümü ayır",
+              "text": "Editörün önerdiği çözüm reddedilebilir; fakat alttaki sorun hâlâ gerçek olabilir. ‘Bu sahneyi sil’ yerine önce sahnenin hangi işlevi üretmediğini netleştir."
+            },
+            {
+              "title": "Metne geri dön",
+              "text": "‘Ben böyle düşünüyorum’ ile ‘sen yanlış anlıyorsun’ arasında sıkışma. Metindeki bilgi, ritim, karakter davranışı, bakış açısı veya tür vaadi üzerinden konuş."
+            },
+            {
+              "title": "Seçenek üret",
+              "text": "Tek çözümün kabul edilmesini istemek yerine aynı editoryal amacı gerçekleştirebilecek farklı yollar göster. Bu, yazarın yaratıcı alanını korurken problemi görünür tutar."
+            },
+            {
+              "title": "Açık anlaşmazlığı kaydet",
+              "text": "Her fikir ayrılığı uzlaşmayla bitmek zorunda değildir. Editör gerekçeli görüşünü bırakabilir; yazar bilinçli olarak farklı karar verebilir. Profesyonellik, son sözü zorla almak değildir."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "amber",
+      "eyebrow": "İletişim dili",
+      "title": "Net ol; küçümsemeden, kaçamaklaşmadan ve otorite kurmadan.",
+      "blocks": [
+        {
+          "type": "comparison",
+          "weakLabel": "Zayıf yaklaşım",
+          "strongLabel": "Profesyonel yaklaşım",
+          "items": [
+            {
+              "title": "Savunmayı kişiselleştirme",
+              "weak": "Bu öneriyi kabul etmiyorsan editöre neden geldin?",
+              "strong": "Bu noktada aynı çözümde buluşmuyoruz. Benim kaygım, karakterin kararının mevcut hazırlıkla ani görünmesi. Bu etkiyi başka bir yolla azaltmak ister misin?"
+            },
+            {
+              "title": "Niyet okuma",
+              "weak": "Sen zaten karakterini değiştirmek istemiyorsun.",
+              "strong": "Karakterin bu özelliğini korumak istediğini anlıyorum. O halde öneriyi karakteri değiştirmek yerine okurun bu kararı daha erken anlayabilmesini sağlayacak hazırlık üzerinden düşünebiliriz."
+            },
+            {
+              "title": "Otorite kurma",
+              "weak": "Ben editörüm; bunun böyle olması gerekiyor.",
+              "strong": "Bu öneriyi tür vaadi ve bilgi sıralaması açısından yapıyorum. Mevcut halde çözümü belirleyen veri finalde ilk kez geliyor; bu yüzden okur geriye dönük olarak süreci sınayamıyor."
+            },
+            {
+              "title": "Belirsiz yumuşatma",
+              "weak": "Belki buraya biraz bakılabilir gibi.",
+              "strong": "Bu sahnede hedef ve sonuç birbirine bağlanmadığı için bölümün ana çatışması ilerlemiyor. Sahnenin sonunda bir karar, kayıp veya yeni bilgi üretmek işlevini netleştirebilir."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "eyebrow": "Örnek vaka",
+      "title": "Aynı sahneyi korumak isteyen yazarla nasıl çalışırsın?",
+      "text": [
+        "Editör, romanın ortasındaki bir sahnenin karakter dönüşümünü zayıflattığını düşünüyor ve sahnenin kaldırılmasını öneriyor. Yazar ise sahneyi eserin duygusal merkezi olarak görüyor ve silmek istemiyor."
+      ],
+      "blocks": [
+        {
+          "type": "versus",
+          "items": [
+            {
+              "label": "Zayıf editör tepkisi",
+              "text": "“Sahne gereksiz. Çıkarmak istemiyorsan benim yapabileceğim bir şey yok.”"
+            },
+            {
+              "label": "Gerekçeli çalışma dili",
+              "text": "“Bu sahneyi korumak istemenin eserin duygusal amacı açısından önemli olduğunu anlıyorum. Benim asıl kaygım sahnenin varlığı değil; sahne sonunda karakterin kararında veya ilişkide görünür bir değişim oluşmadığı için ana dönüşüm çizgisinin burada durması. Sahneyi silmek tek seçenek değil. Mevcut duygusal içeriği koruyup finaline karakterin sonraki kararını hazırlayan bir sonuç eklemek ya da sahnenin konumunu değiştirmek aynı problemi çözebilir. Bunlardan hiçbiri eserin amacına uymuyorsa, sahneyi koruma kararını bilinçli bir tercih olarak bırakabiliriz.”"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "lavender",
+      "eyebrow": "Profesyonel sınır",
+      "title": "Yakın çalışmak, rollerin birbirine karışması demek değildir.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Editör ortak yazar değildir",
+              "text": "Editör örnek verebilir ve çözüm yönü gösterebilir; fakat yazarın yerine sürekli sahne, paragraf veya karakter üretmeye başladığında editörlük sınırı bulanıklaşır."
+            },
+            {
+              "title": "Sürekli erişilebilirlik zorunlu değildir",
+              "text": "Profesyonel ilişki net iletişim ister; sınırsız mesajlaşma veya görev kapsamı dışındaki her soruya anında cevap verme yükümlülüğü yaratmaz. Çalışma sınırını koru."
+            },
+            {
+              "title": "Kişisel ilişki raporu yönetmesin",
+              "text": "Yakınlık, hayranlık, kızgınlık veya çatışma editoryal ölçütün yerine geçmemeli. Yazarla ilişki değişse bile rapor metinden kanıtlanabilir kalmalıdır."
+            },
+            {
+              "title": "Gizlilik sürer",
+              "text": "Revizyon sırasında paylaşılan taslaklar, kişisel açıklamalar ve çalışma notları görev amacı dışında kullanılmamalıdır. Güven, editör-yazar ilişkisinin teknik olmayan ama temel parçasıdır."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "eyebrow": "Kendin dene",
+      "title": "Bir anlaşmazlığı editoryal çalışmaya dönüştür.",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Kullanma iznin olan bir metin için yazarın eser hedefini beş cümleyle tarif et. Editoryal önerilerini bu hedefle çelişip çelişmediği açısından kontrol et.",
+            "Bir editör notunu seç ve önerdiğin çözüm ile çözmeye çalıştığın asıl problemi iki ayrı cümle halinde yaz.",
+            "Yazarın önerini reddettiğini varsay. Aynı editoryal problemi çözebilecek iki alternatif yöntem üret.",
+            "Bir anlaşmazlık metni yaz: önce ortak hedefi, sonra metindeki kanıtı, sonra okur etkisini ve en son seçenekleri belirt.",
+            "Notlarını ‘zorunlu teknik düzeltme’, ‘güçlü editoryal öneri’ ve ‘tercih / tartışmaya açık alan’ olarak sınıflandır; her kategori için gerekçeni yaz.",
+            "Son turda hangi konuların çözüldüğünü, hangilerinin açık kaldığını ve hangilerinin yazarın bilinçli kararı olarak korunduğunu kısa bir revizyon özetiyle kaydet."
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "night",
+      "eyebrow": "İlkOku’da uygula",
+      "title": "Profesyonel görüşünü kayıtlı editörlük sürecinde uygula.",
+      "text": [
+        "İlkOku editör çalışma alanında görev kapsamını ve değerlendirdiğin sürümü sabit tut; raporunu metinden kanıtla gerekçelendir ve yazarın yaratıcı karar alanına saygı göster. Fikir ayrılığı olduğunda görüşünün sınırını açık tut."
+      ],
+      "blocks": [
+        {
+          "type": "actions",
+          "items": [
+            {
+              "label": "Editör olarak başvur",
+              "href": "/kayit?rol=editor"
+            },
+            {
+              "label": "Editoryal Standartlar",
+              "href": "/editoryal-standartlar"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

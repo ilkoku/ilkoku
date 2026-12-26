@@ -1,7 +1,0 @@
-.root {
-  position: relative;
-}
-
-.root[data-review-variant="chapter"] :global(.reader-comments) {
-  display: none !important;
-}

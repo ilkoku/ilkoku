@@ -1,0 +1,255 @@
+{
+  "seoTitle": "Finans Kitabı Nasıl Yazılır? | İlkOku",
+  "seoDescription": "Risk-getiri ilişkisinden hesaplama şeffaflığına, veri tarihinden yatırım tavsiyesi sınırına kadar güvenilir finans yazarlığı eğitimi.",
+  "summary": "Rakamı bağlamından koparmadan; tarih, para birimi, risk, maliyet, belirsizlik ve kişiye özel tavsiye sınırını görünür tutan finans metni yaz.",
+  "expertTopic": true,
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Finans yazısı, bilgi yığmak değil güvenilir bir açıklama yolu kurmaktır",
+      "body": "Finans yazısı yüksek getiri örneği göstermek değildir. Bir rakamın hangi tarihe, para birimine, vergi ve maliyet varsayımına dayandığını açıklar; getiriyi riskten ayırmaz ve geçmiş performansı gelecek garantisi gibi sunmaz."
+    },
+    {
+      "type": "cards",
+      "heading": "Finans yazısı için güçlü konu nereden gelir?",
+      "intro": "Başlangıç noktası geniş alan değil, açıklanabilir ve kaynaklanabilir bir okur sorusudur.",
+      "items": [
+        {
+          "title": "Yanlış karşılaştırma",
+          "text": "İki yatırım veya kredi seçeneğinin görünürde benzer ama gerçekte farklı maliyetlerini çöz."
+        },
+        {
+          "title": "Davranış hatası",
+          "text": "Yatırımcının fiyat düşüşü, sürü davranışı veya kısa vade baskısında nasıl karar verdiğini incele."
+        },
+        {
+          "title": "Basit hesap",
+          "text": "Bileşik getiri, reel getiri veya kredi maliyetini okurun tekrar edebileceği örneğe dönüştür."
+        },
+        {
+          "title": "Risk senaryosu",
+          "text": "İyi giden tek senaryo yerine faiz, kur veya gelir değiştiğinde sonucu göster."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Konuyu finans yazısı çekirdeğine dönüştür",
+      "body": "Ham konu başlığıyla başlama. Önce okurun sorusunu, kapsamı, kullanılacak ana kaynak türlerini ve metnin sonunda verilecek cevabı tek sayfada yaz. Ülke mevzuatı, yatırımcı profili, vade ve risk kapasitesi farklıysa sonucu genelleme. Ardından iddia–kanıt eşleşmesini kur; kaynak bulamadığın güçlü cümleyi taslağın merkezine yerleştirme."
+    },
+    {
+      "type": "cards",
+      "heading": "Finans yazısını komşu metinlerden ayır",
+      "intro": "Biçim benzer görünse bile kanıt, kapsam ve okur vaadi farklı olabilir.",
+      "items": [
+        {
+          "title": "Finans ≠ yatırım sinyali",
+          "text": "Bilgi vermek kişiye özel al-sat talimatı değildir."
+        },
+        {
+          "title": "Finans ≠ yalnız matematik",
+          "text": "Davranış, likidite, vergi, vade ve risk sonucu değiştirir."
+        },
+        {
+          "title": "Finans ≠ başarı ekran görüntüsü",
+          "text": "Seçilmiş kazanç örneği sistematik performans kanıtı değildir."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Ortak araştırma ve doğrulama sistemi",
+      "body": "Kaynak planı, iddia–kanıt eşleştirme, taslak düzeni ve yayın öncesi doğrulamanın bütün Bilgilendirici eserlerde ortak olan adımları **[Bilgilendirici Yazarlık Eğitimleri](/yazarlar-icin/bilgilendirici)** sayfasında tek çatı altında anlatılır. Bu sayfa ise **Finans** alanına özgü kaynak sorunlarına, yöntemlere, risklere, örnek projeye ve uygulama kararlarına odaklanır."
+    },
+    {
+      "type": "text",
+      "heading": "Finans yazısının zanaatı: doğru cümleyi doğru büyüklükte kurmak",
+      "body": "‘Kesin’, ‘garanti’, ‘risksiz’ gibi dili yalnız gerçekten öyleyse kullan; çoğu yatırım sonucunda belirsizlik ve kayıp ihtimali vardır. Bir kaynak yalnız olasılık gösteriyorsa cümleni kesin hükme büyütme; bir örnek yalnızca örnekse onu genelleme yapacak kanıt gibi kullanma. İyi bilgilendirici yazı, okuru etkileyen değil okurun tekrar kontrol edebileceği kadar açık metindir."
+    },
+    {
+      "type": "cards",
+      "heading": "Finans rakamında kaynak, tarih ve para birimini birlikte ver",
+      "items": [
+        {
+          "title": "Tarih",
+          "text": "Fiyat, faiz, kur ve getiri verisinin hangi tarihe ait olduğunu açıkça yaz."
+        },
+        {
+          "title": "Nominal / reel",
+          "text": "Enflasyon etkisini içerip içermediğini belirt."
+        },
+        {
+          "title": "Brüt / net",
+          "text": "Vergi, ücret ve maliyet sonrası değeri brüt sonuçla karıştırma."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Getiriyi riskten koparma",
+      "items": [
+        {
+          "title": "Volatilite",
+          "text": "Dalgalanma ve kalıcı kayıp riskini ayrı düşün."
+        },
+        {
+          "title": "Likidite",
+          "text": "Paraya erişim süresi ve satış maliyetini hesaba kat."
+        },
+        {
+          "title": "Yoğunlaşma",
+          "text": "Tek varlık veya tek senaryoya bağlı riski görünür kıl."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Geçmiş performansı gelecek garantisi gibi yazma",
+      "items": [
+        {
+          "title": "Dönem seçimi",
+          "text": "Sonucu iyi gösteren başlangıç-bitiş tarihini seçmeci kullanma."
+        },
+        {
+          "title": "Karşılaştırma ölçütü",
+          "text": "Uygun benchmark olmadan başarı iddiası kurma."
+        },
+        {
+          "title": "Belirsizlik",
+          "text": "Senaryo ile tahmini kesin sonuçtan ayır."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Eğitim içeriği ile kişiye özel finansal tavsiyeyi ayır",
+      "items": [
+        {
+          "title": "Profil",
+          "text": "Okurun gelir, borç, vade ve risk kapasitesini bilmeden kesin yatırım talimatı verme."
+        },
+        {
+          "title": "Ürün tanıtımı",
+          "text": "Çıkar çatışması ve sponsorluk varsa açıkça belirt."
+        },
+        {
+          "title": "Mevzuat",
+          "text": "Yatırım hizmetleri ve tavsiye kurallarının ülkeye göre değiştiğini belirt."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Finans hesabını okurun tekrar edebileceği biçimde göster",
+      "items": [
+        {
+          "title": "Formül",
+          "text": "Kullandığın hesaplama mantığını açıkla."
+        },
+        {
+          "title": "Varsayım",
+          "text": "Faiz, süre, enflasyon veya büyüme varsayımlarını tek tek yaz."
+        },
+        {
+          "title": "Duyarlılık",
+          "text": "Ana varsayım değişince sonucun nasıl değiştiğini en az bir alternatif senaryoyla göster."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Finans içeriğine son kullanma tarihi koy",
+      "items": [
+        {
+          "title": "Veri kontrolü",
+          "text": "Yayın öncesi oran, mevzuat ve ürün koşullarını yeniden doğrula."
+        },
+        {
+          "title": "Güncelleme damgası",
+          "text": "Metnin son kontrol tarihini görünür tut."
+        },
+        {
+          "title": "Eski içerik",
+          "text": "Geçerliliğini yitiren rakamları sessizce bırakma; güncelle veya arşiv etiketi ekle."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — Aynı Getiri mi?",
+      "body": "**Soru:** Yıllık yüzde 30 nominal getiri ile yüzde 30 reel getiri neden aynı değildir?\n\n**Örnek:** Başlangıç 100.000 TL; enflasyon, vergi ve işlem maliyeti ayrı katmanlarda gösterilecek.\n\n**Senaryolar:** Düşük/orta/yüksek enflasyon.\n\n**Amaç:** Okurun tek yüzdelik rakam yerine gerçek satın alma gücü sonucunu hesaplayabilmesi."
+    },
+    {
+      "type": "text",
+      "heading": "Örnek finans paragrafı: rakamı tanımıyla ver",
+      "body": "Bir yatırımın nominal olarak yüzde 30 yükselmesi, satın alma gücünün de yüzde 30 arttığı anlamına gelmez. Aynı dönemde fiyat düzeyi yüzde 25 arttıysa reel kazanç çok daha düşüktür; ayrıca vergi ve işlem maliyetleri sonucu azaltabilir. Bu nedenle getiriyi para birimi, dönem ve maliyet varsayımlarıyla birlikte okumak gerekir."
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "Finans alanında güçlü açıklamanın, kaynak disiplininin ve okurla güven ilişkisinin nasıl kurulduğunu incele.",
+      "items": [
+        {
+          "title": "Benjamin Graham",
+          "text": "Yatırım anlatısında fiyat, değer ve güvenlik payı ayrımını incele."
+        },
+        {
+          "title": "Burton Malkiel",
+          "text": "Piyasa verisini geniş okura risk ve uzun dönem bağlamıyla anlatma biçimine bak."
+        },
+        {
+          "title": "Morgan Housel",
+          "text": "Finansal davranış ve belirsizliği kısa örneklerle açıklama yöntemini eleştirel incele."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Finans yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "Belirli hisse veya fon adı verebilir miyim?",
+          "answer": "Eğitim ve örnek amacıyla mümkün olabilir; güncellik, çıkar çatışması ve kişiye özel tavsiye sınırını açık tutmalısın."
+        },
+        {
+          "question": "Getiri hesabında enflasyon şart mı?",
+          "answer": "Satın alma gücü hakkında konuşuyorsan nominal ve reel ayrım önemlidir."
+        },
+        {
+          "question": "Geçmiş performansı kullanabilir miyim?",
+          "answer": "Evet; dönem seçimini ve bunun gelecek garantisi olmadığını belirt."
+        },
+        {
+          "question": "Finans kitabı yatırım danışmanlığı sayılır mı?",
+          "answer": "Hukuki sınıflandırma ülkeye ve içeriğe göre değişebilir; kişiye özel öneri sınırında güncel mevzuatı kontrol etmelisin."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Sorunun ve kaynak planın hazırsa finans taslağına başlayabilirsin.",
+      "text": "Araştırma dosyanı kur, ilk doğrulanmış bölümünü yaz ve finans eserini İlkOku Yazar Alanı'nda geliştirmeye başla.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Finansal Okuryazarlık Platformu",
+      "publisher": "Sermaye Piyasası Kurulu",
+      "url": "https://www.spk.gov.tr/finansal-okuryazarlik-platformu",
+      "purpose": "Finansal kavramlar, risk ve yatırımcı bilgilendirmesi için yetkili eğitim kaynağı."
+    },
+    {
+      "title": "Elektronik Veri Dağıtım Sistemi",
+      "publisher": "Türkiye Cumhuriyet Merkez Bankası",
+      "url": "https://evds3.tcmb.gov.tr/",
+      "purpose": "Faiz, kur, fiyat ve diğer ekonomik veriler için birincil veri kaynağı."
+    }
+  ],
+  "related": [
+    "ekonomi",
+    "is-dunyasi",
+    "girisimcilik"
+  ]
+}

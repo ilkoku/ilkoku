@@ -1,0 +1,223 @@
+/* Editörün görev sayfaları: kutu yerine boşluk ve ince çizgi. */
+.section {
+  display: grid;
+  gap: 1.1rem;
+  margin-top: 2.25rem;
+}
+
+.section > header h2 {
+  font-size: 1.5rem;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+.section > header p {
+  margin-top: 0.4rem;
+  color: var(--muted);
+}
+
+.section > p {
+  padding: 0;
+  border: 0;
+}
+
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.75rem;
+}
+
+.tabs a {
+  min-height: 2.75rem;
+  display: flex;
+  align-items: center;
+  color: var(--gold);
+  font-weight: 600;
+}
+
+.tabs a:hover {
+  color: var(--text);
+}
+
+.tabs a[aria-current] {
+  color: var(--text);
+  box-shadow: inset 0 -2px var(--gold-bright);
+}
+
+.reviews > li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr) 21rem;
+  align-items: start;
+  gap: 2.5rem;
+  padding-block: 1.75rem;
+  border-top: 1px solid var(--line);
+}
+
+.reviews h2 {
+  margin-block: 0.35rem 0.25rem;
+  font-size: 1.35rem;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  overflow-wrap: anywhere;
+}
+
+.reviews h2 + p,
+.reviews h3 + p {
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.reviews h3 {
+  margin-bottom: 0.3rem;
+  font-size: 1.05rem;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.reviews .links {
+  justify-content: flex-end;
+  font-size: 0.95rem;
+}
+
+.request {
+  display: grid;
+  gap: 0.75rem;
+  padding-block: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.request > header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.request > header > span {
+  padding: 0.35rem 0;
+  border: 0;
+  color: var(--muted);
+  background: none;
+  font-size: 0.95rem;
+}
+
+.request :is(h2, h3) {
+  font-size: 1.35rem;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  overflow-wrap: anywhere;
+}
+
+.request header p,
+.request small {
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.request > p,
+.report > p {
+  max-width: 46rem;
+  color: color-mix(in srgb, var(--text) 82%, transparent);
+  font-size: 1.05rem;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+}
+
+.report {
+  display: grid;
+  gap: 1.1rem;
+  padding-block: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.report h2 {
+  font-size: 1.35rem;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  overflow-wrap: anywhere;
+}
+
+.report header p {
+  margin-top: 0.35rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.profile {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.25rem;
+  padding-block: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.profile > span {
+  width: 4.5rem;
+  height: 4.5rem;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--edge-strong);
+  border-radius: 50%;
+  color: var(--gold);
+  background: var(--gold-soft);
+  font-size: 1.5rem;
+}
+
+.profile > div {
+  flex: 1 1 12rem;
+}
+
+.profile h2 {
+  margin-block: 0.3rem;
+  font-size: 1.25rem;
+  font-weight: 650;
+}
+
+.profile h2 + p {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.invitation {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem 1.5rem;
+  margin-block: 1rem;
+  padding: 1.1rem 1.3rem;
+  border-radius: 1rem;
+  background: var(--surface);
+}
+
+@media (max-width: 80rem) {
+  .reviews > li {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  .reviews .links {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 40rem) {
+  .tabs {
+    column-gap: 1.25rem;
+  }
+
+  .links > * {
+    flex: 1 1 100%;
+  }
+}

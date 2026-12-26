@@ -1,0 +1,200 @@
+.back {
+  width: fit-content;
+  min-height: 2.5rem;
+  padding-inline: 0.75rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 10px;
+  color: var(--muted);
+  font-size: var(--size-small, 0.75rem);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.back:hover {
+  border-color: var(--edge);
+  color: var(--text);
+}
+
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.tools button {
+  min-height: 2.5rem;
+  padding-inline: 0.75rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 10px;
+  color: var(--muted);
+  font-size: var(--size-small, 0.75rem);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.tools button[aria-pressed="true"] {
+  border-color: var(--edge-strong);
+  color: var(--text);
+}
+
+.tools button[aria-disabled="true"] {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.tools button:last-child {
+  margin-left: auto;
+}
+
+.none {
+  color: var(--muted);
+}
+
+.list {
+  display: grid;
+  gap: 1rem;
+}
+
+.list > li {
+  overflow: hidden;
+  border: 1px solid var(--edge-soft);
+  border-radius: 16px;
+  background: var(--card);
+}
+
+.list > li[data-read="false"] {
+  border-color: var(--edge);
+  box-shadow: inset 3px 0 0 var(--gold);
+}
+
+.list > li[data-open="true"] {
+  border-color: var(--edge-strong);
+}
+
+.list header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 1.25rem;
+}
+
+.list header > button:first-child {
+  min-height: 2.85rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  text-align: left;
+  cursor: pointer;
+}
+
+.list header > button > span:first-child {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.list header > button > span:last-child {
+  padding: 0.55rem 0.8rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 10px;
+  color: var(--muted);
+  font-size: var(--size-tiny, 0.7rem);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.list strong {
+  line-height: 1.35;
+}
+
+.list > li[data-read="true"] strong {
+  font-weight: 600;
+  opacity: 0.8;
+}
+
+.list time {
+  color: var(--muted);
+  font-size: var(--size-tiny, 0.6875rem);
+}
+
+.mark {
+  width: 2.85rem;
+  height: 2.85rem;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--edge-soft);
+  border-radius: 10px;
+  color: var(--mark, var(--gold));
+  background: var(--gold-soft);
+  cursor: pointer;
+}
+
+.mark:hover {
+  border-color: var(--edge-strong);
+}
+
+.mark svg {
+  width: 1.25rem;
+}
+
+.list > li > div:not([hidden]) {
+  display: grid;
+  justify-items: start;
+  gap: 1rem;
+  padding: 1rem 1.25rem 1.25rem;
+  border-top: 1px solid var(--line);
+}
+
+.list > li p {
+  color: color-mix(in srgb, var(--text) 82%, transparent);
+  font-size: var(--size-text, 0.9rem);
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.list > li a {
+  color: var(--gold);
+  font-size: var(--size-note, 0.8125rem);
+  font-weight: 700;
+}
+
+.list > li a:hover {
+  text-decoration: underline;
+}
+
+/* Açık diziliş (yazar alanı): satırlar çizgiyle ayrılır, okunmamışın solunda işaret durur. */
+[data-layout="open"] .list {
+  gap: 0;
+}
+
+[data-layout="open"] .list > li {
+  border: 0;
+  border-top: 1px solid var(--edge);
+  border-radius: 0;
+  background: none;
+}
+
+[data-layout="open"] .list > li :is(header, div) {
+  padding-right: 0;
+}
+
+[data-layout="open"] .list > li[data-read="true"] :is(header, div) {
+  padding-left: 0;
+}
+
+[data-layout="open"] .list > li > div:not([hidden]) {
+  border-top: 0;
+  padding-top: 0;
+}
+
+@media (max-width: 40rem) {
+  .list header {
+    padding: 0.9rem;
+  }
+
+  .list header > button > span:last-child {
+    display: none;
+  }
+}

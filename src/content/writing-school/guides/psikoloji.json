@@ -1,0 +1,256 @@
+{
+  "seoTitle": "Psikoloji Yazısı Nasıl Yazılır? | İlkOku",
+  "seoDescription": "Psikoloji araştırmalarını doğru yorumlamadan tanı sınırına, istatistikten damgalayıcı dile kadar güvenli ve kaynaklı psikoloji yazarlığı eğitimi.",
+  "summary": "İnsan davranışını tek nedene indirgemeden; araştırma tasarımını, etki büyüklüğünü, klinik sınırı ve etik dili koruyarak psikoloji yazısı kur.",
+  "updatedAt": "2026-11-11",
+  "expertTopic": true,
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Psikoloji yazısı, bilgi yığmak değil güvenilir bir açıklama yolu kurmaktır",
+      "body": "Psikoloji hakkında yazmak insanları birkaç davranıştan teşhis etmek değildir. Bulguların hangi örneklemde, hangi yöntemle ve hangi etki büyüklüğüyle elde edildiğini açıklar; günlük davranış, araştırma bulgusu ve klinik değerlendirme arasındaki sınırı korur."
+    },
+    {
+      "type": "cards",
+      "heading": "Psikoloji yazısı için güçlü konu nereden gelir?",
+      "intro": "Başlangıç noktası geniş alan değil, açıklanabilir ve kaynaklanabilir bir okur sorusudur.",
+      "items": [
+        {
+          "title": "Gündelik yanlış inanış",
+          "text": "Popüler bir psikoloji iddiasının araştırmalarda gerçekten desteklenip desteklenmediğini sor."
+        },
+        {
+          "title": "Davranış mekanizması",
+          "text": "Dikkat, hafıza, motivasyon veya karar verme sürecinin hangi koşulda değiştiğini incele."
+        },
+        {
+          "title": "Araştırma çelişkisi",
+          "text": "İki çalışmanın farklı sonuç vermesinin yöntemsel nedenlerini araştır."
+        },
+        {
+          "title": "Uygulama sınırı",
+          "text": "Laboratuvar bulgusunun gündelik hayata ne kadar taşınabileceğini sorgula."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Konuyu psikoloji yazısı çekirdeğine dönüştür",
+      "body": "Ham konu başlığıyla başlama. Önce okurun sorusunu, kapsamı, kullanılacak ana kaynak türlerini ve metnin sonunda verilecek cevabı tek sayfada yaz. Yaş, kültür, klinik durum ve örneklem özelliklerini belirt; sınırlı gruptaki sonucu herkese genelleme. Ardından iddia–kanıt eşleşmesini kur; kaynak bulamadığın güçlü cümleyi taslağın merkezine yerleştirme."
+    },
+    {
+      "type": "cards",
+      "heading": "Psikoloji yazısını komşu metinlerden ayır",
+      "intro": "Biçim benzer görünse bile kanıt, kapsam ve okur vaadi farklı olabilir.",
+      "items": [
+        {
+          "title": "Psikoloji ≠ kişilik testi eğlencesi",
+          "text": "Geçerliği bilinmeyen testleri bilimsel tanı aracı gibi sunmaz."
+        },
+        {
+          "title": "Psikoloji ≠ terapi",
+          "text": "Bilgi vermek kişiye özel klinik değerlendirme ve tedavi yerine geçmez."
+        },
+        {
+          "title": "Psikoloji ≠ motivasyon sözü",
+          "text": "Davranışı açıklamak için mekanizma ve kanıt gerekir."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Ortak araştırma ve doğrulama sistemi",
+      "body": "Kaynak planı, iddia–kanıt eşleştirme, taslak düzeni ve yayın öncesi doğrulamanın bütün Bilgilendirici eserlerde ortak olan adımları **[Bilgilendirici Yazarlık Eğitimleri](/yazarlar-icin/bilgilendirici)** sayfasında tek çatı altında anlatılır. Bu sayfa ise **Psikoloji** alanına özgü kaynak sorunlarına, yöntemlere, risklere, örnek projeye ve uygulama kararlarına odaklanır."
+    },
+    {
+      "type": "text",
+      "heading": "Psikoloji yazısının zanaatı: doğru cümleyi doğru büyüklükte kurmak",
+      "body": "Belirtiyi tanıyla, korelasyonu nedenlikle ve küçük istatistiksel farkı büyük yaşam etkisiyle eşitleme. Bir kaynak yalnız olasılık gösteriyorsa cümleni kesin hükme büyütme; bir örnek yalnızca örnekse onu genelleme yapacak kanıt gibi kullanma. İyi bilgilendirici yazı, okuru etkileyen değil okurun tekrar kontrol edebileceği kadar açık metindir."
+    },
+    {
+      "type": "cards",
+      "heading": "Psikoloji yazısında kanıt türlerini ayır",
+      "items": [
+        {
+          "title": "Meta-analiz / derleme",
+          "text": "Tek çalışmadan daha geniş tablo verir; kapsam ve heterojenliği yine kontrol et."
+        },
+        {
+          "title": "Deney / gözlem",
+          "text": "Nedensellik gücü tasarıma bağlıdır; korelasyonu neden gibi yazma."
+        },
+        {
+          "title": "Vaka / anekdot",
+          "text": "İnsan deneyimini gösterebilir ama genelleme kanıtı değildir."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Bilgilendirici metni tanı koyan dile dönüştürme",
+      "items": [
+        {
+          "title": "Belirti ≠ tanı",
+          "text": "Tek davranışı ruhsal bozukluk etiketiyle eşitleme."
+        },
+        {
+          "title": "Uzman değerlendirmesi",
+          "text": "Tanı ve tedavi kararlarının klinik değerlendirme gerektirdiğini açık tut."
+        },
+        {
+          "title": "Kişiye özel öneri",
+          "text": "Okura özel tedavi, ilaç veya tanı talimatı vermekten kaçın."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "İstatistiksel anlamlılık ile gerçek etkiyi ayır",
+      "items": [
+        {
+          "title": "Etki büyüklüğü",
+          "text": "Yalnız p değerini değil etkinin büyüklüğünü ve belirsizliğini aktar."
+        },
+        {
+          "title": "Örneklem",
+          "text": "Yaş, kültür ve seçilim sınırlarını genelleme cümlesine yansıt."
+        },
+        {
+          "title": "Tekrarlanabilirlik",
+          "text": "Tek çalışmayı yerleşik gerçek diye sunmadan önce tekrar ve derlemelere bak."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Ruh sağlığı konusunda damgalayıcı dilden kaçın",
+      "items": [
+        {
+          "title": "Kişi önce",
+          "text": "İnsanı tanısıyla özdeşleştiren genellemelerden kaçın."
+        },
+        {
+          "title": "Şiddet varsayımı",
+          "text": "Ruhsal durum ile tehlikeliliği kanıtsız biçimde bağlama."
+        },
+        {
+          "title": "Kesinlik",
+          "text": "Karmaşık davranışları tek nedene indirgeme."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Kriz ve kendine zarar konularında güvenlik katmanı kur",
+      "items": [
+        {
+          "title": "Yöntem ayrıntısı verme",
+          "text": "Zarar verme yöntemlerini öğretici veya özendirici ayrıntıyla aktarma."
+        },
+        {
+          "title": "Yardım yönü",
+          "text": "Kriz içeriğinde profesyonel ve acil destek yollarını görünür tut."
+        },
+        {
+          "title": "Romantize etme",
+          "text": "Acıyı estetik başarı veya kaçınılmaz kader gibi sunma."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Psikoloji içeriğini güncellik damgasıyla yönet",
+      "items": [
+        {
+          "title": "Kılavuz tarihi",
+          "text": "Tanı sınıflandırması ve klinik rehberlerin sürümünü kaydet."
+        },
+        {
+          "title": "Kaynak tarihi",
+          "text": "Hızla değişen bulgularda eski kaynakla güncel uzlaşıyı karıştırma."
+        },
+        {
+          "title": "Revizyon tarihi",
+          "text": "Yayımlanan metne düzenli yeniden kontrol tarihi koy."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — Telefon Bildirimleri Dikkati Nasıl Etkiler?",
+      "body": "**Soru:** Telefon bildirimi çalışma sırasında dikkati gerçekten bozuyor mu?\n\n**Kaynak seti:** Deneyler, saha çalışmaları ve dikkat bölünmesi üzerine derlemeler.\n\n**Ayırım:** Bildirimin görünmesi, telefona bakma davranışı ve uzun süreli odak kapasitesi ayrı değişkenler olarak ele alınacak.\n\n**Sınır:** Sonuçlar klinik dikkat bozukluğu tanısı hakkında yorum üretmeyecek."
+    },
+    {
+      "type": "text",
+      "heading": "Örnek psikoloji paragrafı: bulguyu büyütmeden yaz",
+      "body": "Bazı deneylerde telefon bildirimi, katılımcı telefona bakmasa bile göreve dönüş süresini uzatabiliyor. Bu sonuç ‘bildirimler herkesin dikkatini bozar’ demek için yeterli değildir; etki görev türüne, bildirim sıklığına ve kişinin alışkanlıklarına göre değişebilir. Daha güvenli sonuç, bildirimlerin belirli görevlerde ek dikkat maliyeti yaratabildiğidir."
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "Psikoloji alanında güçlü açıklamanın, kaynak disiplininin ve okurla güven ilişkisinin nasıl kurulduğunu incele.",
+      "items": [
+        {
+          "title": "Daniel Kahneman",
+          "text": "Bilişsel bulguları gündelik kararlara bağlarken deney, sınır ve örnek kullanımını incele."
+        },
+        {
+          "title": "Elizabeth Loftus",
+          "text": "Bellek araştırmalarında deneysel kanıt ile güçlü gündelik sezginin nasıl ayrıldığını incele."
+        },
+        {
+          "title": "Steven Pinker",
+          "text": "Karmaşık psikoloji ve biliş konularını geniş okura açıklama stratejilerini eleştirel biçimde incele."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Psikoloji yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "Bir davranıştan tanı çıkarabilir miyim?",
+          "answer": "Hayır. Tek belirti veya davranış klinik tanı için yeterli değildir."
+        },
+        {
+          "question": "Tek bir yeni araştırmayı haberleştirebilir miyim?",
+          "answer": "Evet, fakat çalışmanın tasarımını, örneklemini ve bunun tek çalışma olduğunu açıkça belirt."
+        },
+        {
+          "question": "Korelasyon neden önemli bir sorun?",
+          "answer": "İki değişken birlikte hareket edebilir ama biri diğerinin nedeni olmayabilir; üçüncü etken veya ters yön olasılığı vardır."
+        },
+        {
+          "question": "Kişisel deneyim kullanabilir miyim?",
+          "answer": "Evet, örnek olarak kullanabilirsin; bilimsel genellemenin yerine koymamalısın."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Sorunun ve kaynak planın hazırsa psikoloji taslağına başlayabilirsin.",
+      "text": "Araştırma dosyanı kur, ilk doğrulanmış bölümünü yaz ve psikoloji eserini İlkOku Yazar Alanı'nda geliştirmeye başla.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mental health",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response",
+      "purpose": "Ruh sağlığı kavramları, koruyucu etkenler ve profesyonel destek sınırları için temel başvuru."
+    },
+    {
+      "title": "ICD-11",
+      "publisher": "World Health Organization",
+      "url": "https://icd.who.int/",
+      "purpose": "Tanı adları ve sınıflandırma terminolojisi kullanılırken birincil sınıflandırma kaynağı."
+    }
+  ],
+  "related": [
+    "sosyoloji",
+    "kisisel-gelisim",
+    "saglik"
+  ]
+}

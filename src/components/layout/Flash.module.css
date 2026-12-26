@@ -1,0 +1,40 @@
+.flash {
+  position: fixed;
+  inset: auto 1rem calc(1rem + var(--consent-space, 0px));
+  z-index: 1100;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+
+/* Telefonda alt köşe sayfanın düğmelerine kalır. */
+@media (max-width: 42rem) {
+  .flash {
+    inset: calc(4.5rem + env(safe-area-inset-top, 0px)) 1rem auto;
+  }
+}
+
+.flash p {
+  max-width: 44rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1rem 1.2rem;
+  border-radius: 12px;
+  color: var(--ilk-soft-ink);
+  background: #fff;
+  box-shadow: 0 12px 48px rgba(59, 53, 83, 0.28);
+  font-family: var(--ilk-font-display);
+  line-height: 1.5;
+  pointer-events: auto;
+}
+
+.flash button {
+  flex: none;
+  min-width: 2rem;
+  min-height: 2rem;
+  margin: -0.25rem -0.4rem -0.25rem 0;
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+}

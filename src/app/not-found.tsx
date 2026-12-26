@@ -1,15 +1,23 @@
+import Image from "next/image";
 import Link from "next/link";
-import { Brand } from "@/components/ui/Brand";
-import { tr } from "@/content";
+
+import logo from "@/assets/brand/ilkoku-logo-desktop-retina.png";
+import site from "@/components/ui/site.module.css";
+
+import styles from "./not-found.module.css";
 
 export default function NotFound() {
   return (
-    <main className="system-state" aria-labelledby="not-found-title">
-      <div className="system-state__brand"><Brand /></div>
-      <p className="system-state__code">{tr.system.notFound.code}</p>
-      <h1 id="not-found-title">{tr.system.notFound.title}</h1>
-      <p>{tr.system.notFound.description}</p>
-      <Link className="button button--primary" href="/">{tr.system.notFound.action}</Link>
+    <main className={styles.page}>
+      <Link href="/" className={styles.logo} aria-label="İlkOku ana sayfası">
+        <Image src={logo} alt="" sizes="144px" />
+      </Link>
+      <p className={styles.code}>404</p>
+      <h1 className={styles.title}>Sayfa bulunamadı.</h1>
+      <p className={styles.text}>Aradığın sayfa taşınmış, silinmiş veya henüz yazılmamış olabilir.</p>
+      <Link href="/" className={site.primary}>
+        Ana sayfaya dön
+      </Link>
     </main>
   );
 }

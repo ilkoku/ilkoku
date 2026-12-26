@@ -1,0 +1,454 @@
+{
+  "seoTitle": "Manga Nasıl Yazılır? | İlkOku",
+  "seoDescription": "Manga anlatısını okuma yönü, sayfa ritmi, karakter ifadesi, sessiz beat, bölüm kancası ve seri motoruyla kurmaya yönelik adım adım eğitim.",
+  "summary": "Manga estetik bir filtre değildir; okuma yönü, tempo, panel ekonomisi, karakter ifadesi ve bölüm ritmiyle çalışan özgül bir görsel anlatı geleneğidir.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Manga anlatısının temel mantığını önce doğru kur",
+      "body": "Manga yazmak yalnız Japon görsel üslubunu taklit etmek değildir. Sağdan sola okuma düzeni, panel ritmi, duygusal beatler, sessiz anlar, bölüm sonu kancaları ve hedef okur bağlamı birlikte düşünülmelidir. Kültürel kodları dekor gibi ödünç almak yerine işlevini araştır."
+    },
+    {
+      "type": "cards",
+      "heading": "Manga fikrini görsel anlatı üretecek kaynaklardan çıkar",
+      "intro": "Fikir yalnız konu değil, görüntüye ve ritme dönüşebilen bir anlatı motoru taşımalıdır.",
+      "items": [
+        {
+          "title": "Karakter sözü",
+          "text": "Okurun tekrar dönmek isteyeceği karakter ilişkisini merkez al."
+        },
+        {
+          "title": "Seri motoru",
+          "text": "Her bölüm yeni durum üretecek tekrar edilebilir mekanizma kur."
+        },
+        {
+          "title": "Duygusal kontrast",
+          "text": "Yoğun aksiyon ile küçük gündelik anları yan yana taşıyabilecek fikir seç."
+        },
+        {
+          "title": "Görsel imza",
+          "text": "Hikâyeyi tanınır kılan mekân, nesne veya hareket motifi belirle."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Ham fikri görsel anlatı çekirdeğine dönüştür",
+      "body": "‘Okulda tren kulübü kuran gençler’ fikrini ‘Kapanmak üzere olan kırsal hattın son istasyonlarını belgelemek için kulüp kuran beş öğrenci, her bölümde başka bir istasyona giderken kendi gelecek kararlarıyla yüzleşir’ biçimine getir. Böylece bölüm motoru, karakter ilişkisi ve görsel rota birlikte doğar."
+    },
+    {
+      "type": "cards",
+      "heading": "Manga türünü komşu biçimlerden ayır",
+      "intro": "Biçimin üretim ve okuma mantığını yanlış türden kopyalamadan önce farkları netleştir.",
+      "items": [
+        {
+          "title": "Manga ≠ çizim stili",
+          "text": "Büyük göz veya hız çizgisi manga yapmaz; anlatı ritmi ve yayın geleneği daha belirleyicidir."
+        },
+        {
+          "title": "Manga ≠ webtoon",
+          "text": "Sayfa ve çift sayfa kompozisyonu manga için temel olabilir; webtoon dikey kaydırmaya göre tasarlanır."
+        },
+        {
+          "title": "Manga ≠ kültürel kostüm",
+          "text": "Japon okul, yemek veya hitap unsurlarını bağlamını anlamadan dekor olarak kullanma."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Manga projesini baştan sona aşamalı kur",
+      "intro": "Önce anlatı motorunu, sonra görsel zamanlama ve üretim kararlarını sabitle.",
+      "items": [
+        {
+          "title": "1 · Hedef okur ve ton",
+          "text": "Yaş/ilgi bağlamını ve anlatının duygusal sertliğini belirle."
+        },
+        {
+          "title": "2 · Seri motoru",
+          "text": "Her bölümün yeni problem üreteceği mekanizmayı yaz."
+        },
+        {
+          "title": "3 · Karakter dinamiği",
+          "text": "İlişkilerin çatışma ve yakınlaşma ritmini planla."
+        },
+        {
+          "title": "4 · Bölüm beat'leri",
+          "text": "Bölümü giriş, gelişme, duygusal dönüş ve kanca olarak kur."
+        },
+        {
+          "title": "5 · Sayfa ritmi",
+          "text": "Sessiz panel, yakın plan ve büyük panel oranını dramatik ihtiyaca göre dağıt."
+        },
+        {
+          "title": "6 · Sağdan sola akış",
+          "text": "Panel ve balon yerleşimini hedef yayın yönüne göre doğrula."
+        },
+        {
+          "title": "7 · Thumbnail",
+          "text": "Sayfaları küçük eskizlerle bütün bölüm halinde test et."
+        },
+        {
+          "title": "8 · Bölüm revizyonu",
+          "text": "Kanca kadar duygusal tamamlanmayı da kontrol et."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Manga yapısını görsel ritim ve dramatik sonuçla kur",
+      "intro": "Yapı yalnız olay sırası değil; okurun gördüğü, beklediği ve tamamladığı zamanın düzenidir.",
+      "items": [
+        {
+          "title": "Giriş beat'i",
+          "text": "Bölümün duygusal veya pratik sorununu erken kur."
+        },
+        {
+          "title": "İlişki beat'i",
+          "text": "Karakterler arasındaki güç veya yakınlık değişsin."
+        },
+        {
+          "title": "Görsel yükselme",
+          "text": "Panel ölçeğini ve sessizliği önemli an için sakla."
+        },
+        {
+          "title": "Duygusal dönüş",
+          "text": "Karakter bölüm sonunda başlangıçtan farklı bir yerde olsun."
+        },
+        {
+          "title": "Kanca",
+          "text": "Bir sonraki bölümü zorunlu kılan yeni soru veya sonuç üret."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Manga anatomisi: görsel zaman, metin ve boşluk birlikte çalışır",
+      "body": "- **Okuma yönü:** Panel ve balon akışını belirler.\n- **Karakter ifadesi:** Mikro duygu değişimleri ritmin parçasıdır.\n- **Sessiz beat:** Metinsiz panel dizisi duygusal zaman yaratır.\n- **Büyük panel:** Yüksek vurgu için seyrek kullanılmalı.\n- **Bölüm kancası:** Devam dürtüsü üretir.\n- **Seri motoru:** Yeni bölüm üretme kapasitesi.\n- **Görsel kod:** Hız, arka plan, sembol ve efektlerin tutarlı dili."
+    },
+    {
+      "type": "cards",
+      "heading": "Manga üretiminde ayrı çalışma dosyaları tut",
+      "intro": "Görsel anlatıda fikir, sayfa/panel planı, metin ve revizyonu izlenebilir tutmak üretimi hızlandırır.",
+      "items": [
+        {
+          "title": "Karakter ilişki haritası",
+          "text": "Yakınlık, rekabet ve saklanan bilgiyi bölüm bölüm izle."
+        },
+        {
+          "title": "Bölüm kartı",
+          "text": "Sorun, duygusal dönüş ve kancayı tek kartta tut."
+        },
+        {
+          "title": "Sessiz beat listesi",
+          "text": "Metinsiz anlatılabilecek anları önceden işaretle."
+        },
+        {
+          "title": "Kültürel kaynak notu",
+          "text": "Kullandığın kurum, hitap, gündelik hayat ve tarih unsurlarının kaynağını tut."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Manga dosyanı üretim mantığına göre düzenle",
+      "intro": "Geri bildirimde ve revizyonda hangi anlatı biriminin değiştiği açık olmalıdır.",
+      "items": [
+        {
+          "title": "Sağdan sola thumbnail",
+          "text": "Batı yönünde tasarlayıp sonradan aynalama yapma; akışı baştan doğru kur."
+        },
+        {
+          "title": "Karakter model sayfası",
+          "text": "Saç, kıyafet, boy ve ayırt edici ayrıntıları tutarlı izle."
+        },
+        {
+          "title": "Efekt sözlüğü",
+          "text": "Ses efektlerinin yazım ve anlam kullanımını proje içinde standartlaştır."
+        },
+        {
+          "title": "Bölüm sürümü",
+          "text": "Editoryal değişiklikleri bölüm bazında arşivle."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Manga türünün asıl zanaatını öğren",
+      "body": "Manga ritmi, yalnız hız çizgileriyle kurulmaz. Bir bakış için iki panel ayırmak, mekânı sessizce göstermek veya büyük bir duygusal anı tek sayfaya bırakmak zaman algısını değiştirir. Türün kültürel ve yayın bağlamını araştır; yüzeysel görsel taklit yerine anlatı kararlarını öğren."
+    },
+    {
+      "type": "steps",
+      "heading": "Sağdan sola okuma düzenini baştan tasarla",
+      "items": [
+        {
+          "title": "Panel akışı",
+          "text": "Gözün sağ üstten sola ve aşağıya doğal ilerlemesini test et."
+        },
+        {
+          "title": "Balon sırası",
+          "text": "Diyalog sırasını çizim kompozisyonuyla birlikte kur."
+        },
+        {
+          "title": "Eylem yönü",
+          "text": "Hareket vektörlerinin okuma akışına karşı yanlış baskı yaratmadığını kontrol et."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Boşluk ve sessizlikle zaman yarat",
+      "items": [
+        {
+          "title": "Mekân nefesi",
+          "text": "Karakter konuşmadığında çevreyi gösteren panel kullan."
+        },
+        {
+          "title": "Bakış",
+          "text": "Cevaptan önce yüz veya el gibi mikro ayrıntıya zaman ayır."
+        },
+        {
+          "title": "Kesinti",
+          "text": "Önemli bilgiden sonra hemen açıklama yapmak yerine sessizlik bırak."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Seri motorunu tükenmeye karşı test et",
+      "items": [
+        {
+          "title": "10 bölüm testi",
+          "text": "Aynı mekanizma on farklı bölüm üretebiliyor mu?"
+        },
+        {
+          "title": "Karakter büyümesi",
+          "text": "Motor yalnız olay değil ilişki ve karakter gelişimi de üretiyor mu?"
+        },
+        {
+          "title": "Son hedef",
+          "text": "Seri açık uçlu olsa bile ilerlediği daha büyük yön belli mi?"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Demografik etiketi reçete gibi kullanma",
+      "items": [
+        {
+          "title": "Okur ihtiyacı",
+          "text": "Ton, tema ve karmaşıklığı hedef okurun deneyimine göre düşün."
+        },
+        {
+          "title": "Tür karışımı",
+          "text": "Aksiyon, romantizm veya spor gibi türleri tek kalıba sıkıştırma."
+        },
+        {
+          "title": "Yaş uygunluğu",
+          "text": "Şiddet, cinsellik ve psikolojik yoğunluğu bilinçli derecelendir."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Kültürel unsuru araştır, egzotik dekor yapma",
+      "items": [
+        {
+          "title": "Kurumlar",
+          "text": "Okul, iş, aile ve hitap biçimlerinin bağlamını doğrula."
+        },
+        {
+          "title": "Gündelik hayat",
+          "text": "Yemek, ulaşım ve mekân ayrıntısını kaynaklı kullan."
+        },
+        {
+          "title": "Alternatif dünya",
+          "text": "Japonya'da geçmeyen manga da mümkündür; biçimi coğrafyayla eşitleme."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Ses efektini çizimin parçası olarak düşün",
+      "items": [
+        {
+          "title": "İşlev",
+          "text": "Efekt yalnız ses değil tempo ve ağırlık hissi de verir."
+        },
+        {
+          "title": "Yerleşim",
+          "text": "Efekt harfleri önemli görsel bilgiyi kapatmamalı."
+        },
+        {
+          "title": "Çeviri",
+          "text": "Başka dilde yayımlanacaksa efektin çevrilebilirliğini ve görsele gömülme düzeyini planla."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Kancayı ucuz sürprize çevirmeden kur",
+      "items": [
+        {
+          "title": "Tamamla",
+          "text": "Bölümün ana duygusal sorusuna bir karşılık ver."
+        },
+        {
+          "title": "Değiştir",
+          "text": "Yeni bilgi önceki durumu başka anlamda göstersin."
+        },
+        {
+          "title": "Aç",
+          "text": "Bir sonraki bölüm için gerçek sonuç doğuran yeni soru bırak."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "İlk taslakta ayrıntıya saplanmadan görsel akışı tamamla",
+      "intro": "İlk hedef final çizim değil, baştan sona çalışan okunabilir bir anlatı prototipidir.",
+      "items": [
+        {
+          "title": "Bölümü kaba bitir",
+          "text": "İlk sayfaları cilalamadan tüm bölüm thumbnail'ını tamamla."
+        },
+        {
+          "title": "Sessizliği koru",
+          "text": "Duygusal anları otomatik olarak iç monologla doldurma."
+        },
+        {
+          "title": "Büyük paneli kazan",
+          "text": "Her sayfada büyük panel kullanma; vurgu noktasına sakla."
+        },
+        {
+          "title": "Kancayı zorlamama",
+          "text": "Son paneli yalnız şok için değil sonuç için kur."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Revizyonda hem hikâyeyi hem görsel okunurluğu sına",
+      "intro": "İyi metin kötü görsel akışı kurtaramaz; iyi çizim de belirsiz anlatı kararını gizleyemez.",
+      "items": [
+        {
+          "title": "Akış testi",
+          "text": "Sağdan sola panel ve balon sırası takılmadan okunuyor mu?"
+        },
+        {
+          "title": "Duygu testi",
+          "text": "Karakter değişimi yüz ve eylemle okunuyor mu?"
+        },
+        {
+          "title": "Kültür testi",
+          "text": "Araştırılmamış klişe veya yanlış bağlam var mı?"
+        },
+        {
+          "title": "Bölüm motoru",
+          "text": "Final sonraki bölümü organik biçimde üretiyor mu?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — Kuzey İstasyonu Kulübü",
+      "body": "**Ekip:** Kapanmak üzere olan demiryolu hattını belgeleyen beş lise öğrencisi.\n\n**Seri motoru:** Her bölüm başka bir istasyon ve o istasyona bağlı insan hikâyesi.\n\n**Ana karakter:** Üniversiteye büyük şehre gitmek isteyen Aoi; hattın kapanmasını kaçış fırsatı görüyor.\n\n**Görsel motif:** İstasyon damgaları.\n\n**Bölüm kancası:** Dördüncü istasyonda kulüp defterinde Aoi'nin annesine ait eski bir damga bulunur."
+    },
+    {
+      "type": "text",
+      "heading": "Örnek sessiz beat: bakışla bilgi aç",
+      "body": "Sağ sayfa üst panel: Aoi eski damgayı avucunda çevirir. Metin yok. Alt küçük panel: annesinin evde kullandığı anahtarlığın aynı sembolü. Sol sayfa büyük panel: boş peronda annesi gençken çekilmiş bir fotoğraf. Balon yok; yalnız rüzgâr efekti."
+    },
+    {
+      "type": "steps",
+      "heading": "Yayıma veya üretim teslimine geçmeden önce son kontrolü yap",
+      "intro": "Anlatı, okunurluk, teknik teslim ve süreklilik kararlarını birlikte kapat.",
+      "items": [
+        {
+          "title": "Okuma yönü",
+          "text": "Tüm panel/balon akışını gerçek yayın yönünde kontrol et."
+        },
+        {
+          "title": "Bölüm ritmi",
+          "text": "Aksiyon, konuşma ve sessizlik oranı amaçlı mı?"
+        },
+        {
+          "title": "Karakter tutarlılığı",
+          "text": "İfade, model ve ilişki değişimleri takip ediliyor mu?"
+        },
+        {
+          "title": "Kültürel doğrulama",
+          "text": "Kullanılan gerçek unsurlar tekrar kontrol edildi mi?"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Bu eğitimden somut üretim çıktılarıyla çık",
+      "intro": "Sayfayı yalnız okumak değil, kendi görsel anlatı projenin ilk çalışır parçasını üretmek için kullan.",
+      "items": [
+        {
+          "title": "1 seri motoru",
+          "text": "En az 10 bölüm üretebilecek mekanizmayı yaz."
+        },
+        {
+          "title": "1 karakter ilişki haritası",
+          "text": "Ana ilişkilerin gerilim ve değişim yönünü çıkar."
+        },
+        {
+          "title": "1 bölüm beat'i",
+          "text": "Girişten kancaya tam bölüm akışını kur."
+        },
+        {
+          "title": "4 manga sayfası",
+          "text": "Sağdan sola thumbnail ve metinle mini sekans tamamla."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "Biçimi kopyalamadan, başarılı üreticilerin görsel zaman, kompozisyon ve anlatı problem çözme biçimini incele.",
+      "items": [
+        {
+          "title": "Naoki Urasawa",
+          "text": "Gerilim, bölüm kancası ve çok karakterli bilgi yönetimini incele."
+        },
+        {
+          "title": "Hiromu Arakawa",
+          "text": "Uzun seri motoru, karakter dengesi ve dramatik/komik ritim geçişlerini incele."
+        },
+        {
+          "title": "Jiro Taniguchi",
+          "text": "Sessizlik, gündelik hareket ve mekânın zaman duygusunu nasıl kurduğunu incele."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Manga yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "Manga Japonya'da mı geçmek zorunda?",
+          "answer": "Hayır. Manga bir yayın ve görsel anlatı geleneğidir; hikâye dünyanın herhangi bir yerinde geçebilir."
+        },
+        {
+          "question": "Sağdan sola çizmek şart mı?",
+          "answer": "Hedeflediğin yayın formatına bağlıdır. Ancak sağdan sola tasarlayacaksan bunu sonradan aynalamak yerine baştan kompozisyona dahil et."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Manga projenin ilk çalışır sekansını kur",
+      "text": "Fikrin, yapın ve görsel planın hazırsa İlkOku Yazar Alanı'nda eserini oluşturmaya başla.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "related": [
+    "cizgi-roman",
+    "grafik-roman",
+    "webtoon"
+  ]
+}

@@ -1,0 +1,111 @@
+.application {
+  min-width: 0;
+  display: grid;
+  gap: 1.25rem;
+  margin-top: 1rem;
+}
+
+.application > legend {
+  margin-bottom: 0.5rem;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.intro {
+  padding: 1rem;
+  border: 1px solid var(--intro-line, rgba(212, 175, 55, 0.35));
+  border-radius: 10px;
+  color: var(--muted);
+  background: var(--gold-soft);
+  font-size: var(--hint-size, 0.78rem);
+  line-height: 1.65;
+}
+
+.part {
+  min-width: 0;
+  display: grid;
+  gap: 1rem;
+  padding: 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--surface);
+}
+
+.part header {
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.part h3 {
+  font-size: var(--part-title-size, 0.95rem);
+}
+
+.part header p {
+  margin-top: 0.25rem;
+  color: var(--muted);
+  font-size: var(--hint-size, 0.72rem);
+  line-height: 1.55;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: end;
+  gap: 1rem;
+}
+
+.categories legend {
+  margin-bottom: 0.75rem;
+  font-size: var(--label-size, 0.75rem);
+  font-weight: 700;
+}
+
+.categories > div {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+
+.option {
+  min-width: 0;
+  min-height: 2.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  color: var(--muted);
+  background: var(--card);
+  font-size: var(--hint-size, 0.72rem);
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+
+.option:has(:checked) {
+  border-color: color-mix(in srgb, var(--gold) 45%, transparent);
+  color: var(--option-text, var(--gold));
+  background: var(--gold-soft);
+}
+
+.option:has(:focus-visible) {
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--gold) 20%, transparent);
+}
+
+.option input {
+  width: 1rem;
+  height: 1rem;
+  flex: none;
+  accent-color: var(--gold);
+}
+
+@media (max-width: 48rem) {
+  .grid,
+  .categories > div {
+    grid-template-columns: 1fr;
+  }
+
+  .part {
+    padding: 1rem;
+  }
+}

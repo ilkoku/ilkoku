@@ -1,0 +1,308 @@
+{
+  "seoTitle": "Yayıncılık ve Profesyonel Editörlük | İlkOku Editörlük Okulu",
+  "seoDescription": "Dosya değerlendirmeden yayıma hazırlığa uzanan editoryal zinciri; rol ayrımı, teslim standardı, sürüm, onay disiplini ve yayın kararı sınırlarını öğren.",
+  "lead": "Profesyonel editör yalnız iyi not veren kişi değildir; doğru metni, doğru kapsamla, doğru sürümde ve doğru kişiye devreden kişidir.",
+  "summary": "Yayın sürecinde iyi editörlük, metin bilgisini çalışma disipliniyle birleştirir. Bir dosyanın hangi aşamada olduğunu, hangi kararların editoryal olduğunu, hangi konunun başka bir role ait olduğunu ve teslim sırasında hangi bilgilerin kaybolmaması gerektiğini bilmek profesyonelliğin temelidir.",
+  "highlights": [
+    "Yayın zinciri",
+    "Rol ayrımı",
+    "Teslim standardı",
+    "Sürüm disiplini",
+    "Yetki sınırı"
+  ],
+  "sections": [
+    {
+      "tone": "cream",
+      "eyebrow": "Temel kazanım",
+      "title": "Bu eğitim sana ne kazandıracak?",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Yayın zincirini oku",
+              "text": "Bir dosyanın ilk değerlendirmeden yayıma hazırlığa kadar farklı amaçlarla tekrar tekrar ele alınabileceğini gör. Her aşamanın sorusu, müdahale düzeyi ve teslim çıktısı aynı değildir."
+            },
+            {
+              "title": "Rol ve yetkiyi ayır",
+              "text": "Yazar, editör, yayın yönetimi, düzeltmen, tasarım ve üretim rollerinin aynı kararları vermediğini öğren. Kuruma göre unvanlar değişse bile hangi kararın kime ait olduğunu açık tut."
+            },
+            {
+              "title": "Teslimi profesyonelleştir",
+              "text": "Yalnız metni değil; sürümü, kapsamı, tamamlanan işleri, açık kalan sorunları ve sonraki kişinin bilmesi gereken kararları birlikte devret."
+            },
+            {
+              "title": "Yetki sınırını koru",
+              "text": "Editoryal değerlendirmeyi yayınevi kabulü, hukuki hüküm veya ticari başarı garantisi gibi sunma. Profesyonel editör kendi görüşünün hangi karara hizmet ettiğini ve nerede bittiğini bilir."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "lavender",
+      "eyebrow": "Dosyanın yolculuğu",
+      "title": "Yayın süreci",
+      "text": [
+        "Aşamaların adı ve sırası kuruma göre değişebilir. Önemli olan, her turun aynı işi yapmadığını ve metnin olgunlaştıkça editoryal sorunun ölçeğinin değiştiğini bilmektir."
+      ],
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Dosya değerlendirme",
+              "text": "Amaç, dosyanın mevcut durumunu ve editoryal ihtiyaçlarını anlamaktır. Tür, hedef okur, temel vaat, güçlü alanlar, temel riskler ve gereken çalışma düzeyi burada görünür hale gelir."
+            },
+            {
+              "title": "Editoryal geliştirme",
+              "text": "Yapı, karakter, argüman, bölüm düzeni, anlatı mantığı, tempo veya bilgi mimarisi gibi büyük kararlar ele alınır. Bu aşama metnin taşıyıcı sistemini güçlendirir."
+            },
+            {
+              "title": "Dil ve satır düzeyi çalışma",
+              "text": "Büyük yapı kararları yeterince sabitlendiğinde cümle yapısı, akıcılık, tekrar, ton, kelime seçimi ve paragraf ritmi gibi daha ince düzeyler üzerinde çalışılır."
+            },
+            {
+              "title": "Son editoryal kontrol ve devir",
+              "text": "Editoryal kapsam tamamlandığında dosya, kalan açık maddeler ve son sürüm bilgisiyle bir sonraki role devredilir. Prova, düzeltme, tasarım veya üretim süreçlerinin ayrıntısı kuruma göre değişebilir."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "eyebrow": "Kim neye karar verir?",
+      "title": "Rol ayrımı",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Yazar",
+              "text": "Eserin yaratıcı sahibi ve temel niyetinin kaynağıdır. Editoryal önerileri değerlendirir; yaratıcı tercihlerin nihai sorumluluğunu kendi çalışma ve sözleşme çerçevesi içinde taşır."
+            },
+            {
+              "title": "Editör",
+              "text": "Metni hedef, bağlam ve kapsam içinde değerlendirir; sorunları gerekçelendirir, revizyon seçenekleri üretir ve çalışmanın editoryal bütünlüğünü takip eder. Her kurumsal yayın kararının tek sahibi değildir."
+            },
+            {
+              "title": "Yayın yönetimi / yayınevi",
+              "text": "Yayın listesi, edinim, bütçe, takvim, üretim, konumlandırma veya ticari kararlar gibi editoryal görüşün ötesine geçen sorumluluklar taşıyabilir. Yetki dağılımı kuruma göre değişir."
+            },
+            {
+              "title": "Düzeltme, tasarım ve üretim rolleri",
+              "text": "Yazım-noktalama kontrolü, prova, sayfa tasarımı, teknik üretim ve baskı/dijital hazırlık farklı uzmanlıklara ayrılabilir. Editör bu rolleri birbirine karıştırmadan doğru devri kolaylaştırır."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "night": true,
+          "title": "Unvan değil yetkiyi oku.",
+          "text": "Bazı ekiplerde aynı kişi birkaç rol üstlenebilir, bazı kurumlarda roller ayrıntılı biçimde bölünür. Bu yüzden “editör her şeye karar verir” veya “editör yalnız virgül düzeltir” gibi genellemeler yerine gerçek görev kapsamını tanımla."
+        }
+      ]
+    },
+    {
+      "tone": "night",
+      "eyebrow": "Bir sonraki kişi ne bilmeli?",
+      "title": "Profesyonel teslim standardı",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Kaynak sürüm",
+              "text": "Teslim edilen dosyanın hangi sürüm olduğunu açıkça belirt. ‘Son.docx’ gibi belirsiz adlar yerine tarih, sürüm veya görev bağlamı içeren izlenebilir bir adlandırma kullan."
+            },
+            {
+              "title": "Kapsam ve tamamlanan iş",
+              "text": "Bu turda ne değerlendirildi? Yapı mı, dil mi, yalnız belirli bölümler mi? Hangi kontrollerin yapıldığını ve hangilerinin kapsam dışı kaldığını kısa bir teslim notunda belirt."
+            },
+            {
+              "title": "Açık maddeler",
+              "text": "Çözülmemiş kaynak, tutarlılık, veri, hak, görsel, dipnot, çapraz referans veya içerik sorunlarını sessizce bırakma. Bir sonraki rolün bilmesi gereken riskleri görünür kıl."
+            },
+            {
+              "title": "Karar ve devir notu",
+              "text": "Yazarın bilinçli olarak koruduğu tercihleri, onaylanmış önemli revizyonları ve sonraki aşamada kontrol edilmesi gereken noktaları kısa ve okunabilir biçimde kaydet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "cream",
+      "eyebrow": "Süreç hafızası",
+      "title": "Takvim, sürüm ve onay disiplini",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Takvim",
+              "text": "Teslim tarihi yalnız son gün değildir; başka rollerin başlayabilmesi için bağımlılık yaratır. Gecikme veya kapsam değişikliği oluştuğunda bunu son anda değil, etkisi görünür hale gelir gelmez bildir."
+            },
+            {
+              "title": "Sürüm",
+              "text": "Büyük revizyon sonrası eski notların otomatik olarak geçerli olduğunu varsayma. Hangi yorumun hangi sürüme ait olduğunu koru ve sessiz dosya üzerine yazma alışkanlığından kaçın."
+            },
+            {
+              "title": "Onay",
+              "text": "Önemli editoryal kararların hangi durumda açık, hangi durumda kabul edilmiş ve hangi durumda yalnız öneri olduğunu ayır. ‘Konuşulmuştu’ ile ‘onaylandı’ aynı şey değildir."
+            },
+            {
+              "title": "Kapsam değişikliği",
+              "text": "Görev sırasında yeni bir ihtiyaç ortaya çıkabilir. Yeni çalışma mevcut kapsamı belirgin biçimde büyütüyorsa bunu görünmez ek iş haline getirmek yerine yeniden tanımla."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "lavender",
+      "eyebrow": "Yetkiyi karıştırma",
+      "title": "Editoryal karar ≠ yayın kararı",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 3,
+          "items": [
+            {
+              "title": "Editoryal öneri",
+              "text": "Metnin yapısı, açıklığı, tutarlılığı, tür vaadi veya okur deneyimi hakkında gerekçeli profesyonel görüştür. Güçlü olabilir; yine de otomatik olarak kurumun yayın kararı değildir."
+            },
+            {
+              "title": "Yayın kararı",
+              "text": "Bir dosyanın edinilmesi, yayın listesine alınması, takvime girmesi veya ticari olarak nasıl konumlanacağı daha geniş değerlendirmelere bağlı olabilir. Editör kendi yetkisi dışında kabul garantisi vermez."
+            },
+            {
+              "title": "Hukuki değerlendirme",
+              "text": "Telif, kişilik hakkı, izin, alıntı veya benzeri bir risk fark edildiğinde konu işaretlenebilir; fakat editör yetkili hukukçu değilse hukuki hüküm vermiş gibi davranmamalıdır."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "eyebrow": "Teslimden önce",
+      "title": "Kalite kapısı",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Başlık, bölüm ve alt bölüm hiyerarşisinin teslim edilen sürümde tutarlı olup olmadığını kontrol et.",
+            "İç referans, dipnot, kaynak, görsel atfı veya eklerin kapsam dahilindeyse eksik ve kırık bağlantıları işaretle.",
+            "Metinde teyit gerektiren olgusal iddia, isim, tarih veya sayı görürsen kapsamına uygun biçimde doğrulama ihtiyacını belirt; doğrulanmamış bilgiyi sessizce kesinleştirme.",
+            "Yazarın bilinçli tercihi ile henüz çözülmemiş editoryal riskleri birbirinden ayır.",
+            "Teslimden önce yorum, geçici not, takip etiketi veya başka kişiye ait çalışma izlerinin yanlışlıkla nihai dosyada kalıp kalmadığını kontrol et."
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "night",
+      "eyebrow": "Uygulamalı okuma",
+      "title": "Örnek vaka",
+      "text": [
+        "Bir roman büyük revizyonunu tamamlamış ve ekip içinde ‘baskıya hazır’ diye anılmaya başlanmış. Ancak üç farklı dosya ‘son’ adıyla dolaşıyor; bir karakterin yaşı iki bölümde çelişiyor, gerçek bir kurumla ilgili doğrulanmamış bir iddia notlarda açık duruyor ve editör yorumlarından bazıları metinde kalmış."
+      ],
+      "blocks": [
+        {
+          "type": "versus",
+          "items": [
+            {
+              "label": "Zayıf teslim",
+              "text": "Metin hazır. En son dosyayı matbaaya gönderebilirsiniz."
+            },
+            {
+              "label": "Profesyonel teslim",
+              "text": "Editoryal tur tamamlandı; devir için esas dosya `roman_2026-09-15_v7` sürümüdür. Yapısal ve dil revizyonları bu sürümde kapatıldı. Ancak baskı/üretim öncesi üç açık madde var: 12. ve 19. bölümlerde karakter yaşı tutarsız; 23. bölümde gerçek kurumla ilgili iddia için kaynak/uygunluk kontrolü gerekiyor; ayrıca son dosyada kalan iki editör yorumunun temizlenmesi gerekli. Bu maddeler kapanmadan dosyayı nihai üretim sürümü olarak etiketlememeyi öneriyorum."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "cream",
+      "eyebrow": "Mesleki güven",
+      "title": "Profesyonel sınır",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Gizlilik",
+              "text": "Yayınlanmamış dosya, yazar bilgisi, iç değerlendirme, yayın planı ve görev sırasında öğrenilen materyali yalnız yetkili çalışma amacıyla kullan."
+            },
+            {
+              "title": "Çıkar çatışması",
+              "text": "Yazar, rakip proje, yayınevi veya değerlendirme sonucuyla ilişkin bağımsızlığını etkileyebilecek bir bağ varsa bunu gizleme; gerekli durumda görevi devret."
+            },
+            {
+              "title": "Kapsam taşması",
+              "text": "Editörün görevi büyüdükçe sorumluluk da büyür. Yeni bir uzmanlık veya karar alanı gerekiyorsa bunu sessizce üstlenmek yerine doğru role yönlendir."
+            },
+            {
+              "title": "Garanti dili",
+              "text": "‘Bu kitap kesin yayımlanır’, ‘satış garantisi var’ veya ‘hukuken sorun yok’ gibi yetki ve kanıt sınırını aşan ifadeler kullanma. Profesyonellik, belirsizliği saklamak değil doğru kişiye taşımaktır."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "lavender",
+      "eyebrow": "Uygulama",
+      "title": "Kendin dene",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Kullanma iznin olan bir dosya için tek sayfalık profesyonel teslim kontrol listesi hazırla: sürüm, kapsam, tamamlanan işler, açık maddeler ve sonraki sorumlu.",
+            "Aynı metnin üç hayali sürümüne izlenebilir dosya adları ver ve hangi sürümün neden esas olduğunu kısa bir kayıtla açıkla.",
+            "Beş karar yaz ve her birini ‘yazar’, ‘editör’, ‘yayın yönetimi’ veya ‘başka uzmanlık’ başlığı altında sınıflandır. Kuruma göre değişebilecek alanları ayrıca işaretle.",
+            "Bir editoryal öneri ile bir yayın kararını yan yana yaz. İkisinin kanıtı, yetkisi ve sonucu arasındaki farkı tek paragrafta açıkla.",
+            "Bir dosyada çözülmemiş iki risk olduğunu varsay ve bir sonraki role gönderilecek kısa devir notunu yaz. Sorunu saklamadan, paniğe de dönüştürmeden ifade et.",
+            "Son olarak kendi teslimine kalite kapısı uygula: sürüm doğru mu, kapsam açık mı, geçici yorumlar temiz mi, açık maddeler görünür mü, sonraki adım belli mi?"
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "night",
+      "eyebrow": "Gerçek çalışma alanı",
+      "title": "İlkOku’da uygula",
+      "text": [
+        "Bir eğitim sayfasının amacı yalnız bilgi vermek değil; gerçek editörlük görevinde daha güvenilir karar üretmektir. Görev seçerken kapsamı oku, incelemeni kayıtlı sürüm üzerinden yap ve teslimini Editoryal Standartlar ile birlikte değerlendir."
+      ],
+      "blocks": [
+        {
+          "type": "actions",
+          "items": [
+            {
+              "label": "Editör olarak başvur",
+              "href": "/kayit?rol=editor"
+            },
+            {
+              "label": "İncelemelerimi gör",
+              "href": "/editor/incelemeler"
+            },
+            {
+              "label": "Editoryal Standartlar",
+              "href": "/editoryal-standartlar"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

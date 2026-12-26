@@ -1,0 +1,128 @@
+.box {
+  position: fixed;
+  top: 0.9rem;
+  right: 0.9rem;
+  z-index: 42;
+}
+
+.mark {
+  width: 2.75rem;
+  height: 2.75rem;
+  display: grid;
+  place-items: center;
+  margin-left: auto;
+  border-radius: 50%;
+  color: var(--ink);
+  background: color-mix(in srgb, var(--panel) 82%, transparent);
+  opacity: 0;
+  cursor: pointer;
+  transition: opacity 0.5s ease;
+}
+
+.mark svg {
+  width: 1.35rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+}
+
+.box[data-near="true"] .mark {
+  opacity: 0.75;
+}
+
+.mark:is(:hover, :focus-visible, [aria-expanded="true"]) {
+  opacity: 1;
+}
+
+/* Dokunmatik ekranda fare yoktur; işaret silik ama hep yerindedir. */
+@media (hover: none) {
+  .mark {
+    opacity: 0.6;
+  }
+}
+
+.panel {
+  width: min(23rem, calc(100vw - 1.8rem));
+  max-height: calc(100dvh - 5.5rem);
+  overflow-y: auto;
+  margin-top: 0.5rem;
+  padding: 1.25rem;
+  border: 1px solid var(--edge);
+  border-radius: 20px;
+  background: var(--panel);
+  box-shadow: 0 1.25rem 3rem rgba(24, 20, 48, 0.24);
+  font-size: 0.9375rem;
+  outline: none;
+}
+
+.summary {
+  color: var(--muted);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding-block: 1rem;
+}
+
+.actions button {
+  min-height: 2.5rem;
+  padding-inline: 1.1rem;
+  border: 1px solid var(--edge);
+  border-radius: 999px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.actions button:last-child {
+  border-color: transparent;
+  color: var(--on-button);
+  background: var(--button);
+}
+
+.actions button:disabled {
+  opacity: 0.55;
+  cursor: progress;
+}
+
+.panel details {
+  border-top: 1px solid var(--edge);
+}
+
+.panel details > summary {
+  min-height: 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: 600;
+  list-style: none;
+  cursor: pointer;
+}
+
+.panel details > summary::-webkit-details-marker {
+  display: none;
+}
+
+.panel details > summary::after {
+  width: 0.5rem;
+  height: 0.5rem;
+  margin-right: 0.3rem;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  content: "";
+  transform: rotate(45deg);
+  transition: transform 0.2s;
+}
+
+.panel details[open] > summary::after {
+  transform: rotate(-135deg);
+}
+
+.panel details > div {
+  padding-block: 0.25rem 1.25rem;
+}

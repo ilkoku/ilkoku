@@ -1,0 +1,152 @@
+/* Okuma odasında panel kitabın altındaki öteki bölümler gibi ortada ve kutusuz durur. */
+.panel {
+  width: min(100% - 2.5rem, 64rem);
+  scroll-margin-top: 6rem;
+  display: grid;
+  gap: 1.25rem;
+  margin: 3rem auto 0;
+  padding-top: 2rem;
+  border-top: 1px solid var(--edge);
+}
+
+.panel :is(.hint, .field) {
+  font-size: 0.9375rem;
+}
+
+.panel h2 {
+  margin-block: 0.35rem 0.5rem;
+  font-size: 1.6rem;
+  font-weight: 650;
+}
+
+.hint {
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+.hint:empty {
+  display: none;
+}
+
+.fields {
+  min-width: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: 1.1rem;
+  border: 0;
+}
+
+.fields > [data-wide="true"] {
+  grid-column: 1 / -1;
+}
+
+.fields:disabled {
+  opacity: 0.65;
+}
+
+.field {
+  display: grid;
+  gap: 0.5rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.field :is(input, select, textarea) {
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.6rem 0.9rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 10px;
+  color: var(--text);
+  background-color: var(--surface);
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+.field textarea {
+  line-height: 1.7;
+  resize: vertical;
+}
+
+.field :is(input, select, textarea):focus-visible {
+  border-color: var(--gold);
+  outline: 2px solid rgba(212, 175, 55, 0.35);
+}
+
+/* Yayınevi incelemesinin kendi sayfasında rapor sayfanın genişliğini kullanır. */
+.page {
+  width: 100%;
+  margin-top: 0.5rem;
+}
+
+.page textarea {
+  background-color: var(--card);
+}
+
+.check,
+.choice fieldset label {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  cursor: pointer;
+}
+
+.check input,
+.choice fieldset input {
+  width: 1.1rem;
+  height: 1.1rem;
+  flex: none;
+  accent-color: var(--gold);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+/* İkinci editör penceresi */
+.dialogTitle {
+  margin-block: 0.35rem 0.6rem;
+  font-size: 1.35rem;
+  font-weight: 650;
+}
+
+.dialogTitle ~ .hint + .hint {
+  margin-top: 0.5rem;
+}
+
+form.choice {
+  display: grid;
+  justify-content: stretch;
+  gap: 1rem;
+}
+
+.choice fieldset {
+  display: grid;
+  gap: 0.75rem;
+  border: 0;
+}
+
+.choice legend {
+  margin-bottom: 0.75rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.choice > div {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.6rem;
+}
+
+@media (max-width: 40rem) {
+  .fields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .actions > :is(button, a) {
+    flex: 1 1 100%;
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "seoTitle": "Teknoloji Yazısı Nasıl Yazılır? | İlkOku",
+  "seoDescription": "Sürüm ve test tarihinden mimari katmanlara, güvenlikten tekrarlanabilir benchmarklara kadar teknoloji yazarlığı eğitimi.",
+  "summary": "Ürün broşürünü tekrarlamadan; sürüm, test ortamı, teknik kaynak, güvenlik ve gerçek kullanım sınırlarıyla teknoloji yazısı hazırla.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Teknoloji yazısı, bilgi yığmak değil güvenilir bir açıklama yolu kurmaktır",
+      "body": "Teknoloji yazısı özellik listesi değildir. Bir sistemin ne yaptığını, hangi sürümde nasıl davrandığını, neyi üretici iddiasından bildiğimizi ve neyi bağımsız test ettiğimizi ayırır. Kullanıcı deneyimi ile arka uç mekanizmasını kaynak olmadan birbirine karıştırmaz."
+    },
+    {
+      "type": "cards",
+      "heading": "Teknoloji yazısı için güçlü konu nereden gelir?",
+      "intro": "Başlangıç noktası geniş alan değil, açıklanabilir ve kaynaklanabilir bir okur sorusudur.",
+      "items": [
+        {
+          "title": "Gerçek görev",
+          "text": "Bir ürünün pazarlama özelliğini somut kullanıcı görevi üzerinde test et."
+        },
+        {
+          "title": "Sürüm değişimi",
+          "text": "Yeni sürümün hangi davranışı gerçekten değiştirdiğini karşılaştır."
+        },
+        {
+          "title": "Güvenlik–kolaylık",
+          "text": "Kullanım kolaylığı için hangi güvenlik veya mahremiyet bedelinin oluştuğunu araştır."
+        },
+        {
+          "title": "Standart",
+          "text": "Bir protokol veya formatın farklı uygulamalarda nasıl yorumlandığını incele."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Konuyu teknoloji yazısı çekirdeğine dönüştür",
+      "body": "Ham konu başlığıyla başlama. Önce okurun sorusunu, kapsamı, kullanılacak ana kaynak türlerini ve metnin sonunda verilecek cevabı tek sayfada yaz. Donanım, işletim sistemi, uygulama sürümü, bölge ve hesap planı farklarını test sonucuna ekle. Ardından iddia–kanıt eşleşmesini kur; kaynak bulamadığın güçlü cümleyi taslağın merkezine yerleştirme."
+    },
+    {
+      "type": "cards",
+      "heading": "Teknoloji yazısını komşu metinlerden ayır",
+      "intro": "Biçim benzer görünse bile kanıt, kapsam ve okur vaadi farklı olabilir.",
+      "items": [
+        {
+          "title": "Teknoloji yazısı ≠ ürün basın bülteni",
+          "text": "Üretici iddiasını test sonucu gibi sunmaz."
+        },
+        {
+          "title": "Teknoloji yazısı ≠ sadece teknik doküman",
+          "text": "Mekanizmayı gerçek kullanıcı görevi ve sınırla birlikte açıklar."
+        },
+        {
+          "title": "Teknoloji yazısı ≠ söylenti",
+          "text": "Kaynağı belirsiz sızıntıyı kesin ürün özelliği gibi yazmaz."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Ortak araştırma ve doğrulama sistemi",
+      "body": "Kaynak planı, iddia–kanıt eşleştirme, taslak düzeni ve yayın öncesi doğrulamanın bütün Bilgilendirici eserlerde ortak olan adımları **[Bilgilendirici Yazarlık Eğitimleri](/yazarlar-icin/bilgilendirici)** sayfasında tek çatı altında anlatılır. Bu sayfa ise **Teknoloji** alanına özgü kaynak sorunlarına, yöntemlere, risklere, örnek projeye ve uygulama kararlarına odaklanır."
+    },
+    {
+      "type": "text",
+      "heading": "Teknoloji yazısının zanaatı: doğru cümleyi doğru büyüklükte kurmak",
+      "body": "Tek bir cihaz veya ağdaki sonucu bütün kullanıcılar için aynı performans gibi sunma; test koşulunu tekrarlanabilir yaz. Bir kaynak yalnız olasılık gösteriyorsa cümleni kesin hükme büyütme; bir örnek yalnızca örnekse onu genelleme yapacak kanıt gibi kullanma. İyi bilgilendirici yazı, okuru etkileyen değil okurun tekrar kontrol edebileceği kadar açık metindir."
+    },
+    {
+      "type": "cards",
+      "heading": "Teknoloji içeriğinde sürüm ve tarihi görünür kıl",
+      "items": [
+        {
+          "title": "Sürüm",
+          "text": "Ürün, işletim sistemi, protokol veya API sürümünü belirt."
+        },
+        {
+          "title": "Test tarihi",
+          "text": "Davranışı ne zaman doğruladığını kaydet."
+        },
+        {
+          "title": "Değişebilirlik",
+          "text": "Hızla değişen özellikleri kalıcı gerçek gibi yazma."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Kullanıcı deneyimi ile altyapı iddiasını ayır",
+      "items": [
+        {
+          "title": "Arayüz",
+          "text": "Kullanıcının gördüğü davranışı tanımla."
+        },
+        {
+          "title": "Sistem",
+          "text": "Arka plandaki mekanizmayı kaynak yoksa kesinmiş gibi tahmin etme."
+        },
+        {
+          "title": "Tedarikçi",
+          "text": "Üretici iddiasını bağımsız test sonucu gibi sunma."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Teknoloji rehberinde güvenlik ve mahremiyet katmanı kur",
+      "items": [
+        {
+          "title": "Yetki",
+          "text": "Kullanıcıya gereksiz geniş erişim izni önermemeye dikkat et."
+        },
+        {
+          "title": "Veri",
+          "text": "Hangi verinin toplandığını ve nereye gittiğini açıklayabildiğin kadar açıkla."
+        },
+        {
+          "title": "Riskli adım",
+          "text": "Güvenliği zayıflatan geçici çözümleri normal öneri gibi verme."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Performans karşılaştırmasını tekrarlanabilir yap",
+      "items": [
+        {
+          "title": "Ortam",
+          "text": "Donanım, ağ, yazılım ve test koşullarını yaz."
+        },
+        {
+          "title": "Metodoloji",
+          "text": "Hangi ölçümü nasıl aldığını açıkla."
+        },
+        {
+          "title": "Tekrar",
+          "text": "Tek ölçüm yerine değişkenliği gösterecek tekrarlar kullan."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Teknik iddiada birincil kaynağı öncele",
+      "items": [
+        {
+          "title": "Resmî dokümantasyon",
+          "text": "Özellik ve sınır için ilk başvuru kaynağıdır."
+        },
+        {
+          "title": "Standart / RFC",
+          "text": "Protokol davranışında normatif metni blog özetinden ayır."
+        },
+        {
+          "title": "Bağımsız test",
+          "text": "Üretici performans iddiasını gerçek kullanım testiyle karşılaştır."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — Şifre Yöneticisi Gerçekten Daha Güvenli mi?",
+      "body": "**Soru:** Yerleşik tarayıcı şifre saklama ile bağımsız şifre yöneticisinin güvenlik ve kullanım farkları neler?\n\n**Kaynak:** Ürün belgeleri, güvenlik mimarisi dokümanları ve bağımsız testler.\n\n**Senaryolar:** Cihaz kaybı, kimlik avı, parola yeniden kullanımı ve hesap kurtarma.\n\n**Sınır:** Tek bir ürün ‘en güvenli’ ilan edilmeyecek; tehdit modeline göre farklar açıklanacak."
+    },
+    {
+      "type": "text",
+      "heading": "Örnek teknoloji paragrafı",
+      "body": "Bir şifre yöneticisinin ‘uçtan uca şifreleme’ kullanması tek başına bütün tehditleri çözmez. Ana kasanın nasıl türetildiği, cihaz güvenliği, kimlik avına karşı alan adı eşleştirmesi ve hesap kurtarma süreci de önemlidir. Bu nedenle güvenlik karşılaştırması tek özellik yerine tehdit modeli üzerinden yapılmalıdır."
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "Teknoloji alanında güçlü açıklamanın, kaynak disiplininin ve okurla güven ilişkisinin nasıl kurulduğunu incele.",
+      "items": [
+        {
+          "title": "Bruce Schneier",
+          "text": "Teknik güvenlik iddiasını tehdit modeli ve insan davranışıyla birlikte açıklama biçimini incele."
+        },
+        {
+          "title": "Tim Berners-Lee",
+          "text": "Web standartları ve açık sistemler üzerine birincil teknik anlatım yaklaşımına bak."
+        },
+        {
+          "title": "Ed Yong",
+          "text": "Teknik ve bilimsel konularda mekanizmayı geniş okura aktaran açıklama disiplinini örnek olarak incele."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Teknoloji yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "Üretici sitesini kaynak göstermek yeterli mi?",
+          "answer": "Özellik tanımı için olabilir; performans ve güvenlik iddiasında bağımsız doğrulama da aramalısın."
+        },
+        {
+          "question": "Ekran görüntüsü kanıt sayılır mı?",
+          "answer": "Belirli sürümde davranışı gösterebilir; neden öyle çalıştığını tek başına kanıtlamaz."
+        },
+        {
+          "question": "Eski teknoloji yazısını güncellemek gerekir mi?",
+          "answer": "Sürüm ve politika hızla değişiyorsa evet; son kontrol tarihini görünür tutmak önemlidir."
+        },
+        {
+          "question": "Benchmark sonucunu nasıl vermeliyim?",
+          "answer": "Test cihazı, yazılım sürümü, ağ, yöntem ve tekrar sayısıyla birlikte."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Sorunun ve kaynak planın hazırsa teknoloji taslağına başlayabilirsin.",
+      "text": "Araştırma dosyanı kur, ilk doğrulanmış bölümünü yaz ve teknoloji eserini İlkOku Yazar Alanı'nda geliştirmeye başla.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "related": [
+    "yapay-zeka",
+    "programlama",
+    "iletisim"
+  ]
+}

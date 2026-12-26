@@ -1,0 +1,189 @@
+.comment {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0.9rem;
+  padding: 1.1rem;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: var(--card);
+  scroll-margin-top: 6rem;
+}
+
+.comment:target {
+  border-color: var(--line-strong);
+}
+
+.comment > span {
+  width: 2.5rem;
+  height: 2.5rem;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--edge);
+  border-radius: 50%;
+  color: var(--mark, var(--gold));
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.comment header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.2rem 0.6rem;
+  font-size: 0.875rem;
+}
+
+.comment header small,
+.comment header time {
+  color: var(--muted);
+  font-size: 0.72rem;
+}
+
+.comment header time {
+  margin-left: auto;
+}
+
+.comment header em {
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  color: var(--mark, var(--gold));
+  background: var(--gold-soft);
+  font-size: 0.65rem;
+  font-style: normal;
+  font-weight: 700;
+}
+
+.comment p {
+  margin-top: 0.4rem;
+  color: color-mix(in srgb, var(--text) 88%, transparent);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+}
+
+.comment .comment {
+  margin-top: 0.9rem;
+  background: var(--surface);
+}
+
+.report {
+  margin-top: 0.6rem;
+  font-size: 0.8rem;
+}
+
+.own {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.2rem;
+}
+
+/* Açılan form bütün satırı kaplar, kapalı düğmeler yan yana durur. */
+.own > .report[open] {
+  flex: 1 1 100%;
+}
+
+.report p {
+  line-height: 1.5;
+}
+
+.report summary {
+  width: fit-content;
+  padding-block: 0.6rem;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.report summary:hover {
+  color: var(--gold);
+}
+
+.report form {
+  max-width: 24rem;
+  margin-top: 0.75rem;
+}
+
+.report textarea {
+  width: 100%;
+  min-height: 7rem;
+  padding: 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 0.6rem;
+  color: var(--text);
+  background: var(--surface);
+  font-size: 1rem;
+  resize: vertical;
+}
+
+.report label {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.4rem;
+}
+
+.report select {
+  width: 100%;
+  min-height: 2.75rem;
+  padding-inline: 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 0.6rem;
+  color: var(--text);
+  background: var(--surface);
+  font-size: 1rem;
+}
+
+.report option {
+  color: #111;
+  background: #fff;
+}
+
+.report small {
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.place {
+  display: block;
+  margin-top: 0.3rem;
+  color: var(--mark, var(--gold));
+  font-size: 0.75rem;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 36rem) {
+  .comment .comment {
+    margin-left: -2rem;
+  }
+}
+
+/* Okuma odasında yorumlar kutusuz, ince çizgiyle ayrılır ve yazılar büyür */
+[data-layout="open"] .comment {
+  padding: 1.25rem 0;
+  border-width: 1px 0 0;
+  border-radius: 0;
+  background: none;
+}
+
+[data-layout="open"] .comment > span {
+  border: 0;
+  background: var(--outline-surface);
+  font-size: 0.875rem;
+}
+
+[data-layout="open"] .comment header {
+  font-size: 1rem;
+}
+
+[data-layout="open"] .comment :is(header small, header time, header em, .report, .report small, .place) {
+  font-size: 0.875rem;
+}
+
+[data-layout="open"] .comment p {
+  font-size: 1rem;
+}
+
+[data-layout="open"] .comment .report :is(textarea, select) {
+  border-color: var(--field-line);
+  border-radius: 12px;
+  background: var(--field);
+}

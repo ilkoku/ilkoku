@@ -1,0 +1,222 @@
+{
+  "seoTitle": "Ekonomi Yazısı Nasıl Yazılır? | İlkOku",
+  "seoDescription": "Makro göstergelerden nedenselliğe, dağılım etkisinden tahmin belirsizliğine kadar adım adım ekonomi yazarlığı eğitimi.",
+  "summary": "Tek göstergeyle bütün ekonomiyi açıklamadan; tanım, metodoloji, dağılım, neden-sonuç mekanizması ve veri tarihini açık tutan ekonomi yazısı kur.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Ekonomi yazısı, bilgi yığmak değil güvenilir bir açıklama yolu kurmaktır",
+      "body": "Ekonomi yazısı birkaç grafik gösterip tek neden ilan etmek değildir. Göstergenin nasıl hesaplandığını, nominal-reel ayrımını, ortalamanın kimleri gizlediğini ve aynı sonucun birden fazla mekanizmayla açıklanabileceğini gösterir."
+    },
+    {
+      "type": "cards",
+      "heading": "Ekonomi yazısı için güçlü konu nereden gelir?",
+      "intro": "Başlangıç noktası geniş alan değil, açıklanabilir ve kaynaklanabilir bir okur sorusudur.",
+      "items": [
+        {
+          "title": "Gösterge paradoksu",
+          "text": "Büyüme artarken hane hissinin neden kötüleşebildiğini araştır."
+        },
+        {
+          "title": "Fiyat mekanizması",
+          "text": "Bir vergi, sübvansiyon veya maliyet şokunun fiyat ve davranışa nasıl yayıldığını izle."
+        },
+        {
+          "title": "Dağılım",
+          "text": "Aynı politika farklı gelir veya sektör gruplarını nasıl etkiliyor?"
+        },
+        {
+          "title": "Veri revizyonu",
+          "text": "İlk açıklanan rakam ile revize seri arasındaki farkın nedenini incele."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Konuyu ekonomi yazısı çekirdeğine dönüştür",
+      "body": "Ham konu başlığıyla başlama. Önce okurun sorusunu, kapsamı, kullanılacak ana kaynak türlerini ve metnin sonunda verilecek cevabı tek sayfada yaz. Dönem, fiyat baz yılı, mevsimsellik, bölge ve gelir grubu farklarını sonucu genellemeden önce kontrol et. Ardından iddia–kanıt eşleşmesini kur; kaynak bulamadığın güçlü cümleyi taslağın merkezine yerleştirme."
+    },
+    {
+      "type": "cards",
+      "heading": "Ekonomi yazısını komşu metinlerden ayır",
+      "intro": "Biçim benzer görünse bile kanıt, kapsam ve okur vaadi farklı olabilir.",
+      "items": [
+        {
+          "title": "Ekonomi ≠ piyasa yorumu",
+          "text": "Günlük fiyat hareketinden daha geniş kurum ve veri ilişkilerini inceler."
+        },
+        {
+          "title": "Ekonomi ≠ siyasi slogan",
+          "text": "Politika tercihini ampirik sonuçla aynı şey gibi sunmaz."
+        },
+        {
+          "title": "Ekonomi ≠ tek gösterge",
+          "text": "GSYH, enflasyon veya işsizlik tek başına bütün refahı açıklamaz."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Ortak araştırma ve doğrulama sistemi",
+      "body": "Kaynak planı, iddia–kanıt eşleştirme, taslak düzeni ve yayın öncesi doğrulamanın bütün Bilgilendirici eserlerde ortak olan adımları **[Bilgilendirici Yazarlık Eğitimleri](/yazarlar-icin/bilgilendirici)** sayfasında tek çatı altında anlatılır. Bu sayfa ise **Ekonomi** alanına özgü kaynak sorunlarına, yöntemlere, risklere, örnek projeye ve uygulama kararlarına odaklanır."
+    },
+    {
+      "type": "text",
+      "heading": "Ekonomi yazısının zanaatı: doğru cümleyi doğru büyüklükte kurmak",
+      "body": "Bir göstergenin değişimiyle aynı dönemde olan başka bir olayı otomatik neden ilan etme; mekanizmayı ve alternatif açıklamayı göster. Bir kaynak yalnız olasılık gösteriyorsa cümleni kesin hükme büyütme; bir örnek yalnızca örnekse onu genelleme yapacak kanıt gibi kullanma. İyi bilgilendirici yazı, okuru etkileyen değil okurun tekrar kontrol edebileceği kadar açık metindir."
+    },
+    {
+      "type": "cards",
+      "heading": "Ekonomik göstergeyi tanım ve metodolojiyle birlikte kullan",
+      "items": [
+        {
+          "title": "Nominal / reel",
+          "text": "Fiyat etkisini ayırmadan büyüme karşılaştırması yapma."
+        },
+        {
+          "title": "Mevsimsellik",
+          "text": "Aylık veride mevsim düzeltilmiş ve ham seriyi karıştırma."
+        },
+        {
+          "title": "Revizyon",
+          "text": "İstatistik kurumlarının geçmiş verileri revize edebileceğini belirt."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Makro ilişkide nedensellik iddiasını yavaşlat",
+      "items": [
+        {
+          "title": "Birlikte hareket",
+          "text": "Önce verilerin gerçekten birlikte hareket edip etmediğini göster."
+        },
+        {
+          "title": "Mekanizma",
+          "text": "İlişkinin hangi ekonomik kanal üzerinden çalışacağını açıkla."
+        },
+        {
+          "title": "Rakip açıklama",
+          "text": "Politika, dış şok veya üçüncü değişken olasılığını tartış."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Ortalama ekonomi ile hane deneyimini aynı sayma",
+      "items": [
+        {
+          "title": "Gelir grubu",
+          "text": "Ortalama etkinin farklı gruplarda değişebileceğini göster."
+        },
+        {
+          "title": "Bölge",
+          "text": "Ulusal verinin yerel farklılıkları gizleyebileceğini belirt."
+        },
+        {
+          "title": "Sektör",
+          "text": "Tek bir sektörün hareketini tüm ekonomi gibi sunma."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Tahmin ile senaryoyu açık etiketle",
+      "items": [
+        {
+          "title": "Merkez senaryo",
+          "text": "En olası varsayımları açıkla."
+        },
+        {
+          "title": "Risk senaryosu",
+          "text": "Ana varsayımlar bozulduğunda yönün nasıl değişebileceğini göster."
+        },
+        {
+          "title": "Güven aralığı",
+          "text": "Tek sayı yerine belirsizliği mümkün olduğunda nicel veya nitel ver."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Ekonomi yazısını veri takvimiyle güncel tut",
+      "items": [
+        {
+          "title": "Yayın tarihi",
+          "text": "Kullandığın göstergenin son açıklanma tarihini kaydet."
+        },
+        {
+          "title": "Kesim tarihi",
+          "text": "Metindeki bütün verilerin hangi tarihe kadar güncel olduğunu belirt."
+        },
+        {
+          "title": "Revizyon planı",
+          "text": "Yeni veri geldiğinde hangi tabloların ve cümlelerin yeniden kontrol edileceğini not et."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — Enflasyon Düşerken Neden Fiyatlar Hâlâ Artıyor?",
+      "body": "**Soru:** Enflasyon oranının düşmesi ile fiyat seviyesinin düşmesi neden farklıdır?\n\n**Veri:** Tüketici fiyat endeksi serisi ve aylık/yıllık değişimler.\n\n**Anlatı:** Seviye → değişim oranı → baz etkisi → hane sepeti farkı.\n\n**Amaç:** Okurun ‘enflasyon düştü = fiyatlar düştü’ yanılgısını grafik ve basit örnekle çözebilmesi."
+    },
+    {
+      "type": "text",
+      "heading": "Örnek ekonomi paragrafı",
+      "body": "Yıllık enflasyonun yüzde 60'tan yüzde 40'a gerilemesi, genel fiyat seviyesinin düştüğünü değil daha yavaş arttığını gösterir. Bir ürün 100 liradan 160 liraya, sonraki yıl 224 liraya çıkarsa artış hızı düşmüş olabilir; fakat fiyat seviyesi hâlâ yükselmiştir. Hane deneyimi ayrıca tüketim sepetine göre farklılaşır."
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "Ekonomi alanında güçlü açıklamanın, kaynak disiplininin ve okurla güven ilişkisinin nasıl kurulduğunu incele.",
+      "items": [
+        {
+          "title": "Paul Samuelson",
+          "text": "Temel ekonomik mekanizmaları kavram ve model üzerinden açık anlatma geleneğini incele."
+        },
+        {
+          "title": "Amartya Sen",
+          "text": "Ekonomik sonucu gelir dışında yetenek, refah ve dağılım boyutlarıyla tartışma biçimine bak."
+        },
+        {
+          "title": "Daron Acemoğlu",
+          "text": "Kurum, teknoloji ve büyüme ilişkilerini mekanizma ve tarihsel kanıtla kurma biçimini incele."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Ekonomi yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "Ekonomi yazısında formül şart mı?",
+          "answer": "Hayır; fakat kullandığın gösterge veya ilişki matematik içeriyorsa mantığını okurun anlayacağı kadar açık göstermelisin."
+        },
+        {
+          "question": "Tek ülke verisiyle genel sonuç çıkarabilir miyim?",
+          "answer": "Sınırlı sonuç çıkarabilirsin; kurumsal ve dönemsel bağlamı genelleme sınırına ekle."
+        },
+        {
+          "question": "Tahmin vermek yanlış mı?",
+          "answer": "Hayır; tahmini varsayımları ve belirsizliğiyle açıkça tahmin olarak etiketlemelisin."
+        },
+        {
+          "question": "Resmî veri tarafsız mıdır?",
+          "answer": "Resmî veri önemli kaynaktır; tanım, yöntem, revizyon ve kapsamı yine incelenmelidir."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Sorunun ve kaynak planın hazırsa ekonomi taslağına başlayabilirsin.",
+      "text": "Araştırma dosyanı kur, ilk doğrulanmış bölümünü yaz ve ekonomi eserini İlkOku Yazar Alanı'nda geliştirmeye başla.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "related": [
+    "finans",
+    "is-dunyasi",
+    "siyaset"
+  ]
+}

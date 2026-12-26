@@ -1,0 +1,431 @@
+/* Renkler türün ruhundan gelir (lib/writer/atmosphere/moods.ts); burada yalnız yerleşim ve ölçüler var. */
+.desk {
+  /* Araç çubuğunun yapıştığı yer: üst çubuğun hemen altı */
+  --tools-top: 3.75rem;
+  --faint: var(--muted);
+  --edge-strong: var(--edge);
+  --on-accent: var(--on-button);
+  --field: var(--page);
+  --field-line: var(--edge);
+  --lift: 0 0.75rem 2rem rgba(24, 20, 48, 0.14);
+  position: relative;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  color: var(--ink);
+  background: var(--ground);
+  font-family: var(--ilk-font-display);
+}
+
+.desk :is(a, button, summary, select, input):focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Klavyeyle gelen yazar araçları tek tek geçmeden metne ulaşır; yalnız odaktayken görünür. */
+.toText {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 50;
+  padding: 0.75rem 1.25rem;
+  border-radius: 999px;
+  color: var(--on-button);
+  background: var(--button);
+  font-weight: 600;
+}
+
+.toText:not(:focus) {
+  clip-path: inset(50%);
+  pointer-events: none;
+}
+
+.bar {
+  position: sticky;
+  z-index: 20;
+  transition: opacity 0.7s ease;
+}
+
+.header {
+  composes: bar;
+  top: 0;
+  z-index: 30;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto auto auto;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.5rem 1.25rem;
+  /* Tam örten bir çubuk, Chrome'da altındaki sahnenin alt kenarını da kırpıyor. */
+  background: color-mix(in srgb, var(--panel) 96%, transparent);
+}
+
+.header img {
+  width: 2.75rem;
+  height: auto;
+}
+
+.header h1 {
+  overflow: hidden;
+  font-size: 1rem;
+  font-weight: 650;
+  line-height: 1.3;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.header h1 + p {
+  overflow: hidden;
+  color: var(--muted);
+  font-size: 0.8125rem;
+  line-height: 1.35;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding-inline: 0.5rem;
+  color: var(--muted);
+  font-size: 0.8125rem;
+  white-space: nowrap;
+}
+
+.status span::before {
+  width: 0.45rem;
+  height: 0.45rem;
+  display: inline-block;
+  margin-right: 0.5rem;
+  border-radius: 50%;
+  background: #3fb573;
+  content: "";
+  vertical-align: 0.08rem;
+}
+
+.status[data-status="unsaved"] span::before,
+.status[data-status="saving"] span::before {
+  background: #e0a12b;
+}
+
+.status[data-status="failed"],
+.status[data-status="stale"] {
+  color: var(--danger);
+}
+
+.status[data-status="failed"] span::before,
+.status[data-status="stale"] span::before {
+  background: var(--danger);
+}
+
+.status strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.menus {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.actions button {
+  min-height: 2.5rem;
+  padding-inline: 1.1rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  color: var(--on-button);
+  background: var(--button);
+  font-size: 0.875rem;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.actions button:not([aria-disabled="true"]):hover {
+  filter: brightness(1.1);
+}
+
+.actions :is(.outline, .quiet) {
+  color: var(--ink);
+  background: transparent;
+}
+
+.actions .outline {
+  border-color: var(--edge);
+}
+
+.actions .quiet {
+  padding-inline: 0.75rem;
+}
+
+.actions :is(.outline, .quiet):not([aria-disabled="true"]):hover {
+  color: var(--accent);
+  background: var(--accent-soft);
+  filter: none;
+}
+
+.actions button[aria-disabled="true"] {
+  opacity: 0.55;
+  cursor: progress;
+}
+
+.problem {
+  position: relative;
+  z-index: 15;
+  padding: 0.8rem 1rem;
+  color: var(--danger);
+  background: color-mix(in srgb, var(--panel) 96%, transparent);
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+.notice {
+  composes: problem;
+  color: var(--ink);
+}
+
+/* Yalnız ekran okuyucunun söylediği sonuç. */
+.spoken {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.stale {
+  composes: problem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem 1rem;
+}
+
+.stale .outline {
+  min-height: 2.5rem;
+  padding-inline: 1rem;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  color: inherit;
+  background: transparent;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Kâğıt ortada kalsın diye sağda da kitap yapısı kadar yer bırakılır. */
+.layout {
+  position: relative;
+  z-index: 10;
+  flex: 1;
+  display: grid;
+  grid-template-columns: 15rem minmax(0, 1fr) 15rem;
+  align-items: start;
+  gap: 1.5rem;
+  padding: 1rem 1.25rem 3rem;
+  /* Daktilo kâğıdı yana sürer; sayfa onunla birlikte kaymaz. */
+  overflow-x: clip;
+  transition:
+    opacity 0.9s ease,
+    transform 0.9s var(--ilk-ease-out);
+}
+
+.layout > aside {
+  transition: opacity 0.7s ease;
+}
+
+.footer {
+  composes: bar;
+  bottom: 0.75rem;
+  align-self: center;
+  max-width: calc(100vw - 1.5rem);
+  margin-bottom: 0.75rem;
+}
+
+/* Yazarken yalnız kâğıt ve sahne kalır; fare kıpırdayınca araçlar döner. */
+.desk[data-quiet="true"] :is(.bar, .header, .footer, .layout > :is(aside, section:not([data-stays="true"])), .layout nav) {
+  opacity: 0;
+}
+
+/* Karşılama: önce sahne ve cümle, sonra kâğıt. */
+.desk[data-arriving="true"] :is(.bar, .header, .footer, .layout) {
+  opacity: 0;
+}
+
+.desk[data-arriving="true"] .layout {
+  transform: translateY(2.5rem);
+}
+
+/* Dar ekranda müzik kutusu kâğıdın üstüne geçer. */
+@media (max-width: 80rem) {
+  .desk {
+    --tools-top: 6.6rem;
+  }
+
+  .layout > section {
+    position: static;
+    grid-column: 1 / -1;
+    grid-row: 1;
+    justify-self: center;
+    width: min(100%, 24rem);
+  }
+
+  .header {
+    grid-template-columns: auto minmax(0, 1fr) auto auto;
+  }
+
+  .actions {
+    grid-column: 1 / -1;
+    justify-content: flex-end;
+  }
+
+  .layout {
+    grid-template-columns: 15rem minmax(0, 1fr);
+  }
+}
+
+/* Dikkat Modu: yalnız kâğıt, daktilo ve sahne kalır. Çalan müzik durmasın diye kutusu gizlenir, kaldırılmaz. */
+.desk[data-focus="true"] :is(.footer, .layout > aside) {
+  display: none;
+}
+
+.desk[data-focus="true"] .layout {
+  grid-template-columns: minmax(0, 1fr);
+  padding-top: 2.5rem;
+}
+
+.desk[data-focus="true"] .layout > section {
+  position: fixed;
+  visibility: hidden;
+}
+
+.desk[data-focus="true"][data-player] .layout > section {
+  visibility: visible;
+}
+
+.desk[data-focus="true"][data-player="beside"] .layout > section {
+  top: 0.9rem;
+  left: 0.9rem;
+  z-index: 6;
+  width: 13.75rem;
+}
+
+.desk[data-focus="true"][data-player="above"] .layout > section {
+  position: static;
+}
+
+.desk[data-focus="true"] :is(.problem, .notice, .stale) {
+  position: fixed;
+  top: 0.9rem;
+  left: 50%;
+  z-index: 41;
+  width: max-content;
+  max-width: min(36rem, calc(100vw - 9rem));
+  border-radius: 20px;
+  box-shadow: var(--lift);
+  transform: translateX(-50%);
+}
+
+@media (max-width: 64rem) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 48rem) {
+  /* Telefonda üst çubuk sayfayla kayar, ekranda yalnız araçlar kalır. */
+  .header {
+    position: relative;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    gap: 0.4rem 0.7rem;
+    padding: 0.5rem 0.75rem;
+  }
+
+  .header img {
+    width: 2.25rem;
+  }
+
+  .status {
+    grid-column: 1 / -1;
+    grid-row: 3;
+    justify-content: space-between;
+    padding-inline: 0.2rem;
+  }
+
+  .actions {
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+
+  .actions button {
+    flex: 1 1 40%;
+    padding-inline: 0.4rem;
+    font-size: 0.8125rem;
+  }
+
+  .layout {
+    padding: 0.75rem 0 2rem;
+  }
+
+  .layout > aside {
+    margin-inline: 0.75rem;
+  }
+}
+
+/* "Okunaklı yazı"nın harfleri geniş ve yüksektir; ş, ğ gibi harflerin uçları kesilmesin. */
+:global(:root[data-readable-font="true"]) .header :is(h1, h1 + p) {
+  line-height: 1.75;
+}
+
+/* "Büyük yazı" ya da "Okunaklı yazı" açıkken araçlar satırlara yayılır; üst çubuk ekranı kaplamasın diye sayfayla kayar. */
+:global(:root:is([data-large-text="true"], [data-readable-font="true"])) .header {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+:global(:root:is([data-large-text="true"], [data-readable-font="true"])) .header > div:first-of-type {
+  flex: 1 1 14rem;
+  min-width: 0;
+}
+
+:global(:root:is([data-large-text="true"], [data-readable-font="true"])) .actions {
+  flex-wrap: wrap;
+}
+
+:global(:root:is([data-large-text="true"], [data-readable-font="true"])) .footer {
+  position: relative;
+}
+
+@media (max-width: 100rem) {
+  :global(:root:is([data-large-text="true"], [data-readable-font="true"])) .desk[data-focus="false"] .layout {
+    grid-template-columns: 15rem minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 80rem) {
+  :global(:root:is([data-large-text="true"], [data-readable-font="true"])) .desk[data-focus="false"] .layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bar,
+  .layout,
+  .layout > aside {
+    transition: none;
+  }
+
+  .desk[data-arriving="true"] :is(.bar, .header, .footer, .layout) {
+    opacity: 1;
+    transform: none;
+  }
+}

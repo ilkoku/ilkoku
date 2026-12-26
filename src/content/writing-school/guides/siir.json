@@ -1,0 +1,439 @@
+{
+  "seoTitle": "Şiir Nasıl Yazılır? | İlkOku",
+  "seoDescription": "İmgeden sese, dizeden ritme, ilk taslaktan sesli okuma ve revizyona kadar adım adım şiir yazarlık eğitimi.",
+  "summary": "Bir duyguyu açıklamak yerine yoğunlaştır; imge, ses, ritim ve dize kırılmasıyla şiirin kendi dilini kur.",
+  "updatedAt": "2026-10-06",
+  "intent": {
+    "eyebrow": "Şiir yazarlığı",
+    "question": "Şiir nasıl yazılır ve duygu açıklamadan nasıl hissettirilir?",
+    "answer": "Duyguyu isimlendirmek yerine onu taşıyacak imgeyi, kelime alanını, sesi, dize kırılmasını ve sessizliği birlikte çalıştır.",
+    "difference": "Şiiri kısa düzyazıdan ayıran şey yalnız satır sonları değildir. Anlam, ritim, nefes ve boşluk aynı anda karar verir; bu nedenle revizyon çoğu zaman eklemekten çok kelimeyi ve açıklamayı azaltır.",
+    "caseLabel": "Örnek vaka odağı",
+    "caseText": "İskelede Kalan Ses örneği, 'özlem' veya 'kayıp' demeden boş bank, sustuğu fark edilen anons ve bekleyen beden üzerinden duyguyu kurar.",
+    "outputs": [
+      "Taşıyıcı ana imge",
+      "Kelime ve ses alanı",
+      "Bilinçli dize kırılması",
+      "Sesli okuma sonrası revizyon"
+    ]
+  },
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Şiir, duygunun açıklaması değil yoğunlaştırılmış deneyimidir",
+      "body": "Şiir bir konuyu kısa anlatmak değildir. Kelimenin anlamı kadar sesi, satırdaki yeri, tekrarları ve boşluğu da çalışır. İlk hedefin ‘güzel söz’ bulmak değil; okurun duyabileceği, görebileceği ve içinde hareket edebileceği bir dil kurmaktır."
+    },
+    {
+      "type": "cards",
+      "heading": "Şiir fikrini dört kaynaktan çıkar",
+      "intro": "Soyut duyguyu doğrudan yazmak yerine ona taşıyıcı bir malzeme bul.",
+      "items": [
+        {
+          "title": "Duyusal ayrıntı",
+          "text": "Bir koku, ışık, yüzey veya ses seç; duyguyu onun üzerinden taşı."
+        },
+        {
+          "title": "Çelişki",
+          "text": "Aynı anda doğru olan iki duyguyu yan yana getir: özlemek ve kaçmak gibi."
+        },
+        {
+          "title": "Tek görüntü",
+          "text": "Aklına takılan bir nesneyi büyüt; nesnenin çağrışımlarını listele."
+        },
+        {
+          "title": "Cümle ritmi",
+          "text": "Kulağına yerleşen bir konuşma parçasını veya tekrar kalıbını şiirin ses çekirdeği yap."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Duygudan dizeye giderken soyutu somutlaştır",
+      "body": "Örneğin ‘yalnızlık’ ile başlama. Akşam vapurunda boş kalan bir koltuk, kapanmayan bir pencere veya ikinci kez çalan telefon seç. Sonra görüntünün ne çağrıştırdığını, hangi kelimelerin aynı ses ailesine girdiğini ve şiirin nerede yön değiştireceğini araştır."
+    },
+    {
+      "type": "cards",
+      "heading": "Şiiri komşu biçimlerden ayır",
+      "intro": "Aynı duygu farklı metin türlerinde başka araçlarla çalışır.",
+      "items": [
+        {
+          "title": "Şiir ≠ kısa düzyazı",
+          "text": "Dize kırılması, ritim ve ses yapısal karardır; paragrafı bölmek şiir yapmaz."
+        },
+        {
+          "title": "Şiir ≠ slogan",
+          "text": "Tek bir büyük cümleyi ilan etmek yerine çağrışım ve gerilim üretir."
+        },
+        {
+          "title": "Şiir ≠ şarkı sözü",
+          "text": "Şarkı sözü müzikle birlikte çalışabilir; şiir sayfada ve seste kendi bütünlüğünü taşır."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "İlk şiirini 7 aşamada kur",
+      "intro": "Önce malzemeyi bul, sonra dili sıkıştır.",
+      "items": [
+        {
+          "title": "1 · Çekirdek deneyim",
+          "text": "Tek bir an, duygu gerilimi veya görüntü seç."
+        },
+        {
+          "title": "2 · Kelime alanı",
+          "text": "Nesneler, fiiller, sesler ve çağrışımlar çıkar."
+        },
+        {
+          "title": "3 · İmge",
+          "text": "Soyut fikri taşıyacak ana görüntüyü kur."
+        },
+        {
+          "title": "4 · Ses",
+          "text": "Tekrar, ünlü-ünsüz ilişkisi ve cümle uzunluklarını dene."
+        },
+        {
+          "title": "5 · Dize",
+          "text": "Nefes, vurgu ve anlam kırılmasına göre satırları kur."
+        },
+        {
+          "title": "6 · İlk taslak",
+          "text": "Açıklamadan, kesmeden önce şiirin bütün akışını yaz."
+        },
+        {
+          "title": "7 · Sesli revizyon",
+          "text": "Şiiri yüksek sesle okuyup gereksiz kelimeyi ve zayıf sesi ayıkla."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Şiiri olay örgüsüyle değil hareketle kur",
+      "intro": "Şiirde yapı, düşüncenin veya duygunun nereden nereye değiştiğidir.",
+      "items": [
+        {
+          "title": "Açılış görüntüsü",
+          "text": "Okurun gireceği ilk duyusal kapıyı aç."
+        },
+        {
+          "title": "Genişleme",
+          "text": "Görüntünün çağrışım alanını büyüt."
+        },
+        {
+          "title": "Dönüş",
+          "text": "Şiirin bakışını veya duygusal yönünü değiştir."
+        },
+        {
+          "title": "Yoğunlaşma",
+          "text": "En güçlü kelime ve görüntüleri sona doğru sıkıştır."
+        },
+        {
+          "title": "Yankı",
+          "text": "Finali açıklamayla değil, şiirin içinde kalacak bir ses veya görüntüyle bitir."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Şiirin anatomisi: ses, imge ve boşluk birlikte çalışır",
+      "body": "- **Konuşan ses:** Kim konuşuyor, ne kadarını biliyor?\n- **İmge:** Şiirin duyusal taşıyıcısı ne?\n- **Diksiyon:** Kelime alanı gündelik mi, sert mi, yalın mı?\n- **Ritim:** Nefes nerede hızlanıyor veya kesiliyor?\n- **Dize kırılması:** Anlamı mı, sesi mi, gerilimi mi değiştiriyor?\n- **Boşluk:** Söylenmeyen ne kadar önemli?\n- **Başlık:** Şiire yeni bir katman mı ekliyor, sadece tekrar mı ediyor?"
+    },
+    {
+      "type": "cards",
+      "heading": "Şiir yazarken dört çalışma dosyası tut",
+      "intro": "İlhamı beklemek yerine malzeme biriktir.",
+      "items": [
+        {
+          "title": "İmge defteri",
+          "text": "Gün içinde gördüğün somut ayrıntıları açıklama eklemeden kaydet."
+        },
+        {
+          "title": "Ses listesi",
+          "text": "Tekrar eden sesleri, sözcükleri ve konuşma kalıplarını topla."
+        },
+        {
+          "title": "Fiil bankası",
+          "text": "Soyut sıfatlar yerine hareket taşıyan fiiller biriktir."
+        },
+        {
+          "title": "Kesme listesi",
+          "text": "Şiiri açıklayan, imgenin zaten söylediğini yeniden söyleyen dizeleri işaretle."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Şiir için çalışma düzenini metin kadar dikkatli kur",
+      "intro": "Dize ve ses değişikliklerini görebileceğin sade bir çalışma sistemi kullan.",
+      "items": [
+        {
+          "title": "Tek şiir / tek sayfa",
+          "text": "İlk taslakta şiiri başka metinlerle karıştırmadan gör."
+        },
+        {
+          "title": "Sürüm numarası",
+          "text": "Her büyük revizyonu ayrı sürümde sakla; kaybettiğin dizeye dönebilesin."
+        },
+        {
+          "title": "Sesli okuma işaretleri",
+          "text": "Nefes, vurgu ve takıldığın yerleri kenarda işaretle."
+        },
+        {
+          "title": "Satır alternatifi",
+          "text": "Kararsız kaldığın dize kırılmalarını yan yana karşılaştır."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Şiirin asıl zanaatı: söyleyen ses ve dize kararı",
+      "body": "Aynı cümle farklı yerde kırıldığında başka anlam taşır. Dize sonlarını yalnız görsel düzen için değil; vurgu, gecikme, sürpriz ve nefes için kullan. Şiirin sesi ile konuşan kişinin sesi aynı olmak zorunda değildir; konuşanın sınırlarını ayrıca kur."
+    },
+    {
+      "type": "steps",
+      "heading": "Ritmi yalnız hece sayısı değil şiirin bedensel hareketi olarak kur",
+      "intro": "Serbest şiirde bile vurgu, tekrar, durak ve nefes görünmeyen bir ölçü sistemi oluşturur.",
+      "items": [
+        {
+          "title": "Vurgu haritası",
+          "text": "Dizeleri yüksek sesle oku; doğal vurgu noktalarını ve istemeden oluşan tekdüzeliği işaretle."
+        },
+        {
+          "title": "Durak ve nefes",
+          "text": "Noktalama ile dize sonunun aynı yerde olmak zorunda olmadığını dene; nefesin anlamı nasıl değiştirdiğini dinle."
+        },
+        {
+          "title": "Tekrar sistemi",
+          "text": "Sözcük, ses veya sözdizimi tekrarını rastlantı değil ritim ve anlam aracı olarak kullan."
+        },
+        {
+          "title": "Ölçü kararı",
+          "text": "Hece, aruz, serbest ritim veya karma yapı seçiyorsan biçimin şiirin duygusuna neden uyduğunu bil."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "İmge ve metaforu süs değil düşünme biçimi olarak kullan",
+      "intro": "Güçlü imge yalnız güzel görünmez; şiirin bakışını değiştirir.",
+      "items": [
+        {
+          "title": "Duyusal kök",
+          "text": "İmgeyi görülebilir, duyulabilir veya dokunulabilir bir ayrıntıya bağla."
+        },
+        {
+          "title": "Beklenmedik bağ",
+          "text": "İki uzak alanı yalnız şaşırtmak için değil ortak bir gerilim ürettikleri için birleştir."
+        },
+        {
+          "title": "İmge zinciri",
+          "text": "Şiirdeki ana imgelerin birbirini destekleyip desteklemediğini kontrol et; rastgele benzetme yığma."
+        },
+        {
+          "title": "Soyutlamaya dönüş",
+          "text": "İmgenin ne anlama geldiğini hemen açıklama; okura çağrışım alanı bırak."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Dize, kıta ve sayfa düzenini şiirin anlam mimarisine dönüştür",
+      "intro": "Şiirin biçimi, okurun metni hangi hızda ve hangi gerilimle yaşayacağını belirler.",
+      "items": [
+        {
+          "title": "Dize sonu",
+          "text": "Dizeyi güçlü sözcükte, askıda kalan anlamda veya bilinçli bir kırılmada bitir."
+        },
+        {
+          "title": "Enjambman",
+          "text": "Cümlenin dizeden taşmasını gecikme, sürpriz veya çift anlam yaratmak için kullan."
+        },
+        {
+          "title": "Kıta işlevi",
+          "text": "Her kıtanın şiirde yeni bir görüntü, bakış, zaman veya duygusal seviye açmasını sağla."
+        },
+        {
+          "title": "Beyaz alan",
+          "text": "Boşluğu yalnız estetik görünüm değil sessizlik, kesinti ve düşünme süresi olarak değerlendir."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Tek şiiri düzeltmekle kalma; şiir dosyasının ses bütünlüğünü de kur",
+      "intro": "Revizyon kelime azaltma kadar şiirin hangi metinlerin yanında yaşayacağını düşünmektir.",
+      "items": [
+        {
+          "title": "Yoğunluk",
+          "text": "Şiirin taşıyamadığı açıklamaları, zayıf sıfatları ve tekrarlanan anlamı ayıkla."
+        },
+        {
+          "title": "Başlık",
+          "text": "Başlığın şiirde zaten söyleneni tekrar etmek yerine yeni bir okuma kapısı açmasını hedefle."
+        },
+        {
+          "title": "Sıralama",
+          "text": "Bir dosyada şiirleri yalnız yazım tarihine göre değil ses, tema ve gerilim akışına göre diz."
+        },
+        {
+          "title": "Dinlendirme",
+          "text": "Metni bir süre bırakıp geri dön; kulağın alıştığı kusurları yeni mesafeyle yeniden duy."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "İlk taslakta şiiri cilalama, tamamla",
+      "intro": "İlk amaç kusursuz dize değil, şiirin bütün hareketini görmek.",
+      "items": [
+        {
+          "title": "Ham akışı yaz",
+          "text": "İlk turda kelime seçiminde takılmadan görüntü ve sesi sona kadar götür."
+        },
+        {
+          "title": "Açıklamayı ertele",
+          "text": "İmgenin ne anlama geldiğini metin içinde hemen açıklama."
+        },
+        {
+          "title": "Dönüşü bul",
+          "text": "Şiirin ortasında ne değişiyor, bunu işaretle."
+        },
+        {
+          "title": "Sonu geçici bırak",
+          "text": "Finali ilk taslakta kesinleştirmek zorunda değilsin."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Revizyonda şiiri kelime kelime sına",
+      "intro": "Her kelimenin şiirde neden bulunduğunu sor.",
+      "items": [
+        {
+          "title": "Soyutluk testi",
+          "text": "Duygu adlarını çıkarınca şiir hâlâ aynı duyguyu taşıyor mu?"
+        },
+        {
+          "title": "Ses testi",
+          "text": "Yüksek sesle okurken ritim istemeden mi kırılıyor?"
+        },
+        {
+          "title": "Dize testi",
+          "text": "Her satır sonu anlam veya ses açısından bir iş yapıyor mu?"
+        },
+        {
+          "title": "Son dize testi",
+          "text": "Final şiiri açıklıyor mu, yoksa yankı bırakıyor mu?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — İskelede Kalan Ses",
+      "body": "**Çekirdek:** Her akşam aynı vapur iskelesinde duyulan ama artık sahibine ulaşılamayan bir anons.\n\n**Ana imge:** Yağmurda parlayan boş bank.\n\n**Ses motifi:** ‘Son çağrı’ ifadesinin farklı anlamlarda tekrarı.\n\n**Dönüş:** Konuşan kişi, beklediği kişinin gelmeyeceğini zaten bildiğini itiraf etmez; yalnız anons sustuğunda eve yürümeye başlar.\n\n**Amaç:** Kayıp duygusunu ‘üzgünüm’ demeden ses ve mekân üzerinden kurmak."
+    },
+    {
+      "type": "text",
+      "heading": "Örnek dize akışı: açıklama yerine görüntü",
+      "body": "Bankın üstünde yağmur birikiyor. / Hoparlör üçüncü kez aynı ismi söylemiyor artık. / Ben yine de kalkmıyorum.\n\nBu örnekte duygu adı verilmez; bekleyiş, sesin yokluğu ve bedenin hareketsizliği üzerinden kurulur."
+    },
+    {
+      "type": "steps",
+      "heading": "Şiiri paylaşmadan önce dört son kontrol yap",
+      "intro": "Son dosyada biçim ve ses birlikte temizlenmeli.",
+      "items": [
+        {
+          "title": "Sesli okuma",
+          "text": "Şiiri en az iki kez yüksek sesle oku."
+        },
+        {
+          "title": "Başlık kontrolü",
+          "text": "Başlık şiiri büyütüyor mu, ilk dizeyi tekrar mı ediyor?"
+        },
+        {
+          "title": "Yazım ve noktalama",
+          "text": "Tercihlerin bilinçli ve tutarlı mı?"
+        },
+        {
+          "title": "Biçim kontrolü",
+          "text": "Dize kırılmaları ekranda ve sayfada istediğin gibi mi?"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Bu eğitimden dört somut çıktı ile çık",
+      "intro": "Sayfayı yalnız okumak yerine kendi şiirinin ilk malzemesini üret.",
+      "items": [
+        {
+          "title": "1 ana imge",
+          "text": "Şiirinin taşıyıcı görüntüsünü yaz."
+        },
+        {
+          "title": "1 kelime alanı",
+          "text": "En az 12 somut kelime ve fiil çıkar."
+        },
+        {
+          "title": "1 ham şiir",
+          "text": "Baştan sona ilk taslağı tamamla."
+        },
+        {
+          "title": "1 sesli revizyon",
+          "text": "Okuma sonrası değiştirdiğin üç dizeyi kaydet."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "Şiirin ses, yoğunluk ve imgeyle nasıl farklı yollar kurduğunu incele.",
+      "items": [
+        {
+          "title": "Emily Dickinson",
+          "text": "Sıkıştırılmış düşünce, beklenmedik sözcük ilişkileri ve kesik ritim kullanımını incele."
+        },
+        {
+          "title": "Nazım Hikmet",
+          "text": "Konuşma dili, ritim ve görsel dize düzeninin birlikte nasıl çalıştığına bak."
+        },
+        {
+          "title": "Edip Cansever",
+          "text": "Nesneler, konuşan ses ve dramatik durum üzerinden şiir kurma biçimini incele."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Şiir yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "Şiir kafiyeli olmak zorunda mı?",
+          "answer": "Hayır. Kafiye araçlardan biridir; ritim, tekrar, ses ilişkisi ve dize yapısı da şiirin müziğini kurabilir."
+        },
+        {
+          "question": "İlham gelmeden şiir yazılır mı?",
+          "answer": "Evet. Gözlem, imge bankası ve ses denemeleri şiir malzemesini düzenli üretmeyi sağlar."
+        },
+        {
+          "question": "Şiir ne kadar uzun olmalı?",
+          "answer": "Uzunluğu tür değil, şiirin hareketi belirler. Gereksiz dize kalmadığında metin kendi ölçüsüne yaklaşır."
+        },
+        {
+          "question": "Şiiri ne zaman bitmiş saymalıyım?",
+          "answer": "Yeni değişiklikler şiiri geliştirmek yerine yalnız farklılaştırmaya başladığında ve sesli okuma tutarlı olduğunda durabilirsin."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "İlk imgen hazırsa şiirin başlamış demektir.",
+      "text": "İmge defterini aç, ilk taslağını tamamla ve şiirini İlkOku Yazar Alanı'nda kendi biçimiyle geliştirmeye başla.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "related": [
+    "deneme",
+    "edebi-kurmaca",
+    "mektup"
+  ]
+}

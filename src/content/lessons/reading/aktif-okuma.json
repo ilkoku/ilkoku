@@ -1,0 +1,179 @@
+{
+  "seoTitle": "Aktif Okuma Eğitimi | İlkOku Okurluk Okulu",
+  "seoDescription": "Not alma, soru sorma, önemli noktaları ayırma ve okuma günlüğüyle aktif okuma becerilerini geliştirin.",
+  "lead": "Aktif okuma, metnin içinden geçmek yerine metinle sürekli küçük kararlar ve sorular üzerinden ilişki kurmaktır.",
+  "summary": "Metni yalnız takip etme; soru sor, not al, bağlantı kur ve okuduklarınla çalış.",
+  "highlights": [
+    "Öğren",
+    "Örneği incele",
+    "Metni çöz",
+    "Kendin dene",
+    "İlkOku’da uygula"
+  ],
+  "sections": [
+    {
+      "tone": "white",
+      "eyebrow": "Bu eğitim sana ne kazandıracak?",
+      "title": "Okuma davranışını görünür ve geliştirilebilir hâle getir.",
+      "text": [
+        "Bu eğitim, önemli ayrıntıları fark etmeni, notlarını anlamlı hâle getirmeni ve bölüm sonunda ne okuduğunu kendi sözlerinle kurmanı sağlar."
+      ],
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Soru üretmek",
+              "text": "Metnin sana verdiği bilgiden yeni sorular çıkararak merakı canlı tut."
+            },
+            {
+              "title": "Seçici not almak",
+              "text": "Her cümleyi işaretlemek yerine dönüş noktalarını, fikirleri ve tekrar eden izleri yakala."
+            },
+            {
+              "title": "Bağlantı kurmak",
+              "text": "Yeni bilgiyi önceki bölüm, başka bir eser veya kendi bilginle ilişkilendir."
+            },
+            {
+              "title": "Bölüm özeti",
+              "text": "Bir bölümü birkaç cümlede kendi dilinle yeniden kurarak anlayıp anlamadığını test et."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "night",
+      "eyebrow": "Öğrenme yolu",
+      "title": "Bilgiyi okumaktan bilinçli okuma pratiğine geç.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 3,
+          "numbering": "stage",
+          "items": [
+            {
+              "title": "Ön bakış",
+              "text": "Başlık, bölüm adı ve ilk paragraftan beklenti üret."
+            },
+            {
+              "title": "Soru sor",
+              "text": "Karakter, fikir veya olay hakkında cevabını metinde arayacağın bir soru belirle."
+            },
+            {
+              "title": "İşaretle",
+              "text": "Yalnız işlevi olan ayrıntıları kısa bir sistemle ayır."
+            },
+            {
+              "title": "Bağla",
+              "text": "Yeni ayrıntının önceki bilgiyle ilişkisini kur."
+            },
+            {
+              "title": "Özetle",
+              "text": "Bölümün ne değiştirdiğini kendi sözlerinle yaz."
+            },
+            {
+              "title": "Geri dön",
+              "text": "Tahminlerinin ve sorularının hangilerinin değiştiğini kontrol et."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "cream",
+      "eyebrow": "Temel analiz araçları",
+      "title": "Okurken hangi işaretlere bakacağını bil.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Sinyal",
+              "text": "Tekrar edilen nesne, ifade veya davranış ileride anlam kazanabilecek bir sinyaldir."
+            },
+            {
+              "title": "Soru",
+              "text": "İyi okur sorusu cevabı hemen istemez; metnin hangi bilgiyi ne zaman verdiğini takip eder."
+            },
+            {
+              "title": "Not",
+              "text": "Not, metnin kopyası değil; okurun metinle kurduğu ilişkinin kısa kaydıdır."
+            },
+            {
+              "title": "Tahmin",
+              "text": "Tahmin yapmak doğru çıkmak için değil, metnin ipuçlarını ne kadar gördüğünü sınamak içindir."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pair": [
+        {
+          "tone": "violet",
+          "eyebrow": "Örneği incele",
+          "title": "Bir paragrafı pasif okumadan aktif okumaya çevir",
+          "text": [
+            "Karakterin aynı kapıyı üçüncü kez kilitlemesini yalnız olay olarak görme. ‘Neden tekrar ediyor?’, ‘Korku mu, alışkanlık mı?’, ‘Bu ayrıntı daha önce görüldü mü?’ soruları ayrıntıyı işleve dönüştürür."
+          ]
+        },
+        {
+          "tone": "white",
+          "eyebrow": "Kendine sor",
+          "blocks": [
+            {
+              "type": "questions",
+              "items": [
+                "Bu ayrıntı neden burada?",
+                "Daha önce buna benzeyen ne gördüm?",
+                "Bu bilgi beklentimi nasıl değiştirdi?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "eyebrow": "Kendin dene",
+      "title": "Bir bölüm için üç katmanlı not tut",
+      "text": [
+        "Okuduğun kısa bir bölümde olayı, sorunu ve kendi yorumunu birbirinden ayır."
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "columns": 2,
+          "items": [
+            "Ne oldu? Tek cümle yaz.",
+            "Bende hangi soru kaldı? Tek soru yaz.",
+            "Hangi ayrıntı önemli olabilir? Bir işaret seç.",
+            "Bölüm sonunda ilk tahmininin değişip değişmediğini not et."
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "indigo",
+      "eyebrow": "İlkOku’da uygula",
+      "title": "Aktif okumayı gerçek bir eserde dene.",
+      "text": [
+        "İlkOku’da bir eser seç; bir bölüm boyunca yalnız üç anlamlı not çıkar ve bölüm sonunda kendi özetini oluştur."
+      ],
+      "blocks": [
+        {
+          "type": "actions",
+          "items": [
+            {
+              "label": "Okumaya geç",
+              "href": "/eserler"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

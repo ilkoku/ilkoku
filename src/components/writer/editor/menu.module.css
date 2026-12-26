@@ -1,0 +1,77 @@
+.menu {
+  position: relative;
+}
+
+.menu > summary {
+  min-height: 2.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding-inline: 1rem;
+  border: 1px solid var(--edge);
+  border-radius: 999px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  list-style: none;
+  cursor: pointer;
+}
+
+.menu > summary svg {
+  width: 1.2rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.menu > summary::-webkit-details-marker {
+  display: none;
+}
+
+.menu > summary:hover,
+.menu[open] > summary {
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.panel {
+  position: absolute;
+  top: calc(100% + 0.6rem);
+  right: 0;
+  z-index: 30;
+  width: 20rem;
+  max-height: calc(100dvh - 5.5rem);
+  overflow-y: auto;
+  padding: 1.25rem;
+  border: 1px solid var(--edge);
+  border-radius: 20px;
+  background: var(--panel);
+  box-shadow: 0 1.25rem 3rem rgba(24, 20, 48, 0.22);
+  font-size: 0.9375rem;
+}
+
+@media (max-width: 80rem) {
+  .menu > summary {
+    min-width: 2.75rem;
+    min-height: 2.75rem;
+    justify-content: center;
+    padding-inline: 0.6rem;
+  }
+
+  .menu > summary span {
+    position: absolute;
+    clip-path: inset(50%);
+  }
+}
+
+@media (max-width: 48rem) {
+  .panel {
+    position: fixed;
+    inset: auto 0 0;
+    width: auto;
+    max-height: 80dvh;
+    padding-bottom: calc(1.25rem + env(safe-area-inset-bottom));
+    border-radius: 24px 24px 0 0;
+  }
+}

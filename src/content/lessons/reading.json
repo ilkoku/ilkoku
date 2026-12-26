@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "okumaya-baslama",
+    "title": "Okumaya Başlama",
+    "summary": "Ne okuyacağını seç, kendi okuma düzenini ve sürdürülebilir okuma alışkanlığını oluştur."
+  },
+  {
+    "slug": "aktif-okuma",
+    "title": "Aktif Okuma",
+    "summary": "Metni yalnız takip etme; soru sor, not al, bağlantı kur ve okuduklarınla çalış."
+  },
+  {
+    "slug": "edebi-okuma",
+    "title": "Edebi Okuma",
+    "summary": "Anlatıcıyı, temayı, sembolleri, motifleri ve alt metni görmeyi öğren."
+  },
+  {
+    "slug": "karakter-ve-hikaye-analizi",
+    "title": "Karakter ve Hikâye Analizi",
+    "summary": "Karakterleri, çatışmayı, olay örgüsünü ve dönüşümün nedenlerini çözümle."
+  },
+  {
+    "slug": "turleri-okumak",
+    "title": "Türleri Okumak",
+    "summary": "Romanı, polisiyeyi, fantastiği, distopyayı ve diğer türleri kendi okuma mantığıyla keşfet."
+  },
+  {
+    "slug": "elestirel-okuma",
+    "title": "Eleştirel Okuma",
+    "summary": "Metnin ne söylediğini değil; bunu hangi kanıt, bakış açısı ve varsayımla söylediğini de sorgula."
+  },
+  {
+    "slug": "yorum-ve-elestiri-yazma",
+    "title": "Yorum ve Eleştiri Yazma",
+    "summary": "‘Beğendim’ demenin ötesine geç; görüşünü gerekçeli, yapıcı ve esere katkı sağlayacak biçimde ifade et."
+  },
+  {
+    "slug": "okuma-kulturu",
+    "title": "Okuma Kültürü",
+    "summary": "Okurluğu bireysel bir alışkanlıktan saygılı tartışma, paylaşım ve ortak keşif deneyimine dönüştür."
+  }
+]

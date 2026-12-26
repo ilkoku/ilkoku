@@ -1,0 +1,237 @@
+.hub {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(2.8rem, 5vw, 4.5rem);
+  color: var(--ilk-soft-muted);
+}
+
+.hub :is(h1, h2, h3) {
+  color: var(--ilk-soft-ink);
+}
+
+.eyebrow,
+.outcomeList .eyebrow {
+  color: var(--ilk-accent-deep);
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+/* Açılış */
+.hero {
+  padding: clamp(2.4rem, 5vw, 4.2rem) clamp(1.4rem, 4vw, 3.5rem);
+  border-radius: 12px;
+  background: var(--ilk-mist);
+}
+
+.heroLabels {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1rem;
+}
+
+.count {
+  padding: 0.35rem 1rem;
+  border-radius: 999px;
+  color: var(--ilk-accent-deep);
+  background: #fff;
+  font-weight: 600;
+}
+
+.hero h1 {
+  margin-top: 0.9rem;
+  font-size: clamp(2.7rem, 6vw, 4.8rem);
+  font-weight: 700;
+  line-height: 1.02;
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+
+.hero > p:not(.heroLabels) {
+  max-width: 46rem;
+  margin-top: 1rem;
+  font-size: 1.15rem;
+  text-wrap: pretty;
+}
+
+.hero > .lead:not(.heroLabels) {
+  margin-top: 1.3rem;
+  color: var(--ilk-soft-ink);
+  font-size: clamp(1.25rem, 2vw, 1.55rem);
+  font-weight: 550;
+  line-height: 1.4;
+  letter-spacing: -0.012em;
+}
+
+/* Bölümler: beyaz olanlar kutusuz, renkli olanlar yumuşak yüzeyli */
+.panel {
+  --card: var(--ilk-mist);
+}
+
+.panel:not([data-tone="white"]),
+.pair .panel {
+  --card: #fff;
+  padding: clamp(1.8rem, 4vw, 3.2rem) clamp(1.3rem, 3.6vw, 3rem);
+  border-radius: 12px;
+  background: var(--ilk-mist);
+}
+
+.panel[data-tone="cream"] {
+  background: var(--ilk-blush);
+}
+
+.panel[data-tone="night"] {
+  background: var(--ilk-lilac);
+}
+
+.panel h2 {
+  max-width: 44rem;
+  margin-top: 0.4rem;
+  font-size: clamp(1.9rem, 3.4vw, 2.8rem);
+  font-weight: 650;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+
+.pair .panel h2 {
+  font-size: clamp(1.7rem, 2.6vw, 2.2rem);
+}
+
+.panel h3 {
+  font-size: 1.3rem;
+  font-weight: 650;
+  line-height: 1.22;
+  letter-spacing: -0.018em;
+}
+
+.panel > p:not(.eyebrow) {
+  max-width: 46rem;
+  margin-top: 1rem;
+  font-size: 1.15rem;
+  text-wrap: pretty;
+}
+
+.pair .panel > p:not(.eyebrow) {
+  font-size: 1.0625rem;
+}
+
+.pair,
+.outcome {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+}
+
+/* Bölüm listeleri */
+.foundations,
+.path,
+.guides,
+.signals {
+  display: grid;
+  gap: 12px;
+  margin-top: 1.8rem;
+}
+
+.foundations li,
+.path li,
+.signals li,
+.assignment {
+  padding: clamp(1.3rem, 2.4vw, 1.9rem);
+  border-radius: 12px;
+  background: var(--card);
+}
+
+:is(.foundations, .path, .assignment) h3 + p {
+  margin-top: 0.5rem;
+}
+
+.signals li {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.assignment {
+  margin-top: 1.5rem;
+  background: var(--ilk-blush);
+}
+
+.path .stage {
+  margin-bottom: 0.4rem;
+  color: var(--ilk-accent-deep);
+  font-weight: 600;
+}
+
+.outcomeList {
+  padding: clamp(1.8rem, 4vw, 3.2rem) clamp(1.3rem, 3vw, 2.4rem);
+  border-radius: 12px;
+  background: var(--ilk-blush);
+}
+
+.bullets {
+  composes: bullets from "../ui/site.module.css";
+  margin-top: 1.2rem;
+  color: var(--ilk-soft-ink);
+}
+
+.guides a {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 1.3rem 1.4rem;
+  border-radius: 12px;
+  background: var(--card);
+  transition: background-color 180ms ease;
+}
+
+.guides a:hover {
+  background: var(--ilk-lilac);
+}
+
+.guides strong {
+  color: var(--ilk-soft-ink);
+  font-size: 1.2rem;
+  font-weight: 650;
+  line-height: 1.22;
+  letter-spacing: -0.018em;
+}
+
+.guides span {
+  margin-top: 0.4rem;
+  line-height: 1.4;
+}
+
+@media (min-width: 640px) {
+  .foundations,
+  .path,
+  .guides {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .signals li {
+    grid-template-columns: 13rem minmax(0, 1fr);
+    gap: 1.25rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .pair {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .path,
+  .guides {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .outcome {
+    grid-template-columns: 1.15fr 0.85fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .guides a {
+    transition: none;
+  }
+}

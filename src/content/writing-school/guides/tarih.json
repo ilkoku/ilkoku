@@ -1,0 +1,227 @@
+{
+  "seoTitle": "Tarih Yazısı Nasıl Yazılır? | İlkOku",
+  "seoDescription": "Kaynak eleştirisinden kronoloji ve nedenselliğe, tarihsel bağlamdan etik temsile kadar adım adım tarih yazarlığı eğitimi.",
+  "summary": "Geçmişi olay listesine çevirmeden; kaynakların kim tarafından, ne zaman ve neden üretildiğini sorgulayarak izlenebilir bir tarih anlatısı kur.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Tarih yazısı, bilgi yığmak değil güvenilir bir açıklama yolu kurmaktır",
+      "body": "Tarih yazısı geçmiş hakkında kesin konuşma yarışı değildir. Belge, tanıklık, arşiv, maddi kültür ve ikincil çalışmaların neyi gösterebildiğini ve neyi gösteremediğini ayırır. Kronoloji temel iskelettir; fakat iyi tarih yazısı olayların nedenlerini ve aktörlerin o anda bildiği seçenekleri de görünür kılar."
+    },
+    {
+      "type": "cards",
+      "heading": "Tarih yazısı için güçlü konu nereden gelir?",
+      "intro": "Başlangıç noktası geniş alan değil, açıklanabilir ve kaynaklanabilir bir okur sorusudur.",
+      "items": [
+        {
+          "title": "Bir çelişen kayıt",
+          "text": "Aynı olayı farklı anlatan iki kaynağın neden ayrıştığını sor."
+        },
+        {
+          "title": "Gündelik hayat",
+          "text": "Büyük olayın sıradan insanın çalışma, ev, ulaşım veya aile düzenini nasıl değiştirdiğini araştır."
+        },
+        {
+          "title": "Bir kurumun dönüşümü",
+          "text": "Mahkeme, okul, ordu, lonca veya belediyenin belli dönemde nasıl değiştiğini izle."
+        },
+        {
+          "title": "Bir nesnenin izi",
+          "text": "Harita, mektup, para, afiş veya yapı üzerinden daha geniş tarihsel ilişkiyi kur."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Konuyu tarih yazısı çekirdeğine dönüştür",
+      "body": "Ham konu başlığıyla başlama. Önce okurun sorusunu, kapsamı, kullanılacak ana kaynak türlerini ve metnin sonunda verilecek cevabı tek sayfada yaz. Dönem, coğrafya ve aktör grubunu açık yaz; bir şehir veya arşiv bulgusunu bütün çağa genelleme. Ardından iddia–kanıt eşleşmesini kur; kaynak bulamadığın güçlü cümleyi taslağın merkezine yerleştirme."
+    },
+    {
+      "type": "cards",
+      "heading": "Tarih yazısını komşu metinlerden ayır",
+      "intro": "Biçim benzer görünse bile kanıt, kapsam ve okur vaadi farklı olabilir.",
+      "items": [
+        {
+          "title": "Tarih ≠ kronoloji",
+          "text": "Olayları sıraya koymak yetmez; mekanizma ve bağlam gerekir."
+        },
+        {
+          "title": "Tarih ≠ tarihî roman",
+          "text": "Anlatı gücü kullanılabilir ama bilinmeyen boşluklar kurmacayla sessizce doldurulamaz."
+        },
+        {
+          "title": "Tarih ≠ millî efsane",
+          "text": "Kimlik anlatısı uğruna çelişen kaynağı veya rahatsız edici kanıtı saklamaz."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Ortak araştırma ve doğrulama sistemi",
+      "body": "Kaynak planı, iddia–kanıt eşleştirme, taslak düzeni ve yayın öncesi doğrulamanın bütün Bilgilendirici eserlerde ortak olan adımları **[Bilgilendirici Yazarlık Eğitimleri](/yazarlar-icin/bilgilendirici)** sayfasında tek çatı altında anlatılır. Bu sayfa ise **Tarih** alanına özgü kaynak sorunlarına, yöntemlere, risklere, örnek projeye ve uygulama kararlarına odaklanır."
+    },
+    {
+      "type": "text",
+      "heading": "Tarih yazısının zanaatı: doğru cümleyi doğru büyüklükte kurmak",
+      "body": "Geçmişte yaşayan insanları bugünün bilgisini biliyormuş gibi yargılama; kavramların dönemsel anlamını koru. Bir kaynak yalnız olasılık gösteriyorsa cümleni kesin hükme büyütme; bir örnek yalnızca örnekse onu genelleme yapacak kanıt gibi kullanma. İyi bilgilendirici yazı, okuru etkileyen değil okurun tekrar kontrol edebileceği kadar açık metindir."
+    },
+    {
+      "type": "cards",
+      "heading": "Tarih yazısında kaynağı yalnız bulma; sorgula",
+      "intro": "Her belge aynı ağırlıkta kanıt değildir.",
+      "items": [
+        {
+          "title": "Kaynağın üreticisi",
+          "text": "Belgeyi kim, hangi amaçla ve hangi koşulda üretti?"
+        },
+        {
+          "title": "Yakınlık",
+          "text": "Kaynak olayla ne kadar zaman ve mekân yakınlığı taşıyor?"
+        },
+        {
+          "title": "Çıkar ve sessizlik",
+          "text": "Kaynak neyi vurguluyor, neyi söylemiyor ve bundan kim yararlanıyor?"
+        },
+        {
+          "title": "Çapraz doğrulama",
+          "text": "Tek belgeyi farklı türde bağımsız kaynaklarla sınamadan kesin hükme dönüştürme."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Geçmişe bugünün kavramlarını zorla taşıma",
+      "items": [
+        {
+          "title": "Kavram tarihi",
+          "text": "Bugün kullandığın sözcüğün o dönemde aynı anlamı taşıyıp taşımadığını kontrol et."
+        },
+        {
+          "title": "Kurumsal bağlam",
+          "text": "Devlet, aile, sınıf, din veya vatandaşlık gibi kurumların dönemsel biçimini açıkla."
+        },
+        {
+          "title": "Sonucu bilme yanılgısı",
+          "text": "Tarihsel aktörlerin geleceği bildiği varsayımıyla kararlarını değerlendirme."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Kronolojiyi nedensellik sanma",
+      "items": [
+        {
+          "title": "Önce sıralama",
+          "text": "Olayları güvenilir tarihlerle yerleştir."
+        },
+        {
+          "title": "Sonra mekanizma",
+          "text": "A olayından B olayına hangi kurum, karar veya maddi koşul üzerinden geçildiğini göster."
+        },
+        {
+          "title": "Alternatif neden",
+          "text": "Aynı sonucu açıklayabilecek başka etkenleri metinde tartış."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Rakamları dönem ve ölçüm sistemiyle birlikte ver",
+      "items": [
+        {
+          "title": "Birim",
+          "text": "Para, nüfus, fiyat ve alan ölçülerinin dönemsel birimini açıklamadan bugünkü karşılığa çevirme."
+        },
+        {
+          "title": "Seri tutarlılığı",
+          "text": "Farklı yılların verileri aynı tanım ve kapsama mı sahip kontrol et."
+        },
+        {
+          "title": "Belirsizlik",
+          "text": "Tahminî veya eksik serileri kesin sayı gibi sunma."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Şiddet, topluluk ve travma anlatımında temsil sorumluluğu",
+      "items": [
+        {
+          "title": "İnsanlaştır",
+          "text": "İnsanları yalnız sayı veya kurban kategorisine indirgeme."
+        },
+        {
+          "title": "Sansasyon sınırı",
+          "text": "Şiddet ayrıntısını merak uyandırmak için gereksizce büyütme."
+        },
+        {
+          "title": "Adlandırma",
+          "text": "Toplulukları dönemin ve kaynağın dilini açıklayarak, aşağılayıcı ifadeleri bağlamlandırarak aktar."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — Bir Limanın Elli Yılı",
+      "body": "**Soru:** 1870–1920 arasında bir liman kentinde ticaret büyürken gündelik çalışma nasıl değişti?\n\n**Kaynak seti:** Liman kayıtları, belediye kararları, işçi dilekçeleri, dönem gazeteleri ve haritalar.\n\n**Yapı:** Altyapı → işgücü → mahalle → kriz yılları → dönüşüm.\n\n**Sınır:** Kayıt dışı çalışanların deneyimi resmî belgelerde eksik; bu sessizlik sonuç bölümünde açıkça gösterilecek."
+    },
+    {
+      "type": "text",
+      "heading": "Örnek tarih paragrafı: belgeyi bağlamıyla konuştur",
+      "body": "1896 liman defterindeki yük artışı tek başına refah kanıtı değildir. Aynı yıl belediye dilekçelerinde gece vardiyalarına ve barınma sorununa ilişkin şikâyetlerin artması, ticari genişlemenin işçiler açısından daha uzun çalışma süresi ve yoğun mahalle baskısıyla birlikte yaşandığını düşündürür. Bu ilişkiyi kesin nedensellik değil, iki kaynak grubunun kesişen işareti olarak okumak gerekir."
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "Tarih alanında güçlü açıklamanın, kaynak disiplininin ve okurla güven ilişkisinin nasıl kurulduğunu incele.",
+      "items": [
+        {
+          "title": "Marc Bloch",
+          "text": "Kaynak eleştirisi, karşılaştırma ve tarihçinin soru sorma disiplinini incele."
+        },
+        {
+          "title": "Fernand Braudel",
+          "text": "Olayların yanında uzun süreli coğrafi ve ekonomik yapıların anlatıya nasıl girdiğine bak."
+        },
+        {
+          "title": "Halil İnalcık",
+          "text": "Arşiv belgesi, kurum ve ekonomik bağlamı aynı tarihsel açıklamada birleştirme biçimini incele."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Tarih yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "Tek bir arşiv belgesi yeterli mi?",
+          "answer": "Genellikle hayır. Belge güçlü olabilir ama üretim amacı, eksikleri ve başka kaynaklarla uyumu sınanmalıdır."
+        },
+        {
+          "question": "Tarih yazısı hikâye gibi akabilir mi?",
+          "answer": "Evet; sahne ve karakter kullanabilirsin, ancak kanıtlanmayan ayrıntıyı gerçekmiş gibi eklememelisin."
+        },
+        {
+          "question": "Kaynaklar çelişirse ne yapmalıyım?",
+          "answer": "Çelişkiyi gizlemek yerine kaynakların konumunu, zamanını ve amaçlarını karşılaştır; belirsizliği metne taşı."
+        },
+        {
+          "question": "Bugünkü değerlerle geçmişi değerlendirebilir miyim?",
+          "answer": "Normatif değerlendirme yapabilirsin, fakat aktörlerin dönemsel seçeneklerini ve kavramlarını önce doğru kurmalısın."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Sorunun ve kaynak planın hazırsa tarih taslağına başlayabilirsin.",
+      "text": "Araştırma dosyanı kur, ilk doğrulanmış bölümünü yaz ve tarih eserini İlkOku Yazar Alanı'nda geliştirmeye başla.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "related": [
+    "felsefe",
+    "siyaset",
+    "sosyoloji"
+  ]
+}

@@ -1,0 +1,192 @@
+.analysis {
+  display: grid;
+  gap: 1rem;
+}
+
+.analysis header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.analysis header > div:first-child {
+  flex: 1 1 20rem;
+}
+
+.analysis header > div:last-child,
+.report nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.analysis h2 {
+  font-size: 1rem;
+  font-weight: 550;
+}
+
+.analysis p,
+.analysis li {
+  color: var(--muted);
+  font-size: var(--size-note, 0.8125rem);
+  line-height: 1.6;
+}
+
+.analysis h2 + p {
+  margin-top: 0.3rem;
+}
+
+.analysis li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 0.6rem;
+  border-top: 1px solid var(--edge-soft);
+}
+
+.analysis li strong {
+  color: var(--text);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.analysis li span {
+  flex: none;
+}
+
+/* Yorumlar çizgiyle ayrılır; yanıtlar yorumun içinde kendi kutusunda kalır. */
+.list > article {
+  padding: 1.35rem 0;
+  border: 0;
+  border-top: 1px solid var(--edge);
+  border-radius: 0;
+}
+
+.state {
+  display: inline-block;
+  margin-top: 0.8rem;
+  color: var(--muted);
+  font-size: var(--size-small, 0.75rem);
+}
+
+.reply {
+  margin-top: 0.8rem;
+}
+
+.reply summary {
+  width: fit-content;
+  color: var(--gold);
+  font-size: var(--size-note, 0.8125rem);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.reply form {
+  margin-top: 0.8rem;
+}
+
+.reply label {
+  display: grid;
+  gap: 0.5rem;
+  font-size: var(--size-note, 0.8125rem);
+}
+
+.reply textarea {
+  width: 100%;
+  min-height: 6.5rem;
+  padding: 0.75rem;
+  border: 1px solid var(--field-line, var(--line-strong));
+  border-radius: 10px;
+  color: var(--text);
+  background: var(--surface);
+  font-size: 1rem;
+  resize: vertical;
+}
+
+/* Yazdırılabilir rapor */
+.page {
+  composes: day from "../account/day.module.css";
+}
+
+.report {
+  max-width: 65rem;
+  display: grid;
+  gap: 1.5rem;
+  margin-inline: auto;
+  padding: clamp(1.25rem, 3vw, 2rem);
+}
+
+.report header {
+  display: grid;
+  gap: 0.5rem;
+  padding-bottom: 1.2rem;
+  border-bottom: 1px solid var(--edge-soft);
+  color: var(--muted);
+}
+
+.report header h1 {
+  color: var(--text);
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.report h2 {
+  margin-bottom: 0.75rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.report section > div {
+  overflow-x: auto;
+}
+
+.report table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.report table :is(th, td) {
+  padding: 0.65rem 0.75rem;
+  border-bottom: 1px solid var(--edge-soft);
+}
+
+.report thead th {
+  color: var(--muted);
+  font-size: var(--size-small, 0.75rem);
+}
+
+.report tbody th {
+  font-weight: 400;
+}
+
+@media print {
+  main.page {
+    --card: #fff;
+    --edge: #bbb;
+    --edge-soft: #ccc;
+    --muted: #444;
+    color: #000;
+    color-scheme: light;
+    background: #fff;
+  }
+
+  .report {
+    max-width: none;
+    padding: 0;
+  }
+
+  .report nav {
+    display: none;
+  }
+
+  .report header h1 {
+    color: #000;
+  }
+
+  .report :is(tr, dl > div) {
+    break-inside: avoid;
+  }
+}

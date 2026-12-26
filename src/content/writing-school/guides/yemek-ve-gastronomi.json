@@ -1,0 +1,222 @@
+{
+  "seoTitle": "Yemek ve Gastronomi Yazısı Nasıl Yazılır? | İlkOku",
+  "seoDescription": "Tekrarlanabilir tariften gıda güvenliğine, kültürel kökenden beslenme iddiası sınırına kadar gastronomi yazarlığı eğitimi.",
+  "summary": "Tarifi yalnız lezzet diliyle değil; ölçü, pişme işareti, gıda güvenliği, kültürel bağlam ve test mutfağı disipliniyle yaz.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Yemek ve Gastronomi yazısı, bilgi yığmak değil güvenilir bir açıklama yolu kurmaktır",
+      "body": "Yemek yazısı yalnız ‘çok lezzetli’ demek değildir. Tarif veriyorsa okurun aynı sonucu tekrar edebilmesini sağlar; köken anlatıyorsa farklı bölgesel gelenekleri araştırır; beslenme iddiasında sağlık tedavisi sözüne dönüşmeden kanıt sınırını korur."
+    },
+    {
+      "type": "cards",
+      "heading": "Yemek ve Gastronomi yazısı için güçlü konu nereden gelir?",
+      "intro": "Başlangıç noktası geniş alan değil, açıklanabilir ve kaynaklanabilir bir okur sorusudur.",
+      "items": [
+        {
+          "title": "Teknik soru",
+          "text": "Bir hamurun, sosun veya pişirme tekniğinin neden çalıştığını araştır."
+        },
+        {
+          "title": "Yerel varyasyon",
+          "text": "Aynı yemeğin farklı bölgelerde nasıl değiştiğini kaynaklarla karşılaştır."
+        },
+        {
+          "title": "Malzeme hikâyesi",
+          "text": "Bir ürünün üretim, mevsim ve mutfak kullanımını izle."
+        },
+        {
+          "title": "Tarif hatası",
+          "text": "Okurların aynı adımda neden farklı sonuç aldığını test ederek çöz."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Konuyu yemek ve gastronomi yazısı çekirdeğine dönüştür",
+      "body": "Ham konu başlığıyla başlama. Önce okurun sorusunu, kapsamı, kullanılacak ana kaynak türlerini ve metnin sonunda verilecek cevabı tek sayfada yaz. Malzeme markası, fırın tipi, rakım, porsiyon ve mevsim sonucu etkileyebilir; kritik koşulları belirt. Ardından iddia–kanıt eşleşmesini kur; kaynak bulamadığın güçlü cümleyi taslağın merkezine yerleştirme."
+    },
+    {
+      "type": "cards",
+      "heading": "Yemek ve Gastronomi yazısını komşu metinlerden ayır",
+      "intro": "Biçim benzer görünse bile kanıt, kapsam ve okur vaadi farklı olabilir.",
+      "items": [
+        {
+          "title": "Gastronomi ≠ tarif listesi",
+          "text": "Teknik, kültür ve malzeme bilgisi de anlatının parçasıdır."
+        },
+        {
+          "title": "Gastronomi ≠ sağlık reçetesi",
+          "text": "Yemek bilgisini hastalık tedavisi veya garanti kilo sonucu gibi sunmaz."
+        },
+        {
+          "title": "Gastronomi ≠ tek köken hikâyesi",
+          "text": "Ortak ve tartışmalı mutfak geçmişini tek ulusal sahiplik cümlesine indirgemez."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Ortak araştırma ve doğrulama sistemi",
+      "body": "Kaynak planı, iddia–kanıt eşleştirme, taslak düzeni ve yayın öncesi doğrulamanın bütün Bilgilendirici eserlerde ortak olan adımları **[Bilgilendirici Yazarlık Eğitimleri](/yazarlar-icin/bilgilendirici)** sayfasında tek çatı altında anlatılır. Bu sayfa ise **Yemek ve Gastronomi** alanına özgü kaynak sorunlarına, yöntemlere, risklere, örnek projeye ve uygulama kararlarına odaklanır."
+    },
+    {
+      "type": "text",
+      "heading": "Yemek ve Gastronomi yazısının zanaatı: doğru cümleyi doğru büyüklükte kurmak",
+      "body": "‘Bağışıklığı güçlendirir’, ‘detoks yapar’, ‘kesin kilo verdirir’ gibi sağlık iddialarını uygun kanıt olmadan tarif diline ekleme. Bir kaynak yalnız olasılık gösteriyorsa cümleni kesin hükme büyütme; bir örnek yalnızca örnekse onu genelleme yapacak kanıt gibi kullanma. İyi bilgilendirici yazı, okuru etkileyen değil okurun tekrar kontrol edebileceği kadar açık metindir."
+    },
+    {
+      "type": "steps",
+      "heading": "Tarifi okurun mutfağında tekrar edilebilir yaz",
+      "items": [
+        {
+          "title": "Ölçü",
+          "text": "Bardak gibi değişken ölçülerde gram veya mililitre karşılığını gerektiğinde ver."
+        },
+        {
+          "title": "İşaret",
+          "text": "Sadece dakika değil renk, kıvam ve sıcaklık gibi pişme işaretlerini yaz."
+        },
+        {
+          "title": "Sıra",
+          "text": "Hazırlık ve pişirme adımlarını aynı anda yapılabilirlik açısından test et."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Lezzetten önce gıda güvenliğini koru",
+      "items": [
+        {
+          "title": "Çiğ ürün",
+          "text": "Et, yumurta ve deniz ürünlerinde güvenli hazırlama ve çapraz bulaş riskini belirt."
+        },
+        {
+          "title": "Saklama",
+          "text": "Oda sıcaklığı ve buzdolabı süresi gibi kritik noktaları güvenilir kaynaktan doğrula."
+        },
+        {
+          "title": "Alerjen",
+          "text": "Yaygın alerjen ve ikame bilgisini görünür kıl."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Yemeğin kültürel kökenini tek hikâyeye indirgeme",
+      "items": [
+        {
+          "title": "Çoklu gelenek",
+          "text": "Bir yemeğin bölgesel varyasyonlarını ve ortak geçmişini araştır."
+        },
+        {
+          "title": "Kaynak",
+          "text": "‘İlk kez burada yapıldı’ gibi köken iddialarını güvenilir tarihsel kaynağa bağla."
+        },
+        {
+          "title": "Adlandırma",
+          "text": "Toplulukların kendi adlandırmalarını ve varyasyonlarını görünür kıl."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Tarif yazısını sağlık tedavisi iddiasına dönüştürme",
+      "items": [
+        {
+          "title": "Besin bilgisi",
+          "text": "Hesaplanan besin değerinin yaklaşık ve porsiyona bağlı olduğunu belirt."
+        },
+        {
+          "title": "Tedavi iddiası",
+          "text": "Bir gıdayı hastalık tedavisi veya garanti kilo kaybı gibi sunma."
+        },
+        {
+          "title": "Özel durum",
+          "text": "Alerji, hastalık veya özel diyet gereksiniminde profesyonel sınırı belirt."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Tarifi en az iki tur test et",
+      "items": [
+        {
+          "title": "İlk test",
+          "text": "Miktar, süre ve ekipmanı gerçek uygulamada kaydet."
+        },
+        {
+          "title": "Kör nokta",
+          "text": "Yazar olarak otomatik yaptığın ama yazmadığın adımları bul."
+        },
+        {
+          "title": "İkinci test",
+          "text": "Düzeltilmiş tarifin farklı bir uygulayıcı tarafından takip edilebilirliğini sınamaya çalış."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — Çıtır Börek Neden Yumuşuyor?",
+      "body": "**Soru:** Fırından çıktıktan sonra çıtır katman neden kısa sürede yumuşuyor?\n\n**Test:** Üç farklı iç nem düzeyi ve dinlendirme biçimi.\n\n**Kayıt:** Gramaj, fırın sıcaklığı, süre, soğutma yüzeyi ve 30 dakika sonraki doku.\n\n**Amaç:** ‘Göz kararı’ yerine okurun tekrarlayabileceği teknik işaretler üretmek."
+    },
+    {
+      "type": "text",
+      "heading": "Örnek tarif açıklaması: dakika yerine işaret ver",
+      "body": "Böreği yalnız ‘25 dakika pişir’ diye tarif etmek farklı fırınlarda aynı sonucu vermez. Süreye ek olarak üst yüzeyin eşit altın rengine gelmesi, tabanın kuru ve sert hissedilmesi ve fırından çıktıktan sonra tepside buhar biriktirmeden tel üzerinde dinlendirilmesi daha tekrarlanabilir işaretlerdir."
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "Yemek ve Gastronomi alanında güçlü açıklamanın, kaynak disiplininin ve okurla güven ilişkisinin nasıl kurulduğunu incele.",
+      "items": [
+        {
+          "title": "Harold McGee",
+          "text": "Mutfak tekniğini fizik ve kimya mekanizmalarıyla açıklama biçimini incele."
+        },
+        {
+          "title": "Samin Nosrat",
+          "text": "Teknik prensipleri ev mutfağında uygulanabilir çerçeveye dönüştürme yöntemine bak."
+        },
+        {
+          "title": "Musa Dağdeviren",
+          "text": "Yerel yemek, malzeme ve kültürel hafızayı belgeleme yaklaşımını incele."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Yemek ve Gastronomi yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "Tarifi gramla mı bardakla mı yazmalıyım?",
+          "answer": "Hedef kitleye göre ikisi de olabilir; hassas tarifte gram daha tekrarlanabilir, hacim ölçüsünde standart karşılığı belirtmek yararlı olur."
+        },
+        {
+          "question": "Yemeğin kökenini kesin söyleyebilir miyim?",
+          "answer": "Yalnız güçlü tarihsel kanıt varsa; birçok yemek ortak ve katmanlı geçmişe sahiptir."
+        },
+        {
+          "question": "Besin değeri verebilir miyim?",
+          "answer": "Evet; yaklaşık hesap ve porsiyon varsayımını belirt."
+        },
+        {
+          "question": "Gıda güvenliği bilgisi şart mı?",
+          "answer": "Çiğ hayvansal ürün, saklama, alerjen veya riskli süreç varsa özellikle önemlidir."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Sorunun ve kaynak planın hazırsa yemek ve gastronomi taslağına başlayabilirsin.",
+      "text": "Araştırma dosyanı kur, ilk doğrulanmış bölümünü yaz ve yemek ve gastronomi eserini İlkOku Yazar Alanı'nda geliştirmeye başla.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "related": [
+    "seyahat",
+    "saglik",
+    "sanat"
+  ]
+}

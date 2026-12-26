@@ -1,0 +1,133 @@
+/* Okuma ayarları: üst çubukta aşağı, telefonun alt çubuğunda yukarı açılır */
+.settings {
+  position: relative;
+}
+
+.settings > summary {
+  min-height: 2.75rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding-inline: 0.8rem;
+  border-radius: 999px;
+  list-style: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.settings > summary::-webkit-details-marker {
+  display: none;
+}
+
+.settings > summary:hover,
+.settings[open] > summary {
+  color: var(--gold);
+  background: var(--outline-surface);
+}
+
+.settings > summary > span:first-child {
+  font-size: 1.1rem;
+}
+
+.panel {
+  position: absolute;
+  top: calc(100% + 0.6rem);
+  right: 0;
+  z-index: 70;
+  width: max-content;
+  max-width: min(25rem, calc(100vw - 1.5rem));
+  display: grid;
+  gap: 0.6rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--edge);
+  border-radius: 18px;
+  color: var(--muted);
+  background: var(--card);
+  box-shadow: var(--lift);
+  font-weight: 500;
+}
+
+.panel > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.panel > div > span {
+  min-width: 5.4rem;
+}
+
+.panel > p {
+  max-width: 21rem;
+  font-size: 0.9375rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.panel button {
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  padding-inline: 0.95rem;
+  border-radius: 999px;
+  color: var(--text);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.panel button:hover:not(:disabled, [aria-pressed="true"]) {
+  background: var(--outline-surface);
+}
+
+.panel button[aria-pressed="true"] {
+  color: var(--on-gold);
+  background: var(--button);
+}
+
+.panel button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.panel output {
+  min-width: 2.6rem;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+
+@media (max-width: 36rem) {
+  .settings {
+    position: static;
+  }
+
+  .settings > summary {
+    min-width: 2.75rem;
+    justify-content: center;
+    padding: 0;
+  }
+
+  .settings > summary > span:last-child {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .panel {
+    top: auto;
+    right: 0.75rem;
+    bottom: calc(100% + 0.6rem);
+    left: 0.75rem;
+    width: auto;
+    max-width: none;
+  }
+
+  .panel > div > span {
+    min-width: 4.6rem;
+  }
+
+  .panel button {
+    padding-inline: 0.8rem;
+  }
+}

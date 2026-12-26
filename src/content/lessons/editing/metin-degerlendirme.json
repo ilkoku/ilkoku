@@ -1,0 +1,206 @@
+{
+  "seoTitle": "Metin Değerlendirme | İlkOku Editörlük Okulu",
+  "seoDescription": "Bir metni ilk okumadan değerlendirme raporuna kadar çözümlemeyi; güçlü yönleri, geliştirme alanlarını, kanıtları ve öncelikleri belirlemeyi öğren.",
+  "updatedAt": "2026-10-12",
+  "lead": "Bir eseri düzeltmeye koşmadan önce onu doğru okumayı, güçlü ve zayıf alanlarını kanıtla görünür kılmayı öğren.",
+  "summary": "İyi değerlendirme, “beğendim / beğenmedim” cümlesinin ötesine geçer. Metnin ne yapmaya çalıştığını tanımlar, nerede çalıştığını ve nerede zorlandığını gösterir, sonra da hangi sorunların önce ele alınması gerektiğini belirler.",
+  "intent": {
+    "eyebrow": "Editörlük Okulu · değerlendirme niyeti",
+    "question": "Bir metin profesyonel olarak nasıl değerlendirilir?",
+    "answer": "Metni beğeni üzerinden değil; eser vaadi, yapı, karakter, tempo, bakış açısı ve tutarlılık gibi ayrı merceklerle oku, sonra her önemli tespiti metinden kanıt ve öncelik sırasıyla raporla.",
+    "caseLabel": "Bu eğitimi diğerlerinden ayıran şey",
+    "caseText": "Bu sayfanın özgün odağı 'düzeltme' değil teşhistir: aynı metni okur gibi, editör gibi, kanıt arayarak ve son olarak önceliklendirerek dört farklı dikkat düzeyinde incelemeyi öğretir.",
+    "outputsLabel": "Eğitim sonunda elinde olacaklar",
+    "outputs": [
+      "Tek cümlelik eser vaadi",
+      "Güçlü yön / geliştirme alanı ayrımı",
+      "Tespit → kanıt → okur etkisi zinciri",
+      "Kritik / önemli / ikincil öncelik listesi"
+    ]
+  },
+  "sections": [
+    {
+      "tone": "white",
+      "eyebrow": "Bu eğitim sana ne kazandıracak?",
+      "title": "Metni yargılamak yerine teşhis etmeyi öğren.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "İlk okumayı koru",
+              "text": "Metne ilk karşılaşmadaki okur deneyimini kaybetmeden yaklaş; erken düzeltme refleksiyle büyük resmi görünmez hale getirme."
+            },
+            {
+              "title": "Güçlü yönü de kaydet",
+              "text": "Değerlendirme yalnız sorun avı değildir. Metnin çalışan taraflarını görünür kılmak, revizyonda korunması gereken unsurları belirler."
+            },
+            {
+              "title": "Sorunu doğru katmana yerleştir",
+              "text": "Bir sahne problemiyle dil problemini, karakter tutarsızlığıyla tempo problemini birbirine karıştırmadan doğru editoryal başlık altında sınıflandır."
+            },
+            {
+              "title": "Öncelik sırası kur",
+              "text": "Her tespit aynı ağırlıkta değildir. Eserin vaadini ve okuma deneyimini en çok etkileyen sorunları önce ele al."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "lavender",
+      "eyebrow": "Öğrenme yolu",
+      "title": "Aynı metni dört farklı dikkat düzeyiyle oku.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Birinci tur: okur gibi oku",
+              "text": "Kalemi mümkün olduğunca geri çek. Nerede meraklandığını, nerede koptuğunu, neyin aklında kaldığını ve metnin sana ne vaat ettiğini not et."
+            },
+            {
+              "title": "İkinci tur: editör gibi haritala",
+              "text": "İlk izlenimleri artık yapı, karakter, bakış açısı, tempo, tutarlılık, dil ve anlatım başlıklarına ayır. Tekil hatadan çok tekrar eden örüntüleri ara."
+            },
+            {
+              "title": "Üçüncü tur: kanıtı doğrula",
+              "text": "Her önemli tespitin metinde karşılığını bul. Bir sahne, paragraf, tekrar, çelişki veya boşluk üzerinden neden bu sonuca vardığını göster."
+            },
+            {
+              "title": "Dördüncü tur: önceliği belirle",
+              "text": "Tespitleri ‘kritik’, ‘önemli’ ve ‘ikincil’ şeklinde sıralayarak yazarı aynı anda onlarca eşit ağırlıklı notla boğma."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "eyebrow": "Değerlendirme mercekleri",
+      "title": "Tek bir genel yargı yerine metni doğru sorularla parçala.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 3,
+          "items": [
+            {
+              "title": "Eserin vaadi",
+              "text": "Metin okura nasıl bir deneyim vaat ediyor ve mevcut yapı bu vaadi gerçekten karşılıyor mu?"
+            },
+            {
+              "title": "Yapı",
+              "text": "Bölümler ve sahneler birbirini taşıyor mu; başlangıç, gelişme ve sonuç arasında işlevsel bir ilerleme var mı?"
+            },
+            {
+              "title": "Karakter",
+              "text": "Karakterlerin amaçları, kararları ve değişimleri metnin içinde yeterince kurulmuş mu?"
+            },
+            {
+              "title": "Tempo",
+              "text": "Metin nerede gereğinden hızlı, nerede gereğinden yavaş; ritim kırılması okuma deneyimini nasıl etkiliyor?"
+            },
+            {
+              "title": "Bakış açısı",
+              "text": "Okurun neyi, kim üzerinden ve hangi bilgi sınırıyla gördüğü tutarlı mı?"
+            },
+            {
+              "title": "Tutarlılık",
+              "text": "Olaylar, zaman çizgisi, karakter bilgileri ve dünya kuralları kendi içinde çelişiyor mu?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pair": [
+        {
+          "tone": "indigo",
+          "eyebrow": "Örnek vaka",
+          "title": "“Başlangıç yavaş” demek neden yetmez?",
+          "text": [
+            "Bir editör notu yalnız “ilk bölüm yavaş” diyorsa yazar neyin sorun olduğunu bilemez. Daha güçlü değerlendirme şunu gösterir: İlk 18 sayfada ana karakterin amacı henüz görünür değil, üç ayrı sahne aynı bilgiyi tekrar ediyor ve ilk gerçek çatışma 19. sayfada başlıyor.",
+            "Böylece yorum; **tespit → kanıt → okur etkisi** zincirine dönüşür. Çözüm daha sonra gelir."
+          ]
+        },
+        {
+          "tone": "amber",
+          "eyebrow": "Kontrol sorusu",
+          "title": "Notun metinden kanıtlanabiliyor mu?",
+          "text": [
+            "Kanıt gösteremiyorsan elindeki şey editoryal teşhis değil, kişisel izlenim olabilir. İzlenim değerlidir; fakat profesyonel rapora dönüşmesi için metindeki karşılığı bulunmalıdır."
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "eyebrow": "Önceliklendirme",
+      "title": "Yazara her şeyi aynı anda söyleme.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 3,
+          "surface": "sand",
+          "items": [
+            {
+              "title": "Kritik",
+              "text": "Eserin temel vaadini, anlaşılabilirliğini veya ana yapısını bozan; düzelmeden diğer ayrıntı çalışmalarını anlamsızlaştırabilecek sorunlar."
+            },
+            {
+              "title": "Önemli",
+              "text": "Okuma deneyimini belirgin biçimde zayıflatan fakat metnin ana omurgasını tamamen çökertmeyen sorunlar."
+            },
+            {
+              "title": "İkincil",
+              "text": "Ana revizyon kararlarından sonra ele alınabilecek yerel tekrarlar, küçük açıklık sorunları veya ince ayar gerektiren noktalar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "night",
+      "eyebrow": "Kendin dene",
+      "title": "Kısa bir metin için mini değerlendirme raporu oluştur.",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Kullanma iznin olan 1.000–1.500 kelimelik bir metin seç ve ilk turda yalnız okur tepkilerini not et.",
+            "Metnin tek cümlelik vaadini yaz: ‘Bu metin okura ne yaşatmaya çalışıyor?’",
+            "En az iki güçlü yön ve iki geliştirme alanı belirle; hiçbirini henüz çözmeye çalışma.",
+            "Her geliştirme alanını doğru editoryal katmana yerleştir ve metinden somut bir kanıt ekle.",
+            "Tespitleri kritik, önemli veya ikincil olarak sırala.",
+            "Son olarak en fazla beş maddelik kısa bir değerlendirme özeti hazırla."
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "violet",
+      "eyebrow": "İlkOku’da uygula",
+      "title": "Bir editör raporuna geçmeden önce değerlendirme omurganı kur.",
+      "text": [
+        "İlkOku editör akışında güçlü bir rapor; önce metni doğru okuma, sonra kanıt ve öncelik üretme disiplinine dayanır. Sonraki eğitimlerde bu teşhisleri yapısal editörlük ve profesyonel geri bildirime dönüştüreceğiz."
+      ],
+      "blocks": [
+        {
+          "type": "actions",
+          "items": [
+            {
+              "label": "Editörler İçin ana sayfası",
+              "href": "/editorler-icin"
+            },
+            {
+              "label": "Editoryal Standartlar",
+              "href": "/editoryal-standartlar"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

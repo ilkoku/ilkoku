@@ -1,0 +1,340 @@
+{
+  "seoTitle": "Aksiyon Nasıl Yazılır? | İlkOku",
+  "seoDescription": "Set-piece, mekânsal netlik, hedef, karşı kuvvet ve sonuç zinciri üzerinden aksiyon yazarlığı rehberi.",
+  "summary": "Aksiyonu hız sözcükleriyle değil net hedef, mekân, neden-sonuç ve değişen avantajlarla yaz.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Aksiyon sahnesi, hareket listesi değil değişen avantajlar zinciridir",
+      "body": "Okur kimin nerede olduğunu, ne istediğini ve bir hareketin neyi değiştirdiğini anlayamıyorsa hız heyecan üretmez. İyi aksiyonun temeli **mekânsal netlik + hedef + engel + sonuç**tur."
+    },
+    {
+      "type": "cards",
+      "heading": "Aksiyon fikri nereden gelir?",
+      "intro": "İlhamı beklemek yerine türün kendi motorunu kullan. Aşağıdaki başlangıç yollarından biri tek cümlelik çekirdeğe dönüşebilir.",
+      "items": [
+        {
+          "title": "Gözlem / sorun",
+          "text": "Karakterin hemen çözmesi gereken fiziksel bir hedef seç ve başarısızlığın somut sonucunu belirle."
+        },
+        {
+          "title": "Kural / karşıtlık",
+          "text": "Sahneyi hareketten önce mekân ve kaynak kısıtıyla kur; kapı, yükseklik, trafik, ekipman veya süre çözümü belirlesin."
+        },
+        {
+          "title": "Karakter / sonuç",
+          "text": "Karakter becerisine sınır ekle; yetenek kadar yorgunluk, bilgi eksikliği ve ahlaki kural da aksiyonu şekillendirsin."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Set-piece'i tek bir somut hedef etrafında kur",
+      "body": "Sekiz Dakika'da kahramanın hedefi “kaçmak” değil, hareket hâlindeki metro treninin kontrol sistemine **sekiz dakika içinde manuel fren komutu ulaştırmak**tır. Her fiziksel hareket bu hedefe yaklaşır veya onu zorlaştırır."
+    },
+    {
+      "type": "cards",
+      "heading": "Aksiyon hangi komşu türlerden ayrılır?",
+      "intro": "Türü doğru konumlandırmak, fikrin hangi anlatı sözünü vermesi gerektiğini netleştirir.",
+      "items": [
+        {
+          "title": "Aksiyon ≠ hız",
+          "text": "Kısa cümleler ve sürekli koşmak tek başına aksiyon değildir; net hedef, mekân ve değişen taktik gerekir."
+        },
+        {
+          "title": "Aksiyon ≠ gerilim",
+          "text": "Gerilim bekleyişle çalışabilir; aksiyon sahnesinde karakter fiziksel olarak bir hedefe ulaşmak için eylem üretir."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Aksiyon eserini fikirden bitmiş taslağa götür",
+      "intro": "Bu rota türün kendi tekniğini, ilk taslak disiplinini ve final hazırlığını aynı üretim zincirinde tutar.",
+      "items": [
+        {
+          "title": "1 · Çekirdeği kur",
+          "text": "Fiziksel hedef + mekân kısıtı + saat + beceri sınırı + ahlaki bedeli tek cümlede yaz."
+        },
+        {
+          "title": "2 · Plan dosyasını aç",
+          "text": "Hedef, mekân geometrisi, kullanılabilir araçlar, engeller, zaman ve sivil/ahlaki kısıtı sahne planına yerleştir."
+        },
+        {
+          "title": "3 · Sahne motorunu belirle",
+          "text": "Her hareket bir öncekinin sonucu olsun; taktik değişsin, mekân kullanılsın ve sahnenin sonunda durum gerçekten farklılaşsın."
+        },
+        {
+          "title": "4 · İlk taslağı tamamla",
+          "text": "İlk taslakta koreografiyi süsleme; kim nerede, ne istiyor ve hangi engeli aşıyor sorularını görünür tut."
+        },
+        {
+          "title": "5 · Türe göre revize et",
+          "text": "Revizyonda fiziksel imkânsızlıkları, tekrar eden hareketleri ve sonucu değiştirmeyen aksiyon parçalarını kes."
+        },
+        {
+          "title": "6 · Bitmiş eser ölçütünü karşıla",
+          "text": "Final aksiyonu karakterin en zor beceri gösterisi değil, fiziksel hedef ile ahlaki seçimin aynı anda çarpıştığı yer olmalı."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Aksiyon sahnesini 6 ritmik vuruşta kur",
+      "intro": "Her vuruş avantaj dengesini değiştirsin.",
+      "items": [
+        {
+          "title": "1 · Hedef",
+          "text": "Karakterin sahne sonunda ne başarması gerektiği nettir."
+        },
+        {
+          "title": "2 · İlk engel",
+          "text": "Planı doğrudan bozan fiziksel veya taktik engel çıkar."
+        },
+        {
+          "title": "3 · Karşı hamle",
+          "text": "Karakter mevcut araçlarla çözüm üretir ve kısa süreli avantaj kazanır."
+        },
+        {
+          "title": "4 · Bedel",
+          "text": "Çözüm yeni bir kayıp veya daha büyük risk yaratır."
+        },
+        {
+          "title": "5 · Tersine dönüş",
+          "text": "Mekân, ekipman veya rakip yeni avantaj kazanır."
+        },
+        {
+          "title": "6 · Sonuç",
+          "text": "Sahne bittiğinde hedef, ilişki veya kaynak durumu kalıcı biçimde değişir."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Aksiyon anatomisi: kim, nerede, ne istiyor, ne değişiyor?",
+      "body": "- **Somut hedef**\n- **Mekânsal harita**\n- **Karşı kuvvet**\n- **Kullanılabilir araçlar**\n- **Zaman / kaynak sınırı**\n- **Taktik seçim**\n- **Bedel**\n- **Sahne sonrası yeni durum**"
+    },
+    {
+      "type": "cards",
+      "heading": "Aksiyon yazmadan önce sahneyi haritala",
+      "intro": "Yazar mekânı bilir; okur yalnız gerektiği kadarını öğrenir.",
+      "items": [
+        {
+          "title": "Mekân krokisi",
+          "text": "Giriş, çıkış, engel, yükseklik ve hareket hatlarını basitçe çiz."
+        },
+        {
+          "title": "Avantaj tablosu",
+          "text": "Her vuruştan sonra kimin üstün olduğunu işaretle."
+        },
+        {
+          "title": "Kaynak listesi",
+          "text": "Silah değil; zaman, enerji, görüş, iletişim ve ekip desteğini de kaynak say."
+        },
+        {
+          "title": "Sonuç notu",
+          "text": "Set-piece bittikten sonra hikâyede neyin değiştiğini tek cümleyle yaz."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Aksiyon için yazım ve çalışma düzeni",
+      "intro": "Yazar hangi dosyaları, notları ve süreklilik kayıtlarını tutacağını bilmelidir.",
+      "items": [
+        {
+          "title": "Ana çalışma dosyası",
+          "text": "Mekân krokisi: giriş, çıkış, yükseklik, görüş hattı ve engelleri çiz."
+        },
+        {
+          "title": "Süreklilik / sistem kaydı",
+          "text": "Kaynak kartı: araç, mühimmat, enerji, yaralanma ve iletişim imkânını takip et."
+        },
+        {
+          "title": "Kontrol dosyası",
+          "text": "Beat listesi: her aksiyon vuruşunda hedefin veya taktiğin nasıl değiştiğini yaz."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Karakter stilini aksiyon seçimine yansıt",
+      "body": "Cem Arın hızlı değildir; sistem mühendisi olduğu için çevredeki mekanik ilişkileri görür. Koşarak herkesi geçmek yerine kapı sensörünü, acil fren hattını ve trenin ivmesini kullanır. Böylece aksiyon kişiliğin uzantısı olur."
+    },
+    {
+      "type": "text",
+      "heading": "Aksiyon sahnesinde mekânı okuyucunun takip edebileceği kadar net kur",
+      "body": "Kim nerede, çıkış nerede, engel ne, hedef ne? Okur bu dört soruyu kaybederse hız değil karmaşa hisseder. Sahne başlamadan önce mekânın iki-üç önemli noktasını yerleştir; hareket sırasında yalnız değişen konumu anlat."
+    },
+    {
+      "type": "text",
+      "heading": "Her aksiyon beat'ini bir önceki kararın sonucu yap",
+      "body": "Vuruşları rastgele büyütme. Karakter kapıyı kilitler, bu yüzden rakip başka yola gider; araç zarar görür, bu yüzden rota değişir; yanlış atış yeni risk doğurur. Böylece aksiyon koreografi değil **neden-sonuç zinciri** olur."
+    },
+    {
+      "type": "text",
+      "heading": "Karakterin becerisini sınırlarla birlikte göster",
+      "body": "Uzman karakter neyi neden yaptığını bilsin, fakat bilgi sınırsız olmasın. Ekipman, görüş, yorgunluk, zaman ve yanlış istihbarat taktiği etkilesin. Zafer yalnız rakibin aptallaşmasıyla gelmemeli."
+    },
+    {
+      "type": "text",
+      "heading": "Aksiyonun bedensel ve duygusal sonucunu sonraki sahneye taşı",
+      "body": "Darbe, düşme, uykusuzluk, kayıp ve korku bir sonraki sahnede yok olmasın. Yaralanma yalnız ‘gerçekçilik’ için değil karar kapasitesini değiştirmek için kullanılabilir. Büyük aksiyon anının ilişki ve hedef üzerindeki bedelini de göster."
+    },
+    {
+      "type": "steps",
+      "heading": "Aksiyon ilk taslağını nasıl yazmalısın?",
+      "intro": "İlk taslağın işi kusursuz cümle üretmek değil, türün dramatik motorunu baştan sona çalışır hâle getirmektir.",
+      "items": [
+        {
+          "title": "Yazarken öncelik",
+          "text": "İlk taslakta koreografiyi süsleme; kim nerede, ne istiyor ve hangi engeli aşıyor sorularını görünür tut."
+        },
+        {
+          "title": "Şimdilik yapma",
+          "text": "Karakteri darbe ve düşüşlerden sonuçsuz çıkarma; fiziksel bedelin sonraki sahneye taşınmasına izin ver."
+        },
+        {
+          "title": "Taslak ne zaman biter?",
+          "text": "Taslağı ana fiziksel hedefin sonuçlandığı ve karakterin bu sonuç için neyi feda ettiğinin göründüğü noktaya kadar tamamla."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Revizyonda aksiyonun okunabilirliğini test et",
+      "intro": "Hız, karışıklık demek değildir.",
+      "items": [
+        {
+          "title": "Konum kaybı",
+          "text": "Okur karakterlerin nerede olduğunu takip edebiliyor mu?"
+        },
+        {
+          "title": "Süs hareketi",
+          "text": "Bir hareket hedefe veya avantaja hiçbir şey katmıyor mu?"
+        },
+        {
+          "title": "Yaralanmayı unutma",
+          "text": "Bedensel bedeller sonraki vuruşlarda etkisini sürdürüyor mu?"
+        },
+        {
+          "title": "Set-piece izolasyonu",
+          "text": "Sahne bitince hikâye eski hâline mi dönüyor?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — Sekiz Dakika",
+      "body": "**Durum:** Sürücüsüz metro treninin kontrol ağı saldırıya uğrar.\n\n**Karakter:** Cem Arın, sinyalizasyon mühendisi.\n\n**Hedef:** Sekiz dakika içinde manuel fren protokolünü ön vagondaki yerel panele ulaştırmak.\n\n**Engeller:** Kilitli geçiş kapıları, kesilen aydınlatma, panikleyen yolcular ve hızlanan tren.\n\n**Tersine dönüş:** Fren paneline erişmek için enerji bölmek, arka vagonların kapı kilitlerini devre dışı bırakır."
+    },
+    {
+      "type": "text",
+      "heading": "Örnek: fiilleri çoğaltmak yerine sonuçları göster",
+      "body": "Cem kapıya vurmadı. Sensör kapağını söktü, iki kabloyu ayırdı. Kapı açıldı; aynı anda arka vagondan alarm çaldı. Ekranda yeni uyarı belirdi: KAPI KİLİTLERİ PASİF. Yol kazanmıştı, ama yüz kişinin güvenliğini başka bir riske çevirmişti."
+    },
+    {
+      "type": "steps",
+      "heading": "Aksiyon taslağını yayıma / paylaşmaya hazırlamadan önce",
+      "intro": "Önce yapıyı ve türe özgü tutarlılığı kapat; en son biçim ve son okuma turuna geç.",
+      "items": [
+        {
+          "title": "Türe özgü son kontrol",
+          "text": "Revizyonda fiziksel imkânsızlıkları, tekrar eden hareketleri ve sonucu değiştirmeyen aksiyon parçalarını kes."
+        },
+        {
+          "title": "Biçim ve süreklilik",
+          "text": "Mekân, süre, yaralanma, araç ve hareket sürekliliğini sahne sahne kontrol et."
+        },
+        {
+          "title": "İlk okur testi",
+          "text": "Okur hızlı okurken bile karakterlerin nerede olduğunu ve neden o hareketi yaptığını anlayabilmeli."
+        },
+        {
+          "title": "Tamamlama kararı",
+          "text": "Final aksiyonu karakterin en zor beceri gösterisi değil, fiziksel hedef ile ahlaki seçimin aynı anda çarpıştığı yer olmalı."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Şimdi sen yap — bu sayfadan çıkmadan 4 çıktı üret",
+      "intro": "Sekiz Dakika örneğini okumak yetmez. Aynı adımları kendi aksiyon eserin için uygula.",
+      "items": [
+        {
+          "title": "1 · Tek cümlelik çekirdek",
+          "text": "Fiziksel hedef + mekân kısıtı + saat + beceri sınırı + ahlaki bedeli tek cümlede yaz."
+        },
+        {
+          "title": "2 · Plan çıktısı",
+          "text": "Ana aksiyon sahnesini en az 8 neden-sonuç vuruşuna böl."
+        },
+        {
+          "title": "3 · İlk sahne",
+          "text": "Mekândaki bir özelliğin taktiği tamamen değiştirdiği kısa aksiyon sahnesi yaz."
+        },
+        {
+          "title": "4 · Revizyon notu",
+          "text": "Sadece gösterişli olduğu için duran bir hareketi çıkar ve sahne amacını sıkılaştır."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "Mekânsal netlik, sonuç zinciri ve karaktere özgü aksiyon seçimlerini incele.",
+      "items": [
+        {
+          "title": "Lee Child",
+          "text": "Aksiyonun öncesinde hedef ve mekânı sade biçimde kurma, sonra kısa sonuç zinciriyle ilerleme yöntemine bak."
+        },
+        {
+          "title": "Matthew Reilly",
+          "text": "Büyük set-piece'lerde sürekli değişen fiziksel avantaj ve zaman baskısını incele."
+        },
+        {
+          "title": "Suzanne Collins",
+          "text": "Aksiyonun bedelini karakter ilişkisi ve ahlaki seçimle birlikte taşıma biçimine bak."
+        },
+        {
+          "title": "Cormac McCarthy",
+          "text": "Şiddeti süslemek yerine sonuç ve atmosfer üzerinden ağırlaştırma yaklaşımını incele."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Aksiyon yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "Aksiyon sahnesinde kısa cümle şart mı?",
+          "answer": "Hayır. Netlik ve ritim önemlidir; cümle uzunluğu sahnenin algısına göre değişebilir."
+        },
+        {
+          "question": "Her aksiyon sahnesinde ölüm riski olmalı mı?",
+          "answer": "Hayır. Yakalanma, zaman kaybı, bilgi kaybı veya ilişki bedeli de güçlü risklerdir."
+        },
+        {
+          "question": "Teknik ayrıntı ne kadar olmalı?",
+          "answer": "Karakterin seçimini ve sonucu anlamaya yetecek kadar."
+        },
+        {
+          "question": "Aksiyon ile gerilim nasıl ayrılır?",
+          "answer": "Aksiyon gerçekleşen çatışmayı, gerilim ise gerçekleşme beklentisini daha çok merkezler; iyi eser ikisini birlikte kullanabilir."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Hedefi ve mekânı kurdun. Şimdi ilk avantaj değişimini yaz.",
+      "text": "Bir set-piece seç, dört fiziksel sınır koy ve her hamlenin yeni bedel üretmesini sağla.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "related": [
+    "macera",
+    "casusluk",
+    "gerilim"
+  ]
+}

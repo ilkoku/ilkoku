@@ -1,0 +1,453 @@
+{
+  "seoTitle": "Akademik İnceleme Nasıl Yazılır? | İlkOku",
+  "seoDescription": "Akademik incelemede araştırma sorusu, arama stratejisi, kaynak değerlendirme, sentez, yanlılık ve şeffaf raporlama adımlarını öğrenin.",
+  "summary": "Kaynakları peş peşe özetleme; açık bir inceleme sorusuyla literatürü sistemli biçimde ara, değerlendir, karşılaştır ve yeni bir senteze dönüştür.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Akademik inceleme, kaynak özeti değil literatürden yeni bir bilgi haritası üretme işidir",
+      "body": "İncelemede veri setin çoğu zaman yayımlanmış çalışmalardan oluşur. Bu nedenle hangi çalışmaları nasıl bulduğun, neden dahil ettiğin, kalite ve çelişkileri nasıl değerlendirdiğin sonucu doğrudan etkiler. Sentez, kaynakları tek tek anlatmak değil aralarındaki örüntüyü açıklamaktır."
+    },
+    {
+      "type": "cards",
+      "heading": "İnceleme sorusunu alanın gerçek belirsizliğinden çıkar",
+      "intro": "‘Bu konuda neler yazılmış?’ yerine karşılaştırılabilir bir soru kur.",
+      "items": [
+        {
+          "title": "Dağınık bulgular",
+          "text": "Aynı konuda farklı yönlere giden sonuçları bir araya getir."
+        },
+        {
+          "title": "Yöntem farkı",
+          "text": "Farklı ölçüm veya tasarımların sonuçları nasıl değiştirdiğini incele."
+        },
+        {
+          "title": "Zaman içi değişim",
+          "text": "Kavram veya bulgunun dönemler içinde nasıl evrildiğini sor."
+        },
+        {
+          "title": "Eksik nüfus / bağlam",
+          "text": "Literatürün hangi grup veya coğrafyayı sistemli biçimde dışarıda bıraktığını araştır."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Geniş literatür konusunu inceleme protokolüne dönüştür",
+      "body": "‘Dijital okuma’ çok geniştir. ‘Üniversite öğrencilerinde uzun metinlerin ekran ve basılı ortamda okunması, anlama ve hatırlama sonuçlarını nasıl etkiliyor?’ sorusu; veri tabanı, tarih aralığı, çalışma türü ve sonuç ölçütleri için dahil etme kuralları üretir."
+    },
+    {
+      "type": "cards",
+      "heading": "Akademik incelemeyi kaynak derlemesinden ayır",
+      "intro": "Kaynak sayısı değil seçim ve sentez mantığı belirleyicidir.",
+      "items": [
+        {
+          "title": "İnceleme ≠ bibliyografya",
+          "text": "Kaynakları listelemek yerine araştırma sorusuna göre analiz eder."
+        },
+        {
+          "title": "İnceleme ≠ özet zinciri",
+          "text": "‘A dedi, B dedi’ sırası yerine tema, yöntem ve bulgu ilişkisi kurar."
+        },
+        {
+          "title": "İnceleme ≠ seçilmiş görüşler",
+          "text": "Yalnız tezini destekleyen çalışmaları toplamak seçim yanlılığı üretir."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Akademik incelemeyi 10 aşamada kur",
+      "intro": "Arama ve seçim kararlarını baştan tanımla.",
+      "items": [
+        {
+          "title": "1 · İnceleme sorusu",
+          "text": "Kapsamı ve karşılaştırma eksenini belirle."
+        },
+        {
+          "title": "2 · Protokol",
+          "text": "Veri tabanı, tarih, dil, çalışma türü ve dahil/dışla ölçütlerini yaz."
+        },
+        {
+          "title": "3 · Arama dizileri",
+          "text": "Kavramların eş ve yakın terimlerini birleştir."
+        },
+        {
+          "title": "4 · Tarama",
+          "text": "Başlık/özet ve ardından tam metin değerlendirmesini kayıtlı yap."
+        },
+        {
+          "title": "5 · Veri çıkarımı",
+          "text": "Her çalışmadan aynı alanları sistemli biçimde çıkar."
+        },
+        {
+          "title": "6 · Kalite değerlendirmesi",
+          "text": "Yöntem gücü ve riskleri karşılaştır."
+        },
+        {
+          "title": "7 · Sınıflandırma",
+          "text": "Çalışmaları tema, yöntem veya sonuç örüntülerine ayır."
+        },
+        {
+          "title": "8 · Sentez",
+          "text": "Uzlaşı, çelişki ve boşlukları açıklayan yapı kur."
+        },
+        {
+          "title": "9 · Yanlılık kontrolü",
+          "text": "Arama ve yayın yanlılığının sonucu nasıl etkileyebileceğini tartış."
+        },
+        {
+          "title": "10 · Raporlama",
+          "text": "Seçim akışı, yöntem ve sınırlılıkları şeffaf yaz."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "İncelemeyi kaynak sırasına değil araştırma sorusuna göre yapılandır",
+      "intro": "Her bölüm literatür haritasında bir analitik görevi tamamlasın.",
+      "items": [
+        {
+          "title": "Problem ve kapsam",
+          "text": "İncelemenin neden gerekli olduğunu ve sınırını tanımla."
+        },
+        {
+          "title": "Yöntem",
+          "text": "Arama, seçim ve değerlendirme sürecini açıkla."
+        },
+        {
+          "title": "Literatür profili",
+          "text": "Çalışmaların dönem, yöntem ve örneklem dağılımını göster."
+        },
+        {
+          "title": "Tematik sentez",
+          "text": "Ana bulgu kümelerini karşılaştır."
+        },
+        {
+          "title": "Çelişki ve kalite",
+          "text": "Sonuç farklarının yöntem veya bağlamla ilişkisini tartış."
+        },
+        {
+          "title": "Boşluk ve sonuç",
+          "text": "Ne bildiğimizi, neyi bilmediğimizi ve sonraki araştırmayı yaz."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Akademik incelemenin anatomisi: soru, arama, seçim, değerlendirme ve sentez",
+      "body": "- **İnceleme sorusu:** Hangi literatürün içeri gireceğini belirler.\n- **Arama stratejisi:** Kaynak evrenine nasıl ulaşıldığını gösterir.\n- **Dahil/dışla ölçütleri:** Seçim kararlarını sınırlar.\n- **Veri çıkarım formu:** Çalışmaları karşılaştırılabilir hale getirir.\n- **Kalite değerlendirmesi:** Tüm çalışmaların eşit ağırlıkta olmadığını gösterir.\n- **Sentez:** Uzlaşı, çelişki ve boşluğu açıklar.\n- **Yanlılık:** Görünmeyen veya dışarıda kalan literatürün etkisini tartışır."
+    },
+    {
+      "type": "cards",
+      "heading": "İnceleme için altı izlenebilir dosya tut",
+      "intro": "Arama ve eleme kararlarını hafızada bırakma.",
+      "items": [
+        {
+          "title": "Arama günlüğü",
+          "text": "Veri tabanı, tarih, sorgu ve sonuç sayısını kaydet."
+        },
+        {
+          "title": "Tarama tablosu",
+          "text": "Dahil/dışla kararını kısa gerekçeyle yaz."
+        },
+        {
+          "title": "Veri çıkarım matrisi",
+          "text": "Amaç, örneklem, yöntem, ölçüm, bulgu ve sınırlılığı aynı sütunlarda tut."
+        },
+        {
+          "title": "Kalite notu",
+          "text": "Her çalışmanın yöntemsel güçlü ve zayıf tarafını kaydet."
+        },
+        {
+          "title": "Tema haritası",
+          "text": "Kaynakları sonuç veya yöntem kümelerine bağla."
+        },
+        {
+          "title": "Çelişki listesi",
+          "text": "Literatürün uzlaşmadığı noktaları özellikle görünür tut."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "İnceleme klasörünü arama, seçim ve sentez aşamalarına göre düzenle",
+      "intro": "Aynı kaynağı farklı aşamalarda kaybetmeden takip et.",
+      "items": [
+        {
+          "title": "01-protokol",
+          "text": "Soru, kapsam ve dahil/dışla kuralları."
+        },
+        {
+          "title": "02-arama",
+          "text": "Sorgular ve ham sonuç listeleri."
+        },
+        {
+          "title": "03-tarama",
+          "text": "Eleme kararları ve tam metin durumu."
+        },
+        {
+          "title": "04-veri-cikarimi",
+          "text": "Karşılaştırılabilir çalışma matrisi."
+        },
+        {
+          "title": "05-sentez",
+          "text": "Tema, çelişki, kalite ve yazı taslakları."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Akademik incelemenin asıl zanaatı: kaynakları özetlemekten sentezlemeye geçmek",
+      "body": "Sentezde tek tek çalışmalar değil ilişkiler özne olur: Hangi yöntemler benzer sonuç veriyor? Hangi bağlamlarda sonuç değişiyor? Çelişki örneklem farkından mı, ölçümden mi, kuramsal varsayımdan mı doğuyor? Metin bu soruların cevabını örgütlemelidir."
+    },
+    {
+      "type": "steps",
+      "heading": "Arama stratejisini tekrar edilebilir protokole dönüştür",
+      "intro": "Okur, yaklaşık olarak aynı aramayı yeniden yapabilsin.",
+      "items": [
+        {
+          "title": "Kavram blokları",
+          "text": "Ana kavramların eş, yakın ve alternatif yazımlarını çıkar."
+        },
+        {
+          "title": "Veri tabanı seçimi",
+          "text": "Alan için neden uygun olduklarını belirt."
+        },
+        {
+          "title": "Sorgu kaydı",
+          "text": "Boole operatörleri ve filtrelerle tam sorguyu sakla."
+        },
+        {
+          "title": "Tarih ve filtre",
+          "text": "Aramanın yapıldığı gün, dil, dönem ve belge türünü kaydet."
+        },
+        {
+          "title": "Ek arama",
+          "text": "Kaynakça zinciri, atıf takibi veya gri literatür kullanıyorsan yöntemi belirt."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Çalışmaları yalnız sonuçlarına göre değil yöntem kalitesine göre de oku",
+      "intro": "Aynı yönde sonuç veren iki çalışma aynı kanıt gücüne sahip olmayabilir.",
+      "items": [
+        {
+          "title": "Örneklem",
+          "text": "Seçim biçimi ve büyüklüğü araştırma sorusuna uygun mu?"
+        },
+        {
+          "title": "Ölçüm",
+          "text": "Kavramlar geçerli ve güvenilir araçlarla mı ölçülmüş?"
+        },
+        {
+          "title": "Tasarım",
+          "text": "Çalışmanın iddiası kullanılan tasarımın izin verdiği düzeyde mi?"
+        },
+        {
+          "title": "Analiz",
+          "text": "Analiz yöntemi veri ve soruyla uyumlu mu?"
+        },
+        {
+          "title": "Şeffaflık",
+          "text": "Eksik veri, dışlama ve sınırlılıklar raporlanmış mı?"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Sentez yaparken görünmeyen literatürü ve yanlılığı düşün",
+      "intro": "Yayımlanmış çalışmalar bütün araştırma evrenini temsil etmeyebilir.",
+      "items": [
+        {
+          "title": "Yayın yanlılığı",
+          "text": "Olumlu veya anlamlı sonuçların yayımlanma olasılığı daha yüksek olabilir."
+        },
+        {
+          "title": "Dil yanlılığı",
+          "text": "Yalnız tek dilde arama yapmak bazı bağlamları dışarıda bırakabilir."
+        },
+        {
+          "title": "Veri tabanı yanlılığı",
+          "text": "Tek platform alanın tamamını kapsamayabilir."
+        },
+        {
+          "title": "Seçim yanlılığı",
+          "text": "Kendi görüşünü destekleyen çalışmaları istemeden öne çıkarıp çıkarmadığını kontrol et."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "İlk inceleme taslağında kaynak isimlerini değil bulgu kümelerini merkeze al",
+      "intro": "Paragrafların öznesi mümkün olduğunca tek tek yazarlar değil literatürdeki örüntüler olsun.",
+      "items": [
+        {
+          "title": "Tema cümlesi",
+          "text": "Paragrafın hangi ortak bulguyu veya çelişkiyi anlattığını yaz."
+        },
+        {
+          "title": "Kaynak karşılaştırması",
+          "text": "Benzer ve farklı sonuçları aynı paragrafta ilişkilendir."
+        },
+        {
+          "title": "Yöntem açıklaması",
+          "text": "Sonuç farkının olası yöntemsel nedenini göster."
+        },
+        {
+          "title": "Ara sonuç",
+          "text": "Paragraf sonunda literatürden ne öğrendiğini ve neyin açık kaldığını yaz."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "İnceleme revizyonunda temsil ve sentez kalitesini denetle",
+      "intro": "Kaynak sayısı yüksek olsa bile literatür yanlış temsil edilebilir.",
+      "items": [
+        {
+          "title": "Kapsam testi",
+          "text": "Metin protokolde tanımlanan literatür evrenini gerçekten temsil ediyor mu?"
+        },
+        {
+          "title": "Sentez testi",
+          "text": "Paragraflar özet zinciri mi, yoksa kaynaklar arası ilişki mi kuruyor?"
+        },
+        {
+          "title": "Kalite testi",
+          "text": "Zayıf ve güçlü çalışmalar aynı ağırlıkla mı sunulmuş?"
+        },
+        {
+          "title": "Boşluk testi",
+          "text": "‘Araştırma yok’ denilen yerde arama stratejisi bu sonucu destekliyor mu?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — Dijital Okuma ve Anlama Üzerine Bulgular",
+      "body": "**Soru:** Üniversite öğrencilerinde uzun akademik metinlerin ekran ve basılı ortamda okunması, anlama ve hatırlama sonuçlarını nasıl etkiliyor?\n\n**Kapsam:** Belirli tarih aralığında hakemli deneysel ve yarı deneysel çalışmalar.\n\n**Dahil etme:** Üniversite örneklemi, uzun metin okuma, ekran–basılı karşılaştırması, ölçülmüş anlama veya hatırlama sonucu.\n\n**Veri çıkarımı:** Örneklem, metin uzunluğu, cihaz, süre baskısı, ölçüm türü ve sonuç.\n\n**Sentez sorusu:** Sonuç farkları ortamdan mı, süre baskısından mı, metin türünden mi etkileniyor?"
+    },
+    {
+      "type": "text",
+      "heading": "Örnek sentez paragrafı: çalışmalar değil örüntü merkezde",
+      "body": "İncelenen çalışmaların çoğu basılı okumada küçük bir anlama avantajı bildirse de bu fark özellikle süre baskısının bulunduğu tasarımlarda belirginleşmektedir. Sürenin katılımcı tarafından yönetildiği çalışmalarda ortam farkı daha zayıftır; bu durum okuma ortamı ile zaman yönetiminin birlikte değerlendirilmesi gerektiğini düşündürmektedir."
+    },
+    {
+      "type": "steps",
+      "heading": "İncelemeyi yayıma hazırlamadan önce yöntem şeffaflığını kontrol et",
+      "intro": "Okur kaynakların nasıl bulunduğunu ve seçildiğini anlayabilmeli.",
+      "items": [
+        {
+          "title": "Arama kaydı",
+          "text": "Veri tabanları, sorgular, tarihler ve filtreler tam mı?"
+        },
+        {
+          "title": "Seçim akışı",
+          "text": "Kaç kaynağın hangi aşamada neden dışlandığı kayıtlı mı?"
+        },
+        {
+          "title": "Kalite",
+          "text": "Çalışmaların yöntemsel gücü sonuç yorumuna yansıtılmış mı?"
+        },
+        {
+          "title": "Yanlılık / sınır",
+          "text": "Dil, veri tabanı, yayın ve kapsam sınırları açık mı?"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Bu eğitimden sekiz somut çıktı ile çık",
+      "intro": "İnceleme fikrini izlenebilir literatür araştırmasına dönüştür.",
+      "items": [
+        {
+          "title": "1 inceleme sorusu",
+          "text": "Kapsamı ve karşılaştırma eksenini yaz."
+        },
+        {
+          "title": "1 protokol",
+          "text": "Dahil/dışla ve veri tabanı kurallarını belirle."
+        },
+        {
+          "title": "1 arama dizisi",
+          "text": "Ana kavramları sorguya dönüştür."
+        },
+        {
+          "title": "1 tarama tablosu",
+          "text": "Seçim kararlarını gerekçeleriyle kaydet."
+        },
+        {
+          "title": "1 veri çıkarım matrisi",
+          "text": "Çalışmaları aynı alanlarda karşılaştır."
+        },
+        {
+          "title": "1 kalite kontrol şablonu",
+          "text": "Yöntemsel gücü sistemli değerlendir."
+        },
+        {
+          "title": "1 tema haritası",
+          "text": "Uzlaşı ve çelişki kümelerini çıkar."
+        },
+        {
+          "title": "1 sentez paragrafı",
+          "text": "En az üç kaynağı tek analitik örüntüde birleştir."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "Sistematik inceleme, kanıt sentezi ve literatür değerlendirme disiplinini yöntem kaynakları üzerinden incele.",
+      "items": [
+        {
+          "title": "Cochrane yaklaşımı",
+          "text": "Protokol, sistematik arama, risk değerlendirmesi ve şeffaf sentez ilkelerini incele."
+        },
+        {
+          "title": "PRISMA çerçevesi",
+          "text": "Arama ve çalışma seçim sürecinin şeffaf raporlanma mantığını incele."
+        },
+        {
+          "title": "Grant & Booth",
+          "text": "Farklı inceleme türlerinin amaç ve yöntem farklarını karşılaştır."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Akademik İnceleme yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "Akademik incelemede her bulunan kaynağı kullanmalı mıyım?",
+          "answer": "Hayır. Önceden belirlenmiş kapsam ve kalite ölçütlerine uymayan kaynaklar dışarıda bırakılabilir; kararın şeffaf olması gerekir."
+        },
+        {
+          "question": "Sistematik inceleme ile anlatı incelemesi aynı mı?",
+          "answer": "Hayır. Amaç, arama ve sentez yöntemleri farklı olabilir. Hangi inceleme türünü yaptığını ve yöntemini açıkça tanımlamalısın."
+        },
+        {
+          "question": "Literatürde çelişki varsa hangisini doğru kabul etmeliyim?",
+          "answer": "Önce tasarım, örneklem, ölçüm ve bağlam farklarını incele; çelişkinin nedenini açıklamak çoğu zaman tek taraf seçmekten daha değerlidir."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "İnceleme protokolünü kur",
+      "text": "İnceleme sorunun ve kapsamın hazırsa İlkOku Yazar Alanı'nda arama, seçim ve sentez dosyanı oluşturmaya başla.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "related": [
+    "makale",
+    "arastirma",
+    "vaka-analizi"
+  ],
+  "bridge": {
+    "href": "/yazarlar-icin/edebiyat/inceleme",
+    "label": "Edebî inceleme yazarlığı"
+  }
+}

@@ -1,0 +1,424 @@
+{
+  "seoTitle": "Portre Nasıl Yazılır? | İlkOku",
+  "seoDescription": "Kişi seçiminden ayırt edici ayrıntıya, sahne ve çelişkiden etik revizyona kadar adım adım edebî portre yazarlık eğitimi.",
+  "summary": "Bir insanın bütün hayatını anlatmaya çalışma; onu görünür kılan birkaç davranış, çelişki ve sahneyle canlı bir portre kur.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Portre, kişinin özeti değil karakteristik varlığını yakalayan seçilmiş bakıştır",
+      "body": "Portrede amaç bütün biyografiyi vermek değildir. Bir insanı ayırt edici yapan davranış, ses, mekân, alışkanlık ve çelişkiler seçilir. Güçlü portre, kişiyi tek sıfata indirgemeden okurun onunla aynı odada bulunduğunu hissettirir."
+    },
+    {
+      "type": "cards",
+      "heading": "Portre konusunu dört izden seç",
+      "intro": "Kişinin ünlü olması değil, gözlemlenebilir bir karakter dünyası taşıması önemlidir.",
+      "items": [
+        {
+          "title": "Alışkanlık",
+          "text": "Kişiyi hemen tanıtan tekrar eden davranışı bul."
+        },
+        {
+          "title": "Mekân",
+          "text": "Onunla özdeşleşen çalışma alanı, ev veya sokaktan gir."
+        },
+        {
+          "title": "Çelişki",
+          "text": "Dışarıdan görünen özellik ile iç davranış arasındaki farkı seç."
+        },
+        {
+          "title": "Ses",
+          "text": "Konuşma ritmi, kelime seçimi veya sessizlik biçimini gözle."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Biyografi bilgisinden portre çekirdeğine daral",
+      "body": "‘Cemal 62 yaşında saat tamircisi’ bilgidir. ‘Müşterinin bozuk saatini kulağına götürmeden önce kendi kol saatini masaya çıkarıp ters çeviriyor’ portre ayrıntısıdır. Bu davranışın kişiliği ve işi hakkında ne açtığını araştır."
+    },
+    {
+      "type": "cards",
+      "heading": "Portreyi biyografi ve röportajdan ayır",
+      "intro": "Seçicilik portre türünün temel gücüdür.",
+      "items": [
+        {
+          "title": "Portre ≠ biyografi",
+          "text": "Hayatın bütün dönemlerini kapsamak zorunda değildir."
+        },
+        {
+          "title": "Portre ≠ söyleşi",
+          "text": "Soru-cevap yerine gözlem, sahne ve anlatıcı seçimiyle kişi kurulur."
+        },
+        {
+          "title": "Portre ≠ övgü yazısı",
+          "text": "Kişiyi yalnız olumlu özelliklere indirgemek canlılığı azaltır."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Portreyi 7 aşamada kur",
+      "intro": "Önce gözlemle, sonra seç.",
+      "items": [
+        {
+          "title": "1 · Bakış açısı",
+          "text": "Bu kişiyi neden ve hangi bağlamda anlatıyorsun?"
+        },
+        {
+          "title": "2 · Gözlem",
+          "text": "Davranış, ses, mekân ve nesneleri kaydet."
+        },
+        {
+          "title": "3 · Arka plan",
+          "text": "Gerekli temel yaşam bilgisini doğrula."
+        },
+        {
+          "title": "4 · Çelişki",
+          "text": "Kişiyi tek sıfattan kurtaran karşıt özelliği bul."
+        },
+        {
+          "title": "5 · Sahne seçimi",
+          "text": "Kişiliği davranışla gösteren 2-3 sahne belirle."
+        },
+        {
+          "title": "6 · İlk taslak",
+          "text": "Bilgiyi sahnelerin arasına dozla."
+        },
+        {
+          "title": "7 · Etik revizyon",
+          "text": "Mahremiyet ve adil temsil sınırlarını kontrol et."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Portreyi birkaç güçlü sahne etrafında kur",
+      "intro": "Her bilgi eşit değer taşımaz; karakteri açan ayrıntıyı seç.",
+      "items": [
+        {
+          "title": "İlk görüntü",
+          "text": "Kişiyi bir davranış veya mekân içinde göster."
+        },
+        {
+          "title": "Ses",
+          "text": "Konuşma veya sessizlik biçimini duyur."
+        },
+        {
+          "title": "Arka plan",
+          "text": "Bugünkü kişiyi anlamaya yetecek kadar geçmiş ver."
+        },
+        {
+          "title": "Çelişki sahnesi",
+          "text": "İlk izlenimi zorlayan başka bir yüz göster."
+        },
+        {
+          "title": "Yankı",
+          "text": "Finalde kişiyi tek cümleyle açıklamak yerine onu taşıyan görüntüye dön."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Portrenin anatomisi: davranış, ses, mekân, çelişki ve seçilmiş geçmiş",
+      "body": "- **İlk izlenim:** Okur kişiyi ilk nasıl görüyor?\n- **Davranış:** Tekrarlanan hareket ne?\n- **Ses:** Nasıl konuşuyor veya susuyor?\n- **Mekân:** Nerede kendisi gibi?\n- **Nesne:** Hangi eşya karakteri açıyor?\n- **Çelişki:** İlk sıfatı hangi davranış bozuyor?\n- **Arka plan:** Hangi geçmiş bilgisi gerçekten gerekli?\n- **Anlatıcı:** Sen bu kişiye ne kadar yakınsın?"
+    },
+    {
+      "type": "cards",
+      "heading": "Portre için dört gözlem dosyası tut",
+      "intro": "Sıfat yerine davranış biriktir.",
+      "items": [
+        {
+          "title": "Fiil listesi",
+          "text": "Kişinin yaptığı küçük hareketleri kaydet."
+        },
+        {
+          "title": "Söz listesi",
+          "text": "Tekrar ettiği kelime ve cümleleri not et."
+        },
+        {
+          "title": "Nesne listesi",
+          "text": "Onunla özdeşleşen eşyaları ve kullanım biçimini yaz."
+        },
+        {
+          "title": "Çelişki notu",
+          "text": "Hakkındaki ilk düşünceni bozan anları kaydet."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Portre dosyasında sıfatı davranışa çevir",
+      "intro": "‘Titiz’ yazdıysan bunu hangi hareketin gösterdiğini bul.",
+      "items": [
+        {
+          "title": "Sıfat",
+          "text": "İlk yorumun: sabırlı, sert, dağınık…"
+        },
+        {
+          "title": "Kanıt davranışı",
+          "text": "Bu sıfatı doğuran somut hareket."
+        },
+        {
+          "title": "Karşı davranış",
+          "text": "Sıfatı tek boyutlu olmaktan çıkaran örnek."
+        },
+        {
+          "title": "Sahne",
+          "text": "İki davranışın görünür olduğu an."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Portrenin zanaatı: kişiyi tek sıfata hapsetmemek",
+      "body": "İnsan çelişkilidir. ‘Cömert adam’, ‘huysuz komşu’, ‘dahi sanatçı’ gibi etiketler başlangıç olabilir ama sonuç olmamalı. Okura davranışları göster ve sıfatı kendi kurmasına izin ver."
+    },
+    {
+      "type": "steps",
+      "heading": "Portreyi sıfat yığınıyla değil seçilmiş davranış ve ayrıntıyla kur",
+      "intro": "‘Karizmatik’, ‘sert’, ‘mütevazı’ demek yerine okurun bu sonucu çıkarabileceği sahne ve ayrıntıyı göster.",
+      "items": [
+        {
+          "title": "Davranış",
+          "text": "Kişinin beklerken, konuşurken, dinlerken veya karar verirken ne yaptığını gözle."
+        },
+        {
+          "title": "Mekân",
+          "text": "Çalışma masası, ev, sokak veya rutin gibi kişinin dünyasını anlatan çevre ayrıntısını seç."
+        },
+        {
+          "title": "Dil",
+          "text": "Tekrar ettiği kelimeler, duraksamalar ve cümle ritmi karaktere dair ipucu verebilir."
+        },
+        {
+          "title": "Kesme",
+          "text": "İlginç fakat merkez izlenimi büyütmeyen ayrıntıyı sırf gözlemledin diye kullanma."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Kişiyi tanımlamak yerine onu seçim yaptığı küçük sahnelerde göster",
+      "intro": "Portre, biyografideki kadar bütün hayatı anlatmayabilir; birkaç güçlü sahne kişiliğin gerilimini görünür kılabilir.",
+      "items": [
+        {
+          "title": "Açılış sahnesi",
+          "text": "Kişinin karakterini veya çelişkisini tek davranışta hissettiren an seç."
+        },
+        {
+          "title": "Karşıtlık",
+          "text": "Kamusal imge ile özel davranış, söz ile eylem veya güç ile kırılganlık arasındaki farkı araştır."
+        },
+        {
+          "title": "İlişki",
+          "text": "Kişinin başkalarıyla nasıl davrandığını gözlemek, doğrudan kendini anlatmasından farklı bilgi üretir."
+        },
+        {
+          "title": "Kapanış görüntüsü",
+          "text": "Özeti tekrarlamak yerine kişi hakkında kalan anlamı taşıyan son bir hareket veya görüntü kullan."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Gözlemi bağlam ve doğrulanabilir bilgiyle destekle",
+      "intro": "Bir karşılaşmadan kişinin tüm hayatına dair kesin sonuç çıkarmak portreyi karikatüre dönüştürür.",
+      "items": [
+        {
+          "title": "Temel olgular",
+          "text": "Yaş, görev, eser, tarih ve yer gibi dış bilgileri doğrula."
+        },
+        {
+          "title": "Geçmiş bağlamı",
+          "text": "Bugünkü davranışı açıklamak için geçmiş bilgisi kullanıyorsan güvenilir kaynağını kontrol et."
+        },
+        {
+          "title": "Başka bakış",
+          "text": "Gerekliyse kişiyle çalışan veya yaşayan başka insanların gözlemleriyle tek izlenimini sınayabilirsin."
+        },
+        {
+          "title": "Yorum sınırı",
+          "text": "Davranıştan psikolojik teşhis veya kanıtsız niyet sonucu çıkarmamaya dikkat et."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Yakınlık ile adil mesafeyi birlikte koru",
+      "intro": "Portre yazarı kişiye hayran da olabilir eleştirel de; metnin güveni yine doğruluk ve adalete bağlıdır.",
+      "items": [
+        {
+          "title": "Hayranlık körlüğü",
+          "text": "Olumlu izlenimin çelişkili veya zayıf yanları görmeni engellemesine izin verme."
+        },
+        {
+          "title": "Küçümseme",
+          "text": "Fiziksel ayrıntı veya kişisel alışkanlığı küçük düşürme aracı olarak kullanma."
+        },
+        {
+          "title": "Mahremiyet",
+          "text": "Kamusal portre için gerekli olmayan hassas özel bilgiyi teşhir etme."
+        },
+        {
+          "title": "Okur sözleşmesi",
+          "text": "Kişiyi ne kadar süre, hangi koşulda gözlemlediğini gerektiğinde açık ederek portrenin sınırını dürüst tut."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "İlk taslakta bilgi değil sahne öncelikli olsun",
+      "intro": "Biyografi notlarını portre metnine dökmek kolaydır; seçiciliği koru.",
+      "items": [
+        {
+          "title": "Sahneyle aç",
+          "text": "Doğum tarihiyle değil kişiyi gösteren anla başla."
+        },
+        {
+          "title": "Bilgiyi yerleştir",
+          "text": "Arka planı sahnenin ihtiyaç duyduğu yerde ver."
+        },
+        {
+          "title": "Çelişkiyi getir",
+          "text": "İlk izlenimi bozan ikinci davranışı erken saklama."
+        },
+        {
+          "title": "Açıklamayı azalt",
+          "text": "Davranış zaten gösteriyorsa sıfatı tekrar etme."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Revizyonda portreyi klişe ve mahremiyet testine sok",
+      "intro": "Canlı ayrıntı, gereksiz ifşa anlamına gelmez.",
+      "items": [
+        {
+          "title": "Klişe testi",
+          "text": "Kişiyi mesleğinin veya yaşının kalıbına mı indirgedin?"
+        },
+        {
+          "title": "Sıfat testi",
+          "text": "Her ana sıfatı davranışla gösterebiliyor musun?"
+        },
+        {
+          "title": "Mahremiyet",
+          "text": "Anlatının ihtiyacı olmayan özel bilgi var mı?"
+        },
+        {
+          "title": "Bakış testi",
+          "text": "Kendi sevgi veya öfken kişinin bütün portresini ele geçirmiş mi?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — Saatçi Cemal",
+      "body": "**Kişi:** 62 yaşında, kırk yıldır aynı pasajda çalışan saat tamircisi.\n\n**İlk izlenim:** Aşırı titiz ve sessiz.\n\n**Davranış:** Her müşterinin saatini dinlemeden önce kendi kol saatini çıkarıp ters çeviriyor.\n\n**Çelişki:** Dükkânda bütün saatler doğru çalışırken kendisi randevularına sürekli geç kalıyor.\n\n**Ana sahne:** Çocukken babasından kalan bozuk cep saatini hiçbir zaman tamir etmediğini göstermesi."
+    },
+    {
+      "type": "text",
+      "heading": "Örnek açılış: kişiyi hareket içinde göster",
+      "body": "Cemal Usta müşterinin saatini eline almadan önce kendi kol saatini çıkardı, camı masaya bakacak biçimde ters çevirdi. ‘İki saat aynı anda konuşursa hangisini dinleyeceğimi şaşırırım,’ dedi. Dükkânda on yedi duvar saati tik tak ediyordu."
+    },
+    {
+      "type": "steps",
+      "heading": "Portreyi paylaşmadan önce dört son kontrol yap",
+      "intro": "Kişinin canlılığı kadar adil temsili de önemlidir.",
+      "items": [
+        {
+          "title": "İsim/bilgi",
+          "text": "Temel biyografik ayrıntılar doğru mu?"
+        },
+        {
+          "title": "Mahremiyet",
+          "text": "Özel bilgi anlatı için gerçekten gerekli mi?"
+        },
+        {
+          "title": "Tek boyut",
+          "text": "Kişi yalnız bir sıfatla mı kalıyor?"
+        },
+        {
+          "title": "Son görüntü",
+          "text": "Final açıklama yerine portreyi taşıyan sahne veya ayrıntı bırakıyor mu?"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Bu eğitimden dört somut çıktı ile çık",
+      "intro": "Portre projenin gözlem malzemesini hazırla.",
+      "items": [
+        {
+          "title": "10 davranış",
+          "text": "Kişiye ait gözlemlenebilir hareketleri yaz."
+        },
+        {
+          "title": "3 söz",
+          "text": "Onun sesini taşıyan cümleleri seç."
+        },
+        {
+          "title": "1 çelişki",
+          "text": "İlk izlenimi bozan davranışı bul."
+        },
+        {
+          "title": "1 açılış sahnesi",
+          "text": "Kişiyi eylem içinde tanıtan sahneyi yaz."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "Edebî portrede seçici ayrıntı, gözlem ve anlatıcı mesafesinin nasıl çalıştığını incele.",
+      "items": [
+        {
+          "title": "Joseph Mitchell",
+          "text": "Sıradan insanların alışkanlık, mekân ve konuşma sesiyle nasıl unutulmaz portrelere dönüştüğünü incele."
+        },
+        {
+          "title": "Lytton Strachey",
+          "text": "Biyografik malzemede seçicilik ve karakteristik ayrıntı kullanımına bak."
+        },
+        {
+          "title": "Sait Faik",
+          "text": "İnsanları kısa karşılaşma, davranış ve şehir ayrıntısıyla görünür kılma biçimini incele."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Portre yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "Portre için kişiyle röportaj yapmak şart mı?",
+          "answer": "Hayır, fakat doğrudan gözlem ve doğrulanabilir bilgi gerekir. Röportaj güçlü bir kaynak olabilir."
+        },
+        {
+          "question": "Kişinin bütün hayatını anlatmalı mıyım?",
+          "answer": "Hayır. Portre seçicidir; karakteri açan geçmiş bilgisi yeterlidir."
+        },
+        {
+          "question": "Gerçek kişiyi eleştirebilir miyim?",
+          "answer": "Evet, fakat somut davranış ve adil bağlamla; hakaret, uydurma veya gereksiz özel bilgiyle değil."
+        },
+        {
+          "question": "Kendimi metne koyabilir miyim?",
+          "answer": "Evet. Kişiye ilişkin portreyi etkiliyorsa anlatıcı konumunu görünür kılmak dürüst olabilir."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Bir davranışı gerçekten gördüysen portreye başlayabilirsin.",
+      "text": "Kişini seç, gözlem dosyanı kur ve ilk portre sahnesini İlkOku Yazar Alanı'nda geliştirmeye başla.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "related": [
+    "biyografi",
+    "soylesi",
+    "gezi-yazisi"
+  ]
+}

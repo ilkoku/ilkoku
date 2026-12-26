@@ -1,0 +1,252 @@
+/* Kâğıdın kendi renkleri vardır; çevresi akşam ışığında olsa da yazı koyu, kâğıt açık kalır. */
+.frame {
+  --ink: var(--paper-ink);
+  --muted: var(--paper-muted);
+  --faint: var(--paper-muted);
+  --accent: var(--paper-accent);
+  color-scheme: light;
+  min-width: 0;
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  gap: 1rem;
+  overflow-x: auto;
+}
+
+.window {
+  position: relative;
+}
+
+.window[data-view="book"] {
+  overflow: clip;
+  border-radius: 6px;
+  box-shadow: 0 1.75rem 4.5rem rgba(24, 20, 48, 0.24);
+}
+
+.window[data-cropped="true"] {
+  overflow: clip;
+  border-radius: 0;
+}
+
+.stack {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform-origin: 0 0;
+}
+
+.sheet {
+  position: absolute;
+  inset-inline: 0;
+  border-radius: 6px;
+  background: var(--paper);
+}
+
+.window[data-view="paper"] .sheet {
+  box-shadow: 0 1rem 3rem rgba(24, 20, 48, 0.2);
+}
+
+.sheet span {
+  position: absolute;
+  bottom: 18px;
+  left: 0;
+  width: 100%;
+  color: var(--faint);
+  font-size: 11px;
+  text-align: center;
+}
+
+.heading {
+  position: absolute;
+  top: 65px;
+  height: 92px;
+  display: flex;
+  flex-direction: column;
+}
+
+.heading p {
+  overflow: hidden;
+  /* Kesme payı: Ğ, Ü ve ş satırın kutusundan taşar. */
+  padding-block: 4px;
+  margin-block: -4px;
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 16px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.heading input {
+  width: 100%;
+  /* Kutu harflerden yüksektir ki Ö, Ş ve Ğ'nin uçları kesilmesin; taşan pay başlığın yerini oynatmaz. */
+  height: 68px;
+  line-height: 68px;
+  margin: -8px 0 -10px;
+  color: var(--ink);
+  background: transparent;
+  caret-color: var(--accent);
+  font-family: var(--display);
+  font-synthesis: none;
+  font-weight: 600;
+  outline: none;
+}
+
+.heading small {
+  overflow: hidden;
+  padding-block: 4px;
+  margin-block: 0 -4px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 16px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.guide {
+  position: absolute;
+  outline: 0.3em solid color-mix(in srgb, var(--accent) 15%, transparent);
+  background: color-mix(in srgb, var(--accent) 15%, transparent);
+}
+
+.host {
+  position: absolute;
+}
+
+/* Metnin ölçüleri okuma ekranındakiyle (book-page.module.css) aynı kalmalı: yayınlanan sayfa sonları buradan ölçülür. */
+.text {
+  color: var(--ink, #25231f);
+  caret-color: var(--accent);
+  counter-reset: sira;
+  font-variant-ligatures: none;
+  outline: none;
+  overflow-wrap: break-word;
+  white-space: pre-wrap;
+}
+
+.text p {
+  position: relative;
+  min-height: 1lh;
+  margin-left: calc(var(--indent, 0) * 1.5em);
+  counter-reset: sira;
+}
+
+.text p[data-style="heading"] {
+  font-size: 1.3em;
+  font-weight: 700;
+}
+
+.text p[data-style="subheading"] {
+  font-size: 1.12em;
+  font-weight: 700;
+}
+
+.text p[data-style="quote"] {
+  padding-inline: 1.5em;
+  font-style: italic;
+  opacity: 0.82;
+}
+
+.text p[data-alignment="center"] {
+  text-align: center;
+}
+
+.text p[data-alignment="right"] {
+  text-align: right;
+}
+
+.text p[data-alignment="justify"] {
+  text-align: justify;
+}
+
+.text p[data-first-line="true"] {
+  text-indent: 2.2em;
+}
+
+.text p:is([data-list="bullet"], [data-list="number"]) {
+  padding-left: 2.2em;
+}
+
+.text p:is([data-list="bullet"], [data-list="number"])::before {
+  position: absolute;
+  left: 0;
+  width: 1.7em;
+  content: "•";
+  font-weight: 700;
+  opacity: 0.72;
+  text-align: right;
+}
+
+.text p[data-list="number"] {
+  counter-reset: none;
+  counter-increment: sira;
+}
+
+.text p[data-list="number"]::before {
+  content: counter(sira) ".";
+}
+
+.text strong {
+  font-weight: 700;
+}
+
+.text em {
+  font-style: italic;
+}
+
+.text u {
+  text-decoration: underline;
+}
+
+.text p[data-placeholder]::after {
+  position: absolute;
+  top: 0;
+  left: 0;
+  color: var(--faint);
+  content: attr(data-placeholder);
+  font-family: var(--display);
+  font-size: 22px;
+  letter-spacing: 0;
+  line-height: 1.35;
+  pointer-events: none;
+}
+
+.text [data-match] {
+  background: rgba(255, 205, 64, 0.5);
+}
+
+.text::selection,
+.text *::selection {
+  background: color-mix(in srgb, var(--accent) 24%, transparent);
+}
+
+.pager {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  padding: 0.25rem;
+  border-radius: 999px;
+  color: var(--ink);
+  background: var(--paper);
+  box-shadow: 0 0.6rem 1.6rem rgba(24, 20, 48, 0.16);
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.pager button {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+
+.pager button:hover:enabled {
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+}
+
+.pager button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}

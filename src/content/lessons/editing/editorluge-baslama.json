@@ -1,0 +1,239 @@
+{
+  "seoTitle": "Editörlüğe Başlama | İlkOku Editörlük Okulu",
+  "seoDescription": "Editörün rolünü, müdahale sınırını, ilk okuma yaklaşımını, editoryal geri bildirimi ve profesyonel çalışma ilkelerini adım adım öğren.",
+  "updatedAt": "2026-11-11",
+  "lead": "Bir metni düzeltmeye başlamadan önce editörün ne yaptığını, nerede durduğunu ve iyi bir editoryal kararın nasıl kurulduğunu öğren.",
+  "summary": "Profesyonel editörlük yalnız hata bulmak değildir. Metnin niyetini anlamak, sorunu doğru katmanda teşhis etmek, görüşünü metinden kanıtlamak ve yazara uygulanabilir seçenekler sunmaktır.",
+  "highlights": [
+    "Rolü tanı",
+    "Kapsamı belirle",
+    "Metinden kanıtla",
+    "Seçenek üret",
+    "Yazarın sesini koru"
+  ],
+  "intent": {
+    "eyebrow": "Editörlük Okulu · başlangıç",
+    "question": "Editör ne yapar, ne yapmaz ve bir metne nereden başlamalıdır?",
+    "answer": "Editörlüğü cümle düzeltmekten önce kapsam belirleme, ilk okumayı koruma, sorunu doğru katmana yerleştirme ve metinden kanıt gösterme disiplini olarak kur.",
+    "caseLabel": "Bu eğitimi diğerlerinden ayıran şey",
+    "caseText": "Bu eğitimde amaç yazarı yeniden yazmak değil; müdahale düzeyini, editörün yetki sınırını ve gerekçeli geri bildirimin nasıl üretileceğini somut çalışma adımlarına ayırmaktır.",
+    "outputsLabel": "Eğitim sonunda elinde olacaklar",
+    "outputs": [
+      "Net görev ve müdahale kapsamı",
+      "İlk okuma not sistemi",
+      "Kanıta dayalı editör notu",
+      "Yazarın karar hakkını koruyan çalışma sınırı"
+    ]
+  },
+  "sections": [
+    {
+      "tone": "white",
+      "eyebrow": "Bu eğitim sana ne kazandıracak?",
+      "title": "Editörlüğe düzeltme refleksiyle değil, profesyonel değerlendirme disipliniyle başla.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Editörün rolünü ayır",
+              "text": "Editörlük, yazarı taklit etmek ya da eseri kendi zevkine göre yeniden yazmak değildir. Metnin amacını görünür kılar, sorunları gerekçelendirir ve uygulanabilir seçenekler sunar."
+            },
+            {
+              "title": "Müdahale düzeyini seç",
+              "text": "Yapısal sorunla cümle düzeyindeki sorunu birbirine karıştırmadan hangi aşamada hangi tür müdahalenin gerekli olduğunu belirle."
+            },
+            {
+              "title": "Metinden kanıt göster",
+              "text": "‘Tempo düşük’ gibi genel yargılar yerine sorunun nerede, nasıl ve okuma deneyimini neden etkilediğini metinden izlenebilir biçimde açıkla."
+            },
+            {
+              "title": "Yazarın sesini koru",
+              "text": "Öneri üretirken yaratıcı kararın yazara ait olduğunu ve editörün görevinin metni tek bir doğruya zorlamak olmadığını unutma."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "night",
+      "eyebrow": "Öğrenme yolu",
+      "title": "İlk okumadan uygulanabilir editör önerisine giden yolu kur.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 3,
+          "items": [
+            {
+              "title": "Kapsamı tanımla",
+              "text": "İşe başlamadan önce senden ne beklendiğini netleştir: yapısal değerlendirme mi, dil-anlatım çalışması mı, son okuma mı?"
+            },
+            {
+              "title": "İlk okumayı bozma",
+              "text": "İlk turda her cümleyi düzeltmeye çalışma. Okur gibi ilerle; metnin vaadini, ritmini, güçlü yönlerini ve seni metinden çıkaran noktaları kaydet."
+            },
+            {
+              "title": "Sorunu sınıflandır",
+              "text": "Tespiti yapı, karakter, bakış açısı, tempo, tutarlılık, dil, anlatım veya teknik doğruluk gibi doğru editoryal katmana yerleştir."
+            },
+            {
+              "title": "Kanıtı bul",
+              "text": "Yorumunu somut bir sahneye, paragrafa, tekrar eden örüntüye veya metindeki çelişkiye bağla."
+            },
+            {
+              "title": "Seçenek üret",
+              "text": "Yazarın yerine çözüm yazmak yerine sorunun işlevini açıkla ve birden fazla uygulanabilir revizyon yolu öner."
+            },
+            {
+              "title": "Karar hakkını koru",
+              "text": "Editör önerir, gerekçelendirir ve riskleri açıklar; eserin yaratıcı yönüne ilişkin son karar yazara aittir."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "cream",
+      "eyebrow": "Editörlük türlerini ayır",
+      "title": "Her sorun aynı editoryal katmanda çözülmez.",
+      "text": [
+        "Profesyonel çalışmanın ilk şartı, metnin hangi aşamada olduğunu ve senden hangi düzeyde müdahale beklendiğini bilmektir. Büyük yapısal kararlarla noktalama düzeltmesini aynı turda yapmak hem odağı hem de raporun değerini zayıflatabilir."
+      ],
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Yapısal editörlük",
+              "text": "Eserin büyük ölçeğine bakar: olay örgüsü, bölüm düzeni, karakter gelişimi, tempo, anlatı mantığı ve bütünlük."
+            },
+            {
+              "title": "Dil ve anlatım editörlüğü",
+              "text": "Cümlelerin açıklığı, akıcılığı, tekrarlar, ton, sözcük seçimi ve anlatım sürekliliği üzerinde çalışır; yazarın sesini korumayı hedefler."
+            },
+            {
+              "title": "Düzeltme ve teknik kontrol",
+              "text": "Yazım, noktalama, tutarlılık ve belirlenmiş yazım kurallarına uyum gibi daha teknik katmanları kontrol eder."
+            },
+            {
+              "title": "Son okuma",
+              "text": "Metin büyük ölçüde tamamlandıktan sonra kalan küçük hataları, dizgi veya aktarım sırasında oluşan sorunları yakalamaya odaklanır."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pair": [
+        {
+          "tone": "violet",
+          "eyebrow": "Örnek vaka",
+          "title": "“Bu bölüm çok uzun” demek editörlük değildir.",
+          "text": [
+            "Bir bölümde karakterin geçmişi üç sayfa boyunca açıklanıyor ve ana çatışma tamamen duruyor olsun. Zayıf geri bildirim “Burası sıkıcı, kısalt” der. Profesyonel editör ise sorunun yerini ve etkisini gösterir: “Ana çatışma başladıktan sonra üç sayfalık geçmiş anlatısı sahnenin aciliyetini kesiyor. Bu bilginin hangisi karakterin şu anki kararını anlamak için zorunlu? Kalan ayrıntılar daha sonraki sahnelere dağıtılabilir mi?”"
+          ]
+        },
+        {
+          "tone": "white",
+          "eyebrow": "Editör kendine ne sorar?",
+          "blocks": [
+            {
+              "type": "questions",
+              "items": [
+                "Sorun gerçekten nerede başlıyor?",
+                "Bu tespit metinden hangi kanıtla gösterilebilir?",
+                "Sorunun okur üzerindeki etkisi ne?",
+                "Yazarın amacını koruyan hangi seçenekler var?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "eyebrow": "Profesyonel sınırlar",
+      "title": "İyi editörlük güven, kapsam ve yaratıcı sınır bilinci gerektirir.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "surface": "sand",
+          "items": [
+            {
+              "title": "Gizlilik",
+              "text": "İncelediğin taslak yayımlanmamış bir çalışma olabilir. Metni, notları ve yazarla yapılan yazışmaları yalnız yetkilendirilmiş çalışma amacıyla kullan."
+            },
+            {
+              "title": "Çıkar çatışması",
+              "text": "Tarafsızlığını etkileyebilecek kişisel veya profesyonel bir ilişki varsa bunu görev başlamadan görünür kıl."
+            },
+            {
+              "title": "Kapsam sınırı",
+              "text": "Editoryal görüşü hukuki, tıbbi, akademik doğrulama veya yayınevi kabul garantisi gibi başka uzmanlık alanlarının yerine koyma."
+            },
+            {
+              "title": "Yazarın sesi",
+              "text": "Metni daha ‘senin gibi’ yapmak editörlük değildir. Özgün sesin işlevini anlamadan yapılan müdahale eseri güçlendirmek yerine düzleştirebilir."
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "label": "İlkOku Editoryal Standartlarını incele",
+          "href": "/editoryal-standartlar"
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "eyebrow": "Kendin dene",
+      "title": "İlk mini editör değerlendirmeyi hazırla.",
+      "text": [
+        "Amaç metni düzeltip bitirmek değil; bir editör gibi gözlem yapıp gerekçeli ve sınırları belli bir öneri üretmektir."
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "columns": 2,
+          "items": [
+            "Kendi yazdığın ya da kullanma iznin olan 600–1000 kelimelik kısa bir metin seç.",
+            "İlk okumada yalnız üç şey yaz: metnin vaadi, en güçlü yanı ve seni okuma akışından çıkaran ilk nokta.",
+            "Bulduğun sorunu ‘yapı’, ‘karakter’, ‘tempo’, ‘dil/anlatım’ veya ‘tutarlılık’ katmanlarından birine yerleştir.",
+            "Sorunu tek cümleyle yargılamak yerine metinden bir kanıt ve bu kanıtın okur üzerindeki etkisini yaz.",
+            "En az iki farklı revizyon seçeneği üret; metni yazar adına yeniden yazma."
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "indigo",
+      "eyebrow": "İlkOku’da uygula",
+      "title": "Editörlüğe önce doğru çalışma ilkeleriyle başla.",
+      "text": [
+        "İlkOku’daki editör akışında eser sürümü, görev kapsamı, bağımsız değerlendirme ve kayıtlı rapor mantığı birlikte çalışır. Eğitimin bir sonraki adımında bir metni ilk okumadan profesyonel değerlendirme raporuna nasıl taşıyacağını öğreneceksin."
+      ],
+      "blocks": [
+        {
+          "type": "actions",
+          "items": [
+            {
+              "label": "Editör olarak başla",
+              "href": "/kayit?rol=editor"
+            },
+            {
+              "label": "Editörler İçin sayfasına dön",
+              "href": "/editorler-icin"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "next": {
+    "href": "/editorler-icin/egitim/metin-degerlendirme",
+    "label": "Metin Değerlendirme eğitimine geç",
+    "reason": "Editörün görev ve yetki sınırını netleştirdiysen, sıradaki adım bir eseri ilk okumadan kanıta dayalı değerlendirme raporuna götürmek."
+  }
+}

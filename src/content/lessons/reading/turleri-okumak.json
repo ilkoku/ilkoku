@@ -1,0 +1,179 @@
+{
+  "seoTitle": "Eser Türleri Nasıl Okunur? | İlkOku Okurluk Okulu",
+  "seoDescription": "Roman, öykü, polisiye, fantastik, bilim kurgu, distopya ve diğer türleri kendi anlatı mantığıyla okumayı öğrenin.",
+  "lead": "Her tür okura farklı bir söz verir. Polisiye ipuçlarıyla, fantastik kendi dünya kurallarıyla, distopya ise toplum ve güç ilişkileriyle başka bir dikkat biçimi ister.",
+  "summary": "Romanı, polisiyeyi, fantastiği, distopyayı ve diğer türleri kendi okuma mantığıyla keşfet.",
+  "highlights": [
+    "Öğren",
+    "Örneği incele",
+    "Metni çöz",
+    "Kendin dene",
+    "İlkOku’da uygula"
+  ],
+  "sections": [
+    {
+      "tone": "white",
+      "eyebrow": "Bu eğitim sana ne kazandıracak?",
+      "title": "Okuma davranışını görünür ve geliştirilebilir hâle getir.",
+      "text": [
+        "Bu eğitim, tür beklentisini katı bir formül olarak değil; metnin neyi nasıl kurduğunu anlamaya yarayan bir okuma aracı olarak kullanmayı öğretir."
+      ],
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Tür sözleşmesini anlamak",
+              "text": "Bir türün okura hangi temel deneyimi vaat ettiğini fark et."
+            },
+            {
+              "title": "Kuralları izlemek",
+              "text": "Metnin kendi dünyasında koyduğu kuralların tutarlı biçimde işletilip işletilmediğini kontrol et."
+            },
+            {
+              "title": "Beklentiyle oynamayı görmek",
+              "text": "Yazarın tür beklentisini ne zaman karşıladığını, ne zaman bilinçli biçimde kırdığını ayırt et."
+            },
+            {
+              "title": "Türler arası okumak",
+              "text": "Bir eserin birden fazla türün araçlarını nasıl birlikte kullanabildiğini gör."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "night",
+      "eyebrow": "Öğrenme yolu",
+      "title": "Bilgiyi okumaktan bilinçli okuma pratiğine geç.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 3,
+          "numbering": "stage",
+          "items": [
+            {
+              "title": "Türü tanı",
+              "text": "Eserin temel türünü ve olası alt türlerini belirle."
+            },
+            {
+              "title": "Vaadi bul",
+              "text": "Bu tür okura hangi temel merakı veya deneyimi sunuyor?"
+            },
+            {
+              "title": "Kuralları çıkar",
+              "text": "Dünya, bilgi, gerçeklik veya çözüm kurallarını not et."
+            },
+            {
+              "title": "Sinyalleri takip et",
+              "text": "Türe özgü ipuçlarını ve tekrarları izle."
+            },
+            {
+              "title": "Sapmaları incele",
+              "text": "Beklentiden ayrılan noktaların bilinçli bir işlevi olup olmadığını sorgula."
+            },
+            {
+              "title": "Tür başarısını değerlendir",
+              "text": "Eserin kendi kurduğu tür vaadini ne ölçüde karşıladığını gerekçelendir."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "cream",
+      "eyebrow": "Temel analiz araçları",
+      "title": "Okurken hangi işaretlere bakacağını bil.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Polisiye",
+              "text": "Bilgi dağılımı, ipucu, şüpheli, yanlış yönlendirme ve çözümün geriye dönük adaleti önem kazanır."
+            },
+            {
+              "title": "Fantastik",
+              "text": "Dünya kuralları, büyü veya mitoloji, sınırlar ve bunların karakter seçimleri üzerindeki etkisi izlenir."
+            },
+            {
+              "title": "Bilim kurgu",
+              "text": "Temel varsayım ile bu varsayımın teknoloji, toplum ve insan davranışı üzerindeki sonuçları sorgulanır."
+            },
+            {
+              "title": "Distopya",
+              "text": "Güç, kontrol, propaganda, normallik ve bireyin sisteme karşı konumu okumanın ana eksenine dönüşür."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pair": [
+        {
+          "tone": "violet",
+          "eyebrow": "Örneği incele",
+          "title": "Aynı olaya tür değişince neden başka gözle bakarız?",
+          "text": [
+            "Bir karakterin kaybolması polisiyede bilgi ve şüpheli dağılımını, fantastikte dünyanın kurallarını, distopyada ise devletin veya sistemin kişiyi nasıl görünmez kıldığını sorgulatabilir. Olay aynı olsa da okuma sorusu değişir."
+          ]
+        },
+        {
+          "tone": "white",
+          "eyebrow": "Kendine sor",
+          "blocks": [
+            {
+              "type": "questions",
+              "items": [
+                "Tür bana hangi temel soruyu sorduruyor?",
+                "Metnin kendi kuralları neler?",
+                "Beklentim bozulduğunda bunun anlatısal bir nedeni var mı?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "eyebrow": "Kendin dene",
+      "title": "Bir eseri tür merceğiyle yeniden oku",
+      "text": [
+        "Seçtiğin eserin türünü belirle ve yalnız o türe özgü dört sinyal çıkar."
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "columns": 2,
+          "items": [
+            "Ana tür ve varsa alt türü yaz.",
+            "Türün okura verdiği temel vaadi tek cümlede tanımla.",
+            "Dört türe özgü sinyal bul.",
+            "Eserin beklentiyi karşıladığı veya kırdığı bir anı gerekçelendir."
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "indigo",
+      "eyebrow": "İlkOku’da uygula",
+      "title": "Türünü seç, okuma merceğini değiştir.",
+      "text": [
+        "Kurgu türleri rehberlerinde roman, polisiye, fantastik ve diğer anlatı biçimlerinin farklarını karşılaştır. Okuduğun eseri türün kendi sorularıyla incelemeye başla."
+      ],
+      "blocks": [
+        {
+          "type": "actions",
+          "items": [
+            {
+              "label": "Kurgu türlerini incele",
+              "href": "/yazarlar-icin/kurgu"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

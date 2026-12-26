@@ -1,0 +1,441 @@
+{
+  "seoTitle": "Akademik Araştırma Nasıl Yapılır ve Yazılır? | İlkOku",
+  "seoDescription": "Araştırma probleminden tasarıma, örneklem, veri toplama, analiz, etik, raporlama ve yeniden üretilebilirliğe kadar adım adım akademik araştırma eğitimi.",
+  "summary": "Merakı sistemli araştırmaya dönüştür: doğru soruyu kur, uygun yöntemi seç, veriyi izlenebilir biçimde üret ve sonucu sınırlarıyla raporla.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Araştırma, sonuca ulaşma tekniği değil güvenilir soru sorma ve sınama sürecidir",
+      "body": "Araştırmacı istediği sonucu kanıtlamaya değil, soruyu en uygun veri ve yöntemle sınamaya çalışır. İyi tasarım; soru, örneklem, ölçüm, analiz ve yorum arasında uyum kurar. Yöntem seçimi sonuçtan sonra değil, veri toplanmadan önce düşünülür."
+    },
+    {
+      "type": "cards",
+      "heading": "Araştırma problemini gözlem, çelişki ve boşluktan çıkar",
+      "intro": "Önce sorunun neden araştırmaya değer olduğunu kanıtla.",
+      "items": [
+        {
+          "title": "Gözlenen örüntü",
+          "text": "Tekrarlanan ama açıklaması belirsiz bir davranış, süreç veya sonuç seç."
+        },
+        {
+          "title": "Çelişen bulgular",
+          "text": "Literatürde farklı sonuç veren çalışmaların neden ayrıştığını sor."
+        },
+        {
+          "title": "Eksik grup / bağlam",
+          "text": "Mevcut bilginin kapsamadığı örneklem, coğrafya veya zaman aralığını araştır."
+        },
+        {
+          "title": "Uygulama sorunu",
+          "text": "Gerçek hayatta karar vermeyi zorlaştıran bilgi eksikliğini ölçülebilir soruya dönüştür."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Meraktan araştırma tasarımına geç",
+      "body": "‘Uzaktan çalışmak verimli mi?’ çok geniştir. ‘Haftada en az üç gün uzaktan çalışan bilgi çalışanlarında toplantı yoğunluğu ile kesintisiz odak bloklarının süresi nasıl ilişkilidir?’ sorusu ise örneklem, değişken ve veri toplama planı kurmaya izin verir."
+    },
+    {
+      "type": "cards",
+      "heading": "Araştırmayı bilgi toplamaktan ayır",
+      "intro": "Kaynak veya veri yığını araştırma tasarımı değildir.",
+      "items": [
+        {
+          "title": "Araştırma ≠ internet taraması",
+          "text": "Kaynak bulmak başlangıçtır; yöntemli soru ve analiz gerekir."
+        },
+        {
+          "title": "Araştırma ≠ anket yapmak",
+          "text": "Anket yalnız veri toplama aracıdır; tasarımın kendisi değildir."
+        },
+        {
+          "title": "Araştırma ≠ sonuç aramak",
+          "text": "Hipotezi desteklemeyen veri de araştırmanın sonucudur."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Araştırmayı 11 aşamada kur",
+      "intro": "Veriyi toplamadan önce tasarım kararlarını görünür hale getir.",
+      "items": [
+        {
+          "title": "1 · Problem",
+          "text": "Bilgi açığını ve önemini tanımla."
+        },
+        {
+          "title": "2 · Soru / hipotez",
+          "text": "Araştırmanın neyi sınayacağını açıkça yaz."
+        },
+        {
+          "title": "3 · Literatür",
+          "text": "Kavramları, ölçümleri ve önceki sonuçları haritala."
+        },
+        {
+          "title": "4 · Tasarım",
+          "text": "Nicel, nitel, karma, deneysel, gözlemsel veya uygun başka yaklaşımı seç."
+        },
+        {
+          "title": "5 · Örneklem",
+          "text": "Kimden, nereden, ne kadar ve neden veri toplanacağını belirle."
+        },
+        {
+          "title": "6 · Ölçüm / veri kaynağı",
+          "text": "Değişkenleri veya nitel veriyi nasıl üreteceğini tanımla."
+        },
+        {
+          "title": "7 · Etik",
+          "text": "Onam, gizlilik, risk ve veri güvenliği kararlarını planla."
+        },
+        {
+          "title": "8 · Veri toplama",
+          "text": "Protokole sadık ve kayıtlı biçimde uygula."
+        },
+        {
+          "title": "9 · Analiz",
+          "text": "Soruyla uyumlu analiz yöntemini kullan."
+        },
+        {
+          "title": "10 · Yorum",
+          "text": "Bulguyu alternatif açıklamalar ve sınırlılıklarla değerlendir."
+        },
+        {
+          "title": "11 · Raporlama",
+          "text": "Yöntem ve sonucu başkasının değerlendirebileceği açıklıkta yaz."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Araştırma dosyasını karar zinciri olarak kur",
+      "intro": "Her tasarım kararı bir önceki sorudan türesin.",
+      "items": [
+        {
+          "title": "Problem",
+          "text": "Neyi bilmiyoruz?"
+        },
+        {
+          "title": "Soru",
+          "text": "Tam olarak neyi öğrenmek istiyoruz?"
+        },
+        {
+          "title": "Tasarım",
+          "text": "Bu soruyu hangi araştırma mantığı cevaplar?"
+        },
+        {
+          "title": "Veri",
+          "text": "Hangi gözlem veya kayıt kanıt oluşturur?"
+        },
+        {
+          "title": "Analiz",
+          "text": "Veriyi hangi işlem anlamlı hale getirir?"
+        },
+        {
+          "title": "Yorum",
+          "text": "Sonuç ne söyler, ne söylemez?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Araştırmanın anatomisi: tasarım kararlarını görünür kıl",
+      "body": "- **Problem:** Bilgi açığı.\n- **Araştırma sorusu / hipotez:** Sınanacak ifade.\n- **Evren ve örneklem:** Sonucun kimi temsil ettiği.\n- **Ölçüm / veri üretimi:** Kanıtın nasıl elde edildiği.\n- **Analiz:** Veriye uygulanan işlem.\n- **Etik:** Katılımcı ve veri sorumluluğu.\n- **Sınırlılık:** Sonucun geçerli olduğu sınır."
+    },
+    {
+      "type": "cards",
+      "heading": "Araştırma için beş kontrol dosyası tut",
+      "intro": "Tasarımı hafızaya değil kayda bağla.",
+      "items": [
+        {
+          "title": "Araştırma protokolü",
+          "text": "Soru, örneklem, veri, analiz ve etik adımları tek belgede sabitle."
+        },
+        {
+          "title": "Değişken / kod kitabı",
+          "text": "Her ölçüm veya kodun tanımını, birimini ve kaynağını yaz."
+        },
+        {
+          "title": "Karar günlüğü",
+          "text": "Tasarım ve analiz değişikliklerinin nedenini tarihli tut."
+        },
+        {
+          "title": "Veri sözlüğü",
+          "text": "Dosya, sütun, eksik değer ve dönüşüm kurallarını açıkla."
+        },
+        {
+          "title": "Sapma kaydı",
+          "text": "Planlanan yöntemden ayrıldıysan neyin neden değiştiğini kaydet."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Araştırma klasörünü ham veri ile yorumu ayıracak biçimde düzenle",
+      "intro": "Orijinal veri, temizlenmiş veri, analiz ve rapor birbirine karışmasın.",
+      "items": [
+        {
+          "title": "01-protokol",
+          "text": "Onaylı veya güncel araştırma planını sakla."
+        },
+        {
+          "title": "02-ham-veri",
+          "text": "Üzerine yazma; orijinal veriyi değişmeden koru."
+        },
+        {
+          "title": "03-temiz-veri",
+          "text": "Dönüşüm ve temizlik sonrası çalışma kopyasını tut."
+        },
+        {
+          "title": "04-analiz",
+          "text": "Kod, çıktı ve yorum notlarını sürümlü sakla."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Araştırmanın asıl zanaatı: soru ile yöntem arasında uyum kurmak",
+      "body": "Nedensel bir soru gözlemsel veriyle sınırsız biçimde cevaplanamaz; küçük ve seçilmiş örneklem tüm nüfusu temsil etmeyebilir; öz-bildirim ile gerçek davranış aynı şey değildir. Yöntem seçiminin gücü ve sınırı, sonuç cümlesinin sınırını belirler."
+    },
+    {
+      "type": "cards",
+      "heading": "Araştırma tasarımını sorunun yapısına göre seç",
+      "intro": "Yöntemi alışkanlıktan değil araştırma sorusundan türet.",
+      "items": [
+        {
+          "title": "Betimleyici",
+          "text": "Bir durumun dağılımını, sıklığını veya özelliklerini ortaya koyar."
+        },
+        {
+          "title": "İlişkisel",
+          "text": "Değişkenlerin birlikte değişip değişmediğini inceler; tek başına nedensellik kurmaz."
+        },
+        {
+          "title": "Deneysel / yarı deneysel",
+          "text": "Müdahale ve karşılaştırmayla nedensel çıkarımı güçlendirmeyi amaçlar."
+        },
+        {
+          "title": "Nitel",
+          "text": "Deneyim, anlam, süreç ve bağlamı derinlemesine anlamaya odaklanır."
+        },
+        {
+          "title": "Karma",
+          "text": "Nicel ve nitel veriyi tek sorunun farklı katmanlarını cevaplamak için birlikte kullanır."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Örneklem ve ölçüm hatasını veri toplamadan önce azalt",
+      "intro": "Kötü ölçümü büyük veriyle telafi edemezsin.",
+      "items": [
+        {
+          "title": "Hedef evreni tanımla",
+          "text": "Sonucu hangi gruba genellemek istediğini açıkla."
+        },
+        {
+          "title": "Örnekleme yolunu yaz",
+          "text": "Katılımcı veya birimlerin araştırmaya nasıl girdiğini belirt."
+        },
+        {
+          "title": "Ölçüm geçerliliğini sorgula",
+          "text": "Araç gerçekten ölçmek istediğin kavramı ölçüyor mu?"
+        },
+        {
+          "title": "Pilot uygula",
+          "text": "Sorular, süreç ve veri akışındaki sorunları küçük ölçekte test et."
+        },
+        {
+          "title": "Eksik veri planı yap",
+          "text": "Eksik veya hatalı kayıtları nasıl ele alacağını önceden düşün."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Etik ve veri yönetimini araştırmanın omurgasına yerleştir",
+      "intro": "Katılımcı hakları ve veri güvenliği sonradan eklenen formalite değildir.",
+      "items": [
+        {
+          "title": "Bilgilendirilmiş onam",
+          "text": "Katılımcı neye katıldığını ve haklarını anlayabilmeli."
+        },
+        {
+          "title": "Gizlilik",
+          "text": "Kişisel veya hassas verinin kimlikten ayrılması ve erişim kontrolünü planla."
+        },
+        {
+          "title": "Veri saklama",
+          "text": "Dosyaların nerede, ne kadar süre ve kimlerin erişimiyle tutulacağını belirle."
+        },
+        {
+          "title": "Yeniden üretilebilirlik",
+          "text": "Mümkünse analiz adımlarını, kodu ve veri dönüşümlerini tekrar edilebilir kıl."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Araştırma raporunun ilk taslağını sonuçtan geriye doğru kur",
+      "intro": "Önce ne yaptığını ve ne bulduğunu netleştir, sonra giriş ve bağlamı keskinleştir.",
+      "items": [
+        {
+          "title": "Yöntemi yaz",
+          "text": "Prosedür hafızadayken ayrıntıları kaydet."
+        },
+        {
+          "title": "Bulguları düzenle",
+          "text": "Araştırma sorusuna göre tablo, tema veya analiz çıktısını sırala."
+        },
+        {
+          "title": "Tartışmayı yaz",
+          "text": "Bulguyu literatür ve alternatif açıklamalarla sınırla."
+        },
+        {
+          "title": "Girişi yenile",
+          "text": "Araştırmanın gerçekten yaptığı katkıya göre problemi tekrar yaz."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Araştırma revizyonunda tasarım hatasını dil düzeltmesinden önce ara",
+      "intro": "Güzel yazılmış zayıf yöntem, güçlü araştırma değildir.",
+      "items": [
+        {
+          "title": "Soru–yöntem testi",
+          "text": "Seçilen yöntem soruyu gerçekten cevaplayabilir mi?"
+        },
+        {
+          "title": "Örneklem testi",
+          "text": "Sonuç cümlesi örneklemin temsil gücünü aşıyor mu?"
+        },
+        {
+          "title": "Analiz testi",
+          "text": "İşlem önceden tanımlı ve veri türüyle uyumlu mu?"
+        },
+        {
+          "title": "Şeffaflık testi",
+          "text": "Değişiklikler, dışlanan veriler ve beklenmedik sonuçlar açık mı?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — Uzaktan Çalışma ve Günlük Odak Süresi",
+      "body": "**Soru:** Haftada en az üç gün uzaktan çalışan bilgi çalışanlarında toplantı yoğunluğu ile kesintisiz odak bloklarının süresi nasıl ilişkilidir?\n\n**Tasarım:** Dört haftalık günlük çalışma kaydı + takvim verisi + kısa haftalık görüşme.\n\n**Örneklem:** Farklı ekiplerden gönüllü katılımcılar; genelleme sınırı açıkça belirtilir.\n\n**Analiz:** Toplantı süresi ile odak bloklarının ilişkisi; görüşmelerle bağlamsal açıklama.\n\n**Etik:** Takvim başlıkları değil yalnız süre verisi alınır; kişisel toplantı içeriği toplanmaz."
+    },
+    {
+      "type": "text",
+      "heading": "Örnek yöntem cümlesi: yeniden anlaşılabilir açıklık",
+      "body": "Katılımcılar dört hafta boyunca 30 dakikadan uzun kesintisiz odak bloklarını günlük forma kaydetti. Takvim entegrasyonundan yalnız toplam toplantı süresi ve toplantı sayısı alındı; toplantı başlıkları ve katılımcı adları kaydedilmedi."
+    },
+    {
+      "type": "steps",
+      "heading": "Araştırmayı kapatmadan önce şeffaflık kontrolü yap",
+      "intro": "Sonuç kadar araştırma yolunun açıklığı da değerlidir.",
+      "items": [
+        {
+          "title": "Protokol",
+          "text": "Plan ile uygulama arasındaki farklar kayıtlı mı?"
+        },
+        {
+          "title": "Veri",
+          "text": "Dosyalar, kod kitabı ve dönüşümler anlaşılır mı?"
+        },
+        {
+          "title": "Etik",
+          "text": "Onam, gizlilik ve saklama kararları yerine getirildi mi?"
+        },
+        {
+          "title": "Sınır",
+          "text": "Raporun genelleme ve nedensellik dili tasarımla uyumlu mu?"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Bu eğitimden yedi somut çıktı ile çık",
+      "intro": "Araştırma fikrini uygulanabilir protokole dönüştür.",
+      "items": [
+        {
+          "title": "1 problem cümlesi",
+          "text": "Bilgi açığını ve önemini yaz."
+        },
+        {
+          "title": "1 araştırma sorusu",
+          "text": "Cevaplanabilir ana soruyu kur."
+        },
+        {
+          "title": "1 tasarım özeti",
+          "text": "Yaklaşım ve gerekçesini belirt."
+        },
+        {
+          "title": "1 örneklem planı",
+          "text": "Kimden, nasıl ve neden veri alınacağını yaz."
+        },
+        {
+          "title": "1 veri toplama planı",
+          "text": "Araç, süreç ve pilot adımlarını belirle."
+        },
+        {
+          "title": "1 analiz planı",
+          "text": "Soruyu hangi işlemle cevaplayacağını yaz."
+        },
+        {
+          "title": "1 etik/veri notu",
+          "text": "Onam, gizlilik ve saklama kararlarını kaydet."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "Araştırma tasarımı, geçerlilik, nitel/nicel yöntem ve şeffaflık yaklaşımını karşılaştırmalı incele.",
+      "items": [
+        {
+          "title": "John W. Creswell",
+          "text": "Araştırma sorusu ile nicel, nitel ve karma tasarım uyumunu incele."
+        },
+        {
+          "title": "Robert K. Yin",
+          "text": "Tasarım mantığı, kanıt zinciri ve vaka temelli araştırma disiplinini incele."
+        },
+        {
+          "title": "Donald T. Campbell",
+          "text": "Nedensel çıkarım, geçerlilik ve araştırma tasarımı sorunlarına yaklaşımını incele."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Araştırma yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "Önce yöntemi mi araştırma sorusunu mu seçmeliyim?",
+          "answer": "Önce problem ve araştırma sorusu netleşmeli; yöntem bu soruyu en güvenilir biçimde cevaplayacak araç olarak seçilmelidir."
+        },
+        {
+          "question": "Hipotezim çıkmazsa araştırma başarısız mı olur?",
+          "answer": "Hayır. İyi tasarlanmış bir çalışmada hipotezin desteklenmemesi de bilgi üretir; sonuç dürüstçe raporlanmalıdır."
+        },
+        {
+          "question": "Pilot çalışma gerekli mi?",
+          "answer": "Her çalışmada zorunlu değildir, ancak yeni ölçüm, anket, kodlama veya veri toplama sürecinde ciddi hataları erkenden yakalayabilir."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Araştırma protokolünü oluşturmaya başla",
+      "text": "Problemin ve araştırma sorunun hazırsa İlkOku Yazar Alanı'nda araştırma dosyanı adım adım kur.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "related": [
+    "makale",
+    "tez",
+    "vaka-analizi"
+  ]
+}

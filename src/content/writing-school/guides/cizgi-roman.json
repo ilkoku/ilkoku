@@ -1,0 +1,440 @@
+{
+  "seoTitle": "Çizgi Roman Nasıl Yazılır? | İlkOku",
+  "seoDescription": "Fikirden panel senaryosuna, sayfa ritminden balon yerleşimine ve görsel anlatı revizyonuna kadar adım adım çizgi roman eğitimi.",
+  "summary": "Hikâyeyi yalnız cümlelerle değil panel seçimi, kadraj, geçiş, boşluk ve sayfa çevrimiyle anlat; metin ile çizimin aynı işi iki kez yapmasına izin verme.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Çizgi Roman anlatısının temel mantığını önce doğru kur",
+      "body": "Çizgi roman, resimli bir metin değil; anlamın panel panel zamanlandığı ardışık görsel anlatıdır. Yazar yalnız ne olduğunu değil, okurun neyi hangi sırayla göreceğini, hangi anda duracağını ve sayfa çevrilince hangi bilginin açılacağını da tasarlar."
+    },
+    {
+      "type": "cards",
+      "heading": "Çizgi Roman fikrini görsel anlatı üretecek kaynaklardan çıkar",
+      "intro": "Fikir yalnız konu değil, görüntüye ve ritme dönüşebilen bir anlatı motoru taşımalıdır.",
+      "items": [
+        {
+          "title": "Görsel çatışma",
+          "text": "Tek görüntüde anlaşılabilen ama sonucu belirsiz bir durum seç: boş otobüste tek yolcu, açık bırakılmış kasa, yarım kalmış duvar resmi gibi."
+        },
+        {
+          "title": "Dönüşen nesne",
+          "text": "Aynı nesnenin bölümler boyunca başka anlam kazanabileceği bir motif kur."
+        },
+        {
+          "title": "Mekân motoru",
+          "text": "Karakterin eylemini ve kadraj seçeneklerini sürekli değiştiren bir mekân seç."
+        },
+        {
+          "title": "Sessiz an",
+          "text": "Diyalogsuz anlatılabilecek bir karar anını hikâyenin çekirdeği yap."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Ham fikri görsel anlatı çekirdeğine dönüştür",
+      "body": "‘Gece çalışan bir otobüs şoförü’ yalnız konudur. ‘Son seferde her durakta yıllar önce kaybolmuş bir yolcunun eşyasını bulan şoför, hattın aslında kapatılmış bir güzergâha döndüğünü fark eder’ ise panel üretir. Fikri yazarken her önemli bilgi için ‘bunu çizimde nasıl gösterebilirim?’ sorusunu da cevapla."
+    },
+    {
+      "type": "cards",
+      "heading": "Çizgi Roman türünü komşu biçimlerden ayır",
+      "intro": "Biçimin üretim ve okuma mantığını yanlış türden kopyalamadan önce farkları netleştir.",
+      "items": [
+        {
+          "title": "Çizgi roman ≠ resimli hikâye",
+          "text": "Görseller metni süslemez; olayın, zamanın ve bakış açısının taşıyıcısıdır."
+        },
+        {
+          "title": "Çizgi roman ≠ storyboard",
+          "text": "Storyboard çekim planlar; çizgi romanın paneli yayımlanan nihai anlatı birimidir."
+        },
+        {
+          "title": "Çizgi roman ≠ grafik roman",
+          "text": "Çizgi roman bölüm/seri mantığında çalışabilir; grafik roman çoğunlukla tek kitaplık daha uzun ve kapalı bir bütünlük ister."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Çizgi Roman projesini baştan sona aşamalı kur",
+      "intro": "Önce anlatı motorunu, sonra görsel zamanlama ve üretim kararlarını sabitle.",
+      "items": [
+        {
+          "title": "1 · Logline",
+          "text": "Kahraman, amaç, engel ve görsel ayırt ediciyi tek cümlede kur."
+        },
+        {
+          "title": "2 · Görsel vaat",
+          "text": "Bu hikâyenin neden çizgi roman olması gerektiğini üç sahne örneğiyle kanıtla."
+        },
+        {
+          "title": "3 · Beat listesi",
+          "text": "Hikâyeyi karar ve sonuç üreten anlatı vuruşlarına böl."
+        },
+        {
+          "title": "4 · Sayfa planı",
+          "text": "Beat'leri sayfalara dağıt; sayfa çevrimlerini sürpriz ve gerilim için kullan."
+        },
+        {
+          "title": "5 · Panel senaryosu",
+          "text": "Her panelde görünen eylemi, gerekli metni ve bakış odağını yaz."
+        },
+        {
+          "title": "6 · Balon turu",
+          "text": "Konuşma sırasını, balon yoğunluğunu ve okuma yönünü kontrol et."
+        },
+        {
+          "title": "7 · Thumbnail",
+          "text": "Çizimden önce küçük sayfa eskizleriyle ritmi test et."
+        },
+        {
+          "title": "8 · Görsel revizyon",
+          "text": "Açıklanan bilgiyi görüntüye taşı, gereksiz panel ve metni ayıkla."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Çizgi Roman yapısını görsel ritim ve dramatik sonuçla kur",
+      "intro": "Yapı yalnız olay sırası değil; okurun gördüğü, beklediği ve tamamladığı zamanın düzenidir.",
+      "items": [
+        {
+          "title": "Açılış sayfası",
+          "text": "Dünya, karakter ve ton için güçlü bir görsel giriş yap."
+        },
+        {
+          "title": "Sayfa içi ritim",
+          "text": "Panel boyutlarını önem ve süre hissine göre değiştir."
+        },
+        {
+          "title": "Gutter",
+          "text": "Paneller arasındaki boşlukta okurun tamamlayacağı eylemi bilinçli seç."
+        },
+        {
+          "title": "Sayfa çevrimi",
+          "text": "Yeni bilgi veya görüntüyü sağ sayfa/sonraki sayfa açılışına taşıyarak etki yarat."
+        },
+        {
+          "title": "Sekans kapanışı",
+          "text": "Her bölüm bir görsel karar, soru veya sonuçla ileri itsin."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Çizgi Roman anatomisi: görsel zaman, metin ve boşluk birlikte çalışır",
+      "body": "- **Panel:** Tek bir anlatı seçimi.\n- **Kadraj:** Okurun neye ne kadar yakın olduğunu belirler.\n- **Gutter:** İki panel arasında zihinde tamamlanan zaman/eylem.\n- **Balon:** Metnin mekânsal ve ritmik bir parçası.\n- **Caption:** Görselin yapamadığı işi yapmalı.\n- **Sayfa:** Tek tek panellerden daha büyük kompozisyon birimi.\n- **Sayfa çevrimi:** Bilgiyi saklama ve açma aracı.\n- **Motif:** Görsel hafıza kurar."
+    },
+    {
+      "type": "cards",
+      "heading": "Çizgi Roman üretiminde ayrı çalışma dosyaları tut",
+      "intro": "Görsel anlatıda fikir, sayfa/panel planı, metin ve revizyonu izlenebilir tutmak üretimi hızlandırır.",
+      "items": [
+        {
+          "title": "Beat dosyası",
+          "text": "Her anlatı vuruşunun önce/sonra durumunu yaz."
+        },
+        {
+          "title": "Thumbnail defteri",
+          "text": "Sayfaları küçük ölçekte hızlıca dene; ayrıntıya erken girme."
+        },
+        {
+          "title": "Balon bütçesi",
+          "text": "Panel başına metin yoğunluğunu takip et."
+        },
+        {
+          "title": "Görsel motif listesi",
+          "text": "Tekrarlanan nesne, açı ve mekânları not et."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Çizgi Roman dosyanı üretim mantığına göre düzenle",
+      "intro": "Geri bildirimde ve revizyonda hangi anlatı biriminin değiştiği açık olmalıdır.",
+      "items": [
+        {
+          "title": "Sayfa numarası",
+          "text": "Senaryo, thumbnail ve revizyon notunu aynı sayfa numarasıyla eşleştir."
+        },
+        {
+          "title": "Panel kodu",
+          "text": "P01, P02 gibi sabit kodlarla geri bildirimde karışıklığı önle."
+        },
+        {
+          "title": "Metin / görsel sütunu",
+          "text": "Ne çizilecek ve ne yazılacak bilgisini ayrı tut."
+        },
+        {
+          "title": "Revizyon turu",
+          "text": "Önce yapı, sonra görsel okunurluk, sonra diyalog ve son olarak dil düzeltmesi yap."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Çizgi Roman türünün asıl zanaatını öğren",
+      "body": "Çizgi romanın temel zanaatı seçimdir: hangi anı panel yapacağın, hangi anı gutter'a bırakacağın, neyi yakın plana alacağın ve neyi hiç yazmayacağın. Aynı bilgi hem çizimde hem balonda varsa çoğu zaman biri gereksizdir. Okurun gözünün sayfada nereden nereye gideceğini de cümle sırası kadar bilinçli tasarla."
+    },
+    {
+      "type": "cards",
+      "heading": "Panel geçişlerini bilinçli seç",
+      "items": [
+        {
+          "title": "An → an",
+          "text": "Hareketi yavaşlatır; küçük jest ve gerilim için kullan."
+        },
+        {
+          "title": "Eylem → eylem",
+          "text": "Aynı öznenin hareketini ilerletir; aksiyon okunurluğu sağlar."
+        },
+        {
+          "title": "Özne → özne",
+          "text": "Aynı sahnede bakış ve odak değiştirir."
+        },
+        {
+          "title": "Sahne → sahne",
+          "text": "Zaman veya mekân sıçramasını net işaretlerle kur."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Sayfa çevrimini dramatik araç olarak kullan",
+      "items": [
+        {
+          "title": "Kur",
+          "text": "Soruyu veya eksik bilgiyi sayfanın sonuna yaklaştır."
+        },
+        {
+          "title": "Sakla",
+          "text": "Sürprizi aynı sayfada erken gösterme."
+        },
+        {
+          "title": "Aç",
+          "text": "Yeni sayfada mümkünse güçlü tek görüntü veya net eylemle karşılık ver."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Balon yerleşimi de senaryonun parçasıdır",
+      "items": [
+        {
+          "title": "Okuma sırası",
+          "text": "Balonların doğal okuma yönünü bozmadığından emin ol."
+        },
+        {
+          "title": "Yüz kapatma",
+          "text": "Balon için çizimin önemli yüz ve eylem alanlarını tüketme."
+        },
+        {
+          "title": "Metin hacmi",
+          "text": "Paneli paragraf kutusuna çevirecek yoğunluğu böl veya yeniden yaz."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "En az bir sahneyi metinsiz çöz",
+      "items": [
+        {
+          "title": "Amaç",
+          "text": "Karakter ne yapmak istiyor?"
+        },
+        {
+          "title": "Engel",
+          "text": "Görüntüde ne değişiyor?"
+        },
+        {
+          "title": "Sonuç",
+          "text": "Okur son panelde neyi yalnız görerek anlıyor?"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Yazar–çizer işbirliğinde alan bırak",
+      "items": [
+        {
+          "title": "Niyeti yaz",
+          "text": "Gerekli dramatik bilgiyi belirt ama çizimi mikro yönetme."
+        },
+        {
+          "title": "Referans ayır",
+          "text": "Zorunlu tarihsel/teknik referansı ilham görselinden ayır."
+        },
+        {
+          "title": "Revizyon dili",
+          "text": "‘Daha güzel olsun’ yerine okunurluk, vurgu ve anlatı işlevi üzerinden geri bildirim ver."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Görsel okunurluğu ve erişilebilirliği düşün",
+      "items": [
+        {
+          "title": "Tipografi",
+          "text": "Küçük ekranda ve baskıda okunabilecek punto ve kontrast hedefle."
+        },
+        {
+          "title": "Renk bağımlılığı",
+          "text": "Kritik bilgiyi yalnız renk farkına bağlama."
+        },
+        {
+          "title": "Alt metin planı",
+          "text": "Dijital yayında görsel içeriğin erişilebilir betimini ayrıca düşün."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "İlk taslakta ayrıntıya saplanmadan görsel akışı tamamla",
+      "intro": "İlk hedef final çizim değil, baştan sona çalışan okunabilir bir anlatı prototipidir.",
+      "items": [
+        {
+          "title": "Önce kaba sayfa",
+          "text": "Mükemmel çizim beklemeden bütün bölümün thumbnail'ını tamamla."
+        },
+        {
+          "title": "Tek panel tek iş",
+          "text": "Panel aynı anda beş bilgi taşımaya çalışıyorsa böl veya sadeleştir."
+        },
+        {
+          "title": "Diyaloğu geç yaz",
+          "text": "Önce görsel akışın çalışıp çalışmadığını gör, sonra metni yerleştir."
+        },
+        {
+          "title": "Sayfa sonunu işaretle",
+          "text": "Her sayfanın son panelinin bir sonraki sayfaya geçiş işlevini kontrol et."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Revizyonda hem hikâyeyi hem görsel okunurluğu sına",
+      "intro": "İyi metin kötü görsel akışı kurtaramaz; iyi çizim de belirsiz anlatı kararını gizleyemez.",
+      "items": [
+        {
+          "title": "Sessiz okuma",
+          "text": "Balonları kapatınca temel eylem hâlâ anlaşılabiliyor mu?"
+        },
+        {
+          "title": "Göz rotası",
+          "text": "Okur panel ve balonları doğru sırada takip ediyor mu?"
+        },
+        {
+          "title": "Tekrar testi",
+          "text": "Metin çizimin zaten gösterdiğini yeniden mi söylüyor?"
+        },
+        {
+          "title": "Ritim testi",
+          "text": "Yoğun ve sakin sayfalar arasında amaçlı değişim var mı?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — Gece Hattı 12",
+      "body": "**Kahraman:** İstanbul'da gece hattında çalışan şoför Cem.\n\n**Görsel motor:** Her durakta başka bir unutulmuş eşya.\n\n**Ana motif:** Otobüs içindeki kırmızı DUR düğmesi.\n\n**Sayfa çevrimi:** 8. sayfanın sonunda boş koltukta eski bir bilet görünür; 9. sayfa tam sayfa panelde otobüsün yıllar önce kapatılmış 12 numaralı hatta girdiğini açar.\n\n**Sessiz sekans:** Cem aynadan yolcuların birer birer kaybolduğunu fark eder; dört panel boyunca metin yoktur."
+    },
+    {
+      "type": "text",
+      "heading": "Örnek panel senaryosu: görüntü ile metni bölüştür",
+      "body": "PANEL 1 — Yakın plan: Cem'in eli DUR düğmesine gider ama basmaz. Arka planda aynada yalnız bir çocuk koltuğu görünür.\nPANEL 2 — Aynadan geniş açı: Az önce dolu olan otobüs boştur. Metin yok.\nPANEL 3 — Gösterge panelindeki dijital saat 00:12'yi gösterir. Caption: ‘Bu hattın son seferi on iki yıl önceydi.’"
+    },
+    {
+      "type": "steps",
+      "heading": "Yayıma veya üretim teslimine geçmeden önce son kontrolü yap",
+      "intro": "Anlatı, okunurluk, teknik teslim ve süreklilik kararlarını birlikte kapat.",
+      "items": [
+        {
+          "title": "Thumbnail kontrolü",
+          "text": "Sayfa ritmi küçük ölçekte okunuyor mu?"
+        },
+        {
+          "title": "Balon kontrolü",
+          "text": "Okuma sırası ve metin hacmi temiz mi?"
+        },
+        {
+          "title": "Panel sürekliliği",
+          "text": "Mekân, yön ve karakter konumu takip edilebiliyor mu?"
+        },
+        {
+          "title": "Dosya teslimi",
+          "text": "Sayfa/panel numarası, metin sürümü ve referanslar eşleşiyor mu?"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Bu eğitimden somut üretim çıktılarıyla çık",
+      "intro": "Sayfayı yalnız okumak değil, kendi görsel anlatı projenin ilk çalışır parçasını üretmek için kullan.",
+      "items": [
+        {
+          "title": "1 logline",
+          "text": "Görsel çatışmayı tek cümlede yaz."
+        },
+        {
+          "title": "4 sayfalık beat",
+          "text": "Dört sayfalık mini sekansın dramatik vuruşlarını çıkar."
+        },
+        {
+          "title": "4 thumbnail",
+          "text": "Sayfa düzenini küçük eskizlerle test et."
+        },
+        {
+          "title": "1 tam panel senaryosu",
+          "text": "Görsel, metin ve geçiş kararlarıyla bir sayfayı tamamla."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "Biçimi kopyalamadan, başarılı üreticilerin görsel zaman, kompozisyon ve anlatı problem çözme biçimini incele.",
+      "items": [
+        {
+          "title": "Will Eisner",
+          "text": "Ardışık sanat, sayfa kompozisyonu ve görsel oyunculuk yaklaşımını incele."
+        },
+        {
+          "title": "Scott McCloud",
+          "text": "Panel geçişi, closure ve çizgi roman zamanını kuramsal olarak çözümle."
+        },
+        {
+          "title": "Alan Moore",
+          "text": "Senaryo ayrıntısı, ritim ve görsel motif kullanımını karşılaştırmalı oku."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Çizgi Roman yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "Çizim yapamıyorsam çizgi roman yazabilir miyim?",
+          "answer": "Evet. Thumbnail için çöp adam düzeyi yeterli olabilir; amaç kompozisyon ve ritmi görmek. Çizerle çalışacaksan senaryo okunabilir ve işlev odaklı olmalı."
+        },
+        {
+          "question": "Panel sayısı için sabit kural var mı?",
+          "answer": "Hayır. Okunurluk, sayfa ölçüsü, tür ve ritim belirler. Sabit sayı yerine sahnenin ihtiyacını test et."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Çizgi Roman projenin ilk çalışır sekansını kur",
+      "text": "Fikrin, yapın ve görsel planın hazırsa İlkOku Yazar Alanı'nda eserini oluşturmaya başla.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "related": [
+    "grafik-roman",
+    "manga",
+    "karikatur"
+  ]
+}

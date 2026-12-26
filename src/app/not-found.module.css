@@ -1,0 +1,36 @@
+/* 404 ve hata sayfaları */
+.page {
+  composes: page from "../components/ui/site.module.css";
+  min-height: 100vh;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+.logo {
+  margin-bottom: 2rem;
+  border-radius: 50%;
+}
+
+.logo img {
+  width: 8.5rem;
+  height: 8.5rem;
+  border-radius: 50%;
+}
+
+.code {
+  composes: eyebrow from "../components/ui/site.module.css";
+}
+
+.title {
+  composes: display from "../components/ui/site.module.css";
+  margin-top: 0.5rem;
+}
+
+.text {
+  composes: lead from "../components/ui/site.module.css";
+  max-width: 36rem;
+  margin-block: 1.3rem 2rem;
+}

@@ -1,0 +1,447 @@
+{
+  "seoTitle": "Tiyatro Oyunu Nasıl Yazılır? | İlkOku",
+  "seoDescription": "Sahne eyleminden alt metne, giriş-çıkışlardan perde yapısı ve masa okumasına kadar adım adım tiyatro yazarlığı eğitimi.",
+  "summary": "Hikâyeyi canlı sahnenin sınırları ve gücüyle kur; karakterlerin söylediklerinden çok sahnede birbirlerine ne yaptığını yaz.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Tiyatro metni, canlı beden ve gerçek zaman için yazılır",
+      "body": "Sahne metni yalnız diyalog değildir. Oyuncunun bedeni, mekândaki mesafe, giriş ve çıkışlar, sessizlik ve seyircinin aynı anda gördüğü her şey dramatik malzemedir. Yazarken ‘bu sahnede ne konuşuluyor?’ kadar ‘ne yapılıyor?’ sorusunu da sor."
+    },
+    {
+      "type": "cards",
+      "heading": "Tiyatro fikrini canlı karşılaşmadan çıkar",
+      "intro": "Sahne, karakterleri kaçamayacakları ilişki ve mekânlarda güçlü kılar.",
+      "items": [
+        {
+          "title": "Kapalı buluşma",
+          "text": "Aynı yerde kalmak zorunda olan kişiler arasında çatışma kur."
+        },
+        {
+          "title": "Beklenen kişi",
+          "text": "Gelmeyen veya gelmesi korkulan biri sahnenin gerilimini taşıyabilir."
+        },
+        {
+          "title": "Paylaşılan sır",
+          "text": "Seyirci ile karakterlerin bildiği şeyleri farklılaştır."
+        },
+        {
+          "title": "Ritüel",
+          "text": "Yemek, toplantı, cenaze veya prova gibi tekrar eden eylem içinde çatışma yarat."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Fikri sahne durumuna dönüştür",
+      "body": "Tiyatro çekirdeğinde mekân, karakter ilişkisi ve sahnede değişecek güç dengesi birlikte bulunmalıdır. ‘İki kardeş geçmişi konuşur’ yerine, ‘Yıllardır konuşmayan iki kardeş, babalarının lokantasını kapatmadan önce son müşteriyi birlikte ağırlamak zorunda kalır’ gibi oynanabilir durum kur."
+    },
+    {
+      "type": "cards",
+      "heading": "Tiyatroyu film ve düzyazıdan ayır",
+      "intro": "Sahnenin sınırlaması, tiyatronun anlatım gücüdür.",
+      "items": [
+        {
+          "title": "Tiyatro ≠ film",
+          "text": "Kamera kesmesi yerine canlı mekân, beden ve seyirci dikkatiyle ritim kurar."
+        },
+        {
+          "title": "Tiyatro ≠ diyalog metni",
+          "text": "Konuşma kadar eylem, sessizlik, giriş ve mesafe de anlam taşır."
+        },
+        {
+          "title": "Tiyatro ≠ roman",
+          "text": "İç dünyayı anlatıcıyla değil sahne davranışı ve alt metinle görünür kılar."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Tiyatro oyununu 8 aşamada kur",
+      "intro": "Önce sahne durumunu, sonra konuşmayı yaz.",
+      "items": [
+        {
+          "title": "1 · Sahne çekirdeği",
+          "text": "Mekân, karakterler ve değişecek güç dengesini tanımla."
+        },
+        {
+          "title": "2 · Karakter isteği",
+          "text": "Her karakterin sahnede diğerinden ne istediğini yaz."
+        },
+        {
+          "title": "3 · Alt metin",
+          "text": "Söylenen ile istenen arasındaki farkı belirle."
+        },
+        {
+          "title": "4 · Perde / bölüm yapısı",
+          "text": "Büyük dönüşleri sahne akışına dağıt."
+        },
+        {
+          "title": "5 · Giriş-çıkış haritası",
+          "text": "Kim ne zaman gelir, ne zaman ayrılır ve denge nasıl değişir?"
+        },
+        {
+          "title": "6 · İlk taslak",
+          "text": "Eylem ve diyalogu birlikte yazarak oyunu tamamla."
+        },
+        {
+          "title": "7 · Masa okuması",
+          "text": "Metni oyuncu sesiyle test et."
+        },
+        {
+          "title": "8 · Sahne revizyonu",
+          "text": "Oynanabilirlik, tempo ve gereksiz açıklamayı temizle."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Tiyatro yapısını güç değişimleriyle kur",
+      "intro": "Her sahne sonunda odadaki güç dağılımı değişmelidir.",
+      "items": [
+        {
+          "title": "Toplanma",
+          "text": "Karakterler aynı dramatik alana gelir."
+        },
+        {
+          "title": "İlk çatlak",
+          "text": "Gizli hedef veya eski sorun görünür olur."
+        },
+        {
+          "title": "Güç değişimi",
+          "text": "Bir bilgi, giriş veya eylem dengeyi bozar."
+        },
+        {
+          "title": "Açığa çıkma",
+          "text": "Alt metin artık saklanamaz hale gelir."
+        },
+        {
+          "title": "Karar",
+          "text": "Karakter sahnede sonucu olan bir eylem seçer."
+        },
+        {
+          "title": "Yeni düzen",
+          "text": "Perde kapanırken ilişkiler eskisi gibi kalamaz."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Tiyatro anatomisi: beden, mekân, alt metin ve ritim",
+      "body": "- **Sahne mekânı:** Kim nerede durabilir?\n- **Giriş / çıkış:** Yeni beden sahne dengesini nasıl değiştiriyor?\n- **Eylem:** Karakter sahnede ne yapıyor?\n- **Alt metin:** Ne söylüyor, aslında ne istiyor?\n- **Sessizlik:** Söylenmeyen neyi büyütüyor?\n- **Props:** Nesne yalnız dekor mu, eylem aracı mı?\n- **Seyirci bilgisi:** Seyirci kimden önce ne biliyor?"
+    },
+    {
+      "type": "cards",
+      "heading": "Tiyatro yazarken dört sahne dosyası tut",
+      "intro": "Metni yalnız sayfada değil sahnede düşün.",
+      "items": [
+        {
+          "title": "Giriş-çıkış çizelgesi",
+          "text": "Sahnedeki kişi sayısının ve dengenin nasıl değiştiğini gör."
+        },
+        {
+          "title": "İstek fiilleri",
+          "text": "İkna etmek, saklamak, küçük düşürmek, tutmak gibi oynanabilir fiiller seç."
+        },
+        {
+          "title": "Alt metin notu",
+          "text": "Önemli repliklerde söylenen ve amaçlananı ayrı yaz."
+        },
+        {
+          "title": "Nesne listesi",
+          "text": "Gerçek eylem üreten sahne nesnelerini belirle."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Oyun dosyanı prova düşüncesiyle düzenle",
+      "intro": "Oyuncu ve yönetmenin okuyabileceği netlikte çalış.",
+      "items": [
+        {
+          "title": "Sahne amacı",
+          "text": "Her sahne için baskın değişimi tek cümlede yaz."
+        },
+        {
+          "title": "Karakter fiili",
+          "text": "Karakterin karşısındakine ne yapmaya çalıştığını not et."
+        },
+        {
+          "title": "Sessizlik işareti",
+          "text": "Dramatik susuşu yalnız üç nokta yerine işleviyle düşün."
+        },
+        {
+          "title": "Masa okuma notu",
+          "text": "Takılan, yapay veya fazla açıklayıcı replikleri işaretle."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Tiyatronun asıl zanaatı: alt metni eyleme dönüştürmek",
+      "body": "İyi sahne diyalogu karakterlerin düşündüğünü doğrudan söylemesi değildir. Her replik bir şey yapmaya çalışır: saklamak, ikna etmek, yaralamak, oyalamak, yakınlaşmak. Aynı cümle farklı amaçla bambaşka sahne etkisi yaratır."
+    },
+    {
+      "type": "cards",
+      "heading": "Sahne mekânını dekor değil dramatik kuvvet olarak düşün",
+      "intro": "Tiyatroda mekân seyirciyle aynı anda vardır; mesafe, giriş, çıkış ve görünürlük oyunun parçasıdır.",
+      "items": [
+        {
+          "title": "Mesafe",
+          "text": "Karakterler arasındaki fiziksel uzaklığın ilişki ve güç dengesine nasıl hizmet ettiğini düşün."
+        },
+        {
+          "title": "Bariyer",
+          "text": "Masa, kapı, seviye farkı veya sahne sınırı çatışmayı fiziksel hale getirebilir."
+        },
+        {
+          "title": "Giriş-çıkış",
+          "text": "Bir karakterin ne zaman görünür olduğu sahnenin bilgi ve gerilim düzenini değiştirir."
+        },
+        {
+          "title": "Seyirci konumu",
+          "text": "Kimin neyi gördüğünü ve hangi bilginin seyircide karakterden önce bulunduğunu planla."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Tiyatro diyaloğunu oyuncunun eylemine dönüştürülebilecek şekilde yaz",
+      "intro": "Sahnedeki cümle, oyuncuya yalnız anlam değil oynanabilir niyet vermelidir.",
+      "items": [
+        {
+          "title": "Amaç",
+          "text": "Karakter bu konuşmada karşısındakinden ne almaya çalışıyor?"
+        },
+        {
+          "title": "Eylem fiili",
+          "text": "İkna etmek, bastırmak, kışkırtmak, kaçınmak gibi oynanabilir bir fiil düşün."
+        },
+        {
+          "title": "Taktik değişimi",
+          "text": "Aynı amaç için kullanılan yöntem sahne boyunca değişsin."
+        },
+        {
+          "title": "Sessizlik",
+          "text": "Susmayı boşluk değil karar, direnç veya tehdit olarak kullan."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Perde ve sahne yapısını canlı izleme ritmine göre kur",
+      "intro": "Seyirci geri saramaz; her sahne yön duygusunu ve merakı canlı tutmalıdır.",
+      "items": [
+        {
+          "title": "Sahne sorusu",
+          "text": "Her sahnenin cevaplamak veya büyütmek istediği dramatik soruyu yaz."
+        },
+        {
+          "title": "Giriş enerjisi",
+          "text": "Sahneye hangi gerilim veya amaçla girildiğini görünür kıl."
+        },
+        {
+          "title": "Dönüş",
+          "text": "Sahne sonunda güç, bilgi veya ilişki mutlaka başka yerde olsun."
+        },
+        {
+          "title": "Perde kapanışı",
+          "text": "Ara öncesi ve finalde seyircinin taşıdığı soruyu bilinçli seç."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Monolog ve doğrudan hitabı açıklama kolaylığına dönüştürme",
+      "intro": "Karakterin uzun konuşması da dramatik eylem taşımak zorundadır.",
+      "items": [
+        {
+          "title": "Muhatap",
+          "text": "Karakter kime, neden şimdi konuşuyor? Gerçek veya hayali muhatabı belirle."
+        },
+        {
+          "title": "Dönüşüm",
+          "text": "Monolog boyunca düşünce aynı yerde kalmasın; konuşma karakteri bir karara götürsün."
+        },
+        {
+          "title": "Çelişki",
+          "text": "Karakter kendi anlattığı hikâyeyi düzeltmek, saklamak veya yeniden yorumlamak zorunda kalabilsin."
+        },
+        {
+          "title": "Seyirci bilgisi",
+          "text": "Doğrudan hitap seyirciyi sırdaş mı, tanık mı, yargıç mı yapıyor?"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Masa okuması ve prova bilgisini yeniden yazımın parçası yap",
+      "intro": "Tiyatro metni sahnede duyulduğunda ve bedene geçtiğinde yeni sorunlar gösterir.",
+      "items": [
+        {
+          "title": "Masa okuması",
+          "text": "Ritim, tekrar ve karakter seslerinin birbirine karıştığı yerleri not et."
+        },
+        {
+          "title": "Ayakta prova",
+          "text": "Yazdığın fiziksel eylemin gerçekten oynanabilir olup olmadığını gözlemle."
+        },
+        {
+          "title": "Geçiş testi",
+          "text": "Sahne değişimi, dekor ve giriş-çıkışların pratik akışını kontrol et."
+        },
+        {
+          "title": "Metni koru, yöntemi değiştir",
+          "text": "Prova sorunu çıktığında önce dramatik işlevi belirle; çözümü yalnız cümle düzeyinde arama."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "İlk taslakta replik değil sahne yaz",
+      "intro": "Konuşma akıcı olsa bile eylem değişmiyorsa sahne durur.",
+      "items": [
+        {
+          "title": "İstekle başla",
+          "text": "Her karakterin sahneye ne almak için girdiğini bil."
+        },
+        {
+          "title": "Bedeni kullan",
+          "text": "Oturma, yaklaşma, nesneye dokunma gibi eylemleri dramatik düşün."
+        },
+        {
+          "title": "Alt metni sakla",
+          "text": "Karaktere gerçek niyetini hemen söyletme."
+        },
+        {
+          "title": "Çıkışı değişimle yap",
+          "text": "Sahne bitince ilişki veya güç dengesi farklı olsun."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Tiyatro revizyonunu oynanabilirlik üzerinden yap",
+      "intro": "Masa okuması metnin ikinci yazım masasıdır.",
+      "items": [
+        {
+          "title": "Eylem testi",
+          "text": "Sahnedeki karakterler yalnız konuşuyor mu, birbirlerine bir şey yapıyor mu?"
+        },
+        {
+          "title": "Ses testi",
+          "text": "Karakterler birbirinden ayrı duyuluyor mu?"
+        },
+        {
+          "title": "Alt metin testi",
+          "text": "En önemli şeyler doğrudan mı söyleniyor?"
+        },
+        {
+          "title": "Sahneleme testi",
+          "text": "Metin gerçek bir sahnede uygulanabilir mi?"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — Son Masa",
+      "body": "**Mekân:** Kapanacağı gece eski bir lokanta.\n\n**Karakterler:** Lokantayı satan abla Selin ve yıllardır şehir dışında yaşayan kardeşi Murat.\n\n**Durum:** Son müşteri çıkmadan tapu evrakını imzalamaları gerekir.\n\n**Alt metin:** Murat lokantayı değil, babalarının ölüm gecesiyle ilgili gerçeği konuşmak ister.\n\n**Sahne motoru:** Her yeni müşteri veya mutfaktan gelen nesne, kardeşlerin sakladığı geçmişi başka açıdan açar."
+    },
+    {
+      "type": "text",
+      "heading": "Örnek sahne anı: replik altında başka amaç",
+      "body": "Selin imza kalemini masaya bırakır. ‘Müşteri gidince kapatıyoruz.’ Murat kalemi alır, kapağını takar. ‘Babam da hep erken kapatırdı.’ Selin ona bakmaz. Mutfaktan iki tabak sesi gelir. ‘O gece hariç,’ der Murat."
+    },
+    {
+      "type": "steps",
+      "heading": "Oyunu paylaşmadan önce prova öncesi kontrol",
+      "intro": "Metni sayfa kadar sahne gözüyle de sına.",
+      "items": [
+        {
+          "title": "Oynanabilirlik",
+          "text": "Eylemler sahnede yapılabilir mi?"
+        },
+        {
+          "title": "Karakter sesi",
+          "text": "Replikler karakterler arasında yer değiştirebilir mi?"
+        },
+        {
+          "title": "Ritim",
+          "text": "Uzun konuşmalar karşı eylem olmadan uzuyor mu?"
+        },
+        {
+          "title": "Masa okuması",
+          "text": "Sesli okumada yapay kalan yerler işaretlendi mi?"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Bu eğitimden dört somut çıktı ile çık",
+      "intro": "Oyunu sahneye taşınabilir hale getir.",
+      "items": [
+        {
+          "title": "1 sahne durumu",
+          "text": "Mekân + karakter + güç değişimini yaz."
+        },
+        {
+          "title": "1 giriş-çıkış haritası",
+          "text": "Sahne dengesini planla."
+        },
+        {
+          "title": "1 alt metin tablosu",
+          "text": "Söylenen ve isteneni ayır."
+        },
+        {
+          "title": "1 tam sahne",
+          "text": "Eylem ve diyalogu birlikte yaz."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "Sahne eylemi, alt metin ve canlı ritim için farklı oyun yazarlarını incele.",
+      "items": [
+        {
+          "title": "Anton Çehov",
+          "text": "Gündelik konuşma altındaki istek ve gerilimi incele."
+        },
+        {
+          "title": "Harold Pinter",
+          "text": "Sessizlik, tehdit ve alt metnin sahne gücünü incele."
+        },
+        {
+          "title": "Haldun Taner",
+          "text": "Toplumsal gözlem, sahne ritmi ve karakter sesini incele."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Tiyatro yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "Tiyatro metninde sahne talimatı ne kadar olmalı?",
+          "answer": "Oyuncunun dramatik eylemini anlaması için gerekli kadar; yönetmenliği metin üzerinden aşırı belirlememeye çalış."
+        },
+        {
+          "question": "Uzun monolog kullanabilir miyim?",
+          "answer": "Evet, fakat monolog da bir hedef ve değişim taşımalı; yalnız bilgi aktarmamalı."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Oyunun ilk sahnesini kur",
+      "text": "Sahne durumun ve karakter isteklerin hazırsa, İlkOku Yazar Alanı'nda oyunun taslağını oluşturmaya başla.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "related": [
+    "radyo-tiyatrosu",
+    "film-senaryosu",
+    "dizi-senaryosu"
+  ]
+}

@@ -1,69 +1,120 @@
-export const aboutPageContent = {
-  canonical: "/hakkimizda",
+/** Hakkımızda sayfasının bütün metinleri. Paragraflarda **vurgu** kullanılabilir. */
+
+export const about = {
+  path: "/hakkimizda",
   title: "Hakkımızda",
-  summary:
-    "İlkOku, bir eserin ilk cümlesinden okur geri bildirimine, bağımsız editör değerlendirmesinden yayınevi değerlendirmesine uzanan gelişim yolculuğunu aynı dijital ekosistemde buluşturur.",
   seoTitle: "Hakkımızda | İlkOku Dijital Yazar Platformu",
-  seoDescription:
-    "İlkOku'nun yazar, okur, editör ve yayınevlerini eserlerin yazım, gelişim ve yayın yolculuğunda nasıl bir araya getirdiğini keşfedin.",
-  updatedAt: "2026-09-08T00:00:00.000Z",
-  body: `Bir eser çoğu zaman tek bir kişinin zihninde başlar. Ama güçlenmesi; okunmaya, geri bildirime, bağımsız değerlendirmeye ve doğru zamanda doğru insanlar tarafından fark edilmeye ihtiyaç duyar. İlkOku, tam olarak bu yolculuk için kuruldu.
+  seoDescription: "İlkOku’nun neden var olduğunu; yazar, okuyucu, editör ve yayınevini bir eserin yazım, yayın, gelişim ve profesyonel değerlendirme yolculuğunda nasıl buluşturduğunu öğrenin.",
+  updatedAt: "2026-10-23",
+  hero: {
+    eyebrow: "Hakkımızda · İlkOku'nun hikâyesi",
+    title: "Bir eserin yolculuğu",
+    highlight: "ilk cümlede başlar.",
+    summary: "İlkOku, bir eserin ilk cümlesinden okur geri bildirimine, bağımsız editör değerlendirmesinden yayınevi değerlendirmesine uzanan yolculukta, edebiyatın farklı seslerini aynı hikâyede buluşturur.",
+    roles: ["Yazar", "Okuyucu", "Editör", "Yayınevi"],
+    image: {
+      src: "/about/about-hero.webp",
+      alt: "Göl manzaralı çalışma odasında gözlüklü bir adam defterine yazıyor; karşısında yapay zekâyı temsil eden, belden aşağısı ışığa karışan bir kadın, aralarında İlkOku'nun kodunu ve sayfalarını gösteren ekranlar var",
+    },
+  },
+  opening: {
+    eyebrow: "İlk cümleden keşfe",
+    body: [
+      "İlkOku, yazarların eserlerini geliştirebildiği, okuyucularla buluşturabildiği, profesyonel editör incelemesine taşıyabildiği ve yayınevleri tarafından keşfedilebildiği dijital bir edebiyat platformudur.",
+      "Amacımız yalnızca bir eserin son halini göstermek değil; eserin oluşum ve gelişim yolculuğunu daha düzenli, görünür ve izlenebilir hale getirmektir.",
+    ],
+  },
+} as const;
 
-## Neden İlkOku var?
+export const roles = {
+  eyebrow: "Dört farklı bakış, aynı eser",
+  title: "Yazar · Okuyucu · Editör · Yayınevi",
+  items: [
+    {
+      role: "writer",
+      label: "Eseri başlatır",
+      title: "Yazarın çalışma alanı",
+      body: [
+        "Yazarlar eserlerini oluşturur, bölümlerini düzenler ve hazır olduklarında platformda yayımlar. Okur geri bildirimlerini takip edebilir, çalışmalarını geliştirebilir ve isterlerse eserleri için profesyonel editör incelemesi talep edebilirler.",
+        "Platformda yayımlanan bir eser, yayıneviyle yapılmış bir basım veya yayın sözleşmesi anlamına gelmez. İlkOku; eserin okuyucuyla buluştuğu, geliştiği ve profesyonel keşfe açıldığı dijital çalışma ortamını sağlar.",
+      ],
+      join: "Yazar olarak katıl",
+    },
+    {
+      role: "reader",
+      label: "Eserle buluşur",
+      title: "Okurun katkısı",
+      body: [
+        "Okuyucular yayındaki eserleri keşfeder, okumaya devam eder ve kendilerine açık etkileşim araçlarıyla yazara geri bildirim verebilir. Böylece yazar, eserinin okuyucuda nasıl karşılık bulduğunu geliştirme sürecinin içinde görebilir.",
+      ],
+      join: "Okuyucu olarak katıl",
+    },
+    {
+      role: "editor",
+      label: "Bağımsız değerlendirir",
+      title: "İki aşamalı editör incelemesi",
+      body: [
+        "Yazar editör incelemesi talep ettiğinde eser Genel Editör Havuzu'na girer. İlk editör görevi üzerine alır, eseri bağımsız biçimde değerlendirir ve incelemesini tamamlar. Ardından eser ikinci editör değerlendirmesine geçer; ikinci editör de bağımsız bir inceleme yapar.",
+        "İki incelemenin tamamlanmasıyla yazarın kullanabileceği düzenli bir değerlendirme sonucu oluşur. Bu yapı, editoryal görüşü tek bir bakış açısına bağlı bırakmadan daha sistemli bir inceleme süreci oluşturmayı amaçlar.",
+      ],
+      join: "Editör olarak katıl",
+    },
+    {
+      role: "publisher",
+      label: "Keşfeder ve kendi kararını verir",
+      title: "Yayınevi keşfi",
+      body: [
+        "Yayınevi hesapları kendilerine açık keşif alanlarında görünür eserleri ve yazarları inceleyebilir. Bu görünürlük, yayınevinin kendi editoryal ve ticari değerlendirme sürecini destekler; otomatik sözleşme, basım veya yayın taahhüdü oluşturmaz.",
+      ],
+      join: "Yayınevi olarak katıl",
+    },
+  ],
+} as const;
 
-Bir eseri yazmak ile onu doğru okuyucuya, doğru editöre ve doğru yayınevine ulaştırmak aynı şey değildir. Yazma süreci kişisel olabilir; gelişim ve profesyonel değerlendirme süreci ise güvenilir bağlara ihtiyaç duyar.
+export const passport = {
+  eyebrow: "Eser Pasaportu yaklaşımı",
+  title: "Bir eseri yalnızca son hâliyle görmüyoruz.",
+  body: [
+    "Bir eserin son hâli kadar, o hâle ulaşırken geçtiği yolculuk da değerlidir. İlk cümleden son düzeltmeye uzanan yazım süreci; yazım oturumları, revizyonlar, sürümler ve profesyonel incelemelerle birlikte eserin kendine özgü gelişim hikâyesini oluşturur.",
+    "**Eser Pasaportu**, İlkOku üzerinde oluşan yazım ve revizyon geçmişini, sürüm bilgilerini ve inceleme durumunu anlaşılır bir kayıt yapısında bir araya getirmek için tasarlanmıştır. Amacı esere yapay bir başarı puanı vermek değil; eserin hangi aşamalardan geçerek geliştiğini görünür kılmaktır.",
+    "Çünkü bir eserin değeri yalnızca son sayfasında değil, o sayfaya ulaşırken verilen emekte, yapılan değişikliklerde ve kazanılan yeni bakış açılarında da saklıdır. Eser Pasaportu, bu yolculuğu yalnızca **“ne oldu?”** sorusuyla değil, **“nasıl gelişti?”** sorusuyla da anlamayı mümkün kılar.",
+  ],
+  card: {
+    label: "Eser Pasaportu",
+    caption: "Süreç kaydı",
+    stages: ["İlk cümle", "Revizyon", "İnceleme", "Keşif"],
+  },
+} as const;
 
-İlkOku'nun amacı; yazarı üretim ve gelişim sürecinde desteklemek, yayımlanmış eseri okuyucuyla buluşturmak, bağımsız editör görüşleriyle güçlenmesini sağlamak ve yayınevlerinin uygun eserleri değerlendirebileceği düzenli bir zemin kurmaktır.
+export const trust = {
+  eyebrow: "Güven & sınırlar",
+  title: "Güvenin temeli: herkesin rolü belli.",
+  body: [
+    "İlkOku'da güven, büyük vaatlerden önce emeğe, bağımsızlığa ve açık sınırlara duyulan saygıyla başlar.",
+    "Eserin yaratıcı kararları yazara aittir. Okuyucu, kendi deneyiminden doğan geri bildirimleriyle eserin gelişimine katkı sunar. Editör, metni bağımsız ve gerekçeli bir bakışla değerlendirir. Yayınevi ise yayın kararlarını kendi ilkeleri ve değerlendirme süreci doğrultusunda verir. Hiçbir rol diğerinin yerine geçmez.",
+    "Bu sınırlar, insanları birbirinden uzaklaştırmak için değil, aynı eser etrafında güvenle buluşturmak için vardır. Çünkü her katkının değeri ve sorumluluğu açık olduğunda, bir eserin yolculuğu yalnızca daha şeffaf değil, daha anlamlı hâle gelir.",
+  ],
+  principles: [
+    { role: "Yazar", text: "yaratıcı kontrolü korur." },
+    { role: "Editör", text: "bağımsız değerlendirme yapar." },
+    { role: "Yayınevi", text: "kendi kararını kendisi verir." },
+  ],
+} as const;
 
-Bu nedenle İlkOku'yu yalnızca bir okuma sitesi ya da yalnızca bir yazma aracı olarak görmüyoruz. İlkOku, bir eserin oluşumuyla profesyonel yayın dünyası arasındaki boşluğu azaltmak için tasarlanmış dijital bir yazar platformudur.
+export const future = {
+  eyebrow: "Bir sonraki bölüm",
+  title: "Nereye gidiyoruz?",
+  body: [
+    "Hedefimiz, yeni bir eserin ilk cümlesi ile profesyonel yayın dünyası arasındaki mesafeyi daha anlaşılır hale getirmek. Yazarı yalnız bırakmayan, okurun katkısını görünür kılan, editörün bağımsızlığını koruyan ve yayınevinin değerlendirme sürecini daha nitelikli bağlamla destekleyen bir yapı kuruyoruz.",
+    "İlkOku'nun merkezinde teknoloji değil, eser vardır. Teknoloji; eserin yolculuğunu kaydetmek, doğru kişileri doğru aşamada buluşturmak ve bu yolculuğu daha şeffaf hale getirmek için kullandığımız araçtır.",
+    "Çünkü her büyük hikâye bir ilk cümleyle başlar. O ilk cümlenin doğru okura, doğru değerlendirmeye ve doğru fırsata ulaşabilmesi için İlkOku var.",
+  ],
+  question: "Hikâyenin hangi tarafındasın?",
+  primary: { label: "Rolünü seç", href: "/#roller" },
+  secondary: { label: "Nasıl çalışır?", href: "/nasil-calisir" },
+} as const;
 
-## Dört rol, tek eser yolculuğu
-
-Aynı eser, her rol için farklı bir anlam taşır. İlkOku bu rolleri birbirine karıştırmadan aynı yolculukta buluşturur.
-
-### Yazar
-
-Yazar eserin sahibi ve yolculuğun başlangıç noktasıdır. Eserini oluşturur, bölümlerini geliştirir, yayımlar, okur geri bildirimlerini takip eder ve ihtiyaç duyduğunda profesyonel editör incelemesi talep eder. Platformdaki süreç, yazarın yaratıcı kararının yerine geçmez; onu daha görünür ve yönetilebilir hale getirir.
-
-### Okuyucu
-
-Okuyucu yalnızca son ürünü tüketen kişi değildir. Kendisine açık yayımlanmış eserlerle karşılaşabilir, okumaya devam edebilir ve etkileşim araçlarıyla yazara geri bildirim verebilir. Böylece eser, gerçek okur deneyimiyle temas eder.
-
-### Editör
-
-Editörün görevi eseri kendi zevkine göre yeniden yazmak değil; metni bağımsız ve profesyonel bir bakışla değerlendirmektir. İlkOku'daki iki aşamalı editör süreci, değerlendirmeyi tek bir görüşe bağlı bırakmadan yazara daha düzenli bir profesyonel geri bildirim sunmayı amaçlar.
-
-### Yayınevi
-
-Yayınevi hesapları, kendilerine açık kurumsal değerlendirme alanlarında uygun eser ve yazar sinyallerini inceleyebilir. İlkOku; eseri, yazarı ve platform içinde oluşan gelişim bağlamını daha anlaşılır hale getirerek yayınevlerinin değerlendirme sürecini destekler.
-
-## Bir eseri yalnızca son hâliyle görmüyoruz
-
-Bir metnin son dosyası önemlidir; fakat o dosyaya nasıl ulaşıldığı da değerlidir. Yazım oturumları, revizyonlar, sürümler ve profesyonel inceleme durumu; eserin İlkOku içindeki gelişim hikâyesini oluşturur.
-
-Eser Pasaportu bu yaklaşımın merkezindedir. Amacı bir esere yapay bir başarı puanı vermek değil; platform üzerinde oluşan süreci anlaşılır bir kayıt yapısında bir araya getirmektir. Böylece eser yalnızca “ne oldu?” sorusuyla değil, “nasıl gelişti?” sorusuyla da görülebilir.
-
-## Güvenin temeli: herkesin rolü belli
-
-İlkOku'da güveni, büyük vaatlerden önce sınırların netliğiyle kuruyoruz. Yazar eserinin yaratıcı kontrolünü korur. Okur geri bildirim verir ama editörün yerine geçmez. Editör bağımsız değerlendirme yapar ama yayınevi adına yayın kararı vermez. Yayınevi değerlendirir ve kendi sürecinde karar verir.
-
-Bu ayrım yalnızca hukuki veya teknik bir sınır değildir; sağlıklı bir yazar-okur ekosisteminin temelidir. Her rolün ne yapabildiği ve ne yapamadığı açık olduğunda, aynı eser etrafındaki etkileşim daha anlamlı hale gelir.
-
-## Yazar gelişir, okur keşfeder
-
-- Yazar, eserini bölüm bölüm geliştirir ve gerçek okuyucu geri bildirimleriyle yazarlık yolculuğunu güçlendirir.
-- Okuyucu, kendisine sunulan yeni hikâyeleri erkenden fark eder ve sevdiği eserlerin gelişimine katkı sunar.
-- Bağımsız editör değerlendirmeleri, yazara metnini daha güçlü hale getirebilmesi için profesyonel bir bakış kazandırır.
-- Eser geliştikçe okur ilgisi, geri bildirimler ve gelişim süreci aynı bağlamda birikir.
-- Uygun eserler ve gelişen yazarlar, yetkili yayınevi hesaplarının daha nitelikli değerlendirme yapabileceği bir ortamda görünür olabilir.
-
-İlkOku'nun amacı, yeni yazarların gelişebildiği ve okurların yeni hikâyelerle buluşabildiği canlı bir yazar-okur topluluğu kurmaktır.
-
-## Nereye gidiyoruz?
-
-Hedefimiz, yeni bir eserin ilk cümlesi ile profesyonel yayın dünyası arasındaki mesafeyi daha anlaşılır hale getirmek. Yazarı yalnız bırakmayan, okurun katkısını görünür kılan, editörün bağımsızlığını koruyan ve yayınevinin değerlendirme sürecini daha nitelikli bağlamla destekleyen bir yapı kuruyoruz.
-
-İlkOku'nun merkezinde teknoloji değil, eser vardır. Teknoloji; eserin yolculuğunu kaydetmek, doğru kişileri doğru aşamada buluşturmak ve bu yolculuğu daha şeffaf hale getirmek için kullandığımız araçtır.
-
-Çünkü her büyük hikâye bir ilk cümleyle başlar. O ilk cümlenin doğru okura, doğru değerlendirmeye ve doğru fırsata ulaşabilmesi için İlkOku var.`,
+export const closing = {
+  text: "Her büyük hikâye bir ilk cümleyle başlar.",
+  strong: "O ilk cümlenin yolculuğu için İlkOku var.",
 } as const;

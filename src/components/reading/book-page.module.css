@@ -1,0 +1,227 @@
+.page {
+  position: relative;
+  flex: none;
+  overflow: hidden;
+  color: var(--ink);
+  background: var(--paper);
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.body {
+  position: absolute;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.text {
+  height: 100%;
+  column-fill: auto;
+  line-height: var(--line);
+  text-align: justify;
+  overflow-wrap: break-word;
+}
+
+.text p {
+  position: relative;
+  orphans: 1;
+  widows: 1;
+  white-space: pre-wrap;
+}
+
+.text p[data-style="heading"] {
+  font-size: 1.3em;
+  font-weight: 700;
+  text-align: left;
+}
+
+.text p[data-style="subheading"] {
+  font-size: 1.12em;
+  font-weight: 700;
+  text-align: left;
+}
+
+.text p[data-style="quote"] {
+  padding-inline: 1.5em;
+  font-style: italic;
+  opacity: 0.82;
+}
+
+.text p[data-first-line="true"] {
+  text-indent: 2.2em;
+}
+
+.text p[data-marker] {
+  padding-left: 2.2em;
+}
+
+.text p[data-marker]::before {
+  position: absolute;
+  left: 0;
+  width: 1.7em;
+  content: attr(data-marker);
+  font-weight: 700;
+  opacity: 0.72;
+  text-align: right;
+}
+
+/* Yazarın düzeninde her sayfa başı yeni bir sütun açar; okurun yazısında yalnız yer işaretidir. */
+.text[data-author-pages] .pageStart {
+  display: block;
+  break-before: column;
+}
+
+/* Sayfa bir paragrafla başlıyorsa sütunu paragraf açar; içindeki yer işareti açsaydı Safari araya boş sayfa koyardı. */
+.text[data-author-pages] p[data-page-start] {
+  break-before: column;
+}
+
+.text[data-author-pages] p[data-page-start] > .pageStart:first-child {
+  display: inline;
+  break-before: auto;
+}
+
+.heading {
+  overflow: hidden;
+  break-inside: avoid;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.heading[data-kind="chapter"] {
+  display: grid;
+  align-content: start;
+  justify-items: center;
+  padding-top: calc(5px * var(--scale));
+  text-align: center;
+}
+
+.heading[data-kind="chapter"] h2 {
+  max-width: 100%;
+  font-size: calc(25px * var(--scale));
+  font-weight: 500;
+  letter-spacing: 0.015em;
+  line-height: 1.28;
+  text-wrap: balance;
+}
+
+.heading[data-kind="chapter"]::after {
+  width: min(38%, 92px);
+  height: 2px;
+  margin-top: calc(10px * var(--scale));
+  background: var(--trace, var(--ink-faint));
+  opacity: 0.75;
+  content: "";
+}
+
+.heading[data-kind="section"] {
+  padding-top: calc(16px * var(--scale));
+  text-align: left;
+}
+
+.heading small {
+  display: block;
+  overflow: hidden;
+  margin-bottom: calc(9px * var(--scale));
+  color: var(--ink-muted);
+  font-size: calc(11.2px * var(--scale));
+  line-height: 1.25;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.heading[data-kind="section"] h2 {
+  overflow: hidden;
+  font-size: calc(39.2px * var(--scale));
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1.12;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.text .locked {
+  padding-top: 3em;
+  color: var(--ink-muted);
+  font-weight: 600;
+  text-align: center;
+}
+
+.watermark {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: center;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.watermark span {
+  overflow: hidden;
+  padding-inline: 0.45rem;
+  color: var(--watermark, rgba(104, 71, 232, 0.05));
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  line-height: 1.2;
+  text-align: center;
+  text-transform: uppercase;
+  transform: rotate(-24deg);
+  white-space: nowrap;
+}
+
+.number {
+  position: absolute;
+  bottom: calc(16px * var(--scale));
+  left: 50%;
+  z-index: 3;
+  color: var(--ink-muted);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: calc(12px * var(--scale));
+  font-variant-numeric: oldstyle-nums;
+  line-height: 1;
+  transform: translateX(-50%);
+}
+
+/* Kişisel işaretler */
+.highlight {
+  background: var(--mark-highlight, rgba(255, 224, 92, 0.42));
+}
+
+.underline {
+  text-decoration: underline 1.4px var(--mark-underline, rgba(166, 111, 18, 0.9));
+  text-underline-offset: 2px;
+}
+
+.note {
+  border-bottom: 1px dashed var(--mark-note, rgba(104, 71, 232, 0.8));
+  cursor: pointer;
+}
+
+.point {
+  position: relative;
+  cursor: pointer;
+}
+
+.point::before {
+  position: absolute;
+  bottom: 0.45em;
+  left: -0.4em;
+  width: 0.8em;
+  height: 0.8em;
+  border: 1.5px solid #fff;
+  border-radius: 50% 50% 50% 0;
+  background: var(--mark-pin, #6847e8);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.35);
+  content: "";
+  transform: rotate(-45deg);
+}
+
+.point[data-kind="reading_position"]::before {
+  height: 1.1em;
+  border-radius: 1px;
+  background: var(--mark-position, #b9891b);
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 72%, 0 100%);
+  transform: none;
+}

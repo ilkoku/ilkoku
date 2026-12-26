@@ -1,0 +1,241 @@
+.intro h1 {
+  margin-block: 0.4rem;
+  font-size: var(--hero-size, clamp(1.6rem, 3vw, 2.1rem));
+  font-weight: var(--title-weight, 500);
+  letter-spacing: var(--title-spacing, -0.02em);
+}
+
+.intro p:last-child {
+  max-width: 52rem;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.looks {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--edge);
+}
+
+.looks h2 {
+  font-size: 1.25rem;
+  font-weight: var(--title-weight, 500);
+}
+
+.looks p {
+  color: var(--muted);
+}
+
+.looks [role="group"] {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.looks button {
+  min-height: 3.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.4rem 1.25rem 0.4rem 0.5rem;
+  border: 2px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--surface);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.looks button[aria-pressed="true"] {
+  border-color: var(--gold);
+}
+
+.looks button span {
+  width: 2.25rem;
+  height: 2.25rem;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line-strong);
+  border-radius: 50%;
+  font-size: 0.875rem;
+}
+
+/* Her renk bir satır; gruplar arasındaki boşluk sayfanınkidir. */
+.layers {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 24rem), 1fr));
+  gap: 0 3rem;
+}
+
+.layer {
+  min-width: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-content: start;
+  align-items: start;
+  gap: 0.35rem 1rem;
+  padding-block: 1.1rem;
+  border-top: 1px solid var(--edge);
+}
+
+.layer > header {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.layer h2 {
+  font-size: 1rem;
+  font-weight: var(--title-weight, 500);
+}
+
+.layer p {
+  margin-top: 0.2rem;
+  color: var(--muted);
+  font-size: var(--size-note, 0.8125rem);
+  line-height: 1.4;
+}
+
+.layer header label {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--muted);
+  font-size: var(--size-small, 0.78rem);
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+}
+
+.layer header span {
+  min-width: 4.4rem;
+}
+
+.layer input[type="color"] {
+  width: 3rem;
+  height: 3rem;
+  overflow: hidden;
+  padding: 0;
+  border: 2px solid var(--swatch-line, var(--edge));
+  border-radius: 50%;
+  background: none;
+  box-shadow: 0 0 0 0.2rem var(--gold-soft);
+  cursor: pointer;
+}
+
+.layer input[type="color"]::-webkit-color-swatch-wrapper {
+  padding: 0;
+}
+
+.layer input[type="color"]::-webkit-color-swatch {
+  border: 0;
+  border-radius: 50%;
+}
+
+.layer input[type="color"]::-moz-color-swatch {
+  border: 0;
+  border-radius: 50%;
+}
+
+.layer details[open] {
+  grid-column: 1 / -1;
+}
+
+.layer summary {
+  width: fit-content;
+  padding-block: 0.2rem;
+  color: var(--gold);
+  font-size: var(--size-small, 0.78rem);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.layer details > div {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.6rem;
+  padding-top: 0.6rem;
+}
+
+.layer details label {
+  display: grid;
+  gap: 0.3rem;
+  color: var(--muted);
+  font-size: var(--size-small, 0.72rem);
+  font-weight: 700;
+}
+
+.layer details input {
+  width: 100%;
+  min-height: 2.4rem;
+  padding-inline: 0.7rem;
+  border: 1px solid var(--field-line, var(--line-strong));
+  border-radius: 10px;
+  color: var(--text);
+  background: var(--surface);
+  font-size: var(--size-note, 0.8125rem);
+  font-weight: 400;
+}
+
+.layer input:focus-visible {
+  border-color: var(--gold);
+  outline: 2px solid var(--focus, rgba(212, 175, 55, 0.35));
+}
+
+.layer > button {
+  min-height: 2rem;
+  justify-self: end;
+  font-size: var(--size-small, 0.76rem);
+}
+
+.actions {
+  position: sticky;
+  bottom: 1rem;
+  z-index: 5;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  padding: 0.8rem;
+  border: 1px solid var(--edge);
+  border-radius: 16px;
+  background: var(--floating, color-mix(in srgb, var(--card) 94%, transparent));
+  box-shadow: var(--lift, none);
+  backdrop-filter: blur(12px);
+}
+
+.actions p {
+  flex: 1 1 14rem;
+  color: var(--muted);
+  font-size: var(--size-text, 0.875rem);
+}
+
+.actions p:empty {
+  display: none;
+}
+
+
+@media (max-width: 40rem) {
+  .layer > header {
+    align-items: start;
+  }
+
+  .layer header label {
+    flex-direction: column;
+    gap: 0.4rem;
+    font-size: var(--size-tiny, 0.7rem);
+    text-align: center;
+  }
+
+  .layer details > div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .actions button {
+    flex: 1 1 auto;
+  }
+}

@@ -1,0 +1,210 @@
+/* Editörün favori ve önerilen eserleri: solda kapak, sağda bilgisi; satırları ince çizgi ayırır. */
+.cards > li {
+  padding-block: 1.75rem;
+  border-top: 1px solid var(--line);
+}
+
+.cards > li > p {
+  margin-bottom: 1rem;
+  color: var(--gold);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.card {
+  display: grid;
+  grid-template-columns: 9.5rem minmax(0, 1fr);
+  gap: 2rem;
+}
+
+.cover {
+  aspect-ratio: 0.7;
+  align-self: start;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem 0.9rem;
+  border-radius: 5px;
+  color: #3e2a70;
+  background: linear-gradient(150deg, #ebe3fb, #cdbdf2);
+  box-shadow:
+    0 1px 2px rgba(47, 45, 54, 0.16),
+    0 10px 24px rgba(47, 45, 54, 0.12);
+}
+
+.cover strong {
+  margin-block: auto;
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+
+.cover small {
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.body {
+  min-width: 0;
+  display: grid;
+  align-content: start;
+  gap: 0.6rem;
+}
+
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.5rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.badges li:not(:last-child)::after {
+  margin-left: 0.5rem;
+  content: "·";
+}
+
+.body h2 {
+  font-size: 1.4rem;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.body h2 + p {
+  margin-top: -0.4rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.body dl {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 1.75rem;
+  padding-block: 0.35rem 0.6rem;
+}
+
+.body dl > div {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: baseline;
+  gap: 0.4rem;
+}
+
+.body dt {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.body dd {
+  font-weight: 650;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.actions button {
+  gap: 0.4rem;
+}
+
+.body details {
+  padding-top: 0.4rem;
+  font-size: 0.95rem;
+}
+
+.body summary {
+  width: fit-content;
+  color: var(--gold);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.body details form {
+  max-width: 34rem;
+  margin-top: 1rem;
+}
+
+.selections {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+  column-gap: 3rem;
+}
+
+.selections li {
+  display: grid;
+  align-content: start;
+  justify-items: start;
+  gap: 0.6rem;
+  padding-block: 1.4rem;
+  border-top: 1px solid var(--line);
+}
+
+.selections h2 {
+  font-size: 1.2rem;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+
+.selections h2 + p {
+  color: var(--muted);
+}
+
+/* Telefonda kapağın yanında yalnız bilgiler kalır; düğmeler altta bütün satırı kullanır. */
+@media (max-width: 40rem) {
+  .card {
+    grid-template-columns: 6rem minmax(0, 1fr);
+    grid-template-rows: repeat(3, auto) 1fr;
+    gap: 0.4rem 1.1rem;
+  }
+
+  .cover {
+    grid-row: 1 / span 4;
+    padding: 0.7rem 0.6rem;
+  }
+
+  .cover strong {
+    font-size: 0.85rem;
+  }
+
+  .body {
+    display: contents;
+  }
+
+  .body > * {
+    grid-column: 2;
+  }
+
+  .body > :is(.actions, .claim, details) {
+    grid-column: 1 / -1;
+  }
+
+  .body h2 + p {
+    margin-top: 0;
+  }
+
+  .body dl {
+    gap: 0.2rem 1rem;
+    padding-block: 0.2rem 0;
+  }
+
+  .actions {
+    margin-top: 0.8rem;
+  }
+
+  .actions > a {
+    flex: 1 1 8rem;
+  }
+
+  .actions > form {
+    flex: 1 1 100%;
+  }
+
+  :is(.actions, .claim) button {
+    width: 100%;
+  }
+}

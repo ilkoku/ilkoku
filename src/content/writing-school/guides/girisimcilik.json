@@ -1,0 +1,222 @@
+{
+  "seoTitle": "Girişimcilik Kitabı Nasıl Yazılır? | İlkOku",
+  "seoDescription": "Problem doğrulamadan pazar büyüklüğüne, birim ekonomiden başarısızlık analizine kadar adım adım girişimcilik yazarlığı eğitimi.",
+  "summary": "Fikri romantikleştirmeden; kullanıcı problemi, pazar kanıtı, birim ekonomi, nakit ve başarısızlık ihtimaliyle birlikte gerçekçi girişimcilik rehberi yaz.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Girişimcilik yazısı, bilgi yığmak değil güvenilir bir açıklama yolu kurmaktır",
+      "body": "Girişimcilik yazısı ‘iyi fikir kazanır’ hikâyesi değildir. Bir problemin gerçekten var olup olmadığını, insanların bugün nasıl çözdüğünü, ödeme veya kullanım davranışını, maliyet yapısını ve pazarın hangi kısmına gerçekçi biçimde erişilebileceğini araştırır."
+    },
+    {
+      "type": "cards",
+      "heading": "Girişimcilik yazısı için güçlü konu nereden gelir?",
+      "intro": "Başlangıç noktası geniş alan değil, açıklanabilir ve kaynaklanabilir bir okur sorusudur.",
+      "items": [
+        {
+          "title": "Çözülemeyen iş",
+          "text": "İnsanların tekrar tekrar zaman veya para harcadığı bir sürtünmeyi seç."
+        },
+        {
+          "title": "Kötü geçici çözüm",
+          "text": "Kullanıcıların birkaç aracı birleştirerek yaptığı geçici çözümü incele."
+        },
+        {
+          "title": "Dağıtım sorunu",
+          "text": "İyi ürünün müşteriye ulaşamadığı kanalı araştır."
+        },
+        {
+          "title": "Başarısız girişim",
+          "text": "Neden kapanmış bir şirketi yalnız ‘kötü yönetim’ demeden mekanizmalarıyla çözümle."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Konuyu girişimcilik yazısı çekirdeğine dönüştür",
+      "body": "Ham konu başlığıyla başlama. Önce okurun sorusunu, kapsamı, kullanılacak ana kaynak türlerini ve metnin sonunda verilecek cevabı tek sayfada yaz. Pazarın toplam büyüklüğü ile ulaşılabilir müşteri grubunu ayır; ülke, sektör ve dağıtım sınırını yaz. Ardından iddia–kanıt eşleşmesini kur; kaynak bulamadığın güçlü cümleyi taslağın merkezine yerleştirme."
+    },
+    {
+      "type": "cards",
+      "heading": "Girişimcilik yazısını komşu metinlerden ayır",
+      "intro": "Biçim benzer görünse bile kanıt, kapsam ve okur vaadi farklı olabilir.",
+      "items": [
+        {
+          "title": "Girişimcilik ≠ ilham konuşması",
+          "text": "Cesaret önemli olabilir ama pazar ve nakit gerçeğinin yerini tutmaz."
+        },
+        {
+          "title": "Girişimcilik ≠ iş planı şablonu",
+          "text": "Tabloyu doldurmak yerine varsayımları test eder."
+        },
+        {
+          "title": "Girişimcilik ≠ yatırım tavsiyesi",
+          "text": "Fonlama ve değerleme bilgisi kişiye özel yatırım sonucu garantisi değildir."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Ortak araştırma ve doğrulama sistemi",
+      "body": "Kaynak planı, iddia–kanıt eşleştirme, taslak düzeni ve yayın öncesi doğrulamanın bütün Bilgilendirici eserlerde ortak olan adımları **[Bilgilendirici Yazarlık Eğitimleri](/yazarlar-icin/bilgilendirici)** sayfasında tek çatı altında anlatılır. Bu sayfa ise **Girişimcilik** alanına özgü kaynak sorunlarına, yöntemlere, risklere, örnek projeye ve uygulama kararlarına odaklanır."
+    },
+    {
+      "type": "text",
+      "heading": "Girişimcilik yazısının zanaatı: doğru cümleyi doğru büyüklükte kurmak",
+      "body": "Hayatta kalan birkaç ünlü şirketi seçip başarıyı kaçınılmaz süreç gibi anlatma; kapanan ve pivot eden örnekleri de kullan. Bir kaynak yalnız olasılık gösteriyorsa cümleni kesin hükme büyütme; bir örnek yalnızca örnekse onu genelleme yapacak kanıt gibi kullanma. İyi bilgilendirici yazı, okuru etkileyen değil okurun tekrar kontrol edebileceği kadar açık metindir."
+    },
+    {
+      "type": "steps",
+      "heading": "Fikri değil problemi doğrula",
+      "items": [
+        {
+          "title": "Kullanıcı",
+          "text": "Sorunu yaşayan somut kullanıcı grubunu tanımla."
+        },
+        {
+          "title": "Mevcut çözüm",
+          "text": "İnsanların bugün bu sorunu nasıl çözdüğünü araştır."
+        },
+        {
+          "title": "Ödeme / davranış",
+          "text": "Beğeni yerine gerçek davranış veya ödeme sinyali ara."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Büyüme hikâyesinin altına birim ekonomiyi koy",
+      "items": [
+        {
+          "title": "Gelir birimi",
+          "text": "Müşteri veya işlem başına gerçek geliri tanımla."
+        },
+        {
+          "title": "Maliyet",
+          "text": "Edinme, üretim, hizmet ve destek maliyetlerini ayır."
+        },
+        {
+          "title": "Nakit",
+          "text": "Kârlılık ile nakit akışının aynı şey olmadığını göster."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Pazar büyüklüğünü afiş rakamıyla değil yöntemle açıkla",
+      "items": [
+        {
+          "title": "TAM / SAM / SOM",
+          "text": "Toplam pazar ile erişilebilir gerçek pazarı ayır."
+        },
+        {
+          "title": "Kaynak tarihi",
+          "text": "Hızla değişen pazarlarda verinin yılını görünür kıl."
+        },
+        {
+          "title": "Varsayım",
+          "text": "Kendi hesapladığın pazar tahmininin varsayımlarını açıkla."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Başarı kadar başarısızlık mekanizmasını da öğret",
+      "items": [
+        {
+          "title": "Hayatta kalan yanlılığı",
+          "text": "Yalnız ünlü başarı hikâyelerinden evrensel kural çıkarma."
+        },
+        {
+          "title": "Pivot",
+          "text": "Değişimin hangi veriye dayanarak yapıldığını göster."
+        },
+        {
+          "title": "Kapanış",
+          "text": "Bir girişimin ne zaman durdurulmasının rasyonel olabileceğini de tartış."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Girişim rehberini hukuk ve yatırım tavsiyesiyle karıştırma",
+      "items": [
+        {
+          "title": "Şirket yapısı",
+          "text": "Ülkeye özgü kuruluş ve vergi süreçlerinde güncel profesyonel kaynağa yönlendir."
+        },
+        {
+          "title": "Yatırım",
+          "text": "Fonlama sonuçlarını garanti diliyle anlatma."
+        },
+        {
+          "title": "Sözleşme",
+          "text": "Örnekleri eğitim amaçlı çerçevele; özel durum için hukuki danışmanlık sınırını belirt."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — Yerel Üretici İçin Ortak Sevkiyat",
+      "body": "**Problem:** Küçük üreticiler şehirler arası düşük hacimli sevkiyatta yüksek birim maliyet ödüyor.\n\n**Doğrulama:** 25 üretici görüşmesi, mevcut kargo faturaları ve haftalık sevkiyat hacmi.\n\n**Model:** Aynı rota için siparişleri birleştiren B2B koordinasyon hizmeti.\n\n**Kritik test:** Üreticilerin yalnız ‘iyi fikir’ demesi değil, pilot için gerçek sevkiyat vermesi."
+    },
+    {
+      "type": "text",
+      "heading": "Örnek girişimcilik paragrafı",
+      "body": "Görüşülen üreticilerin çoğu yüksek kargo maliyetinden şikâyet ediyor; ancak problem yalnız beyanla doğrulanmış sayılmaz. Son üç aya ait faturalar, küçük hacimli gönderilerde kilogram başına maliyetin toplu gönderime göre belirgin yükseldiğini gösteriyor. Pilotun ilk başarı ölçütü memnuniyet anketi değil, gerçekten birleştirilen sevkiyat sayısı olacaktır."
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "Girişimcilik alanında güçlü açıklamanın, kaynak disiplininin ve okurla güven ilişkisinin nasıl kurulduğunu incele.",
+      "items": [
+        {
+          "title": "Steve Blank",
+          "text": "Müşteri keşfi ve varsayım doğrulama disiplinini incele."
+        },
+        {
+          "title": "Eric Ries",
+          "text": "Deney, ölçüm ve öğrenme döngüsünün nasıl sade bir girişim anlatısına dönüştüğüne bak."
+        },
+        {
+          "title": "Clayton Christensen",
+          "text": "Müşterinin yaptığı iş ve pazar değişimini açıklayan nedensel düşünme biçimini incele."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Girişimcilik yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "İş fikrimi kitapta anlatırsam çalınır mı?",
+          "answer": "Bu hukuki ve stratejik bir karardır; eğitim metni için problem ve yöntem anlatırken ticari sır sınırını ayrıca değerlendirmelisin."
+        },
+        {
+          "question": "Pazar büyüklüğünü internet raporundan alabilir miyim?",
+          "answer": "Kullanabilirsin; yöntemini, yılını ve senin hedef pazarına gerçekten uyup uymadığını kontrol et."
+        },
+        {
+          "question": "Başarı hikâyesi kullanmak yanlış mı?",
+          "answer": "Hayır; ancak bağlamı ve başarısız benzerleri yok saymadan kullan."
+        },
+        {
+          "question": "Finansal model vermeli miyim?",
+          "answer": "Konu gerektiriyorsa evet; varsayımları açık yaz ve kişiye özel yatırım tavsiyesi gibi sunma."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Sorunun ve kaynak planın hazırsa girişimcilik taslağına başlayabilirsin.",
+      "text": "Araştırma dosyanı kur, ilk doğrulanmış bölümünü yaz ve girişimcilik eserini İlkOku Yazar Alanı'nda geliştirmeye başla.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "related": [
+    "is-dunyasi",
+    "finans",
+    "ekonomi"
+  ]
+}

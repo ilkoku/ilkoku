@@ -1,0 +1,123 @@
+/* Eserin yolu: soldan sağa, dar ekranda alt alta */
+.journey {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 10.5rem), 1fr));
+  gap: 0.8rem 1.6rem;
+}
+
+.journey li {
+  position: relative;
+}
+
+.journey li:not(:last-child)::after {
+  content: "→";
+  position: absolute;
+  top: 50%;
+  right: -1.2rem;
+  color: var(--field-line);
+  translate: 0 -50%;
+}
+
+@media (max-width: 30rem) {
+  .journey {
+    row-gap: 1.6rem;
+  }
+
+  .journey li:not(:last-child)::after {
+    content: "↓";
+    top: auto;
+    right: 50%;
+    bottom: -1.45rem;
+    translate: 50% 0;
+  }
+}
+
+.journey a {
+  height: 100%;
+  display: grid;
+  align-content: start;
+  gap: 0.2rem;
+  padding: 0.9rem 1rem;
+  border-radius: 0.75rem;
+  background: var(--quiet);
+}
+
+.journey a:hover {
+  background: var(--button);
+}
+
+.journey strong {
+  font-size: 0.95rem;
+}
+
+.journey b {
+  margin-top: 0.1rem;
+  font-size: 1.4rem;
+  font-weight: 650;
+  line-height: 1.1;
+}
+
+.journey span {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+/* Bölümler */
+.areas {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 24rem), 1fr));
+  align-items: start;
+  gap: 0 4rem;
+}
+
+.area {
+  min-width: 0;
+  border-top: 1px solid var(--line);
+}
+
+.area summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3rem 0.7rem;
+  padding-block: 0.95rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.area summary::before {
+  content: "›";
+  color: var(--accent);
+  font-size: 1.1rem;
+  line-height: 1;
+}
+
+.area[open] summary::before {
+  rotate: 90deg;
+}
+
+.area summary span:not(:last-child) {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.area summary > :last-child {
+  margin-left: auto;
+}
+
+.area ul {
+  display: grid;
+  gap: 0.3rem;
+  padding: 0 0 1rem 1.2rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+  overflow-wrap: anywhere;
+}
+
+.area a {
+  color: var(--link);
+}
+
+.area a:hover {
+  text-decoration: underline;
+}

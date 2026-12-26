@@ -1,0 +1,348 @@
+.notice {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.notice h2 {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.notice p,
+.offers p {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.notice a {
+  justify-self: start;
+  color: var(--gold);
+  font-weight: 600;
+}
+
+.notice a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Yayınevi teklifleri */
+.offers {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.offers h2 {
+  font-size: var(--section-size, 1.25rem);
+  font-weight: var(--title-weight, 500);
+}
+
+.offers li {
+  display: grid;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--edge-soft);
+}
+
+.offers time {
+  color: var(--muted);
+  font-size: var(--size-small, 0.75rem);
+}
+
+.offers li p {
+  color: var(--text);
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+}
+
+.offers li > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+/* Yayınevi arama */
+.search {
+  display: grid;
+  grid-template-columns: minmax(16rem, 1fr) auto;
+  align-items: end;
+  gap: 1rem;
+}
+
+.search label {
+  display: grid;
+  gap: 0.5rem;
+  color: var(--muted);
+  font-size: var(--size-tiny, 0.6875rem);
+  font-weight: 600;
+}
+
+.search input {
+  width: 100%;
+  min-height: 3rem;
+  padding-inline: 0.75rem;
+  border: 1px solid var(--field-line, var(--edge-soft));
+  border-radius: 10px;
+  color: var(--text);
+  background: var(--surface);
+  font-size: var(--size-note, 0.8125rem);
+}
+
+.search input:focus-visible {
+  border-color: var(--gold);
+  outline: 2px solid var(--focus, rgba(212, 175, 55, 0.35));
+}
+
+.pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.pills button {
+  min-height: 2.75rem;
+  padding-inline: 0.9rem;
+  border: 1px solid var(--edge-soft);
+  border-radius: 999px;
+  color: var(--muted);
+  background: var(--surface);
+  font-size: var(--size-text, 0.875rem);
+  cursor: pointer;
+}
+
+.pills button:hover {
+  border-color: var(--edge-strong);
+  color: var(--text);
+}
+
+.pills button[aria-pressed="true"] {
+  border-color: var(--gold);
+  color: var(--on-gold);
+  background: var(--button, var(--gold));
+}
+
+.publishers {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 0 3rem;
+}
+
+.publishers article {
+  min-width: 0;
+  display: grid;
+  align-content: start;
+  gap: 1rem;
+  padding-block: 1.5rem;
+  border-top: 1px solid var(--edge);
+}
+
+.publishers header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.publishers header > span {
+  width: 3rem;
+  height: 3rem;
+  display: grid;
+  flex: none;
+  place-items: center;
+  border: 1px solid var(--edge-soft);
+  border-radius: 10px;
+  color: var(--mark, var(--gold));
+  background: var(--surface);
+  font-weight: 800;
+}
+
+.publishers header > span {
+  overflow: hidden;
+}
+
+.publishers header > span img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.publishers header > div {
+  min-width: 0;
+}
+
+.publishers h2 {
+  font-size: 1.35rem;
+  font-weight: var(--title-weight, 500);
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.publishers header small {
+  color: var(--mark, var(--gold));
+  font-size: var(--size-tiny, 0.6875rem);
+  font-weight: 700;
+}
+
+.publishers p {
+  display: -webkit-box;
+  overflow: hidden;
+  color: var(--muted);
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+}
+
+.publishers footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+  color: var(--muted);
+  font-size: var(--size-tiny, 0.6875rem);
+}
+
+.publishers footer a {
+  color: var(--gold);
+  font-weight: 700;
+}
+
+/* Süreçler */
+.submissions {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.submissions > header {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.submissions > header h2 {
+  font-size: var(--section-size, 1.25rem);
+  font-weight: var(--title-weight, 500);
+}
+
+.submissions > header p:last-child {
+  max-width: 42rem;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.submission {
+  min-width: 0;
+  display: grid;
+  gap: 1rem;
+  padding-block: 1.5rem;
+  border-top: 1px solid var(--edge);
+}
+
+.submission,
+.offers li {
+  scroll-margin-top: 7.5rem;
+}
+
+.submission:target {
+  border-top-color: var(--gold);
+  box-shadow: inset 0 1px 0 var(--gold);
+}
+
+.submission > header {
+  display: grid;
+  grid-template-columns: minmax(10rem, 1fr) minmax(16rem, 1.3fr) auto;
+  align-items: center;
+  gap: 1rem;
+}
+
+.submission > header > div > p {
+  color: var(--mark, var(--gold));
+  font-size: var(--size-small, 0.75rem);
+  font-weight: 700;
+}
+
+.submission h3 {
+  font-size: 1.35rem;
+  font-weight: var(--title-weight, 500);
+  overflow-wrap: anywhere;
+}
+
+.submission > p,
+.submission section > p {
+  color: var(--muted);
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+}
+
+.submission blockquote {
+  padding: 0.75rem 1rem;
+  border-left: 3px solid var(--gold);
+  color: var(--muted);
+  background: var(--surface);
+  white-space: pre-line;
+}
+
+.submission section {
+  display: grid;
+  gap: 0.75rem;
+  padding: 1rem;
+  border: 1px solid var(--edge-soft);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.submission h4 {
+  font-size: var(--size-text, 0.9375rem);
+  font-weight: 600;
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(6.5rem, 1fr));
+  gap: 0.75rem;
+}
+
+.facts dt {
+  color: var(--muted);
+  font-size: var(--size-tiny, 0.6875rem);
+}
+
+.facts dd {
+  margin-top: 0.25rem;
+  font-size: var(--size-small, 0.75rem);
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.submission:is([data-status="pending"], [data-status="reviewing"], [data-status="accepted"]) > header dl > div:first-child dd {
+  color: var(--mark, var(--gold));
+}
+
+@media (max-width: 64rem) {
+  .search,
+  .submission > header {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Yayın sözleşmesine yanıt */
+.answer {
+  display: grid;
+  justify-items: start;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.answer details {
+  width: 100%;
+}
+
+.answer summary {
+  width: fit-content;
+  list-style: none;
+  cursor: pointer;
+}
+
+.answer form {
+  max-width: 36rem;
+  margin-top: 1rem;
+}

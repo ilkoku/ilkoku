@@ -1,0 +1,222 @@
+{
+  "seoTitle": "Spor Yazısı Nasıl Yazılır? | İlkOku",
+  "seoDescription": "Performans verisinden antrenman kanıtına, sakatlık sınırından dönemler arası karşılaştırmaya kadar spor yazarlığı eğitimi.",
+  "summary": "İstatistiği bağlamdan koparmadan; rol, rakip, örneklem, antrenman yükü, sağlık sınırı ve etik konularla birlikte güvenilir spor içeriği yaz.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Spor yazısı, bilgi yığmak değil güvenilir bir açıklama yolu kurmaktır",
+      "body": "Spor yazısı skor ve istatistik listesi değildir. Performansı dakika, rol, rakip ve takım sistemiyle birlikte okur; antrenman önerisini kanıt ve bireysellik sınırıyla verir, sakatlık ve sağlık iddiasında profesyonel değerlendirme gereğini korur."
+    },
+    {
+      "type": "cards",
+      "heading": "Spor yazısı için güçlü konu nereden gelir?",
+      "intro": "Başlangıç noktası geniş alan değil, açıklanabilir ve kaynaklanabilir bir okur sorusudur.",
+      "items": [
+        {
+          "title": "Metrik yanılgısı",
+          "text": "Popüler bir istatistiğin oyuncu rolünü neden eksik anlattığını araştır."
+        },
+        {
+          "title": "Taktik mekanizma",
+          "text": "Bir takımın pres veya geçiş düzeninin hangi koşulda çalıştığını çözümle."
+        },
+        {
+          "title": "Antrenman sorusu",
+          "text": "Belirli performans hedefi için hangi yük ve toparlanma dengesinin gerektiğini incele."
+        },
+        {
+          "title": "Dönem karşılaştırması",
+          "text": "Farklı çağlarda kural, tempo ve veri farklarını görünür kılarak karşılaştırma yap."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Konuyu spor yazısı çekirdeğine dönüştür",
+      "body": "Ham konu başlığıyla başlama. Önce okurun sorusunu, kapsamı, kullanılacak ana kaynak türlerini ve metnin sonunda verilecek cevabı tek sayfada yaz. Lig, sezon, pozisyon, dakika, yaş ve rekabet düzeyi değiştiğinde karşılaştırmayı yeniden sınırla. Ardından iddia–kanıt eşleşmesini kur; kaynak bulamadığın güçlü cümleyi taslağın merkezine yerleştirme."
+    },
+    {
+      "type": "cards",
+      "heading": "Spor yazısını komşu metinlerden ayır",
+      "intro": "Biçim benzer görünse bile kanıt, kapsam ve okur vaadi farklı olabilir.",
+      "items": [
+        {
+          "title": "Spor yazısı ≠ taraftar sloganı",
+          "text": "Değerlendirmeyi veri ve oyun bağlamıyla destekler."
+        },
+        {
+          "title": "Spor yazısı ≠ tıbbi tanı",
+          "text": "Sakatlığı görüntüden veya söylentiden kesinleştirmez."
+        },
+        {
+          "title": "Spor yazısı ≠ tek metrik sıralaması",
+          "text": "Pozisyon ve görev farkını hesaba katar."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Ortak araştırma ve doğrulama sistemi",
+      "body": "Kaynak planı, iddia–kanıt eşleştirme, taslak düzeni ve yayın öncesi doğrulamanın bütün Bilgilendirici eserlerde ortak olan adımları **[Bilgilendirici Yazarlık Eğitimleri](/yazarlar-icin/bilgilendirici)** sayfasında tek çatı altında anlatılır. Bu sayfa ise **Spor** alanına özgü kaynak sorunlarına, yöntemlere, risklere, örnek projeye ve uygulama kararlarına odaklanır."
+    },
+    {
+      "type": "text",
+      "heading": "Spor yazısının zanaatı: doğru cümleyi doğru büyüklükte kurmak",
+      "body": "Profesyonel sporcu protokolünü herkes için güvenli egzersiz gibi sunma; sağlık ve sakatlık sınırını koru. Bir kaynak yalnız olasılık gösteriyorsa cümleni kesin hükme büyütme; bir örnek yalnızca örnekse onu genelleme yapacak kanıt gibi kullanma. İyi bilgilendirici yazı, okuru etkileyen değil okurun tekrar kontrol edebileceği kadar açık metindir."
+    },
+    {
+      "type": "cards",
+      "heading": "Spor verisini bağlamıyla yorumla",
+      "items": [
+        {
+          "title": "Dakika / rol",
+          "text": "Ham toplamı oyun süresi ve rolle normalize etmeden karşılaştırma."
+        },
+        {
+          "title": "Rakip seviyesi",
+          "text": "Performansın rakip ve lig bağlamını hesaba kat."
+        },
+        {
+          "title": "Örneklem",
+          "text": "Birkaç maçlık seriyi sezon seviyesi gerçek gibi sunma."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Antrenman önerisini performans bilimiyle sınırla",
+      "items": [
+        {
+          "title": "Amaç",
+          "text": "Kuvvet, dayanıklılık, hız veya beceri hedefini ayır."
+        },
+        {
+          "title": "Yük",
+          "text": "Yoğunluk ve toparlanma ihtiyacını bağlama göre açıkla."
+        },
+        {
+          "title": "Bireysellik",
+          "text": "Profesyonel sporcu protokolünü herkes için uygun sayma."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Sakatlık içeriğinde tıbbi sınırı koru",
+      "items": [
+        {
+          "title": "Tanı",
+          "text": "Belirtiden kesin sakatlık tanısı çıkarma."
+        },
+        {
+          "title": "Dönüş",
+          "text": "Spora dönüş kararını tek internet testiyle belirleme."
+        },
+        {
+          "title": "Acil işaret",
+          "text": "Ciddi belirti ve travmada profesyonel değerlendirme gereğini belirt."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Sporcu ve takım karşılaştırmasını aynı ölçekte yap",
+      "items": [
+        {
+          "title": "Dönem",
+          "text": "Farklı çağların kural, tempo ve rekabet yapısını hesaba kat."
+        },
+        {
+          "title": "Pozisyon",
+          "text": "Farklı görevleri tek metrikle sıralama."
+        },
+        {
+          "title": "Takım etkisi",
+          "text": "Bireysel istatistiği takım sistemi ve rolünden koparma."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Doping ve performans artırıcı maddeleri özendirici ayrıntıyla anlatma",
+      "items": [
+        {
+          "title": "Sağlık riski",
+          "text": "Riskleri görünür kıl; güvenli kullanım reçetesi üretme."
+        },
+        {
+          "title": "Kural",
+          "text": "Yasaklı madde bilgisini güncel resmî listeden doğrula."
+        },
+        {
+          "title": "Yöntem ayrıntısı",
+          "text": "Kaçınma veya test atlatma taktiği öğretme."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Örnek proje — Bir Forvetin Gol Sayısı Neden Düştü?",
+      "body": "**Soru:** Aynı oyuncunun gol sayısı düşerken performansı gerçekten geriledi mi?\n\n**Veri:** Dakika, şut kalitesi, ceza sahası dokunuşu, takımın yaratılan pozisyonu ve rol değişimi.\n\n**Video notu:** Koşu rotası ve servis biçimi.\n\n**Amaç:** Ham gol toplamı yerine süreç göstergelerini ve takım bağlamını birlikte okumak."
+    },
+    {
+      "type": "text",
+      "heading": "Örnek spor analizi paragrafı",
+      "body": "Gol toplamı geçen sezona göre düşük; fakat dakika başına ceza sahası dokunuşu ve şut kalitesi benzer kalmış. Asıl değişim takımın sol kanattan ürettiği orta sayısındaki düşüş ve oyuncunun daha sık bağlantı rolüne gelmesi. Bu nedenle ‘bitiriciliği kayboldu’ sonucu mevcut veriden daha büyük bir iddiadır."
+    },
+    {
+      "type": "cards",
+      "heading": "Ustalardan öğren — tekniği kopyalamadan çalışma biçimini incele",
+      "intro": "Spor alanında güçlü açıklamanın, kaynak disiplininin ve okurla güven ilişkisinin nasıl kurulduğunu incele.",
+      "items": [
+        {
+          "title": "Michael Lewis",
+          "text": "Spor verisi ile insan ve kurum kararlarını aynı anlatıda kurma biçimini incele."
+        },
+        {
+          "title": "David Epstein",
+          "text": "Performans bilimi ve sporcu gelişimini araştırma bulgularıyla açıklama yaklaşımına bak."
+        },
+        {
+          "title": "Simon Kuper",
+          "text": "Futbol kültürü, ekonomi ve saha verisini birlikte anlatma biçimini incele."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Spor yazarken sık sorulanlar",
+      "items": [
+        {
+          "question": "Sosyal medya istatistiğini kullanabilir miyim?",
+          "answer": "Kaynağı ve metodolojisi biliniyorsa kullanabilirsin; tanımı belirsiz metriğe büyük sonuç yükleme."
+        },
+        {
+          "question": "Sakatlık hakkında tahmin yapabilir miyim?",
+          "answer": "Kesin tanı dili kullanmamalısın; doğrulanmış kulüp/sağlık bilgisi yoksa belirsizliği açık tut."
+        },
+        {
+          "question": "Antrenman programı verebilir miyim?",
+          "answer": "Genel eğitim amacıyla örnek sunabilirsin; yaş, sağlık ve seviye farkı nedeniyle kişiye özel güvenli program iddiasından kaçın."
+        },
+        {
+          "question": "Farklı dönem oyuncularını karşılaştırmak mümkün mü?",
+          "answer": "Mümkün ama kural, tempo, veri ve rol farklarını açıkça hesaba katmalısın."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Sorunun ve kaynak planın hazırsa spor taslağına başlayabilirsin.",
+      "text": "Araştırma dosyanı kur, ilk doğrulanmış bölümünü yaz ve spor eserini İlkOku Yazar Alanı'nda geliştirmeye başla.",
+      "label": "İlkOku Yazar Alanı'na Git",
+      "href": "/yazar"
+    }
+  ],
+  "related": [
+    "saglik",
+    "psikoloji",
+    "seyahat"
+  ]
+}
